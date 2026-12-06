@@ -15,13 +15,8 @@ class HomeController extends Controller
         $categories = Category::withStats();
         $user = auth()->user();
 
-        // Popular Categories: the core exam subjects first (in this order), then everything else alphabetically.
-        $pinned = ['general-knowledge', 'english', 'mathematics', 'everyday-science', 'pakistan-studies', 'islamiat',
-            'current-affairs', 'computer-science', 'analytical-reasoning', 'verbal-reasoning', 'law'];
-        $popularCategories = $categories->sortBy(fn ($c) => [
-            ($i = array_search($c->slug, $pinned, true)) === false ? count($pinned) : $i,
-            $c->name,
-        ])->values();
+        // Popular Categories: the core exam subjects first, then everything else alphabetically.
+        $popularCategories = Category::coreFirst($categories);
 
         // Guests see an example dashboard card (same sample numbers as the original React app).
         $preview = $user

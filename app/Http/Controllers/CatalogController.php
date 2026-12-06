@@ -18,7 +18,7 @@ class CatalogController extends Controller
 
     public function quizzes()
     {
-        return view('public.quizzes', ['categories' => Category::orderBy('name')->get()]);
+        return view('public.quizzes', ['categories' => Category::coreFirst(Category::orderBy('name')->get())]);
     }
 
     public function practiceTests(Request $request)
