@@ -5,7 +5,7 @@
 
     RewriteEngine On
 
-    # studycirclepak.com only (live and staging.): www. -> bare domain, http -> https, so Google sees one address.
+    # studycirclepak.com only (and its subdomains): www. -> bare domain, http -> https, so Google sees one address.
     # /.well-known/ is left alone so AutoSSL can still renew the certificate. Local copies are unaffected.
     RewriteCond %{HTTP_HOST} ^www\.(studycirclepak\.com)$ [NC]
     RewriteCond %{REQUEST_URI} !^/\.well-known/

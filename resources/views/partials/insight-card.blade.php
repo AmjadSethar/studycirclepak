@@ -1,4 +1,4 @@
-{{-- "AI Study Insight" card. Needs $strongSubjects, $weakSubjects, $hasActivity, $recommendedTests. --}}
+{{-- "Study Insight" card. Needs $strongSubjects, $weakSubjects, $hasActivity, $recommendedTests. --}}
 @php
     $strong = $strongSubjects[0] ?? null;
     $weak = $weakSubjects[0] ?? null;
@@ -14,7 +14,7 @@
 <div class="insight-card">
     <div class="d-flex align-items-center gap-2">
         <span class="icon-tile xs tone-white"><i class="bi bi-stars"></i></span>
-        <p class="mb-0 small fw-bold text-accent">AI Study Insight</p>
+        <p class="mb-0 small fw-bold text-accent">Study Insight</p>
     </div>
     <p class="mt-3 mb-0 small lh-relaxed text-slate-700">{{ $insight }}</p>
     @if ($weak || $recommended)

@@ -23,7 +23,7 @@
         @foreach ([
             ['bullseye', 'Focused Preparation', 'Every feature is built around one goal: helping you walk into your exam confident and ready.'],
             ['journal-check', 'Quality Content', 'Every question is reviewed for accuracy before it reaches the public question bank.'],
-            ['people', 'Community Driven', 'Thousands of members contribute real exam questions, keeping our bank current and relevant.'],
+            ['people', 'Community Driven', 'Members can submit questions from their own preparation; every submission is reviewed before it goes live.'],
             ['award', 'Real Results', 'From government recruitment to university entry tests, StudyCirclePak members prepare and succeed.'],
         ] as [$icon, $title, $desc])
             <div class="col-12 col-sm-6 col-lg-3">
@@ -40,7 +40,16 @@
 <div class="stats-band py-5">
     <div class="mx-auto px-3 px-sm-4 px-lg-5" style="max-width: 72rem;">
         <div class="row g-4 text-center">
-            @foreach ([['journal-check', '10k+', 'Questions'], ['bullseye', '500+', 'Practice Tests'], ['people', '50,000+', 'Members'], ['award', '100+', 'Categories']] as [$icon, $value, $label])
+            @php
+                $qCount = \App\Models\Question::approved()->count();
+                $stats = [
+                    ['journal-check', ($qCount >= 1000 ? number_format(floor($qCount / 1000)) . 'k+' : $qCount), 'Questions'],
+                    ['bullseye', \App\Models\PracticeTest::count(), 'Practice Tests'],
+                    ['unlock', 'Free', 'To Practice'],
+                    ['award', \App\Models\Category::count(), 'Categories'],
+                ];
+            @endphp
+            @foreach ($stats as [$icon, $value, $label])
                 <div class="col-6 col-sm-3 stat-counter d-flex flex-column align-items-center gap-2">
                     <span class="icon-tile"><i class="bi bi-{{ $icon }}"></i></span>
                     <span class="v">{{ $value }}</span><span class="l">{{ $label }}</span>

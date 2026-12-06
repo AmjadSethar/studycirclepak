@@ -1,9 +1,9 @@
 @extends('auth.card', ['inlineErrors' => true])
 
 @section('title', 'Create Your Account')
-@section('description', 'Join 50,000+ members preparing smarter with StudyCirclePak — free to get started.')
+@section('description', 'Create a free StudyCirclePak account to save questions and track your preparation.')
 @section('heading', 'Create your account')
-@section('subheading', 'Join 50,000+ members preparing smarter with StudyCirclePak.')
+@section('subheading', 'Create a free account to save questions and track your preparation.')
 
 @section('card')
 @if (! $registrationOpen)

@@ -15,7 +15,7 @@
         ['droplet-half', 'Large Question Repository', 'Thousands of MCQs across every major subject and exam category.'],
         ['clipboard-check', 'Realistic Practice Tests', 'Timed tests modeled closely on real recruitment exam papers.'],
         ['bar-chart', 'Performance Analytics', 'Subject-wise breakdowns that show exactly where you stand.'],
-        ['people', 'Community Submitted Questions', 'A growing bank curated and reviewed by fellow test-takers.'],
+        ['people', 'Member Submissions', 'Members can submit questions too; each one is reviewed before it goes live.'],
         ['bullseye', 'Personalized Preparation', 'Recommendations based on your recent accuracy and history.'],
         ['graph-up-arrow', 'Progress Tracking', 'Streaks, XP and milestones that keep your preparation on track.'],
     ];
@@ -27,7 +27,7 @@
         <div class="container-wide mx-auto px-3 px-sm-4 px-lg-5 py-5 py-lg-6">
             <div class="row g-5 align-items-center py-lg-4">
                 <div class="col-lg-6">
-                    <span class="sc-badge solid-brand"><i class="bi bi-stars"></i> Trusted by 50,000+ test-takers</span>
+                    <span class="sc-badge solid-brand"><i class="bi bi-stars"></i> Free MCQs with answers · No sign-up needed</span>
                     <h1 class="mt-4">Prepare Smarter for Your Next Assessment</h1>
                     <p class="mt-4 fs-5 text-slate-600 lh-relaxed" style="max-width: 36rem;">
                         Practice thousands of carefully curated MCQs, take realistic mock tests, identify your weak areas, and track your preparation progress.
@@ -203,7 +203,7 @@
                 @foreach ([
                     ['list-check', ($totalQuestions >= 1000 ? floor($totalQuestions / 1000) . 'k+' : $totalQuestions . '+'), 'Questions'],
                     ['clipboard-check', $totalTests . '+', 'Practice Tests'],
-                    ['people', '50,000+', 'Members'],
+                    ['unlock', 'Free', 'To Practice'],
                     ['graph-up', $categories->count() . '+', 'Categories'],
                 ] as [$icon, $value, $label])
                     <div class="col-6 col-sm-3 stat-counter d-flex flex-column align-items-center gap-2">

@@ -27,7 +27,7 @@
             <div class="col-sm-6">
                 <div class="plan-box pro h-100">
                     <p class="mb-0 small fw-bold text-accent">Pro — Rs. 799/month</p>
-                    <p class="mt-1 mb-0 small-xs text-accent">Unlimited access · Full analytics · AI Study Assistant</p>
+                    <p class="mt-1 mb-0 small-xs text-accent">Unlimited access · Full analytics</p>
                 </div>
             </div>
         </div>
