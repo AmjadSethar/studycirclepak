@@ -1,0 +1,776 @@
+[
+    {
+        "id": "sub-eng-1001",
+        "categoryId": "cat-eng",
+        "name": "Antonyms",
+        "slug": "antonyms"
+    },
+    {
+        "id": "sub-eng-1002",
+        "categoryId": "cat-eng",
+        "name": "Synonyms",
+        "slug": "synonyms"
+    },
+    {
+        "id": "sub-eng-1003",
+        "categoryId": "cat-eng",
+        "name": "Fill in the Blanks",
+        "slug": "fill-in-the-blanks"
+    },
+    {
+        "id": "sub-eng-1004",
+        "categoryId": "cat-eng",
+        "name": "Related Pairs & Analogies",
+        "slug": "related-pairs-analogies"
+    },
+    {
+        "id": "sub-eng-1005",
+        "categoryId": "cat-eng",
+        "name": "One Word Substitutes",
+        "slug": "one-word-substitutes"
+    },
+    {
+        "id": "sub-eng-1006",
+        "categoryId": "cat-eng",
+        "name": "Active & Passive Voice",
+        "slug": "active-passive-voice"
+    },
+    {
+        "id": "sub-eng-1007",
+        "categoryId": "cat-eng",
+        "name": "Idioms & Phrases",
+        "slug": "idioms-phrases"
+    },
+    {
+        "id": "sub-eng-1008",
+        "categoryId": "cat-eng",
+        "name": "Spelling",
+        "slug": "spelling"
+    },
+    {
+        "id": "sub-eng-1009",
+        "categoryId": "cat-eng",
+        "name": "Prepositions",
+        "slug": "prepositions"
+    },
+    {
+        "id": "sub-eng-1010",
+        "categoryId": "cat-eng",
+        "name": "Analytical Reasoning",
+        "slug": "analytical-reasoning"
+    },
+    {
+        "id": "sub-eng-1011",
+        "categoryId": "cat-eng",
+        "name": "Parts of Speech",
+        "slug": "parts-of-speech"
+    },
+    {
+        "id": "sub-eng-1012",
+        "categoryId": "cat-eng",
+        "name": "Read the Passage",
+        "slug": "read-the-passage"
+    },
+    {
+        "id": "sub-eng-1013",
+        "categoryId": "cat-eng",
+        "name": "Sentence Correction",
+        "slug": "sentence-correction"
+    },
+    {
+        "id": "sub-eng-1014",
+        "categoryId": "cat-eng",
+        "name": "Direct & Indirect Speech",
+        "slug": "direct-indirect-speech"
+    },
+    {
+        "id": "sub-math-2001",
+        "categoryId": "cat-math",
+        "name": "Basic Maths",
+        "slug": "basic-maths"
+    },
+    {
+        "id": "sub-math-2002",
+        "categoryId": "cat-math",
+        "name": "Arithmetic",
+        "slug": "arithmetic"
+    },
+    {
+        "id": "sub-math-2003",
+        "categoryId": "cat-math",
+        "name": "Average",
+        "slug": "average"
+    },
+    {
+        "id": "sub-math-2004",
+        "categoryId": "cat-math",
+        "name": "Boats and Streams",
+        "slug": "boats-and-streams"
+    },
+    {
+        "id": "sub-math-2005",
+        "categoryId": "cat-math",
+        "name": "Compound Interest",
+        "slug": "compound-interest"
+    },
+    {
+        "id": "sub-math-2006",
+        "categoryId": "cat-math",
+        "name": "Areas",
+        "slug": "areas"
+    },
+    {
+        "id": "sub-math-2007",
+        "categoryId": "cat-math",
+        "name": "Height and Distance",
+        "slug": "height-and-distance"
+    },
+    {
+        "id": "sub-math-2008",
+        "categoryId": "cat-math",
+        "name": "Discount",
+        "slug": "discount"
+    },
+    {
+        "id": "sub-math-2009",
+        "categoryId": "cat-math",
+        "name": "Men and Food",
+        "slug": "men-and-food"
+    },
+    {
+        "id": "sub-math-2010",
+        "categoryId": "cat-math",
+        "name": "Simple Interest",
+        "slug": "simple-interest"
+    },
+    {
+        "id": "sub-math-2011",
+        "categoryId": "cat-math",
+        "name": "Mixtures and Alligation",
+        "slug": "mixtures-and-alligation"
+    },
+    {
+        "id": "sub-math-2012",
+        "categoryId": "cat-math",
+        "name": "Mensuration",
+        "slug": "mensuration"
+    },
+    {
+        "id": "sub-math-2013",
+        "categoryId": "cat-math",
+        "name": "Partnership",
+        "slug": "partnership"
+    },
+    {
+        "id": "sub-math-2014",
+        "categoryId": "cat-math",
+        "name": "Odd Man Out Series",
+        "slug": "odd-man-out-series"
+    },
+    {
+        "id": "sub-math-2015",
+        "categoryId": "cat-math",
+        "name": "Pipes and Cisterns",
+        "slug": "pipes-and-cisterns"
+    },
+    {
+        "id": "sub-math-2016",
+        "categoryId": "cat-math",
+        "name": "Volumes",
+        "slug": "volumes"
+    },
+    {
+        "id": "sub-math-2017",
+        "categoryId": "cat-math",
+        "name": "Permutations and Combinations",
+        "slug": "permutations-and-combinations"
+    },
+    {
+        "id": "sub-math-2018",
+        "categoryId": "cat-math",
+        "name": "Probability",
+        "slug": "probability"
+    },
+    {
+        "id": "sub-math-2019",
+        "categoryId": "cat-math",
+        "name": "LCM and HCF",
+        "slug": "lcm-and-hcf"
+    },
+    {
+        "id": "sub-math-2020",
+        "categoryId": "cat-math",
+        "name": "Problems on Numbers",
+        "slug": "problems-on-numbers"
+    },
+    {
+        "id": "sub-math-2021",
+        "categoryId": "cat-math",
+        "name": "Profit and Loss",
+        "slug": "profit-and-loss"
+    },
+    {
+        "id": "sub-math-2022",
+        "categoryId": "cat-math",
+        "name": "Quadratic Equations",
+        "slug": "quadratic-equations"
+    },
+    {
+        "id": "sub-math-2023",
+        "categoryId": "cat-math",
+        "name": "Races and Games",
+        "slug": "races-and-games"
+    },
+    {
+        "id": "sub-math-2024",
+        "categoryId": "cat-math",
+        "name": "Ratio and Proportion",
+        "slug": "ratio-and-proportion"
+    },
+    {
+        "id": "sub-math-2025",
+        "categoryId": "cat-math",
+        "name": "Simple Equations",
+        "slug": "simple-equations"
+    },
+    {
+        "id": "sub-math-2026",
+        "categoryId": "cat-math",
+        "name": "Simplification and Approximation",
+        "slug": "simplification-and-approximation"
+    },
+    {
+        "id": "sub-math-2027",
+        "categoryId": "cat-math",
+        "name": "Stocks and Shares",
+        "slug": "stocks-and-shares"
+    },
+    {
+        "id": "sub-math-2028",
+        "categoryId": "cat-math",
+        "name": "Time and Distance",
+        "slug": "time-and-distance"
+    },
+    {
+        "id": "sub-math-2029",
+        "categoryId": "cat-math",
+        "name": "Time and Work",
+        "slug": "time-and-work"
+    },
+    {
+        "id": "sub-math-2030",
+        "categoryId": "cat-math",
+        "name": "Volume and Surface Area",
+        "slug": "volume-and-surface-area"
+    },
+    {
+        "id": "sub-math-2031",
+        "categoryId": "cat-math",
+        "name": "Percentage",
+        "slug": "percentage"
+    },
+    {
+        "id": "sub-gk-3001",
+        "categoryId": "cat-gk",
+        "name": "World Geography",
+        "slug": "world-geography"
+    },
+    {
+        "id": "sub-gk-3002",
+        "categoryId": "cat-gk",
+        "name": "World History",
+        "slug": "world-history"
+    },
+    {
+        "id": "sub-gk-3003",
+        "categoryId": "cat-gk",
+        "name": "Capitals & Currencies",
+        "slug": "capitals-currencies"
+    },
+    {
+        "id": "sub-gk-3004",
+        "categoryId": "cat-gk",
+        "name": "Famous Personalities",
+        "slug": "famous-personalities"
+    },
+    {
+        "id": "sub-gk-3005",
+        "categoryId": "cat-gk",
+        "name": "Inventions & Discoveries",
+        "slug": "inventions-discoveries"
+    },
+    {
+        "id": "sub-gk-3006",
+        "categoryId": "cat-gk",
+        "name": "Books & Authors",
+        "slug": "books-authors"
+    },
+    {
+        "id": "sub-gk-3007",
+        "categoryId": "cat-gk",
+        "name": "Sports & Awards",
+        "slug": "sports-awards"
+    },
+    {
+        "id": "sub-gk-3008",
+        "categoryId": "cat-gk",
+        "name": "International Organizations",
+        "slug": "international-organizations"
+    },
+    {
+        "id": "sub-gk-3009",
+        "categoryId": "cat-gk",
+        "name": "Abbreviations",
+        "slug": "abbreviations"
+    },
+    {
+        "id": "sub-gk-3010",
+        "categoryId": "cat-gk",
+        "name": "First in the World",
+        "slug": "first-in-the-world"
+    },
+    {
+        "id": "sub-ps-4001",
+        "categoryId": "cat-ps",
+        "name": "Pakistan History",
+        "slug": "pakistan-history"
+    },
+    {
+        "id": "sub-ps-4002",
+        "categoryId": "cat-ps",
+        "name": "Pakistan General Knowledge",
+        "slug": "pakistan-general-knowledge"
+    },
+    {
+        "id": "sub-ps-4003",
+        "categoryId": "cat-ps",
+        "name": "Defence & Armed Forces",
+        "slug": "defence-armed-forces"
+    },
+    {
+        "id": "sub-ps-4004",
+        "categoryId": "cat-ps",
+        "name": "Important Days of Pakistan",
+        "slug": "important-days-of-pakistan"
+    },
+    {
+        "id": "sub-ps-4005",
+        "categoryId": "cat-ps",
+        "name": "Mountains and Glaciers",
+        "slug": "mountains-and-glaciers"
+    },
+    {
+        "id": "sub-ps-4006",
+        "categoryId": "cat-ps",
+        "name": "Natural Resources",
+        "slug": "natural-resources"
+    },
+    {
+        "id": "sub-ps-4007",
+        "categoryId": "cat-ps",
+        "name": "Culture of Pakistan",
+        "slug": "culture-of-pakistan"
+    },
+    {
+        "id": "sub-ps-4008",
+        "categoryId": "cat-ps",
+        "name": "Industrial Development",
+        "slug": "industrial-development"
+    },
+    {
+        "id": "sub-ps-4009",
+        "categoryId": "cat-ps",
+        "name": "Punjab",
+        "slug": "punjab"
+    },
+    {
+        "id": "sub-ps-4010",
+        "categoryId": "cat-ps",
+        "name": "Khyber Pakhtunkhwa",
+        "slug": "khyber-pakhtunkhwa"
+    },
+    {
+        "id": "sub-ps-4011",
+        "categoryId": "cat-ps",
+        "name": "Sindh",
+        "slug": "sindh"
+    },
+    {
+        "id": "sub-ps-4012",
+        "categoryId": "cat-ps",
+        "name": "Balochistan",
+        "slug": "balochistan"
+    },
+    {
+        "id": "sub-ps-4013",
+        "categoryId": "cat-ps",
+        "name": "ICT, FATA and AJK",
+        "slug": "ict-fata-and-ajk"
+    },
+    {
+        "id": "sub-ps-4014",
+        "categoryId": "cat-ps",
+        "name": "Gilgit-Baltistan",
+        "slug": "gilgit-baltistan"
+    },
+    {
+        "id": "sub-ps-4015",
+        "categoryId": "cat-ps",
+        "name": "Land & Climate",
+        "slug": "land-climate"
+    },
+    {
+        "id": "sub-ps-4016",
+        "categoryId": "cat-ps",
+        "name": "Education in Pakistan",
+        "slug": "education-in-pakistan"
+    },
+    {
+        "id": "sub-ps-4017",
+        "categoryId": "cat-ps",
+        "name": "Miscellaneous",
+        "slug": "miscellaneous"
+    },
+    {
+        "id": "sub-isl-5001",
+        "categoryId": "cat-isl",
+        "name": "Holy Quran",
+        "slug": "holy-quran"
+    },
+    {
+        "id": "sub-isl-5002",
+        "categoryId": "cat-isl",
+        "name": "Seerah of the Prophet (PBUH)",
+        "slug": "seerah-of-the-prophet-pbuh"
+    },
+    {
+        "id": "sub-isl-5003",
+        "categoryId": "cat-isl",
+        "name": "Hadith & Sunnah",
+        "slug": "hadith-sunnah"
+    },
+    {
+        "id": "sub-isl-5004",
+        "categoryId": "cat-isl",
+        "name": "Beliefs (Iman)",
+        "slug": "beliefs-iman"
+    },
+    {
+        "id": "sub-isl-5005",
+        "categoryId": "cat-isl",
+        "name": "Pillars of Islam",
+        "slug": "pillars-of-islam"
+    },
+    {
+        "id": "sub-isl-5006",
+        "categoryId": "cat-isl",
+        "name": "Prophets (Anbiya)",
+        "slug": "prophets-anbiya"
+    },
+    {
+        "id": "sub-isl-5007",
+        "categoryId": "cat-isl",
+        "name": "Khulafa-e-Rashideen",
+        "slug": "khulafa-e-rashideen"
+    },
+    {
+        "id": "sub-isl-5008",
+        "categoryId": "cat-isl",
+        "name": "Companions & Family of the Prophet",
+        "slug": "companions-family-of-the-prophet"
+    },
+    {
+        "id": "sub-isl-5009",
+        "categoryId": "cat-isl",
+        "name": "Ghazwat (Battles)",
+        "slug": "ghazwat-battles"
+    },
+    {
+        "id": "sub-isl-5010",
+        "categoryId": "cat-isl",
+        "name": "Islamic History",
+        "slug": "islamic-history"
+    },
+    {
+        "id": "sub-isl-5011",
+        "categoryId": "cat-isl",
+        "name": "Islamic Months, Events & Places",
+        "slug": "islamic-months-events-places"
+    },
+    {
+        "id": "sub-isl-5012",
+        "categoryId": "cat-isl",
+        "name": "Islamic Terms & Basic Fiqh",
+        "slug": "islamic-terms-basic-fiqh"
+    },
+    {
+        "id": "sub-es-6001",
+        "categoryId": "cat-es",
+        "name": "Physics",
+        "slug": "physics"
+    },
+    {
+        "id": "sub-es-6002",
+        "categoryId": "cat-es",
+        "name": "Chemistry",
+        "slug": "chemistry"
+    },
+    {
+        "id": "sub-es-6003",
+        "categoryId": "cat-es",
+        "name": "Biology",
+        "slug": "biology"
+    },
+    {
+        "id": "sub-es-6004",
+        "categoryId": "cat-es",
+        "name": "Human Body",
+        "slug": "human-body"
+    },
+    {
+        "id": "sub-es-6005",
+        "categoryId": "cat-es",
+        "name": "Diseases & Health",
+        "slug": "diseases-health"
+    },
+    {
+        "id": "sub-es-6006",
+        "categoryId": "cat-es",
+        "name": "Vitamins, Minerals & Nutrition",
+        "slug": "vitamins-minerals-nutrition"
+    },
+    {
+        "id": "sub-es-6007",
+        "categoryId": "cat-es",
+        "name": "Inventions & Discoveries",
+        "slug": "inventions-discoveries"
+    },
+    {
+        "id": "sub-es-6008",
+        "categoryId": "cat-es",
+        "name": "Scientists",
+        "slug": "scientists"
+    },
+    {
+        "id": "sub-es-6009",
+        "categoryId": "cat-es",
+        "name": "Units & Measuring Instruments",
+        "slug": "units-measuring-instruments"
+    },
+    {
+        "id": "sub-es-6010",
+        "categoryId": "cat-es",
+        "name": "Space & Astronomy",
+        "slug": "space-astronomy"
+    },
+    {
+        "id": "sub-es-6011",
+        "categoryId": "cat-es",
+        "name": "Environment & Ecology",
+        "slug": "environment-ecology"
+    },
+    {
+        "id": "sub-es-6012",
+        "categoryId": "cat-es",
+        "name": "Everyday Technology",
+        "slug": "everyday-technology"
+    },
+    {
+        "id": "sub-cs-7001",
+        "categoryId": "cat-cs",
+        "name": "Computer Fundamentals",
+        "slug": "computer-fundamentals"
+    },
+    {
+        "id": "sub-cs-7002",
+        "categoryId": "cat-cs",
+        "name": "Hardware & Devices",
+        "slug": "hardware-devices"
+    },
+    {
+        "id": "sub-cs-7003",
+        "categoryId": "cat-cs",
+        "name": "Memory & Storage",
+        "slug": "memory-storage"
+    },
+    {
+        "id": "sub-cs-7004",
+        "categoryId": "cat-cs",
+        "name": "Operating Systems",
+        "slug": "operating-systems"
+    },
+    {
+        "id": "sub-cs-7005",
+        "categoryId": "cat-cs",
+        "name": "Software & Programming",
+        "slug": "software-programming"
+    },
+    {
+        "id": "sub-cs-7006",
+        "categoryId": "cat-cs",
+        "name": "Number Systems & Logic",
+        "slug": "number-systems-logic"
+    },
+    {
+        "id": "sub-cs-7007",
+        "categoryId": "cat-cs",
+        "name": "Networking",
+        "slug": "networking"
+    },
+    {
+        "id": "sub-cs-7008",
+        "categoryId": "cat-cs",
+        "name": "Internet & Web",
+        "slug": "internet-web"
+    },
+    {
+        "id": "sub-cs-7009",
+        "categoryId": "cat-cs",
+        "name": "Databases",
+        "slug": "databases"
+    },
+    {
+        "id": "sub-cs-7010",
+        "categoryId": "cat-cs",
+        "name": "MS Word",
+        "slug": "ms-word"
+    },
+    {
+        "id": "sub-cs-7011",
+        "categoryId": "cat-cs",
+        "name": "MS Excel",
+        "slug": "ms-excel"
+    },
+    {
+        "id": "sub-cs-7012",
+        "categoryId": "cat-cs",
+        "name": "MS PowerPoint & Shortcuts",
+        "slug": "ms-powerpoint-shortcuts"
+    },
+    {
+        "id": "sub-ar-8001",
+        "categoryId": "cat-ar",
+        "name": "Number Series",
+        "slug": "number-series"
+    },
+    {
+        "id": "sub-ar-8002",
+        "categoryId": "cat-ar",
+        "name": "Letter Series",
+        "slug": "letter-series"
+    },
+    {
+        "id": "sub-ar-8003",
+        "categoryId": "cat-ar",
+        "name": "Coding-Decoding",
+        "slug": "coding-decoding"
+    },
+    {
+        "id": "sub-ar-8004",
+        "categoryId": "cat-ar",
+        "name": "Blood Relations",
+        "slug": "blood-relations"
+    },
+    {
+        "id": "sub-ar-8005",
+        "categoryId": "cat-ar",
+        "name": "Direction Sense",
+        "slug": "direction-sense"
+    },
+    {
+        "id": "sub-ar-8006",
+        "categoryId": "cat-ar",
+        "name": "Ranking & Arrangement",
+        "slug": "ranking-arrangement"
+    },
+    {
+        "id": "sub-ar-8007",
+        "categoryId": "cat-ar",
+        "name": "Syllogisms",
+        "slug": "syllogisms"
+    },
+    {
+        "id": "sub-ar-8008",
+        "categoryId": "cat-ar",
+        "name": "Calendars & Clocks",
+        "slug": "calendars-clocks"
+    },
+    {
+        "id": "sub-ar-8009",
+        "categoryId": "cat-ar",
+        "name": "Odd One Out",
+        "slug": "odd-one-out"
+    },
+    {
+        "id": "sub-vr-9001",
+        "categoryId": "cat-vr",
+        "name": "Verbal Analogies",
+        "slug": "verbal-analogies"
+    },
+    {
+        "id": "sub-vr-9002",
+        "categoryId": "cat-vr",
+        "name": "Classification",
+        "slug": "classification"
+    },
+    {
+        "id": "sub-vr-9003",
+        "categoryId": "cat-vr",
+        "name": "Synonyms & Antonyms",
+        "slug": "synonyms-antonyms"
+    },
+    {
+        "id": "sub-vr-9004",
+        "categoryId": "cat-vr",
+        "name": "Alphabet & Dictionary Order",
+        "slug": "alphabet-dictionary-order"
+    },
+    {
+        "id": "sub-vr-9005",
+        "categoryId": "cat-vr",
+        "name": "Logical Sequence of Words",
+        "slug": "logical-sequence-of-words"
+    },
+    {
+        "id": "sub-vr-9006",
+        "categoryId": "cat-vr",
+        "name": "Statements & Conclusions",
+        "slug": "statements-conclusions"
+    },
+    {
+        "id": "sub-ca-9501",
+        "categoryId": "cat-ca",
+        "name": "Pakistan Office Holders",
+        "slug": "pakistan-office-holders"
+    },
+    {
+        "id": "sub-ca-9502",
+        "categoryId": "cat-ca",
+        "name": "Pakistan Affairs",
+        "slug": "pakistan-affairs"
+    },
+    {
+        "id": "sub-ca-9503",
+        "categoryId": "cat-ca",
+        "name": "World Leaders",
+        "slug": "world-leaders"
+    },
+    {
+        "id": "sub-ca-9504",
+        "categoryId": "cat-ca",
+        "name": "International Organisations",
+        "slug": "international-organisations"
+    },
+    {
+        "id": "sub-ca-9505",
+        "categoryId": "cat-ca",
+        "name": "World Affairs",
+        "slug": "world-affairs"
+    },
+    {
+        "id": "sub-ca-9506",
+        "categoryId": "cat-ca",
+        "name": "Sports & Awards",
+        "slug": "sports-awards"
+    }
+]

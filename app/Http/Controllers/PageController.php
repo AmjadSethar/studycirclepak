@@ -1,0 +1,76 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\SiteSetting;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
+
+class PageController extends Controller
+{
+    public function about()
+    {
+        return view('public.about');
+    }
+
+    public function contact()
+    {
+        return view('public.contact');
+    }
+
+    public function sendContact(Request $request)
+    {
+        $data = $request->validate([
+            'name' => ['required', 'string', 'max:100'],
+            'email' => ['required', 'email', 'max:255'],
+            'subject' => ['required', 'string', 'max:200'],
+            'message' => ['required', 'string', 'max:5000'],
+        ]);
+
+        try {
+            Mail::raw("From: {$data['name']} <{$data['email']}>\n\n{$data['message']}", function ($mail) use ($data) {
+                $mail->to(SiteSetting::current()->support_email)->replyTo($data['email'], $data['name'])->subject('[Contact] ' . $data['subject']);
+            });
+        } catch (\Throwable $e) {
+            Log::error('Contact form mail failed: ' . $e->getMessage(), $data);
+        }
+
+        return back()->with('toast', ["Message sent — we'll get back to you within 24 hours.", 'success']);
+    }
+
+    /** LAT / Law-GAT preparation hub. */
+    public function law()
+    {
+        $category = \App\Models\Category::with('subjects')->where('slug', 'law')->first();
+        $subjectCounts = $category
+            ? \App\Models\Question::approved()->where('category_id', $category->id)
+                ->selectRaw('subject, count(*) as n')->groupBy('subject')->pluck('n', 'subject')
+            : collect();
+
+        return view('public.law', [
+            'category' => $category,
+            'subjectCounts' => $subjectCounts,
+            // Everything attached to the LAT / Law-GAT exam (the LAT mock lives in the general categories) plus any other law tests.
+            'tests' => \App\Models\PracticeTest::with('category')
+                ->where(fn ($q) => $q->whereHas('exam', fn ($e) => $e->where('slug', 'law-tests'))
+                    ->when($category, fn ($q) => $q->orWhere('category_id', $category->id)))
+                ->orderByRaw("kind = 'Mock' desc")->orderByDesc('question_count')->get(),
+        ]);
+    }
+
+    public function faq()
+    {
+        return view('public.faq');
+    }
+
+    public function privacy()
+    {
+        return view('public.privacy');
+    }
+
+    public function terms()
+    {
+        return view('public.terms');
+    }
+}

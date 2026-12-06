@@ -1,0 +1,113 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Category;
+use App\Models\Exam;
+use App\Models\PracticeTest;
+use App\Models\Question;
+use App\Models\Subject;
+use Illuminate\Http\Request;
+
+class McqController extends Controller
+{
+    public function index(Request $request, ?string $categorySlug = null)
+    {
+        $categories = Category::with('subjects')->orderBy('name')->get();
+        $activeCategory = $categorySlug ? $categories->firstWhere('slug', $categorySlug) : null;
+        if ($categorySlug && ! $activeCategory) {
+            abort(404);
+        }
+
+        $subject = (string) $request->query('subject', '');
+        $difficulty = in_array($request->query('difficulty'), ['Easy', 'Medium', 'Hard'], true) ? $request->query('difficulty') : 'All';
+        $search = trim((string) $request->query('q', ''));
+
+        // Old-style topic links (?subject=Synonyms with no other filters) move permanently to the clean topic URL.
+        if ($activeCategory && $subject !== '' && $search === '' && $difficulty === 'All') {
+            $topic = $activeCategory->subjects->firstWhere('name', $subject);
+            if ($topic) {
+                return redirect()->route('mcqs.topic', [$activeCategory->slug, $topic->slug], 301);
+            }
+        }
+
+        $questions = Question::approved()
+            ->with('category')
+            ->when($activeCategory, fn ($q) => $q->where('category_id', $activeCategory->id))
+            ->when($activeCategory && $subject !== '', fn ($q) => $q->where('subject', $subject))
+            ->when($difficulty !== 'All', fn ($q) => $q->where('difficulty', $difficulty))
+            ->search($search)
+            ->latest()
+            ->paginate(10)
+            ->withQueryString();
+        if ($questions->isEmpty() && $questions->currentPage() > 1) {
+            abort(404); // out-of-range pages are thin duplicates
+        }
+
+        return view('public.mcqs', compact('categories', 'activeCategory', 'subject', 'difficulty', 'search', 'questions'));
+    }
+
+    /** Topic page: /mcqs/{category}/{topic} — every approved question in one topic, 20 per page. */
+    public function topic(string $categorySlug, string $topicSlug)
+    {
+        $category = Category::where('slug', $categorySlug)->firstOrFail();
+        $topic = Subject::where('category_id', $category->id)->where('slug', $topicSlug)->firstOrFail();
+
+        $questions = $topic->questions()->with('category')->orderBy('id')->paginate(self::TOPIC_PER_PAGE);
+        if ($questions->isEmpty() && $questions->currentPage() > 1) {
+            abort(404);
+        }
+        $siblings = $category->subjects()->get()->reject(fn ($s) => $s->id === $topic->id);
+
+        return view('public.mcq-topic', compact('category', 'topic', 'questions', 'siblings'));
+    }
+
+    /** Single-question page: /mcq/{id}/{slug}. A wrong or missing slug redirects to the canonical URL. */
+    public function show(int $id, ?string $slug = null)
+    {
+        $question = Question::approved()->with('category')->findOrFail($id);
+        if ($slug !== $question->slug()) {
+            return redirect()->to($question->url(), 301);
+        }
+
+        $topic = Subject::where('category_id', $question->category_id)->where('name', $question->subject)->first();
+        $sameTopic = Question::approved()->where('category_id', $question->category_id)->where('subject', $question->subject);
+        $previous = (clone $sameTopic)->where('id', '<', $question->id)->orderByDesc('id')->first();
+        $next = (clone $sameTopic)->where('id', '>', $question->id)->orderBy('id')->first();
+        $related = (clone $sameTopic)->where('id', '>', $question->id)->orderBy('id')->skip(1)->take(8)->get();
+        if ($related->count() < 8) {
+            $related = $related->concat((clone $sameTopic)->where('id', '<', $question->id)->orderByDesc('id')->skip(1)->take(8 - $related->count())->get());
+        }
+
+        // Position within its topic, so the topic link can jump to the right page.
+        $topicPage = (int) ceil(((clone $sameTopic)->where('id', '<=', $question->id)->count()) / self::TOPIC_PER_PAGE);
+
+        // Some stems repeat with different options ("Which word is spelled correctly?"); those titles need the options to be unique.
+        $sharedStem = Question::approved()->where('text', $question->text)->where('id', '!=', $question->id)->exists();
+
+        return view('public.mcq-show', compact('question', 'topic', 'previous', 'next', 'related', 'topicPage', 'sharedStem'));
+    }
+
+    public const TOPIC_PER_PAGE = 20;
+
+    public function search(Request $request)
+    {
+        $query = trim((string) $request->query('q', ''));
+        $results = ['questions' => collect(), 'categories' => collect(), 'exams' => collect(), 'tests' => collect()];
+
+        if ($query !== '') {
+            $like = '%' . addcslashes($query, '\\%_') . '%';
+            $results = [
+                'categories' => Category::withCount(['approvedQuestions as question_count', 'tests as test_count'])
+                    ->where(fn ($q) => $q->where('name', 'like', $like)->orWhere('description', 'like', $like))->orderBy('name')->get(),
+                'exams' => Exam::where(fn ($q) => $q->where('name', 'like', $like)->orWhere('organization', 'like', $like))->orderBy('name')->get(),
+                'tests' => PracticeTest::with('category')->where('title', 'like', $like)->orderBy('title')->take(8)->get(),
+                'questions' => Question::approved()->with('category')->search($query)->take(8)->get(),
+            ];
+        }
+
+        $total = collect($results)->sum(fn ($items) => $items->count());
+
+        return view('public.search', compact('query', 'results', 'total'));
+    }
+}

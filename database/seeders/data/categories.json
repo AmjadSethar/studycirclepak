@@ -1,0 +1,102 @@
+[
+ {
+  "id": "cat-gk",
+  "slug": "general-knowledge",
+  "name": "General Knowledge",
+  "description": "World facts, geography, history and general awareness.",
+  "icon": "Globe2",
+  "questionCount": 1840,
+  "testCount": 62,
+  "color": "blue"
+ },
+ {
+  "id": "cat-eng",
+  "slug": "english",
+  "name": "English",
+  "description": "Grammar, vocabulary, comprehension and sentence correction.",
+  "icon": "BookOpen",
+  "questionCount": 1520,
+  "testCount": 54,
+  "color": "indigo"
+ },
+ {
+  "id": "cat-math",
+  "slug": "mathematics",
+  "name": "Mathematics",
+  "description": "Arithmetic, algebra, percentages, ratios and data interpretation.",
+  "icon": "Calculator",
+  "questionCount": 1310,
+  "testCount": 48,
+  "color": "violet"
+ },
+ {
+  "id": "cat-cs",
+  "slug": "computer-science",
+  "name": "Computer Science",
+  "description": "Computer fundamentals, networking, databases and MS Office.",
+  "icon": "Cpu",
+  "questionCount": 980,
+  "testCount": 36,
+  "color": "cyan"
+ },
+ {
+  "id": "cat-ca",
+  "slug": "current-affairs",
+  "name": "Current Affairs",
+  "description": "National and international current events and developments.",
+  "icon": "Newspaper",
+  "questionCount": 1120,
+  "testCount": 41,
+  "color": "amber"
+ },
+ {
+  "id": "cat-ps",
+  "slug": "pakistan-studies",
+  "name": "Pakistan Studies",
+  "description": "History, geography, constitution and government of Pakistan.",
+  "icon": "Landmark",
+  "questionCount": 890,
+  "testCount": 33,
+  "color": "emerald"
+ },
+ {
+  "id": "cat-isl",
+  "slug": "islamiat",
+  "name": "Islamiat",
+  "description": "Islamic history, teachings, and general Islamic studies.",
+  "icon": "BookMarked",
+  "questionCount": 760,
+  "testCount": 28,
+  "color": "teal"
+ },
+ {
+  "id": "cat-es",
+  "slug": "everyday-science",
+  "name": "Everyday Science",
+  "description": "Physics, chemistry and biology concepts used in daily life.",
+  "icon": "FlaskConical",
+  "questionCount": 705,
+  "testCount": 26,
+  "color": "rose"
+ },
+ {
+  "id": "cat-ar",
+  "slug": "analytical-reasoning",
+  "name": "Analytical Reasoning",
+  "description": "Logical puzzles, number series and analytical problem-solving.",
+  "icon": "Brain",
+  "questionCount": 640,
+  "testCount": 24,
+  "color": "orange"
+ },
+ {
+  "id": "cat-vr",
+  "slug": "verbal-reasoning",
+  "name": "Verbal Reasoning",
+  "description": "Analogies, synonyms, antonyms and verbal logic.",
+  "icon": "MessagesSquare",
+  "questionCount": 520,
+  "testCount": 19,
+  "color": "pink"
+ }
+]

@@ -1,0 +1,60 @@
+@extends('layouts.public')
+
+@section('title', "{$exam->name} — {$exam->organization}")
+@section('description', $exam->description)
+
+@section('content')
+<div class="container-md mx-auto px-3 px-sm-4 py-5" style="max-width: 896px;">
+    <div class="d-flex align-items-start gap-3">
+        <span class="icon-tile lg tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
+        <div>
+            <p class="mb-0 small-xs fw-bold text-uppercase text-accent">{{ $exam->organization }}</p>
+            <h1 class="page-title fs-2">{{ $exam->name }}</h1>
+        </div>
+    </div>
+    <p class="mt-3 text-slate-600 lh-relaxed max-w-2xl">{{ $exam->description }}</p>
+
+    <div class="mt-3 d-flex flex-wrap gap-2">
+        @foreach ($exam->category_tags as $tag)<span class="sc-badge brand">{{ $tag }}</span>@endforeach
+        <span class="sc-badge {{ $exam->status === 'Open' ? 'success' : 'neutral' }}">{{ $exam->status }}</span>
+    </div>
+
+    <div class="sc-card p-lg mt-4">
+        <div class="row g-4">
+            <div class="col-6">
+                <span class="icon-tile sm tone-brand"><i class="bi bi-briefcase"></i></span>
+                <p class="mt-2 mb-0 fs-5 fw-extrabold text-slate-900">{{ $postings->count() }}</p>
+                <p class="mb-0 small-xs fw-medium text-slate-500">Open Jobs</p>
+            </div>
+            <div class="col-6">
+                <span class="icon-tile sm tone-accent"><i class="bi bi-people"></i></span>
+                <p class="mt-2 mb-0 fs-5 fw-extrabold text-slate-900">{{ $exam->applicants }}</p>
+                <p class="mb-0 small-xs fw-medium text-slate-500">Applicants</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <h2 class="fs-5 fw-bold text-slate-900 mb-0">Latest {{ $exam->name }} Jobs</h2>
+            @if ($postings->isNotEmpty())<a href="{{ route('jobs', ['group' => $exam->slug]) }}" class="link-brand small">All {{ $exam->name }} jobs →</a>@endif
+        </div>
+        <div class="mt-3 d-flex flex-column gap-3">
+            @forelse ($postings as $posting)
+                @include('partials.job-posting-card')
+            @empty
+                <p class="mb-0 small text-slate-500">No open job advertisements in this group right now. Check back soon, or start preparing with the mock tests below.</p>
+            @endforelse
+        </div>
+    </div>
+
+    @if ($tests->isNotEmpty())
+        <div class="mt-5">
+            <h2 class="fs-5 fw-bold text-slate-900">Mock Tests for this exam</h2>
+            <div class="row g-4 mt-1">
+                @foreach ($tests as $test)<div class="col-12 col-sm-6">@include('partials.test-card')</div>@endforeach
+            </div>
+        </div>
+    @endif
+</div>
+@endsection

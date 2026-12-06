@@ -1,0 +1,129 @@
+# Test, then deploy over SSH.
+#   push to "develop" -> tests -> staging.studycirclepak.com
+#   push to "main"    -> tests -> studycirclepak.com (GitHub environment "production"; add required reviewers there for a manual approval step)
+#   pull requests     -> tests only
+#
+# Repository secrets:  SSH_HOST, SSH_PORT, SSH_USER, SSH_PRIVATE_KEY, SSH_KNOWN_HOSTS
+# Repository variable: PHP_BIN  (full path of PHP 8.4 CLI on the server)
+# Environment secret:  DEPLOY_PATH in both "staging" and "production" (e.g. /home/USER/studycircle)
+
+name: Test & Deploy
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: studycircle_ci
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -proot" --health-interval=10s --health-timeout=5s --health-retries=10
+    env:
+      DB_CONNECTION: mysql
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_DATABASE: studycircle_ci
+      DB_USERNAME: root
+      DB_PASSWORD: root
+      CACHE_STORE: file
+      SESSION_DRIVER: file
+    steps:
+      - uses: actions/checkout@v4
+
+      # Same PHP as the live server, which has NO mbstring extension (":mbstring" removes it),
+      # so a change that needs a missing mb_* function fails here instead of on the live site.
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: ':mbstring, pdo_mysql'
+          coverage: none
+
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist --no-progress
+
+      - name: Prepare app and database
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+          php artisan migrate --seed --force
+
+      - name: Run tests
+        run: php artisan test
+
+  deploy:
+    needs: test
+    if: github.event_name == 'push' && (github.ref_name == 'main' || github.ref_name == 'develop')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: ${{ github.ref_name == 'main' && 'production' || 'staging' }}
+    concurrency:
+      group: deploy-${{ github.ref_name }}
+      cancel-in-progress: false
+    env:
+      DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+      PHP_BIN: ${{ vars.PHP_BIN }}
+      REMOTE: ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+
+      - name: Build production vendor/
+        run: composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist --no-progress
+
+      - name: Set up SSH
+        run: |
+          test -n "$DEPLOY_PATH" || { echo "DEPLOY_PATH secret is missing for this environment"; exit 1; }
+          test -n "$PHP_BIN" || { echo "PHP_BIN variable is missing"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
+          printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/deploy_key ~/.ssh/known_hosts
+          printf 'Host deploy-target\n  HostName %s\n  Port %s\n  User %s\n  IdentityFile ~/.ssh/deploy_key\n  IdentitiesOnly yes\n' \
+            "${{ secrets.SSH_HOST }}" "${{ secrets.SSH_PORT }}" "${{ secrets.SSH_USER }}" > ~/.ssh/config
+
+      - name: Maintenance mode on
+        run: ssh deploy-target "cd '$DEPLOY_PATH' && if [ -f artisan ]; then '$PHP_BIN' artisan down --retry=30 || true; fi"
+
+      - name: Upload files
+        run: |
+          rsync -rlz --delete --chmod=D755,F644 \
+            --exclude='.git/' --exclude='.github/' --exclude='tests/' --exclude='node_modules/' \
+            --exclude='/.env' --exclude='/storage/' --exclude='/bootstrap/cache/*.php' \
+            --exclude='/public/.well-known/' --exclude='error_log' --exclude='.user.ini' --exclude='php.ini' \
+            --exclude='/database/studycircle.sql' --exclude='*.zip' \
+            --exclude='phpunit.xml' --exclude='.phpunit.result.cache' --exclude='.editorconfig' \
+            ./ deploy-target:"$DEPLOY_PATH/"
+
+      - name: Migrate, cache and go live
+        run: |
+          ssh deploy-target "set -e; cd '$DEPLOY_PATH'
+            mkdir -p storage/app/public storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache
+            '$PHP_BIN' artisan migrate --force
+            '$PHP_BIN' artisan optimize:clear
+            '$PHP_BIN' artisan optimize
+            '$PHP_BIN' artisan up"
+
+      - name: Leave maintenance mode if anything failed
+        if: failure()
+        run: ssh deploy-target "cd '$DEPLOY_PATH' && '$PHP_BIN' artisan up" || true
+
+      - name: Smoke test
+        run: |
+          URL=$(ssh deploy-target "cd '$DEPLOY_PATH' && '$PHP_BIN' artisan tinker --execute=\"echo config('app.url');\"" | tail -n 1)
+          code=$(curl -s -o /dev/null -w '%{http_code}' "$URL/up")
+          echo "$URL/up -> $code"
+          test "$code" = "200"

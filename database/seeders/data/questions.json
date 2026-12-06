@@ -1,0 +1,3209 @@
+[
+    {
+        "id": "general-knowledge-1",
+        "text": "Which is the largest planet in our solar system?",
+        "options": {
+            "A": "Earth",
+            "B": "Mars",
+            "C": "Jupiter",
+            "D": "Venus"
+        },
+        "correctAnswer": "C",
+        "explanation": "Jupiter is the largest planet in the solar system, with a mass more than twice that of all other planets combined.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Astronomy",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "planets",
+            "solar-system"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-01-10T09:00:00Z",
+        "updatedAt": "2023-01-10T09:00:00Z",
+        "timesAnswered": 1293,
+        "timesCorrect": 582
+    },
+    {
+        "id": "general-knowledge-2",
+        "text": "Which is the longest river in the world?",
+        "options": {
+            "A": "Amazon",
+            "B": "Nile",
+            "C": "Yangtze",
+            "D": "Mississippi"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Nile, flowing through north-eastern Africa, is generally regarded as the longest river in the world at about 6,650 km.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Rivers",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "rivers",
+            "geography"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-02-11T09:00:00Z",
+        "updatedAt": "2022-02-11T09:00:00Z",
+        "timesAnswered": 1430,
+        "timesCorrect": 744
+    },
+    {
+        "id": "general-knowledge-3",
+        "text": "What is the official currency of Japan?",
+        "options": {
+            "A": "Won",
+            "B": "Yuan",
+            "C": "Yen",
+            "D": "Ringgit"
+        },
+        "correctAnswer": "C",
+        "explanation": "The Japanese Yen (JPY) has been the official currency of Japan since 1871.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Currencies",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "currency",
+            "asia"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1567,
+        "timesCorrect": 925
+    },
+    {
+        "id": "general-knowledge-4",
+        "text": "Which is the smallest country in the world by area?",
+        "options": {
+            "A": "Monaco",
+            "B": "San Marino",
+            "C": "Vatican City",
+            "D": "Liechtenstein"
+        },
+        "correctAnswer": "C",
+        "explanation": "Vatican City, an independent city-state enclaved within Rome, covers just 0.49 km² — the smallest country by area.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Countries",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "countries",
+            "geography"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2021-04-13T09:00:00Z",
+        "updatedAt": "2021-04-13T09:00:00Z",
+        "timesAnswered": 1704,
+        "timesCorrect": 1125
+    },
+    {
+        "id": "general-knowledge-5",
+        "text": "The headquarters of the United Nations is located in which city?",
+        "options": {
+            "A": "Geneva",
+            "B": "New York",
+            "C": "Paris",
+            "D": "Vienna"
+        },
+        "correctAnswer": "B",
+        "explanation": "The UN headquarters has been located in New York City, USA since 1952.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "International Organizations",
+        "topic": "International Bodies",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "un",
+            "organizations"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1841,
+        "timesCorrect": 1344
+    },
+    {
+        "id": "general-knowledge-6",
+        "text": "Which country is known as the \"Land of the Rising Sun\"?",
+        "options": {
+            "A": "China",
+            "B": "South Korea",
+            "C": "Japan",
+            "D": "Thailand"
+        },
+        "correctAnswer": "C",
+        "explanation": "Japan is traditionally called the \"Land of the Rising Sun\" because, from the perspective of Asia, the sun appears to rise from Japan in the east.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Nicknames",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "japan",
+            "nicknames"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2020-06-15T09:00:00Z",
+        "updatedAt": "2020-06-15T09:00:00Z",
+        "timesAnswered": 1978,
+        "timesCorrect": 1582
+    },
+    {
+        "id": "general-knowledge-7",
+        "text": "Who was the first person to walk on the Moon?",
+        "options": {
+            "A": "Buzz Aldrin",
+            "B": "Yuri Gagarin",
+            "C": "Neil Armstrong",
+            "D": "John Glenn"
+        },
+        "correctAnswer": "C",
+        "explanation": "Neil Armstrong became the first human to walk on the Moon on 20 July 1969, during the Apollo 11 mission.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World History",
+        "topic": "Space Exploration",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "space",
+            "history"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-07-16T09:00:00Z",
+        "updatedAt": "2021-07-16T09:00:00Z",
+        "timesAnswered": 2115,
+        "timesCorrect": 994
+    },
+    {
+        "id": "general-knowledge-8",
+        "text": "The Great Wall is located in which country?",
+        "options": {
+            "A": "India",
+            "B": "China",
+            "C": "Mongolia",
+            "D": "Vietnam"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Great Wall of China is a series of fortifications built across the historical northern borders of China.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Landmarks",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "landmarks",
+            "china"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-08-17T09:00:00Z",
+        "updatedAt": "2023-08-17T09:00:00Z",
+        "timesAnswered": 2252,
+        "timesCorrect": 1216
+    },
+    {
+        "id": "general-knowledge-9",
+        "text": "Which is the largest ocean on Earth?",
+        "options": {
+            "A": "Atlantic Ocean",
+            "B": "Indian Ocean",
+            "C": "Arctic Ocean",
+            "D": "Pacific Ocean"
+        },
+        "correctAnswer": "D",
+        "explanation": "The Pacific Ocean is the largest and deepest of Earth’s oceanic divisions, covering about 63 million square miles.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Oceans",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "oceans",
+            "geography"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2389,
+        "timesCorrect": 1457
+    },
+    {
+        "id": "general-knowledge-10",
+        "text": "The Nobel Prize is awarded in memory of which person?",
+        "options": {
+            "A": "Alfred Nobel",
+            "B": "Albert Einstein",
+            "C": "Marie Curie",
+            "D": "Thomas Edison"
+        },
+        "correctAnswer": "A",
+        "explanation": "The Nobel Prizes were established by the will of Swedish inventor Alfred Nobel, first awarded in 1901.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "Sports & Awards",
+        "topic": "Awards",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "awards",
+            "history"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2020-01-10T09:00:00Z",
+        "updatedAt": "2020-01-10T09:00:00Z",
+        "timesAnswered": 2526,
+        "timesCorrect": 1718
+    },
+    {
+        "id": "general-knowledge-11",
+        "text": "Which sport is associated with the term \"Grand Slam\"?",
+        "options": {
+            "A": "Cricket",
+            "B": "Tennis",
+            "C": "Golf",
+            "D": "Both Tennis and Golf"
+        },
+        "correctAnswer": "D",
+        "explanation": "The term \"Grand Slam\" is used in both tennis and golf to describe winning all major championships in a season.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "Sports & Awards",
+        "topic": "Sports Terms",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "sports"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 2663,
+        "timesCorrect": 1997
+    },
+    {
+        "id": "general-knowledge-12",
+        "text": "Which country has the largest population in the world?",
+        "options": {
+            "A": "China",
+            "B": "United States",
+            "C": "India",
+            "D": "Indonesia"
+        },
+        "correctAnswer": "C",
+        "explanation": "As of recent UN estimates, India has surpassed China to become the most populous country in the world.",
+        "categoryId": "cat-gk",
+        "categorySlug": "general-knowledge",
+        "categoryName": "General Knowledge",
+        "subject": "World Geography",
+        "topic": "Demographics",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2024,
+        "tags": [
+            "population",
+            "demographics"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2024-03-12T09:00:00Z",
+        "updatedAt": "2024-03-12T09:00:00Z",
+        "timesAnswered": 2800,
+        "timesCorrect": 2296
+    },
+    {
+        "id": "english-1",
+        "text": "Choose the correct synonym of \"Abundant\".",
+        "options": {
+            "A": "Scarce",
+            "B": "Plentiful",
+            "C": "Limited",
+            "D": "Rare"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Abundant\" means existing in large quantities, so \"Plentiful\" is the closest synonym.",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Synonyms",
+        "topic": "Synonyms",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "synonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1003,
+        "timesCorrect": 451
+    },
+    {
+        "id": "english-2",
+        "text": "Choose the correctly spelled word.",
+        "options": {
+            "A": "Definately",
+            "B": "Definitely",
+            "C": "Definitly",
+            "D": "Deffinitely"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Definitely\" is the correct spelling; a common mistake is writing \"a\" instead of \"i\" after \"definit\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Spelling",
+        "topic": "Spelling",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "spelling"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1140,
+        "timesCorrect": 593
+    },
+    {
+        "id": "english-3",
+        "text": "Fill in the blank: \"She ___ to the market yesterday.\"",
+        "options": {
+            "A": "go",
+            "B": "goes",
+            "C": "went",
+            "D": "gone"
+        },
+        "correctAnswer": "C",
+        "explanation": "\"Yesterday\" indicates simple past tense, so the correct verb form is \"went\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Fill in the Blanks",
+        "topic": "Tenses",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "tenses"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1277,
+        "timesCorrect": 753
+    },
+    {
+        "id": "english-4",
+        "text": "Choose the correct antonym of \"Optimistic\".",
+        "options": {
+            "A": "Hopeful",
+            "B": "Cheerful",
+            "C": "Pessimistic",
+            "D": "Confident"
+        },
+        "correctAnswer": "C",
+        "explanation": "\"Pessimistic\" means expecting the worst, which is the direct opposite of \"Optimistic\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Antonyms",
+        "topic": "Antonyms",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "antonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-04-13T09:00:00Z",
+        "updatedAt": "2022-04-13T09:00:00Z",
+        "timesAnswered": 1414,
+        "timesCorrect": 933
+    },
+    {
+        "id": "english-5",
+        "text": "Which sentence is grammatically correct?",
+        "options": {
+            "A": "Neither of the boys were present.",
+            "B": "Neither of the boys was present.",
+            "C": "Neither of the boys are present.",
+            "D": "Neither of the boy was present."
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Neither\" is singular, so it takes a singular verb — \"was present\" is correct.",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Sentence Correction",
+        "topic": "Subject-Verb Agreement",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "grammar",
+            "agreement"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-05-14T09:00:00Z",
+        "updatedAt": "2023-05-14T09:00:00Z",
+        "timesAnswered": 1551,
+        "timesCorrect": 1132
+    },
+    {
+        "id": "english-6",
+        "text": "What is the correct plural form of \"Analysis\"?",
+        "options": {
+            "A": "Analysises",
+            "B": "Analyses",
+            "C": "Analysis’s",
+            "D": "Analysys"
+        },
+        "correctAnswer": "B",
+        "explanation": "Words ending in \"-is\" of Greek origin, like \"analysis\", form their plural with \"-es\": \"analyses\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Parts of Speech",
+        "topic": "Plurals",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "plurals"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1688,
+        "timesCorrect": 1350
+    },
+    {
+        "id": "english-7",
+        "text": "Choose the correct preposition: \"He is good ___ Mathematics.\"",
+        "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "for"
+        },
+        "correctAnswer": "C",
+        "explanation": "The idiomatic preposition used with skill or ability in a subject is \"at\" — \"good at Mathematics\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Prepositions",
+        "topic": "Prepositions",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "prepositions"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2020-07-16T09:00:00Z",
+        "updatedAt": "2020-07-16T09:00:00Z",
+        "timesAnswered": 1825,
+        "timesCorrect": 858
+    },
+    {
+        "id": "english-8",
+        "text": "Choose the correct passive voice of \"She writes a letter.\"",
+        "options": {
+            "A": "A letter was written by her.",
+            "B": "A letter is written by her.",
+            "C": "A letter is writing by her.",
+            "D": "A letter has written by her."
+        },
+        "correctAnswer": "B",
+        "explanation": "Present simple active \"writes\" becomes present simple passive \"is written by\" in passive voice.",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Active & Passive Voice",
+        "topic": "Active & Passive Voice",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "voice"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-08-17T09:00:00Z",
+        "updatedAt": "2022-08-17T09:00:00Z",
+        "timesAnswered": 1962,
+        "timesCorrect": 1059
+    },
+    {
+        "id": "english-9",
+        "text": "What does the idiom \"Break the ice\" mean?",
+        "options": {
+            "A": "To cause a disaster",
+            "B": "To initiate conversation in a social setting",
+            "C": "To end a friendship",
+            "D": "To solve a difficult problem"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Break the ice\" means to relieve tension or start a conversation, especially with strangers.",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Idioms & Phrases",
+        "topic": "Idioms",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "idioms"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2023-09-18T09:00:00Z",
+        "updatedAt": "2023-09-18T09:00:00Z",
+        "timesAnswered": 2099,
+        "timesCorrect": 1280
+    },
+    {
+        "id": "english-10",
+        "text": "Choose the correct article: \"He is ___ university student.\"",
+        "options": {
+            "A": "a",
+            "B": "an",
+            "C": "the",
+            "D": "no article needed"
+        },
+        "correctAnswer": "A",
+        "explanation": "\"University\" begins with a consonant sound (\"yoo-\"), so it takes \"a\", not \"an\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Fill in the Blanks",
+        "topic": "Articles",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "articles"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2236,
+        "timesCorrect": 1520
+    },
+    {
+        "id": "english-11",
+        "text": "Choose the correctly punctuated sentence.",
+        "options": {
+            "A": "Its a beautiful day, isnt it?",
+            "B": "It's a beautiful day, isn't it?",
+            "C": "Its' a beautiful day, isnt' it?",
+            "D": "It's a beautiful day, isnt it"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"It’s\" (it is) and \"isn’t\" (is not) both require apostrophes to show the omitted letters, and the sentence ends with a question mark.",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Sentence Correction",
+        "topic": "Punctuation",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "punctuation"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2020-02-11T09:00:00Z",
+        "updatedAt": "2020-02-11T09:00:00Z",
+        "timesAnswered": 2373,
+        "timesCorrect": 1780
+    },
+    {
+        "id": "english-12",
+        "text": "Choose the correct comparative form: \"This road is ___ than that one.\"",
+        "options": {
+            "A": "wide",
+            "B": "wider",
+            "C": "widest",
+            "D": "more wide"
+        },
+        "correctAnswer": "B",
+        "explanation": "For short adjectives like \"wide\", the comparative is formed by adding \"-er\": \"wider\".",
+        "categoryId": "cat-eng",
+        "categorySlug": "english",
+        "categoryName": "English",
+        "subject": "Fill in the Blanks",
+        "topic": "Comparatives",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "comparatives"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-03-12T09:00:00Z",
+        "updatedAt": "2022-03-12T09:00:00Z",
+        "timesAnswered": 2510,
+        "timesCorrect": 2058
+    },
+    {
+        "id": "mathematics-1",
+        "text": "What is 15% of 200?",
+        "options": {
+            "A": "20",
+            "B": "25",
+            "C": "30",
+            "D": "35"
+        },
+        "correctAnswer": "C",
+        "explanation": "15% of 200 = (15/100) × 200 = 30.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Percentage",
+        "topic": "Percentages",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "percentages"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1119,
+        "timesCorrect": 504
+    },
+    {
+        "id": "mathematics-2",
+        "text": "A train travels 60 km in 45 minutes. What is its speed in km/h?",
+        "options": {
+            "A": "70 km/h",
+            "B": "75 km/h",
+            "C": "80 km/h",
+            "D": "85 km/h"
+        },
+        "correctAnswer": "C",
+        "explanation": "Speed = Distance / Time = 60 km / 0.75 h = 80 km/h.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Time and Distance",
+        "topic": "Speed Calculations",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "speed",
+            "distance"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-02-11T09:00:00Z",
+        "updatedAt": "2023-02-11T09:00:00Z",
+        "timesAnswered": 1256,
+        "timesCorrect": 653
+    },
+    {
+        "id": "mathematics-3",
+        "text": "Simplify: 2/5 + 1/10",
+        "options": {
+            "A": "1/3",
+            "B": "2/10",
+            "C": "1/2",
+            "D": "3/10"
+        },
+        "correctAnswer": "C",
+        "explanation": "2/5 = 4/10, so 4/10 + 1/10 = 5/10 = 1/2.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Simplification and Approximation",
+        "topic": "Fractions",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "fractions"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-03-12T09:00:00Z",
+        "updatedAt": "2021-03-12T09:00:00Z",
+        "timesAnswered": 1393,
+        "timesCorrect": 822
+    },
+    {
+        "id": "mathematics-4",
+        "text": "If x + 5 = 12, what is the value of x?",
+        "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+        },
+        "correctAnswer": "C",
+        "explanation": "x + 5 = 12 → x = 12 − 5 = 7.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Simple Equations",
+        "topic": "Linear Equations",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "algebra"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2020-04-13T09:00:00Z",
+        "updatedAt": "2020-04-13T09:00:00Z",
+        "timesAnswered": 1530,
+        "timesCorrect": 1010
+    },
+    {
+        "id": "mathematics-5",
+        "text": "What is the average of 10, 20 and 30?",
+        "options": {
+            "A": "15",
+            "B": "20",
+            "C": "25",
+            "D": "30"
+        },
+        "correctAnswer": "B",
+        "explanation": "Average = (10 + 20 + 30) / 3 = 60 / 3 = 20.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Average",
+        "topic": "Averages",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "averages"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1667,
+        "timesCorrect": 1217
+    },
+    {
+        "id": "mathematics-6",
+        "text": "A shopkeeper buys an item for Rs. 500 and sells it at a 20% profit. What is the selling price?",
+        "options": {
+            "A": "Rs. 520",
+            "B": "Rs. 550",
+            "C": "Rs. 580",
+            "D": "Rs. 600"
+        },
+        "correctAnswer": "D",
+        "explanation": "Profit = 20% of 500 = 100, so Selling Price = 500 + 100 = Rs. 600.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Profit and Loss",
+        "topic": "Profit & Loss",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "profit-loss"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2023-06-15T09:00:00Z",
+        "updatedAt": "2023-06-15T09:00:00Z",
+        "timesAnswered": 1804,
+        "timesCorrect": 1443
+    },
+    {
+        "id": "mathematics-7",
+        "text": "What is the square root of 144?",
+        "options": {
+            "A": "11",
+            "B": "12",
+            "C": "13",
+            "D": "14"
+        },
+        "correctAnswer": "B",
+        "explanation": "12 × 12 = 144, so √144 = 12.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Basic Maths",
+        "topic": "Roots & Powers",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "roots"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-07-16T09:00:00Z",
+        "updatedAt": "2021-07-16T09:00:00Z",
+        "timesAnswered": 1941,
+        "timesCorrect": 912
+    },
+    {
+        "id": "mathematics-8",
+        "text": "Two numbers are in the ratio 3:4. If the first number is 15, what is the second?",
+        "options": {
+            "A": "18",
+            "B": "20",
+            "C": "22",
+            "D": "24"
+        },
+        "correctAnswer": "B",
+        "explanation": "If 3 parts = 15, then 1 part = 5, so 4 parts = 20.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Ratio and Proportion",
+        "topic": "Ratios",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "ratios"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-08-17T09:00:00Z",
+        "updatedAt": "2022-08-17T09:00:00Z",
+        "timesAnswered": 2078,
+        "timesCorrect": 1122
+    },
+    {
+        "id": "mathematics-9",
+        "text": "What is the LCM of 4 and 6?",
+        "options": {
+            "A": "8",
+            "B": "10",
+            "C": "12",
+            "D": "24"
+        },
+        "correctAnswer": "C",
+        "explanation": "Multiples of 4: 4, 8, 12...; multiples of 6: 6, 12...; the smallest common multiple is 12.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "LCM and HCF",
+        "topic": "LCM & HCF",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "lcm-hcf"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2020-09-18T09:00:00Z",
+        "updatedAt": "2020-09-18T09:00:00Z",
+        "timesAnswered": 2215,
+        "timesCorrect": 1351
+    },
+    {
+        "id": "mathematics-10",
+        "text": "A sum of money doubles itself in 5 years at simple interest. What is the annual rate of interest?",
+        "options": {
+            "A": "10%",
+            "B": "15%",
+            "C": "20%",
+            "D": "25%"
+        },
+        "correctAnswer": "C",
+        "explanation": "For a sum to double at simple interest, Rate = 100 / Time = 100 / 5 = 20%.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Simple Interest",
+        "topic": "Simple Interest",
+        "difficulty": "Hard",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "interest"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2023-01-10T09:00:00Z",
+        "updatedAt": "2023-01-10T09:00:00Z",
+        "timesAnswered": 2352,
+        "timesCorrect": 1599
+    },
+    {
+        "id": "mathematics-11",
+        "text": "What is 7 × 8 − 6 ÷ 2?",
+        "options": {
+            "A": "53",
+            "B": "55",
+            "C": "58",
+            "D": "61"
+        },
+        "correctAnswer": "A",
+        "explanation": "Following order of operations: 7×8=56, 6÷2=3, so 56−3=53.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Simplification and Approximation",
+        "topic": "Order of Operations",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "arithmetic"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 2489,
+        "timesCorrect": 1867
+    },
+    {
+        "id": "mathematics-12",
+        "text": "A car covers 240 km using 20 litres of fuel. What is its fuel efficiency in km per litre?",
+        "options": {
+            "A": "10 km/l",
+            "B": "12 km/l",
+            "C": "14 km/l",
+            "D": "16 km/l"
+        },
+        "correctAnswer": "B",
+        "explanation": "Fuel efficiency = 240 km / 20 litres = 12 km per litre.",
+        "categoryId": "cat-math",
+        "categorySlug": "mathematics",
+        "categoryName": "Mathematics",
+        "subject": "Arithmetic",
+        "topic": "Rates",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "rates"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-03-12T09:00:00Z",
+        "updatedAt": "2022-03-12T09:00:00Z",
+        "timesAnswered": 2626,
+        "timesCorrect": 2153
+    },
+    {
+        "id": "computer-science-1",
+        "text": "What does CPU stand for?",
+        "options": {
+            "A": "Central Process Unit",
+            "B": "Central Processing Unit",
+            "C": "Computer Processing Unit",
+            "D": "Central Processor Unit"
+        },
+        "correctAnswer": "B",
+        "explanation": "CPU stands for Central Processing Unit, the primary component that executes instructions in a computer.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Computer Fundamentals",
+        "topic": "Hardware",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "hardware"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1264,
+        "timesCorrect": 569
+    },
+    {
+        "id": "computer-science-2",
+        "text": "Which of the following is an input device?",
+        "options": {
+            "A": "Monitor",
+            "B": "Printer",
+            "C": "Keyboard",
+            "D": "Speaker"
+        },
+        "correctAnswer": "C",
+        "explanation": "A keyboard is used to input data into a computer, unlike monitors, printers and speakers, which are output devices.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Hardware & Devices",
+        "topic": "Input/Output Devices",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "devices"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1401,
+        "timesCorrect": 729
+    },
+    {
+        "id": "computer-science-3",
+        "text": "RAM in a computer is best described as which type of memory?",
+        "options": {
+            "A": "Permanent memory",
+            "B": "Volatile memory",
+            "C": "Read-only memory",
+            "D": "Secondary storage"
+        },
+        "correctAnswer": "B",
+        "explanation": "RAM (Random Access Memory) is volatile memory, meaning its contents are lost when power is switched off.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Memory & Storage",
+        "topic": "Memory",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "memory"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1538,
+        "timesCorrect": 907
+    },
+    {
+        "id": "computer-science-4",
+        "text": "What does HTML stand for?",
+        "options": {
+            "A": "HyperText Markup Language",
+            "B": "HyperText Making Language",
+            "C": "HyperTransfer Markup Language",
+            "D": "HighText Markup Language"
+        },
+        "correctAnswer": "A",
+        "explanation": "HTML stands for HyperText Markup Language, the standard language for creating web pages.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Internet & Web",
+        "topic": "Web Basics",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "web",
+            "html"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2020-04-13T09:00:00Z",
+        "updatedAt": "2020-04-13T09:00:00Z",
+        "timesAnswered": 1675,
+        "timesCorrect": 1106
+    },
+    {
+        "id": "computer-science-5",
+        "text": "Which company originally developed the Windows operating system?",
+        "options": {
+            "A": "Apple",
+            "B": "IBM",
+            "C": "Microsoft",
+            "D": "Google"
+        },
+        "correctAnswer": "C",
+        "explanation": "Microsoft developed and released the Windows operating system, first launched in 1985.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Operating Systems",
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "os"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1812,
+        "timesCorrect": 1323
+    },
+    {
+        "id": "computer-science-6",
+        "text": "How many bits make up one byte?",
+        "options": {
+            "A": "4 bits",
+            "B": "8 bits",
+            "C": "16 bits",
+            "D": "32 bits"
+        },
+        "correctAnswer": "B",
+        "explanation": "A byte is a unit of digital information that consists of 8 bits.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Memory & Storage",
+        "topic": "Data Representation",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "data"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1949,
+        "timesCorrect": 1559
+    },
+    {
+        "id": "computer-science-7",
+        "text": "Which of these is a database query language?",
+        "options": {
+            "A": "HTML",
+            "B": "SQL",
+            "C": "CSS",
+            "D": "XML"
+        },
+        "correctAnswer": "B",
+        "explanation": "SQL (Structured Query Language) is used to store, manipulate and retrieve data in relational databases.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Databases",
+        "topic": "Query Languages",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "sql",
+            "databases"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2023-07-16T09:00:00Z",
+        "updatedAt": "2023-07-16T09:00:00Z",
+        "timesAnswered": 2086,
+        "timesCorrect": 980
+    },
+    {
+        "id": "computer-science-8",
+        "text": "What does \"www\" stand for?",
+        "options": {
+            "A": "World Wide Web",
+            "B": "World Web Wide",
+            "C": "Wide World Web",
+            "D": "Web World Wide"
+        },
+        "correctAnswer": "A",
+        "explanation": "\"www\" stands for World Wide Web, a system of interlinked hypertext documents on the internet.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Internet & Web",
+        "topic": "Internet Basics",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "internet"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2020-08-17T09:00:00Z",
+        "updatedAt": "2020-08-17T09:00:00Z",
+        "timesAnswered": 2223,
+        "timesCorrect": 1200
+    },
+    {
+        "id": "computer-science-9",
+        "text": "What is the keyboard shortcut for \"Copy\" on Windows?",
+        "options": {
+            "A": "Ctrl+V",
+            "B": "Ctrl+X",
+            "C": "Ctrl+C",
+            "D": "Ctrl+Z"
+        },
+        "correctAnswer": "C",
+        "explanation": "Ctrl+C is the standard keyboard shortcut for copying selected content in Windows applications.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "MS PowerPoint & Shortcuts",
+        "topic": "Shortcuts",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "shortcuts"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2360,
+        "timesCorrect": 1440
+    },
+    {
+        "id": "computer-science-10",
+        "text": "Which protocol is primarily used for sending email?",
+        "options": {
+            "A": "FTP",
+            "B": "HTTP",
+            "C": "SMTP",
+            "D": "SNMP"
+        },
+        "correctAnswer": "C",
+        "explanation": "SMTP (Simple Mail Transfer Protocol) is the standard protocol used for sending email across networks.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Internet & Web",
+        "topic": "Protocols",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "protocols"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2497,
+        "timesCorrect": 1698
+    },
+    {
+        "id": "computer-science-11",
+        "text": "In Excel, which symbol must precede a formula?",
+        "options": {
+            "A": "@",
+            "B": "#",
+            "C": "=",
+            "D": "$"
+        },
+        "correctAnswer": "C",
+        "explanation": "Every formula in Microsoft Excel must begin with an equals sign (\"=\") for it to be evaluated as a formula.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "MS Excel",
+        "topic": "Spreadsheets",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "excel"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2023-02-11T09:00:00Z",
+        "updatedAt": "2023-02-11T09:00:00Z",
+        "timesAnswered": 2634,
+        "timesCorrect": 1976
+    },
+    {
+        "id": "computer-science-12",
+        "text": "What does \"URL\" stand for?",
+        "options": {
+            "A": "Uniform Resource Locator",
+            "B": "Universal Resource Link",
+            "C": "Uniform Reference Locator",
+            "D": "Universal Reference Link"
+        },
+        "correctAnswer": "A",
+        "explanation": "URL stands for Uniform Resource Locator — the address used to locate a resource on the internet.",
+        "categoryId": "cat-cs",
+        "categorySlug": "computer-science",
+        "categoryName": "Computer Science",
+        "subject": "Internet & Web",
+        "topic": "Internet Basics",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "internet"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2020-03-12T09:00:00Z",
+        "updatedAt": "2020-03-12T09:00:00Z",
+        "timesAnswered": 2771,
+        "timesCorrect": 2272
+    },
+    {
+        "id": "current-affairs-1",
+        "text": "Who is the current Secretary-General of the United Nations?",
+        "options": {
+            "A": "Ban Ki-moon",
+            "B": "António Guterres",
+            "C": "Kofi Annan",
+            "D": "Boutros Boutros-Ghali"
+        },
+        "correctAnswer": "B",
+        "explanation": "António Guterres has served as the UN Secretary-General since January 2017.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "International Organisations",
+        "topic": "UN Leadership",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2024,
+        "tags": [
+            "un"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2024-01-10T09:00:00Z",
+        "updatedAt": "2024-01-10T09:00:00Z",
+        "timesAnswered": 1235,
+        "timesCorrect": 556
+    },
+    {
+        "id": "current-affairs-2",
+        "text": "Which institution regulates Pakistan’s currency and monetary policy?",
+        "options": {
+            "A": "Ministry of Finance",
+            "B": "State Bank of Pakistan",
+            "C": "Securities and Exchange Commission",
+            "D": "Federal Board of Revenue"
+        },
+        "correctAnswer": "B",
+        "explanation": "The State Bank of Pakistan (SBP) is the central bank responsible for monetary policy and currency regulation.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "Pakistan Affairs",
+        "topic": "Economy",
+        "difficulty": "Easy",
+        "source": "Current Affairs Digest",
+        "year": 2024,
+        "tags": [
+            "pakistan",
+            "economy"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2024-02-11T09:00:00Z",
+        "updatedAt": "2024-02-11T09:00:00Z",
+        "timesAnswered": 1372,
+        "timesCorrect": 713
+    },
+    {
+        "id": "current-affairs-3",
+        "text": "Which organization publishes the annual Human Development Index (HDI)?",
+        "options": {
+            "A": "World Bank",
+            "B": "IMF",
+            "C": "UNDP",
+            "D": "WHO"
+        },
+        "correctAnswer": "C",
+        "explanation": "The Human Development Index is published annually by the United Nations Development Programme (UNDP).",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "International Organisations",
+        "topic": "Global Indices",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2023,
+        "tags": [
+            "hdi"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1509,
+        "timesCorrect": 890
+    },
+    {
+        "id": "current-affairs-4",
+        "text": "The G20 summit primarily focuses on which area of global cooperation?",
+        "options": {
+            "A": "Global economic cooperation",
+            "B": "Space exploration",
+            "C": "Sports diplomacy",
+            "D": "Religious dialogue"
+        },
+        "correctAnswer": "A",
+        "explanation": "The G20 is a forum of major economies focused on international economic and financial cooperation.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "World Affairs",
+        "topic": "Global Forums",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2023,
+        "tags": [
+            "g20"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-04-13T09:00:00Z",
+        "updatedAt": "2023-04-13T09:00:00Z",
+        "timesAnswered": 1646,
+        "timesCorrect": 1086
+    },
+    {
+        "id": "current-affairs-5",
+        "text": "Where is the headquarters of SAARC located?",
+        "options": {
+            "A": "New Delhi, India",
+            "B": "Kathmandu, Nepal",
+            "C": "Dhaka, Bangladesh",
+            "D": "Colombo, Sri Lanka"
+        },
+        "correctAnswer": "B",
+        "explanation": "The South Asian Association for Regional Cooperation (SAARC) has its secretariat in Kathmandu, Nepal.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "International Organisations",
+        "topic": "Regional Bodies",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2022,
+        "tags": [
+            "saarc"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1783,
+        "timesCorrect": 1302
+    },
+    {
+        "id": "current-affairs-6",
+        "text": "CPEC is a major economic corridor project between Pakistan and which country?",
+        "options": {
+            "A": "China",
+            "B": "Russia",
+            "C": "Iran",
+            "D": "Turkey"
+        },
+        "correctAnswer": "A",
+        "explanation": "The China-Pakistan Economic Corridor (CPEC) is a collection of infrastructure projects connecting the two countries.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "Pakistan Affairs",
+        "topic": "Regional Projects",
+        "difficulty": "Easy",
+        "source": "Current Affairs Digest",
+        "year": 2023,
+        "tags": [
+            "cpec"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2023-06-15T09:00:00Z",
+        "updatedAt": "2023-06-15T09:00:00Z",
+        "timesAnswered": 1920,
+        "timesCorrect": 1536
+    },
+    {
+        "id": "current-affairs-7",
+        "text": "The World Economic Forum’s annual meeting is traditionally held in which city?",
+        "options": {
+            "A": "Geneva, Switzerland",
+            "B": "Davos, Switzerland",
+            "C": "Zurich, Switzerland",
+            "D": "Bern, Switzerland"
+        },
+        "correctAnswer": "B",
+        "explanation": "The World Economic Forum holds its flagship annual meeting in Davos, Switzerland.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "World Affairs",
+        "topic": "Global Forums",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2024,
+        "tags": [
+            "wef"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2024-07-16T09:00:00Z",
+        "updatedAt": "2024-07-16T09:00:00Z",
+        "timesAnswered": 2057,
+        "timesCorrect": 967
+    },
+    {
+        "id": "current-affairs-8",
+        "text": "What does IMF stand for?",
+        "options": {
+            "A": "International Monetary Fund",
+            "B": "International Ministry of Finance",
+            "C": "Institute of Monetary Funding",
+            "D": "International Money Federation"
+        },
+        "correctAnswer": "A",
+        "explanation": "IMF stands for International Monetary Fund, an organization that fosters global monetary cooperation.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "International Organisations",
+        "topic": "Financial Institutions",
+        "difficulty": "Easy",
+        "source": "Current Affairs Digest",
+        "year": 2022,
+        "tags": [
+            "imf"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-08-17T09:00:00Z",
+        "updatedAt": "2022-08-17T09:00:00Z",
+        "timesAnswered": 2194,
+        "timesCorrect": 1185
+    },
+    {
+        "id": "current-affairs-9",
+        "text": "Which country hosted the 2024 Summer Olympic Games?",
+        "options": {
+            "A": "Japan",
+            "B": "United Kingdom",
+            "C": "France",
+            "D": "United States"
+        },
+        "correctAnswer": "C",
+        "explanation": "France hosted the 2024 Summer Olympic Games in Paris.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "Sports & Awards",
+        "topic": "Sports Events",
+        "difficulty": "Easy",
+        "source": "Current Affairs Digest",
+        "year": 2024,
+        "tags": [
+            "olympics"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2024-09-18T09:00:00Z",
+        "updatedAt": "2024-09-18T09:00:00Z",
+        "timesAnswered": 2331,
+        "timesCorrect": 1422
+    },
+    {
+        "id": "current-affairs-10",
+        "text": "What does OIC stand for?",
+        "options": {
+            "A": "Organisation of Islamic Cooperation",
+            "B": "Organisation of International Countries",
+            "C": "Organisation for Investment and Commerce",
+            "D": "Organisation of Independent Countries"
+        },
+        "correctAnswer": "A",
+        "explanation": "OIC stands for the Organisation of Islamic Cooperation, comprising 57 member states.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "International Organisations",
+        "topic": "Regional Bodies",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2023,
+        "tags": [
+            "oic"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-01-10T09:00:00Z",
+        "updatedAt": "2023-01-10T09:00:00Z",
+        "timesAnswered": 2468,
+        "timesCorrect": 1678
+    },
+    {
+        "id": "current-affairs-11",
+        "text": "Which economic indicator measures the overall change in prices paid by consumers?",
+        "options": {
+            "A": "GDP",
+            "B": "CPI",
+            "C": "FDI",
+            "D": "GNP"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Consumer Price Index (CPI) measures the average change over time in prices paid by consumers for goods and services.",
+        "categoryId": "cat-ca",
+        "categorySlug": "current-affairs",
+        "categoryName": "Current Affairs",
+        "subject": "Pakistan Affairs",
+        "topic": "Economic Indicators",
+        "difficulty": "Medium",
+        "source": "Current Affairs Digest",
+        "year": 2024,
+        "tags": [
+            "cpi",
+            "economy"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2024-02-11T09:00:00Z",
+        "updatedAt": "2024-02-11T09:00:00Z",
+        "timesAnswered": 2605,
+        "timesCorrect": 1954
+    },
+    {
+        "id": "pakistan-studies-1",
+        "text": "On which date did Pakistan come into being?",
+        "options": {
+            "A": "23 March 1940",
+            "B": "14 August 1947",
+            "C": "27 October 1947",
+            "D": "15 August 1947"
+        },
+        "correctAnswer": "B",
+        "explanation": "Pakistan came into being on 14 August 1947, following independence from British colonial rule.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Pakistan History",
+        "topic": "Independence",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "independence"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1264,
+        "timesCorrect": 569
+    },
+    {
+        "id": "pakistan-studies-2",
+        "text": "Who is regarded as the founder of Pakistan?",
+        "options": {
+            "A": "Liaquat Ali Khan",
+            "B": "Allama Iqbal",
+            "C": "Muhammad Ali Jinnah",
+            "D": "Sir Syed Ahmad Khan"
+        },
+        "correctAnswer": "C",
+        "explanation": "Muhammad Ali Jinnah, known as Quaid-e-Azam, led the Pakistan Movement and became the country’s first Governor-General.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Pakistan History",
+        "topic": "Founding Fathers",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "jinnah"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1401,
+        "timesCorrect": 729
+    },
+    {
+        "id": "pakistan-studies-3",
+        "text": "What is the national language of Pakistan?",
+        "options": {
+            "A": "English",
+            "B": "Punjabi",
+            "C": "Urdu",
+            "D": "Sindhi"
+        },
+        "correctAnswer": "C",
+        "explanation": "Urdu is the national language of Pakistan, as declared in the Constitution, alongside English as an official language.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Culture of Pakistan",
+        "topic": "National Symbols",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "language"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2020-03-12T09:00:00Z",
+        "updatedAt": "2020-03-12T09:00:00Z",
+        "timesAnswered": 1538,
+        "timesCorrect": 907
+    },
+    {
+        "id": "pakistan-studies-4",
+        "text": "In which year was the first Constitution of Pakistan enacted?",
+        "options": {
+            "A": "1949",
+            "B": "1956",
+            "C": "1962",
+            "D": "1973"
+        },
+        "correctAnswer": "B",
+        "explanation": "Pakistan’s first Constitution was enacted on 23 March 1956, establishing it as an Islamic Republic.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Pakistan History",
+        "topic": "Constitutional History",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "constitution"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2023-04-13T09:00:00Z",
+        "updatedAt": "2023-04-13T09:00:00Z",
+        "timesAnswered": 1675,
+        "timesCorrect": 1106
+    },
+    {
+        "id": "pakistan-studies-5",
+        "text": "What is the national flower of Pakistan?",
+        "options": {
+            "A": "Rose",
+            "B": "Jasmine",
+            "C": "Tulip",
+            "D": "Lily"
+        },
+        "correctAnswer": "B",
+        "explanation": "Jasmine (Chameli) is officially recognized as the national flower of Pakistan.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Culture of Pakistan",
+        "topic": "National Symbols",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "symbols"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1812,
+        "timesCorrect": 1323
+    },
+    {
+        "id": "pakistan-studies-6",
+        "text": "Which is the longest river in Pakistan?",
+        "options": {
+            "A": "Jhelum",
+            "B": "Chenab",
+            "C": "Indus",
+            "D": "Ravi"
+        },
+        "correctAnswer": "C",
+        "explanation": "The Indus River, stretching over 3,000 km, is the longest river in Pakistan and gives the country its name.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Land & Climate",
+        "topic": "Rivers",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "rivers"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1949,
+        "timesCorrect": 1559
+    },
+    {
+        "id": "pakistan-studies-7",
+        "text": "Who is known as the national poet of Pakistan?",
+        "options": {
+            "A": "Faiz Ahmad Faiz",
+            "B": "Allama Iqbal",
+            "C": "Ahmad Faraz",
+            "D": "Mirza Ghalib"
+        },
+        "correctAnswer": "B",
+        "explanation": "Allama Muhammad Iqbal is regarded as the national poet (Shair-e-Mashriq) of Pakistan.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Culture of Pakistan",
+        "topic": "Literature",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "iqbal"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2020-07-16T09:00:00Z",
+        "updatedAt": "2020-07-16T09:00:00Z",
+        "timesAnswered": 2086,
+        "timesCorrect": 980
+    },
+    {
+        "id": "pakistan-studies-8",
+        "text": "In which year was the Objectives Resolution passed?",
+        "options": {
+            "A": "1947",
+            "B": "1949",
+            "C": "1956",
+            "D": "1958"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Objectives Resolution was passed by the Constituent Assembly of Pakistan on 12 March 1949.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Pakistan History",
+        "topic": "Constitutional History",
+        "difficulty": "Hard",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "objectives-resolution"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-08-17T09:00:00Z",
+        "updatedAt": "2023-08-17T09:00:00Z",
+        "timesAnswered": 2223,
+        "timesCorrect": 1200
+    },
+    {
+        "id": "pakistan-studies-9",
+        "text": "In which year was Pakistan’s national anthem officially adopted?",
+        "options": {
+            "A": "1947",
+            "B": "1954",
+            "C": "1956",
+            "D": "1960"
+        },
+        "correctAnswer": "B",
+        "explanation": "Pakistan’s national anthem, written by Hafeez Jalandhari, was officially adopted in August 1954.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Culture of Pakistan",
+        "topic": "National Symbols",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "anthem"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2360,
+        "timesCorrect": 1440
+    },
+    {
+        "id": "pakistan-studies-10",
+        "text": "How many provinces does Pakistan currently have?",
+        "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+        },
+        "correctAnswer": "B",
+        "explanation": "Pakistan comprises four provinces: Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Pakistan General Knowledge",
+        "topic": "Administrative Divisions",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "provinces"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2497,
+        "timesCorrect": 1698
+    },
+    {
+        "id": "pakistan-studies-11",
+        "text": "Which mountain range lies in northern Pakistan and includes K2?",
+        "options": {
+            "A": "Himalayas",
+            "B": "Karakoram",
+            "C": "Hindu Kush",
+            "D": "Sulaiman Range"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Karakoram range in northern Pakistan includes K2, the second-highest peak in the world.",
+        "categoryId": "cat-ps",
+        "categorySlug": "pakistan-studies",
+        "categoryName": "Pakistan Studies",
+        "subject": "Mountains and Glaciers",
+        "topic": "Mountains",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "mountains"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2020-02-11T09:00:00Z",
+        "updatedAt": "2020-02-11T09:00:00Z",
+        "timesAnswered": 2634,
+        "timesCorrect": 1976
+    },
+    {
+        "id": "islamiat-1",
+        "text": "How many Surahs (chapters) are there in the Holy Quran?",
+        "options": {
+            "A": "110",
+            "B": "112",
+            "C": "114",
+            "D": "116"
+        },
+        "correctAnswer": "C",
+        "explanation": "The Holy Quran consists of 114 Surahs of varying length.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Holy Quran",
+        "topic": "The Quran",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "quran"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1032,
+        "timesCorrect": 464
+    },
+    {
+        "id": "islamiat-2",
+        "text": "The first revelation of the Holy Quran was received in which cave?",
+        "options": {
+            "A": "Cave of Thawr",
+            "B": "Cave of Hira",
+            "C": "Cave of Uhud",
+            "D": "Cave of Badr"
+        },
+        "correctAnswer": "B",
+        "explanation": "The first revelation was received by Prophet Muhammad (PBUH) in the Cave of Hira, near Makkah.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Holy Quran",
+        "topic": "Revelation",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "revelation"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1169,
+        "timesCorrect": 608
+    },
+    {
+        "id": "islamiat-3",
+        "text": "The Kaaba, the holiest site in Islam, is located in which city?",
+        "options": {
+            "A": "Madinah",
+            "B": "Makkah",
+            "C": "Jerusalem",
+            "D": "Taif"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Kaaba is located in the Masjid al-Haram in Makkah, Saudi Arabia.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Islamic Months, Events & Places",
+        "topic": "Holy Sites",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "kaaba"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2020-03-12T09:00:00Z",
+        "updatedAt": "2020-03-12T09:00:00Z",
+        "timesAnswered": 1306,
+        "timesCorrect": 771
+    },
+    {
+        "id": "islamiat-4",
+        "text": "Who was the first Caliph of Islam after the Prophet (PBUH)?",
+        "options": {
+            "A": "Hazrat Umar (RA)",
+            "B": "Hazrat Uthman (RA)",
+            "C": "Hazrat Ali (RA)",
+            "D": "Hazrat Abu Bakr (RA)"
+        },
+        "correctAnswer": "D",
+        "explanation": "Hazrat Abu Bakr (RA) was elected as the first Caliph of Islam following the death of the Prophet (PBUH) in 632 CE.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Khulafa-e-Rashideen",
+        "topic": "The Caliphate",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "caliphate"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-04-13T09:00:00Z",
+        "updatedAt": "2023-04-13T09:00:00Z",
+        "timesAnswered": 1443,
+        "timesCorrect": 952
+    },
+    {
+        "id": "islamiat-5",
+        "text": "The Hijrah refers to the migration of the Prophet (PBUH) from Makkah to which city?",
+        "options": {
+            "A": "Taif",
+            "B": "Madinah",
+            "C": "Jerusalem",
+            "D": "Damascus"
+        },
+        "correctAnswer": "B",
+        "explanation": "The Hijrah in 622 CE was the migration of the Prophet (PBUH) and his followers from Makkah to Madinah.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Seerah of the Prophet (PBUH)",
+        "topic": "Hijrah",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "hijrah"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1580,
+        "timesCorrect": 1153
+    },
+    {
+        "id": "islamiat-6",
+        "text": "Which is the longest Surah in the Holy Quran?",
+        "options": {
+            "A": "Al-Fatiha",
+            "B": "Al-Baqarah",
+            "C": "Al-Imran",
+            "D": "An-Nisa"
+        },
+        "correctAnswer": "B",
+        "explanation": "Surah Al-Baqarah, with 286 verses, is the longest Surah in the Holy Quran.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Holy Quran",
+        "topic": "The Quran",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "quran"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1717,
+        "timesCorrect": 1374
+    },
+    {
+        "id": "islamiat-7",
+        "text": "Zakat becomes obligatory on wealth that exceeds a minimum threshold known as:",
+        "options": {
+            "A": "Sadaqah",
+            "B": "Nisab",
+            "C": "Khums",
+            "D": "Fidya"
+        },
+        "correctAnswer": "B",
+        "explanation": "Nisab is the minimum amount of wealth a Muslim must possess before being obligated to pay Zakat.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Pillars of Islam",
+        "topic": "Pillars of Islam",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "zakat"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2020-07-16T09:00:00Z",
+        "updatedAt": "2020-07-16T09:00:00Z",
+        "timesAnswered": 1854,
+        "timesCorrect": 871
+    },
+    {
+        "id": "islamiat-8",
+        "text": "Which pillar of Islam relates to the pilgrimage to Makkah?",
+        "options": {
+            "A": "Salat",
+            "B": "Sawm",
+            "C": "Hajj",
+            "D": "Shahadah"
+        },
+        "correctAnswer": "C",
+        "explanation": "Hajj, the pilgrimage to Makkah, is the fifth pillar of Islam, obligatory once in a lifetime for those who are able.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Pillars of Islam",
+        "topic": "Pillars of Islam",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "hajj"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2023-08-17T09:00:00Z",
+        "updatedAt": "2023-08-17T09:00:00Z",
+        "timesAnswered": 1991,
+        "timesCorrect": 1075
+    },
+    {
+        "id": "islamiat-9",
+        "text": "Who is regarded as the last Prophet in Islam?",
+        "options": {
+            "A": "Prophet Isa (AS)",
+            "B": "Prophet Musa (AS)",
+            "C": "Prophet Muhammad (PBUH)",
+            "D": "Prophet Ibrahim (AS)"
+        },
+        "correctAnswer": "C",
+        "explanation": "Prophet Muhammad (PBUH) is regarded in Islam as the final messenger of God (Khatam an-Nabiyyin).",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Prophets (Anbiya)",
+        "topic": "Prophethood",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "prophethood"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2128,
+        "timesCorrect": 1298
+    },
+    {
+        "id": "islamiat-10",
+        "text": "In which month of the Islamic calendar does Ramadan fall?",
+        "options": {
+            "A": "7th month",
+            "B": "8th month",
+            "C": "9th month",
+            "D": "10th month"
+        },
+        "correctAnswer": "C",
+        "explanation": "Ramadan is the ninth month of the Islamic (Hijri) lunar calendar, during which Muslims fast.",
+        "categoryId": "cat-isl",
+        "categorySlug": "islamiat",
+        "categoryName": "Islamiat",
+        "subject": "Islamic Months, Events & Places",
+        "topic": "Islamic Calendar",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "ramadan"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2265,
+        "timesCorrect": 1540
+    },
+    {
+        "id": "everyday-science-1",
+        "text": "Which gas is essential for human respiration?",
+        "options": {
+            "A": "Nitrogen",
+            "B": "Oxygen",
+            "C": "Carbon Dioxide",
+            "D": "Hydrogen"
+        },
+        "correctAnswer": "B",
+        "explanation": "Oxygen is essential for cellular respiration, which produces the energy human cells need to function.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Human Body",
+        "topic": "Human Body",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "respiration"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1264,
+        "timesCorrect": 569
+    },
+    {
+        "id": "everyday-science-2",
+        "text": "What is the normal human body temperature in Fahrenheit?",
+        "options": {
+            "A": "96.6°F",
+            "B": "97.6°F",
+            "C": "98.6°F",
+            "D": "99.6°F"
+        },
+        "correctAnswer": "C",
+        "explanation": "The average normal human body temperature is approximately 98.6°F (37°C).",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Human Body",
+        "topic": "Human Body",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "body-temperature"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1401,
+        "timesCorrect": 729
+    },
+    {
+        "id": "everyday-science-3",
+        "text": "Which organ in the human body is primarily responsible for pumping blood?",
+        "options": {
+            "A": "Liver",
+            "B": "Lungs",
+            "C": "Heart",
+            "D": "Kidney"
+        },
+        "correctAnswer": "C",
+        "explanation": "The heart is a muscular organ that pumps blood throughout the body via the circulatory system.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Human Body",
+        "topic": "Human Body",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "heart"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2020-03-12T09:00:00Z",
+        "updatedAt": "2020-03-12T09:00:00Z",
+        "timesAnswered": 1538,
+        "timesCorrect": 907
+    },
+    {
+        "id": "everyday-science-4",
+        "text": "At what temperature does water boil at sea level (in Celsius)?",
+        "options": {
+            "A": "90°C",
+            "B": "95°C",
+            "C": "100°C",
+            "D": "105°C"
+        },
+        "correctAnswer": "C",
+        "explanation": "At standard atmospheric pressure (sea level), water boils at 100°C (212°F).",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Physics",
+        "topic": "States of Matter",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "boiling-point"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2023-04-13T09:00:00Z",
+        "updatedAt": "2023-04-13T09:00:00Z",
+        "timesAnswered": 1675,
+        "timesCorrect": 1106
+    },
+    {
+        "id": "everyday-science-5",
+        "text": "Which vitamin is produced by the human body through exposure to sunlight?",
+        "options": {
+            "A": "Vitamin A",
+            "B": "Vitamin C",
+            "C": "Vitamin D",
+            "D": "Vitamin K"
+        },
+        "correctAnswer": "C",
+        "explanation": "Vitamin D is synthesized in the skin when exposed to ultraviolet (UV) rays from sunlight.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Vitamins, Minerals & Nutrition",
+        "topic": "Nutrition",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "vitamins"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1812,
+        "timesCorrect": 1323
+    },
+    {
+        "id": "everyday-science-6",
+        "text": "Which part of a plant is primarily responsible for photosynthesis?",
+        "options": {
+            "A": "Roots",
+            "B": "Stem",
+            "C": "Leaves",
+            "D": "Flowers"
+        },
+        "correctAnswer": "C",
+        "explanation": "Leaves contain chlorophyll and are the main site of photosynthesis in most plants.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Biology",
+        "topic": "Plants",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "photosynthesis"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1949,
+        "timesCorrect": 1559
+    },
+    {
+        "id": "everyday-science-7",
+        "text": "What is the pH value of pure water?",
+        "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+        },
+        "correctAnswer": "C",
+        "explanation": "Pure water has a neutral pH of 7 on the 0-14 pH scale.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Chemistry",
+        "topic": "Acids & Bases",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "ph"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2020-07-16T09:00:00Z",
+        "updatedAt": "2020-07-16T09:00:00Z",
+        "timesAnswered": 2086,
+        "timesCorrect": 980
+    },
+    {
+        "id": "everyday-science-8",
+        "text": "Sound travels fastest through which medium?",
+        "options": {
+            "A": "Gas",
+            "B": "Liquid",
+            "C": "Solid",
+            "D": "Vacuum"
+        },
+        "correctAnswer": "C",
+        "explanation": "Sound travels fastest through solids because their particles are tightly packed, allowing vibrations to transfer quickly.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Physics",
+        "topic": "Sound",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "sound"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-08-17T09:00:00Z",
+        "updatedAt": "2023-08-17T09:00:00Z",
+        "timesAnswered": 2223,
+        "timesCorrect": 1200
+    },
+    {
+        "id": "everyday-science-9",
+        "text": "Which blood group is known as the \"universal donor\"?",
+        "options": {
+            "A": "AB positive",
+            "B": "O positive",
+            "C": "O negative",
+            "D": "A negative"
+        },
+        "correctAnswer": "C",
+        "explanation": "O negative blood lacks A, B, and Rh antigens, making it safe to transfuse to patients of any blood group.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Human Body",
+        "topic": "Human Body",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "blood-groups"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2360,
+        "timesCorrect": 1440
+    },
+    {
+        "id": "everyday-science-10",
+        "text": "Which planet is closest to the Sun?",
+        "options": {
+            "A": "Venus",
+            "B": "Earth",
+            "C": "Mercury",
+            "D": "Mars"
+        },
+        "correctAnswer": "C",
+        "explanation": "Mercury is the closest planet to the Sun in our solar system.",
+        "categoryId": "cat-es",
+        "categorySlug": "everyday-science",
+        "categoryName": "Everyday Science",
+        "subject": "Space & Astronomy",
+        "topic": "Astronomy",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "planets"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2497,
+        "timesCorrect": 1698
+    },
+    {
+        "id": "analytical-reasoning-1",
+        "text": "Find the next number in the series: 2, 4, 8, 16, ?",
+        "options": {
+            "A": "24",
+            "B": "28",
+            "C": "32",
+            "D": "36"
+        },
+        "correctAnswer": "C",
+        "explanation": "Each number is double the previous one: 2×2=4, 4×2=8, 8×2=16, 16×2=32.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Number Series",
+        "topic": "Geometric Series",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "series"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1380,
+        "timesCorrect": 621
+    },
+    {
+        "id": "analytical-reasoning-2",
+        "text": "Find the next number in the series: 3, 6, 9, 12, ?",
+        "options": {
+            "A": "13",
+            "B": "14",
+            "C": "15",
+            "D": "16"
+        },
+        "correctAnswer": "C",
+        "explanation": "The series increases by 3 each time: 3, 6, 9, 12, 15.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Number Series",
+        "topic": "Arithmetic Series",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "series"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1517,
+        "timesCorrect": 789
+    },
+    {
+        "id": "analytical-reasoning-3",
+        "text": "If CAT is coded as DBU, how is DOG coded in the same pattern?",
+        "options": {
+            "A": "EPH",
+            "B": "EPI",
+            "C": "FPH",
+            "D": "EOH"
+        },
+        "correctAnswer": "A",
+        "explanation": "Each letter is shifted forward by one: D→E, O→P, G→H, giving \"EPH\".",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Coding-Decoding",
+        "topic": "Coding-Decoding",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "coding"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1654,
+        "timesCorrect": 976
+    },
+    {
+        "id": "analytical-reasoning-4",
+        "text": "Find the odd one out: Apple, Banana, Carrot, Mango",
+        "options": {
+            "A": "Apple",
+            "B": "Banana",
+            "C": "Carrot",
+            "D": "Mango"
+        },
+        "correctAnswer": "C",
+        "explanation": "Apple, Banana and Mango are fruits, while Carrot is a vegetable — making it the odd one out.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Odd One Out",
+        "topic": "Classification",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "classification"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2020-04-13T09:00:00Z",
+        "updatedAt": "2020-04-13T09:00:00Z",
+        "timesAnswered": 1791,
+        "timesCorrect": 1182
+    },
+    {
+        "id": "analytical-reasoning-5",
+        "text": "Find the next number in the series: 5, 10, 20, 40, ?",
+        "options": {
+            "A": "60",
+            "B": "70",
+            "C": "80",
+            "D": "90"
+        },
+        "correctAnswer": "C",
+        "explanation": "Each term doubles the previous one: 5, 10, 20, 40, 80.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Number Series",
+        "topic": "Geometric Series",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "series"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1928,
+        "timesCorrect": 1407
+    },
+    {
+        "id": "analytical-reasoning-6",
+        "text": "If all Roses are Flowers, and some Flowers fade quickly, which conclusion is valid?",
+        "options": {
+            "A": "All roses fade quickly",
+            "B": "Some roses may fade quickly",
+            "C": "No roses fade quickly",
+            "D": "All flowers are roses"
+        },
+        "correctAnswer": "B",
+        "explanation": "Since roses are a subset of flowers and some flowers fade quickly, it is possible (but not certain) that some roses fade quickly.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Syllogisms",
+        "topic": "Syllogisms",
+        "difficulty": "Hard",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "syllogisms"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2023-06-15T09:00:00Z",
+        "updatedAt": "2023-06-15T09:00:00Z",
+        "timesAnswered": 2065,
+        "timesCorrect": 1652
+    },
+    {
+        "id": "analytical-reasoning-7",
+        "text": "Find the next number in the series: 1, 4, 9, 16, ?",
+        "options": {
+            "A": "20",
+            "B": "23",
+            "C": "25",
+            "D": "28"
+        },
+        "correctAnswer": "C",
+        "explanation": "This is a series of perfect squares: 1², 2², 3², 4², 5² = 25.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Number Series",
+        "topic": "Square Numbers",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "squares"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2021-07-16T09:00:00Z",
+        "updatedAt": "2021-07-16T09:00:00Z",
+        "timesAnswered": 2202,
+        "timesCorrect": 1035
+    },
+    {
+        "id": "analytical-reasoning-8",
+        "text": "A is taller than B. B is taller than C. Who is the shortest?",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "Cannot be determined"
+        },
+        "correctAnswer": "C",
+        "explanation": "Since A > B > C in height, C is the shortest of the three.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Ranking & Arrangement",
+        "topic": "Ordering",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "ordering"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2020-08-17T09:00:00Z",
+        "updatedAt": "2020-08-17T09:00:00Z",
+        "timesAnswered": 2339,
+        "timesCorrect": 1263
+    },
+    {
+        "id": "analytical-reasoning-9",
+        "text": "Complete the series based on months: J, F, M, A, M, ?",
+        "options": {
+            "A": "A",
+            "B": "J",
+            "C": "S",
+            "D": "N"
+        },
+        "correctAnswer": "B",
+        "explanation": "The series follows the first letters of months: January, February, March, April, May, June.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Letter Series",
+        "topic": "Pattern Recognition",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "patterns"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2476,
+        "timesCorrect": 1510
+    },
+    {
+        "id": "analytical-reasoning-10",
+        "text": "Find the missing number: 4, 9, 16, 25, ?, 49",
+        "options": {
+            "A": "30",
+            "B": "32",
+            "C": "36",
+            "D": "40"
+        },
+        "correctAnswer": "C",
+        "explanation": "These are perfect squares: 2², 3², 4², 5², 6²=36, 7²=49.",
+        "categoryId": "cat-ar",
+        "categorySlug": "analytical-reasoning",
+        "categoryName": "Analytical Reasoning",
+        "subject": "Number Series",
+        "topic": "Square Numbers",
+        "difficulty": "Medium",
+        "source": "FPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "squares"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2023-01-10T09:00:00Z",
+        "updatedAt": "2023-01-10T09:00:00Z",
+        "timesAnswered": 2613,
+        "timesCorrect": 1777
+    },
+    {
+        "id": "verbal-reasoning-1",
+        "text": "Choose the synonym of \"Candid\".",
+        "options": {
+            "A": "Deceptive",
+            "B": "Honest",
+            "C": "Secretive",
+            "D": "Confused"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Candid\" means truthful and straightforward, making \"Honest\" the closest synonym.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Synonyms & Antonyms",
+        "topic": "Word Meaning",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2022,
+        "tags": [
+            "synonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2022-01-10T09:00:00Z",
+        "updatedAt": "2022-01-10T09:00:00Z",
+        "timesAnswered": 1264,
+        "timesCorrect": 569
+    },
+    {
+        "id": "verbal-reasoning-2",
+        "text": "Choose the antonym of \"Generous\".",
+        "options": {
+            "A": "Kind",
+            "B": "Charitable",
+            "C": "Stingy",
+            "D": "Giving"
+        },
+        "correctAnswer": "C",
+        "explanation": "\"Generous\" means willing to give freely, and its direct opposite is \"Stingy\".",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Synonyms & Antonyms",
+        "topic": "Word Meaning",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "antonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2021-02-11T09:00:00Z",
+        "updatedAt": "2021-02-11T09:00:00Z",
+        "timesAnswered": 1401,
+        "timesCorrect": 729
+    },
+    {
+        "id": "verbal-reasoning-3",
+        "text": "Complete the analogy: Doctor : Hospital :: Teacher : ?",
+        "options": {
+            "A": "Book",
+            "B": "School",
+            "C": "Student",
+            "D": "Classroom"
+        },
+        "correctAnswer": "B",
+        "explanation": "A Doctor works in a Hospital, just as a Teacher works in a School.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Verbal Analogies",
+        "topic": "Verbal Analogies",
+        "difficulty": "Easy",
+        "source": "PPSC Past Paper",
+        "year": 2023,
+        "tags": [
+            "analogies"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2023-03-12T09:00:00Z",
+        "updatedAt": "2023-03-12T09:00:00Z",
+        "timesAnswered": 1538,
+        "timesCorrect": 907
+    },
+    {
+        "id": "verbal-reasoning-4",
+        "text": "Choose the word that does not belong with the others.",
+        "options": {
+            "A": "Happy",
+            "B": "Joyful",
+            "C": "Sad",
+            "D": "Cheerful"
+        },
+        "correctAnswer": "C",
+        "explanation": "Happy, Joyful and Cheerful all describe positive emotions, while Sad is a negative emotion.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Classification",
+        "topic": "Classification",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2020,
+        "tags": [
+            "classification"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2020-04-13T09:00:00Z",
+        "updatedAt": "2020-04-13T09:00:00Z",
+        "timesAnswered": 1675,
+        "timesCorrect": 1106
+    },
+    {
+        "id": "verbal-reasoning-5",
+        "text": "Complete the analogy: Bird : Fly :: Fish : ?",
+        "options": {
+            "A": "Walk",
+            "B": "Swim",
+            "C": "Crawl",
+            "D": "Jump"
+        },
+        "correctAnswer": "B",
+        "explanation": "A Bird’s natural mode of movement is to Fly, just as a Fish’s natural mode of movement is to Swim.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Verbal Analogies",
+        "topic": "Verbal Analogies",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "analogies"
+        ],
+        "status": "Approved",
+        "createdBy": "StudyCirclePak Team",
+        "createdAt": "2022-05-14T09:00:00Z",
+        "updatedAt": "2022-05-14T09:00:00Z",
+        "timesAnswered": 1812,
+        "timesCorrect": 1323
+    },
+    {
+        "id": "verbal-reasoning-6",
+        "text": "Choose the synonym of \"Meticulous\".",
+        "options": {
+            "A": "Careless",
+            "B": "Careful",
+            "C": "Hasty",
+            "D": "Reckless"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Meticulous\" means showing great attention to detail, so \"Careful\" is the closest synonym.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Synonyms & Antonyms",
+        "topic": "Word Meaning",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2021,
+        "tags": [
+            "synonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Hassan R.",
+        "createdAt": "2021-06-15T09:00:00Z",
+        "updatedAt": "2021-06-15T09:00:00Z",
+        "timesAnswered": 1949,
+        "timesCorrect": 1559
+    },
+    {
+        "id": "verbal-reasoning-7",
+        "text": "Choose the antonym of \"Ancient\".",
+        "options": {
+            "A": "Old",
+            "B": "Historic",
+            "C": "Modern",
+            "D": "Aged"
+        },
+        "correctAnswer": "C",
+        "explanation": "\"Ancient\" means very old, and its direct opposite is \"Modern\".",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Synonyms & Antonyms",
+        "topic": "Word Meaning",
+        "difficulty": "Easy",
+        "source": "NTS Past Paper",
+        "year": 2023,
+        "tags": [
+            "antonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Sana M.",
+        "createdAt": "2023-07-16T09:00:00Z",
+        "updatedAt": "2023-07-16T09:00:00Z",
+        "timesAnswered": 2086,
+        "timesCorrect": 980
+    },
+    {
+        "id": "verbal-reasoning-8",
+        "text": "Complete the analogy: Pen : Write :: Knife : ?",
+        "options": {
+            "A": "Cut",
+            "B": "Draw",
+            "C": "Cook",
+            "D": "Sharpen"
+        },
+        "correctAnswer": "A",
+        "explanation": "A Pen is used to Write, just as a Knife is used to Cut.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Verbal Analogies",
+        "topic": "Verbal Analogies",
+        "difficulty": "Easy",
+        "source": "FPSC Past Paper",
+        "year": 2020,
+        "tags": [
+            "analogies"
+        ],
+        "status": "Approved",
+        "createdBy": "Usman T.",
+        "createdAt": "2020-08-17T09:00:00Z",
+        "updatedAt": "2020-08-17T09:00:00Z",
+        "timesAnswered": 2223,
+        "timesCorrect": 1200
+    },
+    {
+        "id": "verbal-reasoning-9",
+        "text": "Choose the correctly related pair, following the pattern: Author : Book :: Sculptor : ?",
+        "options": {
+            "A": "Painting",
+            "B": "Statue",
+            "C": "Music",
+            "D": "Poem"
+        },
+        "correctAnswer": "B",
+        "explanation": "An Author creates a Book, just as a Sculptor creates a Statue.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Verbal Analogies",
+        "topic": "Verbal Analogies",
+        "difficulty": "Medium",
+        "source": "PPSC Past Paper",
+        "year": 2022,
+        "tags": [
+            "analogies"
+        ],
+        "status": "Approved",
+        "createdBy": "Ayesha K.",
+        "createdAt": "2022-09-18T09:00:00Z",
+        "updatedAt": "2022-09-18T09:00:00Z",
+        "timesAnswered": 2360,
+        "timesCorrect": 1440
+    },
+    {
+        "id": "verbal-reasoning-10",
+        "text": "Choose the synonym of \"Benevolent\".",
+        "options": {
+            "A": "Cruel",
+            "B": "Kind",
+            "C": "Greedy",
+            "D": "Selfish"
+        },
+        "correctAnswer": "B",
+        "explanation": "\"Benevolent\" means well-meaning and kindly, so \"Kind\" is the closest synonym.",
+        "categoryId": "cat-vr",
+        "categorySlug": "verbal-reasoning",
+        "categoryName": "Verbal Reasoning",
+        "subject": "Synonyms & Antonyms",
+        "topic": "Word Meaning",
+        "difficulty": "Medium",
+        "source": "NTS Past Paper",
+        "year": 2021,
+        "tags": [
+            "synonyms"
+        ],
+        "status": "Approved",
+        "createdBy": "Bilal A.",
+        "createdAt": "2021-01-10T09:00:00Z",
+        "updatedAt": "2021-01-10T09:00:00Z",
+        "timesAnswered": 2497,
+        "timesCorrect": 1698
+    }
+]

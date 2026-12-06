@@ -1,0 +1,11 @@
+# Used only when the hosting panel won't let you point the domain at the /public folder.
+# Sends every request into /public and blocks direct access to app files (.env, vendor, storage...).
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^(\.env|\.git|composer\.(json|lock)|artisan|package\.json)$ - [F,L,NC]
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/|$) - [F,L,NC]
+
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

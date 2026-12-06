@@ -1,0 +1,14 @@
+{
+ "id": "user-1",
+ "name": "Ahmed Raza",
+ "email": "ahmed.raza@example.com",
+ "avatarColor": "blue",
+ "membership": "Pro",
+ "xp": 3420,
+ "streak": 6,
+ "joinedAt": "2025-02-11T00:00:00Z",
+ "questionsAttempted": 1284,
+ "averageScore": 76,
+ "accuracy": 79,
+ "testsCompleted": 38
+}

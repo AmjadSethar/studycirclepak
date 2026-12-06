@@ -1,0 +1,50 @@
+[
+ {
+  "id": "act-1",
+  "type": "submission",
+  "message": "Zainab Ali submitted a new question in Pakistan Studies.",
+  "timestamp": "2026-09-15T10:30:00Z"
+ },
+ {
+  "id": "act-2",
+  "type": "user",
+  "message": "Kashif Iqbal registered a new account.",
+  "timestamp": "2026-09-15T09:05:00Z"
+ },
+ {
+  "id": "act-3",
+  "type": "test",
+  "message": "Hassan Raza completed the \"Banking Tests Mock Test\" scoring 82%.",
+  "timestamp": "2026-09-15T08:40:00Z"
+ },
+ {
+  "id": "act-4",
+  "type": "payment",
+  "message": "Sana Malik upgraded to StudyCirclePak Pro membership.",
+  "timestamp": "2026-09-14T19:20:00Z"
+ },
+ {
+  "id": "act-5",
+  "type": "submission",
+  "message": "Hassan Raza submitted a new question in Mathematics.",
+  "timestamp": "2026-09-14T08:15:00Z"
+ },
+ {
+  "id": "act-6",
+  "type": "test",
+  "message": "Fatima Noor completed the \"English Full Practice Set\" scoring 91%.",
+  "timestamp": "2026-09-13T17:10:00Z"
+ },
+ {
+  "id": "act-7",
+  "type": "user",
+  "message": "Danish Sheikh registered a new account.",
+  "timestamp": "2026-09-13T11:55:00Z"
+ },
+ {
+  "id": "act-8",
+  "type": "submission",
+  "message": "Bilal Ahmed submitted a new question in Pakistan Studies.",
+  "timestamp": "2026-09-10T09:20:00Z"
+ }
+]

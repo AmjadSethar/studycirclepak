@@ -1,0 +1,62 @@
+[
+ {
+  "id": "badge-first-test",
+  "name": "First Test",
+  "description": "Completed your very first practice test.",
+  "icon": "Flag",
+  "earned": true,
+  "earnedAt": "2025-02-14T10:00:00Z"
+ },
+ {
+  "id": "badge-100-questions",
+  "name": "100 Questions",
+  "description": "Answered 100 questions across any category.",
+  "icon": "Target",
+  "earned": true,
+  "earnedAt": "2025-02-20T10:00:00Z"
+ },
+ {
+  "id": "badge-7-day-streak",
+  "name": "7 Day Streak",
+  "description": "Practiced for 7 consecutive days.",
+  "icon": "Flame",
+  "earned": true,
+  "earnedAt": "2025-03-02T10:00:00Z"
+ },
+ {
+  "id": "badge-500-questions",
+  "name": "500 Questions",
+  "description": "Answered 500 questions — a serious commitment to preparation.",
+  "icon": "Trophy",
+  "earned": true,
+  "earnedAt": "2025-04-18T10:00:00Z"
+ },
+ {
+  "id": "badge-perfect-score",
+  "name": "Perfect Score",
+  "description": "Scored 100% on a full-length mock test.",
+  "icon": "Star",
+  "earned": false
+ },
+ {
+  "id": "badge-30-day-streak",
+  "name": "30 Day Streak",
+  "description": "Practiced for 30 consecutive days without missing a day.",
+  "icon": "CalendarCheck",
+  "earned": false
+ },
+ {
+  "id": "badge-1000-questions",
+  "name": "1000 Questions",
+  "description": "Answered 1,000 questions — a milestone few reach.",
+  "icon": "Medal",
+  "earned": false
+ },
+ {
+  "id": "badge-community-contributor",
+  "name": "Community Contributor",
+  "description": "Had 5 submitted questions approved by the review team.",
+  "icon": "Users",
+  "earned": false
+ }
+]

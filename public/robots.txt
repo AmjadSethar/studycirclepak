@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /login
+Disallow: /forgot-password
+Disallow: /submit-question
+Disallow: /search
+Disallow: /practice/session
+Disallow: /results/
+Disallow: /tests/*/take
+
+Sitemap: https://studycirclepak.com/sitemap.xml

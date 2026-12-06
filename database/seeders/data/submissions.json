@@ -1,0 +1,122 @@
+[
+ {
+  "id": "sub-1",
+  "question": "Which agency is responsible for issuing the Computerized National Identity Card (CNIC) in Pakistan?",
+  "options": {
+   "A": "FIA",
+   "B": "NADRA",
+   "C": "FBR",
+   "D": "ECP"
+  },
+  "correctAnswer": "B",
+  "explanation": "NADRA (National Database and Registration Authority) issues and manages CNICs in Pakistan.",
+  "category": "Pakistan Studies",
+  "subject": "Constitution",
+  "difficulty": "Easy",
+  "source": "PPSC Past Paper",
+  "year": 2023,
+  "status": "Pending",
+  "submittedBy": "Bilal Ahmed",
+  "submittedAt": "2026-09-10T09:20:00Z"
+ },
+ {
+  "id": "sub-2",
+  "question": "What is the term used for a network of interconnected computers sharing resources within a limited area?",
+  "options": {
+   "A": "WAN",
+   "B": "LAN",
+   "C": "MAN",
+   "D": "PAN"
+  },
+  "correctAnswer": "B",
+  "explanation": "A LAN (Local Area Network) connects computers within a limited area such as a home, school or office building.",
+  "category": "Computer Science",
+  "subject": "Networking",
+  "difficulty": "Easy",
+  "source": "NTS Past Paper",
+  "year": 2022,
+  "status": "Pending",
+  "submittedBy": "Sana Malik",
+  "submittedAt": "2026-09-12T14:05:00Z"
+ },
+ {
+  "id": "sub-3",
+  "question": "Choose the correctly punctuated sentence.",
+  "options": {
+   "A": "Where are you going.",
+   "B": "Where are you going?",
+   "C": "Where are you going!",
+   "D": "Where are you going,"
+  },
+  "correctAnswer": "B",
+  "explanation": "A direct question must end with a question mark.",
+  "category": "English",
+  "subject": "Grammar",
+  "difficulty": "Easy",
+  "source": "FPSC Past Paper",
+  "year": 2021,
+  "status": "Approved",
+  "submittedBy": "Usman Tariq",
+  "submittedAt": "2026-09-05T11:40:00Z"
+ },
+ {
+  "id": "sub-4",
+  "question": "A retailer marks up an item by 40% then offers a 10% discount. What is the net profit percentage?",
+  "options": {
+   "A": "24%",
+   "B": "26%",
+   "C": "28%",
+   "D": "30%"
+  },
+  "correctAnswer": "B",
+  "explanation": "Markup of 40% then 10% discount: 1.4 × 0.9 = 1.26, i.e. a net 26% profit.",
+  "category": "Mathematics",
+  "subject": "Percentages & Ratios",
+  "difficulty": "Hard",
+  "source": "Banking Officer Paper",
+  "year": 2024,
+  "status": "Needs Revision",
+  "submittedBy": "Hassan Raza",
+  "submittedAt": "2026-09-14T08:15:00Z"
+ },
+ {
+  "id": "sub-5",
+  "question": "Which vitamin deficiency commonly causes night blindness?",
+  "options": {
+   "A": "Vitamin B12",
+   "B": "Vitamin A",
+   "C": "Vitamin C",
+   "D": "Vitamin E"
+  },
+  "correctAnswer": "B",
+  "explanation": "Vitamin A deficiency impairs the eye’s ability to adapt to low light, causing night blindness.",
+  "category": "Everyday Science",
+  "subject": "Biology",
+  "difficulty": "Medium",
+  "source": "Medical Officer Paper",
+  "year": 2023,
+  "status": "Rejected",
+  "submittedBy": "Fatima Noor",
+  "submittedAt": "2026-09-08T16:50:00Z"
+ },
+ {
+  "id": "sub-6",
+  "question": "Which Mughal emperor built the Shalimar Gardens in Lahore?",
+  "options": {
+   "A": "Akbar",
+   "B": "Jahangir",
+   "C": "Shah Jahan",
+   "D": "Aurangzeb"
+  },
+  "correctAnswer": "C",
+  "explanation": "The Shalimar Gardens in Lahore were built by Emperor Shah Jahan in 1641-42.",
+  "category": "Pakistan Studies",
+  "subject": "History of Pakistan",
+  "difficulty": "Medium",
+  "source": "PPSC Past Paper",
+  "year": 2022,
+  "status": "Pending",
+  "submittedBy": "Zainab Ali",
+  "submittedAt": "2026-09-15T10:30:00Z"
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "res-1",
+  "testId": "mt-government-jobs",
+  "testTitle": "Government Jobs Mock Test",
+  "takenAt": "2026-09-14T15:30:00Z",
+  "score": 78,
+  "totalQuestions": 50,
+  "correct": 39,
+  "incorrect": 8,
+  "skipped": 3,
+  "accuracy": 83,
+  "timeTakenSeconds": 3120,
+  "subjectBreakdown": [
+   {
+    "subject": "English",
+    "correct": 17,
+    "total": 20,
+    "accuracy": 85
+   },
+   {
+    "subject": "Mathematics",
+    "correct": 13,
+    "total": 18,
+    "accuracy": 72
+   },
+   {
+    "subject": "General Knowledge",
+    "correct": 9,
+    "total": 12,
+    "accuracy": 75
+   }
+  ],
+  "strongAreas": [
+   "English Grammar",
+   "General Knowledge"
+  ],
+  "weakAreas": [
+   "Mathematics — Percentages & Ratios"
+  ]
+ },
+ {
+  "id": "res-2",
+  "testId": "pt-mathematics-full",
+  "testTitle": "Mathematics Full Practice Set",
+  "takenAt": "2026-09-11T10:15:00Z",
+  "score": 64,
+  "totalQuestions": 50,
+  "correct": 32,
+  "incorrect": 15,
+  "skipped": 3,
+  "accuracy": 68,
+  "timeTakenSeconds": 2680,
+  "subjectBreakdown": [
+   {
+    "subject": "Algebra",
+    "correct": 12,
+    "total": 18,
+    "accuracy": 67
+   },
+   {
+    "subject": "Percentages & Ratios",
+    "correct": 9,
+    "total": 16,
+    "accuracy": 56
+   },
+   {
+    "subject": "Data Interpretation",
+    "correct": 11,
+    "total": 16,
+    "accuracy": 69
+   }
+  ],
+  "strongAreas": [
+   "Data Interpretation"
+  ],
+  "weakAreas": [
+   "Percentages & Ratios",
+   "Algebra"
+  ]
+ },
+ {
+  "id": "res-3",
+  "testId": "pt-english-full",
+  "testTitle": "English Full Practice Set",
+  "takenAt": "2026-09-08T18:45:00Z",
+  "score": 91,
+  "totalQuestions": 50,
+  "correct": 46,
+  "incorrect": 3,
+  "skipped": 1,
+  "accuracy": 94,
+  "timeTakenSeconds": 2340,
+  "subjectBreakdown": [
+   {
+    "subject": "Grammar",
+    "correct": 19,
+    "total": 20,
+    "accuracy": 95
+   },
+   {
+    "subject": "Vocabulary",
+    "correct": 14,
+    "total": 15,
+    "accuracy": 93
+   },
+   {
+    "subject": "Comprehension",
+    "correct": 13,
+    "total": 15,
+    "accuracy": 87
+   }
+  ],
+  "strongAreas": [
+   "Grammar",
+   "Vocabulary"
+  ],
+  "weakAreas": [
+   "Comprehension"
+  ]
+ },
+ {
+  "id": "res-4",
+  "testId": "mt-banking-tests",
+  "testTitle": "Banking Tests Mock Test",
+  "takenAt": "2026-09-03T09:00:00Z",
+  "score": 70,
+  "totalQuestions": 50,
+  "correct": 35,
+  "incorrect": 12,
+  "skipped": 3,
+  "accuracy": 74,
+  "timeTakenSeconds": 3300,
+  "subjectBreakdown": [
+   {
+    "subject": "Mathematics",
+    "correct": 13,
+    "total": 20,
+    "accuracy": 65
+   },
+   {
+    "subject": "English",
+    "correct": 14,
+    "total": 18,
+    "accuracy": 78
+   },
+   {
+    "subject": "Analytical Reasoning",
+    "correct": 8,
+    "total": 12,
+    "accuracy": 67
+   }
+  ],
+  "strongAreas": [
+   "English"
+  ],
+  "weakAreas": [
+   "Mathematics",
+   "Analytical Reasoning"
+  ]
+ },
+ {
+  "id": "res-5",
+  "testId": "pt-computer-science-full",
+  "testTitle": "Computer Science Full Practice Set",
+  "takenAt": "2026-08-28T13:20:00Z",
+  "score": 58,
+  "totalQuestions": 50,
+  "correct": 29,
+  "incorrect": 18,
+  "skipped": 3,
+  "accuracy": 62,
+  "timeTakenSeconds": 2510,
+  "subjectBreakdown": [
+   {
+    "subject": "Networking",
+    "correct": 8,
+    "total": 16,
+    "accuracy": 50
+   },
+   {
+    "subject": "Databases",
+    "correct": 10,
+    "total": 17,
+    "accuracy": 59
+   },
+   {
+    "subject": "Computer Fundamentals",
+    "correct": 11,
+    "total": 17,
+    "accuracy": 65
+   }
+  ],
+  "strongAreas": [
+   "Computer Fundamentals"
+  ],
+  "weakAreas": [
+   "Networking",
+   "Databases"
+  ]
+ },
+ {
+  "id": "res-6",
+  "testId": "pt-general-knowledge-full",
+  "testTitle": "General Knowledge Full Practice Set",
+  "takenAt": "2026-08-20T11:00:00Z",
+  "score": 91,
+  "totalQuestions": 50,
+  "correct": 46,
+  "incorrect": 4,
+  "skipped": 0,
+  "accuracy": 92,
+  "timeTakenSeconds": 2200,
+  "subjectBreakdown": [
+   {
+    "subject": "World Geography",
+    "correct": 18,
+    "total": 20,
+    "accuracy": 90
+   },
+   {
+    "subject": "World History",
+    "correct": 15,
+    "total": 16,
+    "accuracy": 94
+   },
+   {
+    "subject": "Organizations",
+    "correct": 13,
+    "total": 14,
+    "accuracy": 93
+   }
+  ],
+  "strongAreas": [
+   "World History",
+   "Organizations"
+  ],
+  "weakAreas": []
+ }
+]

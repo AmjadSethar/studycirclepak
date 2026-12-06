@@ -1,0 +1,127 @@
+[
+ {
+  "id": "exam-gov",
+  "slug": "government-jobs",
+  "name": "Government Jobs",
+  "organization": "FPSC / PPSC / SPSC",
+  "description": "Federal and provincial public service commission recruitment tests.",
+  "icon": "Landmark",
+  "categoryTags": [
+   "General Knowledge",
+   "Current Affairs",
+   "Pakistan Studies"
+  ],
+  "jobCount": 214,
+  "applicants": "18,200+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-bank",
+  "slug": "banking-tests",
+  "name": "Banking Tests",
+  "organization": "NBP / HBL / State Bank",
+  "description": "Officer grade and teller recruitment tests for major banks.",
+  "icon": "Landmark",
+  "categoryTags": [
+   "Mathematics",
+   "English",
+   "Analytical Reasoning"
+  ],
+  "jobCount": 96,
+  "applicants": "11,400+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-police",
+  "slug": "police-tests",
+  "name": "Police Tests",
+  "organization": "Punjab / Sindh / KPK Police",
+  "description": "Constable, sub-inspector and ASI recruitment written tests.",
+  "icon": "ShieldCheck",
+  "categoryTags": [
+   "General Knowledge",
+   "Pakistan Studies",
+   "Everyday Science"
+  ],
+  "jobCount": 158,
+  "applicants": "24,700+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-teaching",
+  "slug": "teaching-tests",
+  "name": "Teaching Tests",
+  "organization": "NTS / PPSC Education Dept.",
+  "description": "Lecturer, subject specialist and educator recruitment tests.",
+  "icon": "GraduationCap",
+  "categoryTags": [
+   "English",
+   "General Knowledge",
+   "Pedagogy"
+  ],
+  "jobCount": 132,
+  "applicants": "9,850+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-it",
+  "slug": "it-tests",
+  "name": "IT Tests",
+  "organization": "PITB / NADRA / Private Sector",
+  "description": "Programmer, network admin and IT officer recruitment tests.",
+  "icon": "Cpu",
+  "categoryTags": [
+   "Computer Science",
+   "Analytical Reasoning"
+  ],
+  "jobCount": 74,
+  "applicants": "6,300+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-eng",
+  "slug": "engineering-tests",
+  "name": "Engineering Tests",
+  "organization": "PEC / WAPDA / NHA",
+  "description": "Junior and assistant engineer recruitment written tests.",
+  "icon": "Wrench",
+  "categoryTags": [
+   "Mathematics",
+   "Everyday Science"
+  ],
+  "jobCount": 61,
+  "applicants": "5,120+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-med",
+  "slug": "medical-tests",
+  "name": "Medical Tests",
+  "organization": "Health Dept. / MTI Hospitals",
+  "description": "Medical officer and paramedical staff recruitment tests.",
+  "icon": "Stethoscope",
+  "categoryTags": [
+   "Everyday Science",
+   "General Knowledge"
+  ],
+  "jobCount": 48,
+  "applicants": "4,760+",
+  "status": "Open"
+ },
+ {
+  "id": "exam-uni",
+  "slug": "university-entry-tests",
+  "name": "University Entry Tests",
+  "organization": "NTS / NUST / FAST / UET",
+  "description": "Undergraduate admission entry tests for top universities.",
+  "icon": "GraduationCap",
+  "categoryTags": [
+   "Mathematics",
+   "English",
+   "Analytical Reasoning"
+  ],
+  "jobCount": 39,
+  "applicants": "31,500+",
+  "status": "Open"
+ }
+]
