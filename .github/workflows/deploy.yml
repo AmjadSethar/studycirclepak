@@ -32,17 +32,17 @@ jobs:
       DB_DATABASE: studycircle_ci
       DB_USERNAME: root
       DB_PASSWORD: root
-      CACHE_STORE: file
-      SESSION_DRIVER: file
     steps:
       - uses: actions/checkout@v4
 
-      # Same PHP as the live server, which has NO mbstring extension (":mbstring" removes it),
-      # so a change that needs a missing mb_* function fails here instead of on the live site.
+      # Same PHP as the live server. The server has no mbstring, but PHPUnit refuses to run without it,
+      # so mbstring stays on and the two functions the Symfony polyfill lacks (mb_split, mb_strimwidth)
+      # are disabled instead: our own polyfills in app/Support/polyfills.php get tested.
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.4'
-          extensions: ':mbstring, pdo_mysql'
+          extensions: pdo_mysql
+          ini-values: disable_functions=mb_split,mb_strimwidth
           coverage: none
 
       - name: Install dependencies
@@ -55,7 +55,7 @@ jobs:
           php artisan migrate --seed --force
 
       - name: Run tests
-        run: php artisan test
+        run: vendor/bin/phpunit
 
   deploy:
     needs: test
