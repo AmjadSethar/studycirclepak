@@ -31,6 +31,9 @@
                 <i class="bi bi-plus-circle"></i> <span class="nav-label-wide">Submit MCQs</span>
             </a>
             <a href="{{ route('search') }}" class="nav-icon-btn d-none d-sm-inline-flex" aria-label="Search"><i class="bi bi-search"></i></a>
+            <button type="button" class="nav-icon-btn theme-toggle" data-theme-toggle aria-label="Switch between light and dark theme" title="Light / dark theme">
+                <i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i>
+            </button>
 
             @auth
                 <div class="dropdown">

@@ -293,3 +293,22 @@
     }
   });
 })(jQuery);
+
+/* Light / dark theme toggle. The theme is first applied by an inline script in layouts/base.blade.php. */
+(function () {
+  var root = document.documentElement;
+  function apply(theme) { root.setAttribute('data-bs-theme', theme); }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-theme-toggle]');
+    if (!btn) return;
+    var next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('theme', next); } catch (err) { /* private mode: still switches for this page */ }
+  });
+  // Follow the device setting live, until the visitor picks a theme themselves.
+  if (window.matchMedia) {
+    var mq = matchMedia('(prefers-color-scheme: dark)');
+    var follow = function (ev) { var saved; try { saved = localStorage.getItem('theme'); } catch (err) {} if (!saved) apply(ev.matches ? 'dark' : 'light'); };
+    if (mq.addEventListener) mq.addEventListener('change', follow); else if (mq.addListener) mq.addListener(follow);
+  }
+})();

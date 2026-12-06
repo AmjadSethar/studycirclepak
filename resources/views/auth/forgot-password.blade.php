@@ -13,7 +13,7 @@
         <p class="mb-0 small fw-semibold text-slate-800">Check your inbox</p>
         <p class="mb-0 small text-slate-500">If an account exists for <strong>{{ session('resetSentTo') }}</strong>, a password reset link is on its way.</p>
         @if (session('devResetUrl'))
-            <div class="mt-2 w-100 rounded-3 border p-3 text-start" style="border-color:#fde68a !important;background:#fffbeb">
+            <div class="mt-2 w-100 rounded-3 border p-3 text-start notice-amber">
                 <p class="mb-0 small-xs fw-semibold" style="color:#92400e">Debug mode — showing the link because local dev usually has no mail server.</p>
                 <a href="{{ session('devResetUrl') }}" class="d-block mt-1 small-xs fw-semibold text-brand text-truncate">Open your reset link →</a>
             </div>
