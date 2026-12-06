@@ -55,14 +55,6 @@ return [
     'url' => env('APP_URL', 'http://localhost'),
 
     /*
-    | Staging only: when STAGING_PASSWORD is set, the whole site asks for this user/password
-    | (HTTP Basic auth, see App\Http\Middleware\StagingGate). Leave empty on the live site.
-    */
-
-    'staging_user' => env('STAGING_USER', 'staging'),
-    'staging_password' => env('STAGING_PASSWORD'),
-
-    /*
     |--------------------------------------------------------------------------
     | Application Timezone
     |--------------------------------------------------------------------------

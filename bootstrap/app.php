@@ -5,7 +5,6 @@ use App\Http\Middleware\EnsureUserIsAdmin;
 use App\Http\Middleware\EnsureUserIsStaff;
 use App\Http\Middleware\IgnoreArrayQueryParams;
 use App\Http\Middleware\SecurityHeaders;
-use App\Http\Middleware\StagingGate;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -21,7 +20,6 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        $middleware->prepend(StagingGate::class);
         $middleware->prepend(IgnoreArrayQueryParams::class);
         $middleware->append(SecurityHeaders::class);
         // AuthenticateSession signs out every other session (and "remember me" cookie) once the password changes.

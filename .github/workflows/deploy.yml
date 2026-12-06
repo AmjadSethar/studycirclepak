@@ -1,17 +1,14 @@
-# Test, then deploy over SSH.
-#   push to "develop" -> tests -> staging.studycirclepak.com
-#   push to "main"    -> tests -> studycirclepak.com (GitHub environment "production"; add required reviewers there for a manual approval step)
-#   pull requests     -> tests only
+# Test, then deploy to studycirclepak.com over SSH.
+#   push to "main"   -> tests -> deploy to the live site (only if every test passes)
+#   any other branch / pull request -> tests only
 #
-# Repository secrets:  SSH_HOST, SSH_PORT, SSH_USER, SSH_PRIVATE_KEY, SSH_KNOWN_HOSTS
-# Repository variable: PHP_BIN  (full path of PHP 8.4 CLI on the server)
-# Environment secret:  DEPLOY_PATH in both "staging" and "production" (e.g. /home/USER/studycircle)
+# Repository secrets:  SSH_HOST, SSH_PORT, SSH_USER, SSH_PRIVATE_KEY, SSH_KNOWN_HOSTS, DEPLOY_PATH
+# Repository variable: PHP_BIN  (full path of the PHP 8.4 CLI on the server)
 
 name: Test & Deploy
 
 on:
   push:
-    branches: [main, develop]
   pull_request:
   workflow_dispatch:
 
@@ -62,12 +59,11 @@ jobs:
 
   deploy:
     needs: test
-    if: github.event_name == 'push' && (github.ref_name == 'main' || github.ref_name == 'develop')
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment: ${{ github.ref_name == 'main' && 'production' || 'staging' }}
     concurrency:
-      group: deploy-${{ github.ref_name }}
+      group: deploy-production
       cancel-in-progress: false
     env:
       DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
@@ -86,7 +82,7 @@ jobs:
 
       - name: Set up SSH
         run: |
-          test -n "$DEPLOY_PATH" || { echo "DEPLOY_PATH secret is missing for this environment"; exit 1; }
+          test -n "$DEPLOY_PATH" || { echo "DEPLOY_PATH secret is missing"; exit 1; }
           test -n "$PHP_BIN" || { echo "PHP_BIN variable is missing"; exit 1; }
           mkdir -p ~/.ssh && chmod 700 ~/.ssh
           printf '%s\n' "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key

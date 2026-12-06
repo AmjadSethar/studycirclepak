@@ -25,10 +25,6 @@ class SecurityHeaders
         if ($request->isSecure()) {
             $headers->set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
         }
-        // Only the live site may be indexed; staging (and any other non-production copy) is hidden from search engines.
-        if (app()->environment('staging')) {
-            $headers->set('X-Robots-Tag', 'noindex, nofollow');
-        }
         $headers->remove('X-Powered-By');
         if (! headers_sent()) {
             header_remove('X-Powered-By'); // added by PHP itself (expose_php), outside the Response object
