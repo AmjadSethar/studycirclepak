@@ -136,6 +136,8 @@ class DatabaseSeeder extends Seeder
         (new \App\Support\QuestionImporter())->import(database_path('seeders/data/verbal-reasoning-topics-mcqs.csv'));
         // Time-sensitive: questions are phrased "As of December 2026" and tagged "as-of-2026-12" so they can be found and updated.
         (new \App\Support\QuestionImporter())->import(database_path('seeders/data/current-affairs-topics-mcqs.csv'));
+        // Newer batches (database/seeders/data/batches); on the live site each one is added by its own migration.
+        \App\Support\QuestionBatch::importAll();
 
         // ---------- Practice / mock tests ----------
         $testIdByMockId = [];
