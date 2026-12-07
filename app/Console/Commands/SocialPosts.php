@@ -21,7 +21,7 @@ use Illuminate\Support\Str;
  */
 class SocialPosts extends Command
 {
-    protected $signature = 'social:posts {--count=3} {--category=} {--id=*}';
+    protected $signature = 'social:posts {--count=3} {--category=} {--id=*} {--date= : Folder date (Y-m-d), to prepare posts for a later day}';
 
     protected $description = 'Make daily MCQ images and captions for Facebook, Instagram and TikTok';
 
@@ -30,6 +30,12 @@ class SocialPosts extends Command
 
     public function handle(): int
     {
+        $date = (string) ($this->option('date') ?: now()->format('Y-m-d'));
+        if (! preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) || ! strtotime($date)) {
+            $this->error('--date must look like 2026-12-13.');
+
+            return self::FAILURE;
+        }
         $base = base_path('social-posts');
         $logFile = "$base/posted.json";
         $posted = is_file($logFile) ? json_decode((string) file_get_contents($logFile), true) : [];
@@ -45,7 +51,7 @@ class SocialPosts extends Command
         $host = parse_url($site, PHP_URL_HOST);
         $total = (int) (floor(Question::approved()->count() / 1000) * 1000);
         $card = new SocialCard();
-        $dayDir = "$base/" . now()->format('Y-m-d');
+        $dayDir = "$base/$date";
 
         foreach ($questions->values() as $n => $q) {
             $category = $q->category;
