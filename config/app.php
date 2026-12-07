@@ -81,7 +81,7 @@ return [
     */
 
     'social' => [
-        ['facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=100069354755928'],
+        ['facebook', 'Facebook', 'https://www.facebook.com/studycirclepak'],
         ['instagram', 'Instagram', 'https://www.instagram.com/studycirclepak/'],
         ['tiktok', 'TikTok', 'https://www.tiktok.com/@studycirclepak'],
     ],
