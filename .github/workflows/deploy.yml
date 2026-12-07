@@ -97,14 +97,32 @@ jobs:
           printf '%s\n' "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
           printf '%s\n' "${{ secrets.SSH_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
           chmod 600 ~/.ssh/deploy_key ~/.ssh/known_hosts
-          printf 'Host deploy-target\n  HostName %s\n  Port %s\n  User %s\n  IdentityFile ~/.ssh/deploy_key\n  IdentitiesOnly yes\n' \
+          printf 'Host deploy-target\n  HostName %s\n  Port %s\n  User %s\n  IdentityFile ~/.ssh/deploy_key\n  IdentitiesOnly yes\n  ConnectTimeout 20\n  ServerAliveInterval 15\n  ServerAliveCountMax 8\n' \
             "${{ secrets.SSH_HOST }}" "${{ secrets.SSH_PORT }}" "${{ secrets.SSH_USER }}" > ~/.ssh/config
+
+      # A failed connection (ssh exit 255) is retried here, before anything on the server changes.
+      - name: Check SSH connection
+        run: |
+          for attempt in 1 2 3 4 5; do
+            ssh deploy-target 'echo connected' && exit 0
+            echo "SSH attempt $attempt failed, retrying in $((attempt * 15))s"
+            sleep $((attempt * 15))
+          done
+          exit 1
 
       # The server has no rsync: upload one archive, then activate.sh unpacks it next to the live
       # folder, keeps .env/storage/.user.ini, swaps folders, migrates and caches (see .github/deploy/).
       - name: Upload release
-        run: ssh deploy-target 'mkdir -p ~/deploys && cat > ~/deploys/release.tgz' < "$RUNNER_TEMP/release.tgz"
+        run: |
+          # Safe to retry: it only (re)writes the archive.
+          for attempt in 1 2 3; do
+            ssh deploy-target 'mkdir -p ~/deploys && cat > ~/deploys/release.tgz' < "$RUNNER_TEMP/release.tgz" && exit 0
+            echo "Upload attempt $attempt failed, retrying in 20s"
+            sleep 20
+          done
+          exit 1
 
+      # Not retried: running it twice would replace the rollback copy (<app>_prev) with this release.
       - name: Activate release
         run: ssh deploy-target "bash -s -- '$DEPLOY_PATH' '$PHP_BIN'" < .github/deploy/activate.sh
 
