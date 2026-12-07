@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Free MCQs and Mock Tests for CSS, FPSC, PPSC, NTS')
+@section('title', 'Free MCQs and Mock Tests for CSS, PPSC, NTS')
 @section('description', 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, NTS and job tests. Practise, find weak areas and track your progress.')
 
 @php

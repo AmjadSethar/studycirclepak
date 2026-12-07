@@ -17,10 +17,10 @@
                 <div class="d-flex gap-2 mt-3">
                     {{-- Social pages come from config/app.php ('social'). --}}
                     @foreach (config('app.social', []) as [$icon, $label, $href])
-                        <a href="{{ $href }}" class="social-btn" aria-label="StudyCirclePak on {{ $label }}" title="{{ $label }}" target="_blank" rel="noopener me"><i class="bi bi-{{ $icon }}"></i></a>
+                        <a href="{{ $href }}" class="social-btn" aria-label="StudyCirclePak on {{ $label }}" title="{{ $label }}" target="_blank" rel="noopener me"><i class="bi bi-{{ $icon }}" aria-hidden="true"></i><span class="visually-hidden">StudyCirclePak on {{ $label }}</span></a>
                     @endforeach
                     @foreach ([['envelope', route('contact'), 'Contact us'], ['question-circle', route('faq'), 'FAQ'], ['search', route('search'), 'Search MCQs']] as [$icon, $href, $label])
-                        <a href="{{ $href }}" class="social-btn" aria-label="{{ $label }}" title="{{ $label }}"><i class="bi bi-{{ $icon }}"></i></a>
+                        <a href="{{ $href }}" class="social-btn" title="{{ $label }}"><i class="bi bi-{{ $icon }}" aria-hidden="true"></i><span class="visually-hidden">{{ $label }}</span></a>
                     @endforeach
                 </div>
             </div>
