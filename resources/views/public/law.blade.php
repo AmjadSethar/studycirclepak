@@ -123,7 +123,7 @@
                         <p class="small fw-semibold text-slate-700 mb-2">Or practise one section at a time</p>
                         <div class="d-flex flex-wrap gap-2">
                             @foreach ($latPractice as [$label, $slug])
-                                <a href="{{ route('practice.session', ['category' => $slug, 'difficulty' => 'Mixed', 'count' => 20]) }}" class="btn btn-outline btn-sm">{{ $label }}</a>
+                                <a href="{{ route('practice.session', ['category' => $slug, 'difficulty' => 'Mixed', 'count' => 20]) }}" rel="nofollow" class="btn btn-outline btn-sm">{{ $label }}</a>
                             @endforeach
                             @if ($tests->firstWhere('slug', 'lat-legal-aptitude-practice'))
                                 <a href="{{ route('tests.show', 'lat-legal-aptitude-practice') }}" class="btn btn-outline btn-sm">Legal aptitude</a>
@@ -186,7 +186,7 @@
                                 <p class="mb-0 small-xs text-slate-500">{{ $n }} {{ Str::plural('question', $n) }}</p>
                             </div>
                             @if ($n > 0)
-                                <a href="{{ route('practice.session', ['category' => 'law', 'subject' => $subject->name, 'difficulty' => 'Mixed', 'count' => min(10, $n)]) }}" class="btn btn-outline btn-sm">Practise</a>
+                                <a href="{{ route('practice.session', ['category' => 'law', 'subject' => $subject->name, 'difficulty' => 'Mixed', 'count' => min(10, $n)]) }}" rel="nofollow" class="btn btn-outline btn-sm">Practise</a>
                             @endif
                         </div>
                     </div>

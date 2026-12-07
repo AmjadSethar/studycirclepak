@@ -24,7 +24,7 @@
         </nav>
 
         <div class="d-flex align-items-center gap-2">
-            <a href="{{ $quickPracticeUrl }}" class="nav-action brand d-none d-lg-inline-flex" title="Start a 10-question warm-up">
+            <a href="{{ $quickPracticeUrl }}" rel="nofollow" class="nav-action brand d-none d-lg-inline-flex" title="Start a 10-question warm-up">
                 <i class="bi bi-lightning-charge"></i> <span class="nav-label-wide">Quick Practice</span>
             </a>
             <a href="{{ route('submit-question') }}" class="nav-action accent d-none d-lg-inline-flex" title="Submit MCQs — requires login">
@@ -80,7 +80,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column pt-2">
-        <a href="{{ $quickPracticeUrl }}" class="btn btn-primary btn-md mb-2 fw-bold"><i class="bi bi-lightning-charge"></i> Quick Practice (10 Questions)</a>
+        <a href="{{ $quickPracticeUrl }}" rel="nofollow" class="btn btn-primary btn-md mb-2 fw-bold"><i class="bi bi-lightning-charge"></i> Quick Practice (10 Questions)</a>
         <a href="{{ route('submit-question') }}" class="btn btn-md mb-3 fw-bold tone-accent border" style="border-color: var(--accent-200) !important;"><i class="bi bi-plus-circle"></i> Submit MCQs</a>
         <nav class="d-flex flex-column gap-1">
             @foreach ($navLinks as [$label, $url, $active])

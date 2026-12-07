@@ -1,7 +1,7 @@
 @php
     $pageTitle = trim($__env->yieldContent('title'));
     $fullTitle = $pageTitle && $pageTitle !== 'StudyCirclePak' ? "{$pageTitle} — StudyCirclePak" : 'StudyCirclePak';
-    $metaDescription = trim($__env->yieldContent('description')) ?: 'Practice thousands of curated MCQs, take realistic mock tests, identify your weak areas, and track your preparation progress.';
+    $metaDescription = trim($__env->yieldContent('description')) ?: 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, NTS and job tests. Practise, find weak areas and track your progress.';
     // Pages may set @section('canonical'); otherwise the current URL without query string is used.
     $canonical = trim($__env->yieldContent('canonical')) ?: url()->current();
 @endphp

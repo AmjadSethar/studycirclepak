@@ -3,7 +3,7 @@
         <span class="icon-tile tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
         <i class="bi bi-arrow-up-right text-slate-400 small"></i>
     </div>
-    <h3 class="mt-3 mb-0 fs-6 fw-bold text-slate-900 hover-brand">{{ $exam->name }}</h3>
+    <div class="mt-3 mb-0 fs-6 fw-bold text-slate-900 hover-brand">{{ $exam->name }}</div>
     <p class="mt-1 mb-0 small-xs fw-semibold text-uppercase text-slate-400" style="letter-spacing:.03em">{{ $exam->organization }}</p>
     <p class="mt-2 mb-0 small text-slate-500 lh-relaxed line-clamp-2">{{ $exam->description }}</p>
     <div class="mt-auto pt-3 d-flex align-items-center justify-content-between small-xs fw-semibold text-slate-500">

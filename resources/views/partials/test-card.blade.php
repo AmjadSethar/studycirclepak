@@ -3,7 +3,7 @@
         <span class="sc-badge {{ $test->kind === 'Mock' ? 'accent' : 'brand' }}">{{ $test->kind === 'Mock' ? 'Mock Test' : 'Practice' }}</span>
         <span class="sc-badge {{ Ui::difficultyTone($test->difficulty) }}">{{ $test->difficulty }}</span>
     </div>
-    <h3 class="mt-3 mb-0 fs-6 fw-bold text-slate-900 lh-sm">{{ $test->title }}</h3>
+    <div class="mt-3 mb-0 fs-6 fw-bold text-slate-900 lh-sm">{{ $test->title }}</div>
     <p class="mt-2 mb-0 small text-slate-500 lh-relaxed line-clamp-2">{{ $test->description }}</p>
     <div class="row g-0 row-gap-2 mt-3 small-xs fw-medium text-slate-500">
         <div class="col-6"><i class="bi bi-list-check me-1"></i>{{ $test->question_count }} Questions</div>

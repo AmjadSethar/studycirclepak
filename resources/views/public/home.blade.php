@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
-@section('title', 'StudyCirclePak')
-@section('description', 'Practice thousands of curated MCQs, take realistic mock tests, identify your weak areas, and track your preparation progress for government jobs, private jobs and competitive exams.')
+@section('title', 'Free MCQs and Mock Tests for CSS, FPSC, PPSC, NTS')
+@section('description', 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, NTS and job tests. Practise, find weak areas and track your progress.')
 
 @php
     $examples = ['General Knowledge', 'English', 'Mathematics', 'Computer Science', 'Current Affairs', 'Pakistan Studies', 'Islamiat', 'Everyday Science'];
@@ -44,7 +44,7 @@
                         Practice thousands of carefully curated MCQs, take realistic mock tests, identify your weak areas, and track your preparation progress.
                     </p>
                     <div class="mt-4 d-flex flex-wrap gap-3">
-                        <a href="{{ route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]) }}" class="btn btn-primary btn-lg"><i class="bi bi-lightning-charge"></i> Start a 10-Question Warm-Up</a>
+                        <a href="{{ route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]) }}" rel="nofollow" class="btn btn-primary btn-lg"><i class="bi bi-lightning-charge"></i> Start a 10-Question Warm-Up</a>
                         <a href="{{ route('mcqs') }}" class="btn btn-outline btn-lg">Explore MCQs</a>
                     </div>
                     <div class="mt-3"><a href="{{ route('practice') }}" class="link-brand">Prefer to customize? Set up your own session →</a></div>
@@ -111,7 +111,7 @@
         </form>
         <div class="mt-4 d-flex flex-wrap justify-content-center gap-2">
             @foreach ($examples as $term)
-                <a href="{{ route('search', ['q' => $term]) }}" class="chip">{{ $term }}</a>
+                <a href="{{ route('mcqs', \Illuminate\Support\Str::slug($term)) }}" class="chip">{{ $term }} MCQs</a>
             @endforeach
         </div>
     </section>
