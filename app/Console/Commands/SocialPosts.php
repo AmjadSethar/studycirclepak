@@ -15,8 +15,8 @@ use Illuminate\Support\Str;
  *   php artisan social:posts --category=mathematics
  *   php artisan social:posts --id=123     a specific question (even if posted before)
  *
- * Output: social-posts/<date>/<n>-<subject>/ with question + answer images (square for Facebook, portrait 4:5 for
- * the Instagram feed, vertical for TikTok/Reels/Stories) and a caption per platform. Questions used are remembered in
+ * Output: social-posts/<date>/<n>-<subject>/ with question + answer images named by where they go (facebook-post,
+ * instagram-post, reel-story, tiktok-post) and a caption per platform. Questions used are remembered in
  * social-posts/posted.json so they are not repeated.
  */
 class SocialPosts extends Command
@@ -53,14 +53,19 @@ class SocialPosts extends Command
             if (! is_dir($dir)) {
                 mkdir($dir, 0775, true);
             }
-            foreach (['square', 'portrait', 'vertical'] as $shape) {
+            // File name prefix => image shape. Named by where they are posted.
+            $targets = ['facebook-post' => 'square', 'instagram-post' => 'portrait', 'reel-story' => 'vertical', 'tiktok-post' => 'vertical'];
+            foreach (array_unique($targets) as $shape) {
                 foreach (['1-question' => false, '2-answer' => true] as $name => $answer) {
-                    imagepng($card->mcq($q, $category->name, $category->color, $answer, $shape, $host), "$dir/$name-$shape.png", 6);
+                    $img = $card->mcq($q, $category->name, $category->color, $answer, $shape, $host);
+                    foreach (array_keys($targets, $shape, true) as $prefix) {
+                        imagepng($img, "$dir/$prefix-$name.png", 6);
+                    }
                 }
             }
             $link = $site . route('mcqs.show', [$q->id, $q->slug()], false);
             foreach ($this->captions($q, $category, $link, $site, $total) as $platform => $text) {
-                file_put_contents("$dir/caption-$platform.txt", $text);
+                file_put_contents("$dir/$platform-caption.txt", $text);
             }
             $posted[] = $q->id;
             $this->line("  <info>✓</info> {$category->name}: " . Str::limit($q->text, 70) . "  ($dir)");
