@@ -21,6 +21,17 @@
     ];
 @endphp
 
+@push('head')
+<script type="application/ld+json">{!! json_encode(array_filter([
+    '@context' => 'https://schema.org',
+    '@type' => 'Organization',
+    'name' => 'StudyCirclePak',
+    'url' => url('/'),
+    'logo' => asset('apple-touch-icon.png'),
+    'sameAs' => array_column(config('app.social', []), 2) ?: null,
+]), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+@endpush
+
 @section('content')
     {{-- Hero --}}
     <section class="hero">

@@ -75,6 +75,15 @@ return [
         'password' => env('ADMIN_PASSWORD'),
     ],
 
+    /*
+    | Official social media pages: shown as icons in the footer and listed as "sameAs" for search engines.
+    | Add Instagram / TikTok here once they exist: [icon (Bootstrap Icons name), label, url].
+    */
+
+    'social' => [
+        ['facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=100069354755928'],
+    ],
+
     'timezone' => env('APP_TIMEZONE', 'UTC'),
 
     /*
