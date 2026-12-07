@@ -15,8 +15,8 @@ use Illuminate\Support\Str;
  *   php artisan social:posts --category=mathematics
  *   php artisan social:posts --id=123     a specific question (even if posted before)
  *
- * Output: social-posts/<date>/<n>-<subject>/ with question + answer images (square for Facebook/Instagram,
- * vertical for TikTok/Reels/Stories) and a caption per platform. Questions used are remembered in
+ * Output: social-posts/<date>/<n>-<subject>/ with question + answer images (square for Facebook, portrait 4:5 for
+ * the Instagram feed, vertical for TikTok/Reels/Stories) and a caption per platform. Questions used are remembered in
  * social-posts/posted.json so they are not repeated.
  */
 class SocialPosts extends Command
@@ -53,9 +53,9 @@ class SocialPosts extends Command
             if (! is_dir($dir)) {
                 mkdir($dir, 0775, true);
             }
-            foreach (['square' => false, 'vertical' => true] as $shape => $vertical) {
+            foreach (['square', 'portrait', 'vertical'] as $shape) {
                 foreach (['1-question' => false, '2-answer' => true] as $name => $answer) {
-                    imagepng($card->mcq($q, $category->name, $category->color, $answer, $vertical, $host), "$dir/$name-$shape.png", 6);
+                    imagepng($card->mcq($q, $category->name, $category->color, $answer, $shape, $host), "$dir/$name-$shape.png", 6);
                 }
             }
             $link = $site . route('mcqs.show', [$q->id, $q->slug()], false);

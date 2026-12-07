@@ -7,7 +7,7 @@ use GdImage;
 
 /**
  * Draws StudyCirclePak social media images with GD, in the website's colors:
- * MCQ question/answer cards (square 1080x1080 and vertical 1080x1920), the profile picture and the Facebook cover.
+ * MCQ question/answer cards (square 1080x1080, portrait 1080x1350, vertical 1080x1920), the profile picture and the Facebook cover.
  * Everything is drawn at 2x and scaled down for smooth edges.
  */
 class SocialCard
@@ -62,11 +62,14 @@ class SocialCard
 
     /**
      * @param  bool  $answer    false = question slide, true = answer slide (correct option highlighted + explanation)
-     * @param  bool  $vertical  false = 1080x1080, true = 1080x1920 (keeps clear of the TikTok/Reels overlay at the bottom)
+     * @param  string  $shape  'square' 1080x1080 (Facebook), 'portrait' 1080x1350 (Instagram feed, 4:5),
+     *                          'vertical' 1080x1920 (TikTok/Reels/Stories; keeps clear of the app overlay at the bottom)
      */
-    public function mcq(Question $q, string $categoryName, ?string $categoryColor, bool $answer, bool $vertical, string $siteHost): GdImage
+    public function mcq(Question $q, string $categoryName, ?string $categoryColor, bool $answer, string $shape, string $siteHost): GdImage
     {
-        $this->canvas(1080, $vertical ? 1920 : 1080);
+        $vertical = $shape === 'vertical';
+        $tall = $shape !== 'square';
+        $this->canvas(1080, ['square' => 1080, 'portrait' => 1350, 'vertical' => 1920][$shape]);
         $this->verticalGradient(0, 0, $this->W, $this->H, self::C['brand50'], self::C['white']);
 
         $P = $vertical ? 80 : 64;
@@ -91,6 +94,8 @@ class SocialCard
         $sizes = [[54, 32, 28], [50, 31, 27], [46, 30, 26], [42, 29, 25], [40, 28, 24], [36, 27, 23], [34, 26, 22], [32, 25, 21], [30, 24, 20]];
         if ($vertical) {
             array_unshift($sizes, [66, 38, 32], [62, 36, 31], [58, 34, 30]);
+        } elseif ($tall) {
+            array_unshift($sizes, [60, 35, 30], [57, 34, 29]);
         }
         foreach ($sizes as [$qs, $os, $es]) {
             $layout = $this->mcqLayout($q, $width, $qs, $os, $es, $explanation);
@@ -106,7 +111,7 @@ class SocialCard
             }
         }
 
-        $y = $areaTop + max(0, (int) (($areaBottom - $areaTop - $layout['height']) / ($vertical ? 2 : 3)));
+        $y = $areaTop + max(0, (int) (($areaBottom - $areaTop - $layout['height']) / ($tall ? 2 : 3)));
         $this->text($answer ? 'ANSWER' : 'DAILY MCQ', $P, $y, 24, 'bold', $answer ? 'green500' : 'brand600', 'top');
         $this->drawMcq($q, $layout, $P, $y + 52, $width, $answer);
 

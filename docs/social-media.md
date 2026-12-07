@@ -14,7 +14,8 @@ Run these in the project folder (VS Code terminal):
 
 Each MCQ gets its own folder with:
 
-- `1-question-square.png` + `2-answer-square.png`: Facebook and Instagram (1080×1080)
+- `1-question-square.png` + `2-answer-square.png`: Facebook posts (1080×1080)
+- `1-question-portrait.png` + `2-answer-portrait.png`: Instagram feed posts (1080×1350, 4:5, fills more of the screen)
 - `1-question-vertical.png` + `2-answer-vertical.png`: TikTok photo posts, Reels, Stories (1080×1920)
 - `caption-facebook.txt`, `caption-instagram.txt`, `caption-tiktok.txt`: copy and paste
 
@@ -25,10 +26,10 @@ The `social-posts` folder stays on your PC: it is not uploaded to GitHub or the 
 ## Posting
 
 - **Facebook:** Create post → Photo/video → pick both square images (question first) → paste `caption-facebook.txt` → Post.
-- **Instagram:** + → Post → select both square images (multi-select, question first) → paste `caption-instagram.txt` → Share.
+- **Instagram:** + → Post → select both portrait images (multi-select, question first) → paste `caption-instagram.txt` → Share.
   Links in Instagram captions are not clickable, so the caption says "Link in bio".
 - **TikTok:** + → Photo → pick both vertical images → add a sound → paste `caption-tiktok.txt` → Post.
-- Stories (Facebook/Instagram): the vertical question image; add a "Link" sticker to the MCQ's website link.
+- Stories and Reels (Facebook/Instagram): the vertical question image (don't use vertical images for Instagram feed posts: they get cropped); add a "Link" sticker to the MCQ's website link.
 
 Post at the same times every day (for example 9 am, 2 pm and 8 pm) so followers learn when to expect them.
 Reply to comments with "Correct!" or the right answer, it helps the post reach more people.
