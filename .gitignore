@@ -25,3 +25,6 @@ yarn-error.log
 # Deploy artefacts (rebuild when needed; the .sql.gz import file is kept)
 *.zip
 /database/studycircle.sql
+
+# Social media posts made by php artisan social:posts / social:brand (local only)
+/social-posts
