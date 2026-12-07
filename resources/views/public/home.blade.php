@@ -39,9 +39,9 @@
             <div class="row g-5 align-items-center py-lg-4">
                 <div class="col-lg-6">
                     <span class="sc-badge solid-brand"><i class="bi bi-stars"></i> Free MCQs with answers · No sign-up needed</span>
-                    <h1 class="mt-4">Prepare Smarter for Your Next Assessment</h1>
+                    <h1 class="mt-4">Prepare Smarter with Free MCQs and Mock Tests</h1>
                     <p class="mt-4 fs-5 text-slate-600 lh-relaxed" style="max-width: 36rem;">
-                        Practice thousands of carefully curated MCQs, take realistic mock tests, identify your weak areas, and track your preparation progress.
+                        Practice thousands of MCQs with explanations for CSS, PMS, FPSC, PPSC, NTS and other job tests, take realistic mock tests, find your weak areas and track your progress.
                     </p>
                     <div class="mt-4 d-flex flex-wrap gap-3">
                         <a href="{{ route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]) }}" rel="nofollow" class="btn btn-primary btn-lg"><i class="bi bi-lightning-charge"></i> Start a 10-Question Warm-Up</a>

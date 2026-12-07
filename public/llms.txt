@@ -1,0 +1,20 @@
+# StudyCirclePak
+
+> Free multiple-choice questions (MCQs) with answers and explanations, practice tests and mock tests for Pakistani competitive and recruitment exams: CSS, PMS, FPSC, PPSC, KPPSC, SPSC, NTS, police, banking, teaching, engineering, medical and university entry tests. About 34,000 questions in more than 30 subjects. No sign-up is needed to practise.
+
+## Main sections
+
+- [MCQs by subject](https://studycirclepak.com/mcqs): General Knowledge, Current Affairs, English, Mathematics, Everyday Science, Pakistan Studies, Islamiat, Computer Science, Analytical and Verbal Reasoning, Law and more, each split into topics
+- [Quizzes](https://studycirclepak.com/quizzes): short subject quizzes
+- [Practice tests](https://studycirclepak.com/practice-tests) and [Mock tests](https://studycirclepak.com/mock-tests): timed tests with results and explanations
+- [Jobs and exams](https://studycirclepak.com/jobs): current government and private job advertisements with last dates, linked to the matching practice tests
+- [Law preparation](https://studycirclepak.com/law-preparation): LAT and Law-GAT preparation
+- [Search](https://studycirclepak.com/search): search all questions
+
+## Notes
+
+- Every question page shows the correct answer and an explanation.
+- Current-affairs questions name the date they refer to.
+- Content is written by the StudyCirclePak team.
+- [Sitemap](https://studycirclepak.com/sitemap.xml)
+- [About](https://studycirclepak.com/about) · [Contact](https://studycirclepak.com/contact)
