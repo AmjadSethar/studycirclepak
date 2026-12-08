@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\ContactMessage;
 use App\Models\SiteSetting;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
@@ -27,6 +28,9 @@ class PageController extends Controller
             'subject' => ['required', 'string', 'max:200'],
             'message' => ['required', 'string', 'max:5000'],
         ]);
+
+        // Saved first so the message is never lost, even if the email below fails.
+        ContactMessage::create($data + ['user_id' => $request->user()?->id, 'ip_address' => $request->ip()]);
 
         try {
             Mail::raw("From: {$data['name']} <{$data['email']}>\n\n{$data['message']}", function ($mail) use ($data) {

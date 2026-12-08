@@ -12,6 +12,7 @@
         ['Member Submissions', 'admin.submissions', 'inbox', true],
         ['Question Review', 'admin.review', 'shield-check', true],
         ['Reported Questions', 'admin.flags', 'flag', true],
+        ['Contact Messages', 'admin.messages', 'envelope', false],
         ['Reports', 'admin.reports', 'bar-chart', false],
         ['Payments', 'admin.payments', 'credit-card', false],
         ['Memberships', 'admin.memberships', 'gem', false],
