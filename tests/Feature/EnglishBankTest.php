@@ -36,7 +36,7 @@ class EnglishBankTest extends TestCase
             $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
         }
         $this->assertEqualsCanonicalizing(
-            array_merge(self::TOPICS, ['Sentence Correction', 'Direct & Indirect Speech']),
+            array_merge(self::TOPICS, ['Sentence Correction', 'Direct & Indirect Speech', 'Tenses', 'Articles', 'Subject-Verb Agreement', 'Commonly Confused Words']),
             $english->subjects()->pluck('name')->all(),
         );
     }
