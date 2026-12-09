@@ -16,7 +16,9 @@ class ReasoningBankTest extends TestCase
         'analytical-reasoning' => ['file' => 'analytical-reasoning-topics-mcqs.csv', 'total' => 911, 'topics' => [
             'Number Series', 'Letter Series', 'Coding-Decoding', 'Blood Relations', 'Direction Sense', 'Ranking & Arrangement', 'Syllogisms', 'Calendars & Clocks', 'Odd One Out']],
         'verbal-reasoning' => ['file' => 'verbal-reasoning-topics-mcqs.csv', 'total' => 599, 'topics' => [
-            'Verbal Analogies', 'Classification', 'Synonyms & Antonyms', 'Alphabet & Dictionary Order', 'Logical Sequence of Words', 'Statements & Conclusions']],
+            'Verbal Analogies', 'Classification', 'Synonyms & Antonyms', 'Alphabet & Dictionary Order', 'Logical Sequence of Words', 'Statements & Conclusions'],
+            // Added in batch 1 (December 2026); still growing, so held to a lower minimum.
+            'growing' => ['Statements & Assumptions', 'Cause & Effect', 'Course of Action', 'Essential Part', 'Word Formation']],
     ];
 
     public function test_reasoning_csvs_are_valid_and_already_imported(): void
@@ -37,8 +39,12 @@ class ReasoningBankTest extends TestCase
             foreach ($bank['topics'] as $topic) {
                 $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
             }
-            $this->assertEqualsCanonicalizing($bank['topics'], $counts->keys()->all());
-            $this->assertEqualsCanonicalizing($bank['topics'], $category->subjects()->pluck('name')->all());
+            foreach ($bank['growing'] ?? [] as $topic) {
+                $this->assertGreaterThanOrEqual(20, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 20 questions");
+            }
+            $all = [...$bank['topics'], ...($bank['growing'] ?? [])];
+            $this->assertEqualsCanonicalizing($all, $counts->keys()->all());
+            $this->assertEqualsCanonicalizing($all, $category->subjects()->pluck('name')->all());
             $this->get("/practice/session?category=$slug&subject=" . urlencode($bank['topics'][0]) . '&count=5')->assertOk();
         }
     }
