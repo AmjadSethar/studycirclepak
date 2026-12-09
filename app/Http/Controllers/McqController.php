@@ -47,6 +47,23 @@ class McqController extends Controller
         return view('public.mcqs', compact('categories', 'activeCategory', 'subject', 'difficulty', 'search', 'questions'));
     }
 
+    /** /current-affairs/{pakistan|world}: one section's topics plus its newest questions, 20 per page. */
+    public function currentAffairs(string $section)
+    {
+        $config = Category::CURRENT_AFFAIRS_SECTIONS[$section] ?? abort(404);
+        $category = Category::where('slug', 'current-affairs')->firstOrFail();
+        $counts = Question::approved()->where('category_id', $category->id)->whereIn('subject', $config['topics'])
+            ->selectRaw('subject, count(*) as total')->groupBy('subject')->pluck('total', 'subject');
+        $topics = Subject::where('category_id', $category->id)->whereIn('name', $config['topics'])->get()
+            ->sortBy(fn ($s) => array_search($s->name, $config['topics'], true))->values()
+            ->each(fn ($s) => $s->setAttribute('total', (int) ($counts[$s->name] ?? 0)));
+        $questions = Question::approved()->with('category')->where('category_id', $category->id)
+            ->whereIn('subject', $config['topics'])->orderByDesc('id')->paginate(self::TOPIC_PER_PAGE);
+        $other = collect(Category::CURRENT_AFFAIRS_SECTIONS)->except($section);
+
+        return view('public.current-affairs', compact('section', 'config', 'category', 'topics', 'questions', 'other'));
+    }
+
     /** Topic page: /mcqs/{category}/{topic} — every approved question in one topic, 20 per page. */
     public function topic(string $categorySlug, string $topicSlug)
     {

@@ -14,6 +14,23 @@ class Category extends Model
     public const CORE = ['general-knowledge', 'english', 'mathematics', 'everyday-science', 'pakistan-studies', 'islamiat',
         'current-affairs', 'computer-science', 'analytical-reasoning', 'verbal-reasoning', 'law'];
 
+    /**
+     * Current Affairs is split into two sections, each a group of its topics (subject names).
+     * Pages: /current-affairs/pakistan and /current-affairs/world.
+     */
+    public const CURRENT_AFFAIRS_SECTIONS = [
+        'pakistan' => [
+            'name' => 'Pakistan Current Affairs',
+            'intro' => 'Pakistan affairs, the economy and who holds which office: President, PM, ministers, governors, chief ministers, chief justices, service chiefs and police chiefs.',
+            'topics' => ['Pakistan Affairs', 'Pakistan Office Holders'],
+        ],
+        'world' => [
+            'name' => 'World Current Affairs',
+            'intro' => 'World affairs, world leaders, heads of international organisations, and international sports and awards.',
+            'topics' => ['World Affairs', 'World Leaders', 'International Organisations', 'Sports & Awards'],
+        ],
+    ];
+
     /** Core subjects first (in CORE order), then everything else alphabetically. */
     public static function coreFirst(Collection $categories): Collection
     {

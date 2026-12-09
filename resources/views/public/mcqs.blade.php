@@ -49,6 +49,13 @@
 
     @if ($activeCategory && $activeCategory->subjects->isNotEmpty())
         <div class="mt-4">
+            @if ($activeCategory->slug === 'current-affairs')
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                    @foreach (\App\Models\Category::CURRENT_AFFAIRS_SECTIONS as $key => $sec)
+                        <a href="{{ route('current-affairs', $key) }}" class="btn btn-outline btn-sm"><i class="bi bi-{{ $key === 'pakistan' ? 'flag' : 'globe2' }}"></i> {{ $sec['name'] }}</a>
+                    @endforeach
+                </div>
+            @endif
             <p class="small fw-semibold text-slate-500 mb-2">{{ $activeCategory->name }} topics</p>
             <div class="d-flex flex-wrap gap-2">
                 @foreach ($activeCategory->subjects as $s)

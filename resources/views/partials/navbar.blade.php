@@ -2,13 +2,15 @@
     $navLinks = [
         ['Home', route('home'), request()->routeIs('home')],
         ['MCQs', route('mcqs'), request()->routeIs('mcqs')],
-        ['Quizzes', route('quizzes'), request()->routeIs('quizzes'), 'xl'],
-        ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests')],
+        ['Quizzes', route('quizzes'), request()->routeIs('quizzes'), 'xxl'],
+        ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests'), 'xl'],
         ['Mock Tests', route('mock-tests'), request()->routeIs('mock-tests'), 'xl'],
         ['Jobs & Exams', route('jobs'), request()->routeIs('jobs', 'jobs.show')],
     ];
     $quickPracticeUrl = route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]);
     $user = auth()->user();
+    $caSections = \App\Models\Category::CURRENT_AFFAIRS_SECTIONS;
+    $caActive = request()->routeIs('current-affairs') || request()->route('categorySlug') === 'current-affairs';
 @endphp
 <header class="sc-navbar">
     <div class="container-wide nav-container mx-auto px-3 px-sm-4 px-lg-5 inner d-flex align-items-center justify-content-between">
@@ -20,6 +22,17 @@
             @foreach ($navLinks as $link)
                 @php [$label, $url, $active] = $link; $from = $link[3] ?? null; @endphp
                 <a href="{{ $url }}" class="nav-pill {{ $active ? 'active' : '' }} {{ $from ? 'd-none d-' . $from . '-inline-flex' : '' }}">{{ $label }}</a>
+                @if ($label === 'MCQs')
+                    <div class="dropdown nav-dropdown">
+                        <button type="button" class="nav-pill border-0 bg-transparent dropdown-toggle {{ $caActive ? 'active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false">Current Affairs</button>
+                        <div class="dropdown-menu">
+                            @foreach ($caSections as $key => $sec)
+                                <a class="dropdown-item {{ request()->route('section') === $key ? 'active' : '' }}" href="{{ route('current-affairs', $key) }}"><i class="bi bi-{{ $key === 'pakistan' ? 'flag' : 'globe2' }}"></i> {{ $sec['name'] }}</a>
+                            @endforeach
+                            <a class="dropdown-item" href="{{ route('mcqs', 'current-affairs') }}"><i class="bi bi-collection"></i> All Current Affairs</a>
+                        </div>
+                    </div>
+                @endif
             @endforeach
         </nav>
 
@@ -85,6 +98,11 @@
         <nav class="d-flex flex-column gap-1">
             @foreach ($navLinks as [$label, $url, $active])
                 <a href="{{ $url }}" class="menu-link {{ $active ? 'active' : '' }}">{{ $label }}</a>
+                @if ($label === 'MCQs')
+                    @foreach ($caSections as $key => $sec)
+                        <a href="{{ route('current-affairs', $key) }}" class="menu-link {{ request()->route('section') === $key ? 'active' : '' }}">{{ $sec['name'] }}</a>
+                    @endforeach
+                @endif
             @endforeach
             <a href="{{ route('search') }}" class="menu-link {{ request()->routeIs('search') ? 'active' : '' }}">Search</a>
             <a href="{{ route('leaderboard') }}" class="menu-link {{ request()->routeIs('leaderboard') ? 'active' : '' }}">Leaderboard</a>

@@ -79,6 +79,9 @@ class SitemapController extends Controller
         foreach (Category::orderBy('name')->get() as $category) {
             $urls[] = [route('mcqs', $category->slug), null, '0.9'];
         }
+        foreach (array_keys(Category::CURRENT_AFFAIRS_SECTIONS) as $section) {
+            $urls[] = [route('current-affairs', $section), null, '0.9'];
+        }
         foreach (PracticeTest::orderBy('id')->get(['slug', 'updated_at']) as $test) {
             $urls[] = [route('tests.show', $test->slug), $test->updated_at?->toDateString(), '0.7'];
         }

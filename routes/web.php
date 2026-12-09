@@ -19,6 +19,7 @@ Route::get('/', HomeController::class)->name('home');
 Route::get('/mcqs/{categorySlug?}', [McqController::class, 'index'])->name('mcqs');
 Route::get('/mcqs/{categorySlug}/{topicSlug}', [McqController::class, 'topic'])->name('mcqs.topic');
 Route::get('/mcq/{id}/{slug?}', [McqController::class, 'show'])->whereNumber('id')->name('mcqs.show');
+Route::get('/current-affairs/{section}', [McqController::class, 'currentAffairs'])->whereIn('section', ['pakistan', 'world'])->name('current-affairs');
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
 Route::get('/sitemaps/{name}.xml', [SitemapController::class, 'show'])->where('name', 'pages|topics|questions-\d+')->name('sitemap.part');
 Route::get('/search', [McqController::class, 'search'])->name('search');

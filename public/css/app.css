@@ -150,7 +150,10 @@ textarea.form-control { min-height: auto; }
 .nav-pill { white-space: nowrap; border-radius: .5rem; padding: .5rem .65rem; font-size: .875rem; font-weight: 500; color: var(--slate-600); transition: .15s; }
 .nav-pill:hover { background: var(--slate-50); color: var(--slate-900); }
 .nav-pill.active { background: var(--brand-50); color: var(--brand-700); }
-@media (min-width: 1200px) { .nav-pill { padding: .5rem .75rem; } }
+@media (min-width: 1200px) { .nav-pill { padding: .5rem .7rem; } }
+.nav-dropdown .dropdown-toggle::after { margin-left: .3rem; vertical-align: .15em; }
+.nav-dropdown .dropdown-item.active { background: var(--brand-50); color: var(--brand-700); }
+@media (hover: hover) and (min-width: 992px) { .nav-dropdown:hover > .dropdown-menu { display: block; margin-top: 0; } }
 .nav-action { height: 2.5rem; display: inline-flex; align-items: center; gap: .375rem; border-radius: .5rem; padding: 0 .65rem; font-size: .875rem; font-weight: 600; white-space: nowrap; border: 0; background: transparent; }
 .nav-action.brand { color: var(--brand-600); } .nav-action.brand:hover { background: var(--brand-50); }
 .nav-action.accent { color: var(--accent-600); } .nav-action.accent:hover { background: var(--accent-50); }
