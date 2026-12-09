@@ -26,8 +26,8 @@ class Category extends Model
         ],
         'world' => [
             'name' => 'World Current Affairs',
-            'intro' => 'World affairs, world leaders, heads of international organisations, and international sports and awards.',
-            'topics' => ['World Affairs', 'World Leaders', 'International Organisations', 'Sports & Awards'],
+            'intro' => 'World affairs, world leaders, foreign ministers, ambassadors to Pakistan, heads of international organisations, and international sports and awards.',
+            'topics' => ['World Affairs', 'World Leaders', 'Foreign Ministers', 'Ambassadors', 'International Organisations', 'Sports & Awards'],
         ],
     ];
 

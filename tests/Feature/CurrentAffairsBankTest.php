@@ -14,6 +14,9 @@ class CurrentAffairsBankTest extends TestCase
 
     private const TOPICS = ['Pakistan Office Holders', 'Pakistan Affairs', 'World Leaders', 'International Organisations', 'World Affairs', 'Sports & Awards'];
 
+    /** Newer topics that are still growing, so they are not held to the 100-question minimum yet. */
+    private const GROWING_TOPICS = ['Foreign Ministers', 'Ambassadors'];
+
     public function test_current_affairs_csv_is_valid_and_already_imported(): void
     {
         $report = (new QuestionImporter(dryRun: true))->import(database_path('seeders/data/current-affairs-topics-mcqs.csv'));
@@ -30,8 +33,12 @@ class CurrentAffairsBankTest extends TestCase
         foreach (self::TOPICS as $topic) {
             $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
         }
-        $this->assertEqualsCanonicalizing(self::TOPICS, $counts->keys()->all());
-        $this->assertEqualsCanonicalizing(self::TOPICS, $ca->subjects()->pluck('name')->all());
+        foreach (self::GROWING_TOPICS as $topic) {
+            $this->assertGreaterThanOrEqual(10, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 10 questions");
+        }
+        $all = [...self::TOPICS, ...self::GROWING_TOPICS];
+        $this->assertEqualsCanonicalizing($all, $counts->keys()->all());
+        $this->assertEqualsCanonicalizing($all, $ca->subjects()->pluck('name')->all());
         $this->get('/practice/session?category=current-affairs&subject=' . urlencode('Pakistan Office Holders') . '&count=5')->assertOk();
     }
 }
