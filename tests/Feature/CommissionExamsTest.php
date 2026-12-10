@@ -53,7 +53,7 @@ class CommissionExamsTest extends TestCase
     {
         foreach (HomeController::FEATURED_EXAMS as $slug) {
             $tagged = Question::approved()->where('tags', 'like', '%"exam-' . $slug . '"%')->count();
-            $this->assertGreaterThanOrEqual(150, $tagged, "{$slug} has too few exam-pattern questions");
+            $this->assertGreaterThanOrEqual(500, $tagged, "{$slug} has too few exam-pattern questions");
 
             $mock = Exam::where('slug', $slug)->firstOrFail()->tests()->where('kind', 'Mock')->orderByDesc('question_count')->firstOrFail();
             $drawn = $mock->drawQuestions();
@@ -77,6 +77,18 @@ class CommissionExamsTest extends TestCase
         $this->assertFalse(Question::approved()->where('text', 'like', '%letters of the word "PAKISTAN" be arranged%')->exists());
         $this->assertSame('20,160', Question::approved()->where('text', 'In how many ways can the letters of the word PAKISTAN be arranged?')
             ->firstOrFail()->correctOptionText());
+    }
+
+    public function test_round_four_adds_new_question_types_and_retags_existing_ones(): void
+    {
+        $new = Question::approved()->where('text', 'Which word CANNOT be formed from the letters of CONSTITUTION?')->firstOrFail();
+        $this->assertSame('NATION', $new->correctOptionText());
+        $this->assertContains('exam-nts', $new->tags);
+
+        // An existing question matched by round 4 gets the exam tags instead of a second copy.
+        $old = Question::approved()->where('text', 'What is the capital of Myanmar?')->get();
+        $this->assertCount(1, $old);
+        $this->assertContains('exam-css', $old->first()->tags);
     }
 
     public function test_voltmeter_explanations_show_the_real_meter_current(): void

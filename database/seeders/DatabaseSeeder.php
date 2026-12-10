@@ -213,5 +213,6 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_11_000500_add_exam_pattern_questions_round_2.php'))->up();
         (require database_path('migrations/2026_12_11_000600_add_exam_pattern_questions_round_3.php'))->up();
         (require database_path('migrations/2026_12_11_000700_retire_duplicate_exam_pattern_questions.php'))->up();
+        (require database_path('migrations/2026_12_11_000900_add_exam_pattern_questions_round_4.php'))->up();
     }
 }

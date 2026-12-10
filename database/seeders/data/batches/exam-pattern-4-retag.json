@@ -1,0 +1,463 @@
+[
+ {
+  "text": "Find the next number in the series: 7, 10, 16, 25, 37, ?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "Find the next number: 2, 6, 12, 20, 30, ?",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "X is the brother of Y. Z is the father of X. W is the mother of Z. How is Y related to W?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "Choose the correct article: \"___ Indus is the longest river in Pakistan.\"",
+  "exams": [
+   "fpsc",
+   "pms",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Choose the correct verb: \"Bread and butter ___ my favourite breakfast.\"",
+  "exams": [
+   "css",
+   "pms",
+   "nts"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"By the time we reached the station, the train ___.\"",
+  "exams": [
+   "css",
+   "fpsc",
+   "nts"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"He avoided ___ the question.\"",
+  "exams": [
+   "nts",
+   "pms"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"If I ___ you, I would apologise.\"",
+  "exams": [
+   "css",
+   "nts",
+   "pms"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"Neither the manager nor the clerks ___ present.\"",
+  "exams": [
+   "css",
+   "fpsc",
+   "nts"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"Please ___ my apology for the delay.\"",
+  "exams": [
+   "fpsc",
+   "nts",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"She bought pens and paper from the ___ shop.\"",
+  "exams": [
+   "css",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"The ___ of the college addressed the students.\"",
+  "exams": [
+   "fpsc",
+   "nts",
+   "pms"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"The new rule will ___ all employees.\"",
+  "exams": [
+   "css",
+   "fpsc",
+   "pms"
+  ]
+ },
+ {
+  "text": "Fill in the blank: He is ___ university student.",
+  "exams": [
+   "css",
+   "fpsc",
+   "nts"
+  ]
+ },
+ {
+  "text": "Fill in the blank: Physics ___ my favourite subject.",
+  "exams": [
+   "nts",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Fill in the blank: She is ___ honest woman.",
+  "exams": [
+   "fpsc",
+   "nts",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Fill in the blank: She plays ___ sitar beautifully.",
+  "exams": [
+   "css",
+   "nts"
+  ]
+ },
+ {
+  "text": "Keeping food in a refrigerator helps preserve it because low temperature:",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Pasteurisation of milk is done to:",
+  "exams": [
+   "css",
+   "fpsc",
+   "nts",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Yeast makes bread dough rise by producing:",
+  "exams": [
+   "fpsc",
+   "nts"
+  ]
+ },
+ {
+  "text": "The Bab-el-Mandeb Strait connects the Red Sea with:",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "The Bosphorus Strait connects the Black Sea with:",
+  "exams": [
+   "css",
+   "pms",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The Strait of Hormuz connects the Persian Gulf with:",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The Strait of Malacca lies between the Malay Peninsula and:",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "The Treaty of Versailles, which ended the First World War, was signed in:",
+  "exams": [
+   "css",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "What is the capital of Myanmar?",
+  "exams": [
+   "css",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Where is the headquarters of ASEAN?",
+  "exams": [
+   "css",
+   "pms",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Where is the headquarters of the Economic Cooperation Organization (ECO)?",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Which is the largest country in Africa by area?",
+  "exams": [
+   "css",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "\"Kharaj\" in early Islamic government was a tax on:",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "What is the rate of Ushr on produce from land watered by rain?",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Who translated the Quran into Persian in the subcontinent (\"Fath-ur-Rahman\")?",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "Who wrote \"Ihya Ulum al-Din\"?",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "A bag contains 5 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "A boat goes 24 km downstream in 2 hours and comes back the same distance upstream in 3 hours. What is the speed of the stream?",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "A man sells two articles for Rs. 6,300 each. On one he gains 20% and on the other he loses 20%. What is his overall result?",
+  "exams": [
+   "nts",
+   "css",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "A pipe can fill a tank in 10 hours and another pipe can empty it in 15 hours. If both are opened together, how long will it take to fill the tank?",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "At what rate of simple interest does a sum double itself in 8 years?",
+  "exams": [
+   "nts",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "In how many different ways can the letters of the word \"MULTAN\" be arranged?",
+  "exams": [
+   "nts",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The average age of 30 students is 15 years. When the teacher is included, the average becomes 16. What is the teacher’s age?",
+  "exams": [
+   "nts",
+   "css",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Two dice are thrown together. What is the probability that the sum of the numbers is 8?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "Two trains 150 m and 100 m long run in opposite directions at 40 km/h and 50 km/h. How long do they take to cross each other?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "In which year did Pakistan become a full member of the Shanghai Cooperation Organisation (SCO)?",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Pakistan joined the United Nations in:",
+  "exams": [
+   "css",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The Judicial Commission of Pakistan, which nominates judges of the superior courts, is set up under:",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "The National Finance Commission is provided for under:",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The Pakistan Stock Exchange was formed in 2016 by merging the stock exchanges of:",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "The Tashkent Declaration (January 1966) was mediated by:",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "spsc"
+  ]
+ },
+ {
+  "text": "The UNESCO World Heritage Site of Takht-i-Bahi is in:",
+  "exams": [
+   "pms",
+   "fpsc",
+   "css"
+  ]
+ },
+ {
+  "text": "The right to a fair trial and due process was added as:",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "The right to information was added to the Constitution as:",
+  "exams": [
+   "css",
+   "pms"
+  ]
+ },
+ {
+  "text": "Which Article of the Constitution establishes the Council of Common Interests?",
+  "exams": [
+   "css",
+   "pms",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Which is Pakistan's largest industry and export sector?",
+  "exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Find the odd one out: Mercury, Venus, Moon, Mars",
+  "exams": [
+   "nts",
+   "spsc"
+  ]
+ },
+ {
+  "text": "Read the two statements. I. Schools in the city were closed for two days. II. The city recorded dangerous levels of smog.\nHow are they related?",
+  "exams": [
+   "css",
+   "nts",
+   "pms"
+  ]
+ },
+ {
+  "text": "Statement: A bridge on a busy highway has developed cracks.\nCourses of action: I. Heavy vehicles should be stopped from using the bridge until it is inspected. II. Engineers should inspect and repair the bridge at once.\nWhich course(s) of action follow?",
+  "exams": [
+   "nts",
+   "fpsc",
+   "pms"
+  ]
+ },
+ {
+  "text": "Which of the following is an essential part of \"Election\"?",
+  "exams": [
+   "nts",
+   "css"
+  ]
+ },
+ {
+  "text": "Which of the following is an essential part of \"Fire\"?",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Which of the following is an essential part of \"Library\"?",
+  "exams": [
+   "nts",
+   "fpsc"
+  ]
+ },
+ {
+  "text": "Which of the following is an essential part of \"Shoe\"?",
+  "exams": [
+   "nts"
+  ]
+ }
+]
