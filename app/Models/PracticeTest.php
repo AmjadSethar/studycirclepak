@@ -62,23 +62,37 @@ class PracticeTest extends Model
      * Draws the questions for one sitting.
      * Mixed tests pull each section from its own category (shuffled within the section, sections kept in order).
      * If a section has too few questions at the test's difficulty, it is topped up from any difficulty in that category.
+     *
+     * Tests that belong to an exam (CSS, FPSC, ...) first take up to half of each section from questions tagged
+     * "exam-<exam slug>": questions written on the sub-topics that exam's past papers keep asking about. The other half
+     * stays random, so repeat sittings still vary.
      */
     public function drawQuestions(): Collection
     {
-        if (! $this->isMixed()) {
+        $examTag = $this->exam ? 'exam-' . $this->exam->slug : null;
+
+        if (! $this->isMixed() && $examTag === null) {
             return StudyStats::pickQuestions($this->category->slug, null, $this->difficulty, min(200, $this->question_count));
         }
 
-        return $this->sections()->flatMap(function ($section) {
+        $sections = $this->isMixed() ? $this->sections()
+            : collect([['category' => $this->category, 'count' => min(200, $this->question_count)]]);
+
+        return $sections->flatMap(function ($section) use ($examTag) {
             $base = fn () => Question::approved()->where('category_id', $section['category']->id);
-            $picked = $base()->when($this->difficulty !== 'Mixed', fn ($q) => $q->where('difficulty', $this->difficulty))
-                ->inRandomOrder()->take($section['count'])->get();
-            if ($picked->count() < $section['count']) {
+            $count = $section['count'];
+
+            $picked = $examTag === null ? collect()
+                : $base()->where('tags', 'like', '%"' . $examTag . '"%')->inRandomOrder()->take(intdiv($count + 1, 2))->get();
+            $picked = $picked->concat($base()->whereNotIn('id', $picked->pluck('id'))
+                ->when($this->difficulty !== 'Mixed', fn ($q) => $q->where('difficulty', $this->difficulty))
+                ->inRandomOrder()->take($count - $picked->count())->get());
+            if ($picked->count() < $count) {
                 $picked = $picked->concat($base()->whereNotIn('id', $picked->pluck('id'))
-                    ->inRandomOrder()->take($section['count'] - $picked->count())->get());
+                    ->inRandomOrder()->take($count - $picked->count())->get());
             }
 
-            return $picked;
+            return $picked->shuffle();
         })->take(200)->values();
     }
 }

@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Http\Controllers\HomeController;
 use App\Models\Exam;
+use App\Models\Question;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Tests\TestCase;
 
@@ -45,6 +46,20 @@ class CommissionExamsTest extends TestCase
         $html = $response->getContent();
         foreach ($ordered as $name) {
             $this->assertSame(1, substr_count($html, '>'.$name.'<'), "$name should appear once");
+        }
+    }
+
+    public function test_exam_tests_favour_questions_tagged_for_that_exam(): void
+    {
+        foreach (HomeController::FEATURED_EXAMS as $slug) {
+            $tagged = Question::approved()->where('tags', 'like', '%"exam-' . $slug . '"%')->count();
+            $this->assertGreaterThanOrEqual(60, $tagged, "{$slug} has too few exam-pattern questions");
+
+            $mock = Exam::where('slug', $slug)->firstOrFail()->tests()->where('kind', 'Mock')->orderByDesc('question_count')->firstOrFail();
+            $drawn = $mock->drawQuestions();
+            $this->assertSame($mock->totalQuestions(), $drawn->unique('id')->count(), $mock->slug);
+            $fromExam = $drawn->filter(fn ($q) => in_array('exam-' . $slug, $q->tags ?? [], true))->count();
+            $this->assertGreaterThanOrEqual(10, $fromExam, "{$mock->slug} drew only {$fromExam} exam-pattern questions");
         }
     }
 

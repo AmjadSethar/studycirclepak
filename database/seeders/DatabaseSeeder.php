@@ -208,5 +208,7 @@ class DatabaseSeeder extends Seeder
         // The migration runs before seeding on a fresh database, when the categories don't exist yet,
         // so it skips every test. Running it again now creates them (it is idempotent: updateOrCreate).
         (require database_path('migrations/2026_12_11_000300_add_commission_exams_and_tests.php'))->up();
+        // Same reason: the exam tags it adds to existing questions need those questions to exist first.
+        (require database_path('migrations/2026_12_11_000400_add_exam_pattern_questions.php'))->up();
     }
 }
