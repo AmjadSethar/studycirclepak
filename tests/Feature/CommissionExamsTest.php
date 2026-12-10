@@ -53,7 +53,7 @@ class CommissionExamsTest extends TestCase
     {
         foreach (HomeController::FEATURED_EXAMS as $slug) {
             $tagged = Question::approved()->where('tags', 'like', '%"exam-' . $slug . '"%')->count();
-            $this->assertGreaterThanOrEqual(60, $tagged, "{$slug} has too few exam-pattern questions");
+            $this->assertGreaterThanOrEqual(150, $tagged, "{$slug} has too few exam-pattern questions");
 
             $mock = Exam::where('slug', $slug)->firstOrFail()->tests()->where('kind', 'Mock')->orderByDesc('question_count')->firstOrFail();
             $drawn = $mock->drawQuestions();

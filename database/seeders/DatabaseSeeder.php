@@ -210,5 +210,6 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_11_000300_add_commission_exams_and_tests.php'))->up();
         // Same reason: the exam tags it adds to existing questions need those questions to exist first.
         (require database_path('migrations/2026_12_11_000400_add_exam_pattern_questions.php'))->up();
+        (require database_path('migrations/2026_12_11_000500_add_exam_pattern_questions_round_2.php'))->up();
     }
 }
