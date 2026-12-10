@@ -15,6 +15,9 @@ class EverydayScienceBankTest extends TestCase
     private const TOPICS = ['Physics', 'Chemistry', 'Biology', 'Human Body', 'Diseases & Health', 'Vitamins, Minerals & Nutrition', 'Inventions & Discoveries',
         'Scientists', 'Units & Measuring Instruments', 'Space & Astronomy', 'Environment & Ecology', 'Everyday Technology'];
 
+    /** Topics added by Everyday Science batch 1; they start smaller and grow with later batches. */
+    private const GROWING_TOPICS = ['Food Science', 'First Aid & Safety'];
+
     public function test_everyday_science_csv_is_valid_and_already_imported(): void
     {
         $report = (new QuestionImporter(dryRun: true))->import(database_path('seeders/data/everyday-science-topics-mcqs.csv'));
@@ -31,8 +34,12 @@ class EverydayScienceBankTest extends TestCase
         foreach (self::TOPICS as $topic) {
             $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
         }
-        $this->assertEqualsCanonicalizing(self::TOPICS, $counts->keys()->all());
-        $this->assertEqualsCanonicalizing(self::TOPICS, $es->subjects()->pluck('name')->all());
+        foreach (self::GROWING_TOPICS as $topic) {
+            $this->assertGreaterThanOrEqual(20, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 20 questions");
+        }
+        $all = array_merge(self::TOPICS, self::GROWING_TOPICS);
+        $this->assertEqualsCanonicalizing($all, $counts->keys()->all());
+        $this->assertEqualsCanonicalizing($all, $es->subjects()->pluck('name')->all());
         foreach (['Vitamins, Minerals & Nutrition', 'Units & Measuring Instruments', 'Diseases & Health'] as $topic) {
             $this->get('/practice/session?category=everyday-science&subject=' . urlencode($topic) . '&count=5')->assertOk();
         }
