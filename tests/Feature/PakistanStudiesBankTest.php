@@ -16,6 +16,9 @@ class PakistanStudiesBankTest extends TestCase
         'Natural Resources', 'Culture of Pakistan', 'Industrial Development', 'Punjab', 'Khyber Pakhtunkhwa', 'Sindh', 'Balochistan', 'ICT, FATA and AJK',
         'Gilgit-Baltistan', 'Land & Climate', 'Education in Pakistan', 'Miscellaneous'];
 
+    /** Topics added by Pakistan Studies batch 1; they start smaller and grow with later batches. */
+    private const GROWING_TOPICS = ['Constitution of Pakistan', 'Foreign Policy of Pakistan', 'Economy & Agriculture'];
+
     public function test_pakistan_studies_csv_is_valid_and_already_imported(): void
     {
         $report = (new QuestionImporter(dryRun: true))->import(database_path('seeders/data/pakistan-studies-topics-mcqs.csv'));
@@ -32,8 +35,12 @@ class PakistanStudiesBankTest extends TestCase
         foreach (self::TOPICS as $topic) {
             $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
         }
-        $this->assertEqualsCanonicalizing(self::TOPICS, $counts->keys()->all());
-        $this->assertEqualsCanonicalizing(self::TOPICS, $ps->subjects()->pluck('name')->all());
+        foreach (self::GROWING_TOPICS as $topic) {
+            $this->assertGreaterThanOrEqual(20, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 20 questions");
+        }
+        $all = array_merge(self::TOPICS, self::GROWING_TOPICS);
+        $this->assertEqualsCanonicalizing($all, $counts->keys()->all());
+        $this->assertEqualsCanonicalizing($all, $ps->subjects()->pluck('name')->all());
         foreach (['ICT, FATA and AJK', 'Important Days of Pakistan', 'Gilgit-Baltistan'] as $topic) {
             $this->get('/practice/session?category=pakistan-studies&subject=' . urlencode($topic) . '&count=5')->assertOk();
         }
