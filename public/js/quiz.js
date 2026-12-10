@@ -152,15 +152,17 @@
   window.addEventListener('beforeunload', warnOnLeave);
 
   // ---------- Exit ----------
-  // Leaving with no answers needs no warning; otherwise confirm in our own dialog, then skip the browser's "Leave site?".
+  // Always confirm in our own dialog, then skip the browser's "Leave site?".
   $('#btnExit').on('click', function (e) {
-    if (state.submitting || answeredCount() === 0) return;
+    if (state.submitting) return;
     e.preventDefault();
-    var href = this.href;
+    var href = this.href, done = answeredCount();
     var $modal = $('#confirmModal');
     $modal.find('.modal-title').text(isPractice ? 'Exit practice?' : 'Exit test?');
-    $modal.find('.confirm-message').text('You have answered ' + answeredCount() + ' of ' + questions.length + ' questions. '
-      + (isPractice ? 'Your progress in this session will not be saved.' : 'This attempt will not be submitted or scored.'));
+    $modal.find('.confirm-message').text(done === 0
+      ? 'You have not answered any questions yet. Are you sure you want to leave?'
+      : 'You have answered ' + done + ' of ' + questions.length + ' questions. '
+        + (isPractice ? 'Your progress in this session will not be saved.' : 'This attempt will not be submitted or scored.'));
     $modal.find('.confirm-go').text('Exit').off('click.exit').on('click.exit', function () {
       window.removeEventListener('beforeunload', warnOnLeave);
       window.location.href = href;
