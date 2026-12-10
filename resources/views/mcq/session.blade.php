@@ -19,7 +19,7 @@
                 </div>
                 <div class="d-flex align-items-center gap-2">
                     <div class="timer d-none" id="timer"><i class="bi bi-clock"></i> <span class="t">00:00</span></div>
-                    <a href="{{ $exitUrl ?? route('practice') }}" class="btn btn-outline btn-sm" id="btnExit"><i class="bi bi-box-arrow-left"></i> Exit</a>
+                    <a href="{{ $exitUrl ?? route('practice') }}" class="btn btn-danger btn-sm" id="btnExit"><i class="bi bi-box-arrow-left"></i> Exit</a>
                 </div>
             </div>
             <div class="sc-progress mt-3"><div id="qProgress" style="width: 0"></div></div>
