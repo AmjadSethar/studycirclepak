@@ -401,3 +401,10 @@ a.list-row:hover { background: var(--slate-50); color: inherit; }
 [data-bs-theme="dark"] :is(.mini-badge, .notice-amber) { background: rgba(245,158,11,.1); border-color: rgba(245,158,11,.35) !important; }
 [data-bs-theme="dark"] .badge-medal { background: rgba(245,158,11,.15); color: #fbbf24; }
 [data-bs-theme="dark"] .q-action.marked { color: #fbbf24; }
+
+/* Home: "Featured Practice Tests" exam cards with their tests listed inside */
+.featured-exam-tests li + li { border-top: 1px solid var(--slate-100); }
+.featured-exam-test { display: flex; align-items: center; gap: .75rem; padding: .625rem .25rem; text-decoration: none; border-radius: .5rem; }
+.featured-exam-test:hover { background: var(--slate-50); }
+.featured-exam-test:hover .fw-semibold { color: var(--brand-600) !important; }
+.min-w-0 { min-width: 0; }

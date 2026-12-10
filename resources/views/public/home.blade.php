@@ -150,12 +150,12 @@
     <section class="container-wide mx-auto px-3 px-sm-4 px-lg-5 py-5">
         @include('partials.section-heading', [
             'eyebrow' => 'Start now', 'title' => 'Featured Practice Tests',
-            'description' => 'Hand-picked tests to help you get exam-ready fast.',
+            'description' => 'Mock tests and practice papers built on the CSS, FPSC, PMS, NTS and SPSC patterns.',
             'action' => '<a href="' . route('practice-tests') . '" class="link-brand">View all tests →</a>',
         ])
         <div class="row g-4 mt-1">
-            @foreach ($featuredTests as $test)
-                <div class="col-12 col-sm-6 col-lg-4">@include('partials.test-card')</div>
+            @foreach ($featuredExams as $exam)
+                <div class="col-12 col-md-6 col-xl-4">@include('partials.featured-exam-card')</div>
             @endforeach
         </div>
     </section>

@@ -10,6 +10,9 @@ use App\Services\StudyStats;
 
 class HomeController extends Controller
 {
+    /** Exam groups shown under "Featured Practice Tests" on the home page, in this order. */
+    public const FEATURED_EXAMS = ['css', 'fpsc', 'pms', 'nts', 'spsc'];
+
     public function __invoke()
     {
         $categories = Category::withStats();
@@ -26,8 +29,12 @@ class HomeController extends Controller
         return view('public.home', [
             'categories' => $categories,
             'popularCategories' => $popularCategories,
-            'exams' => Exam::withOpenJobs()->orderBy('name')->get(),
-            'featuredTests' => PracticeTest::with('category')->orderByDesc('attempts')->take(6)->get(),
+            // The featured commission exams have their own section, so they are not repeated here.
+            'exams' => Exam::withOpenJobs()->whereNotIn('slug', self::FEATURED_EXAMS)->orderBy('name')->get(),
+            // "Featured Practice Tests": one card per featured exam, listing its tests (mocks first).
+            'featuredExams' => Exam::whereIn('slug', self::FEATURED_EXAMS)
+                ->with(['tests' => fn ($q) => $q->orderByRaw("CASE WHEN kind = 'Mock' THEN 0 ELSE 1 END")->orderByDesc('question_count')])
+                ->get()->sortBy(fn ($exam) => array_search($exam->slug, self::FEATURED_EXAMS, true))->values(),
             'preview' => $preview,
             'latestResult' => $user ? TestResult::where('user_id', $user->id)->latest('taken_at')->first() : null,
             'totalQuestions' => $categories->sum('question_count'),
