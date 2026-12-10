@@ -155,7 +155,7 @@
         ])
         <div class="row g-4 mt-1">
             @foreach ($featuredExams as $exam)
-                <div class="col-12 col-md-6 col-xl-4">@include('partials.featured-exam-card')</div>
+                <div class="col-12">@include('partials.featured-exam-card')</div>
             @endforeach
         </div>
     </section>
