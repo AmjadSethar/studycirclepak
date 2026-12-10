@@ -42,7 +42,18 @@ class PracticeController extends Controller
             'title' => $title,
             'sittingToken' => Sitting::start($questions->pluck('id')->all(), null, $title, 'practice'),
             'timeLimitMinutes' => $timeLimit,
+            'exitUrl' => $this->exitUrl($request, route('practice', array_filter(['category' => $category?->slug, 'subject' => $subject]))),
         ]);
+    }
+
+    /** Where "Exit" goes: the page the user came from on this site, else the given fallback. */
+    private function exitUrl(Request $request, string $fallback): string
+    {
+        $previous = (string) $request->headers->get('referer', '');
+        $sameSite = $previous !== '' && parse_url($previous, PHP_URL_HOST) === $request->getHost();
+        $isSession = str_contains((string) parse_url($previous, PHP_URL_PATH), '/practice/session');
+
+        return $sameSite && ! $isSession ? $previous : $fallback;
     }
 
     public function testDetail(string $slug)
@@ -65,6 +76,7 @@ class PracticeController extends Controller
             // No test id: a warm-up is practice, so it does not count as a test attempt.
             'sittingToken' => Sitting::start($questions->pluck('id')->all(), null, $title, 'practice'),
             'timeLimitMinutes' => 0,
+            'exitUrl' => route('tests.show', $test->slug),
         ]);
     }
 

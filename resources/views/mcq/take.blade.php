@@ -19,6 +19,7 @@
             <div class="d-flex align-items-center gap-3">
                 <span class="sc-badge neutral" id="answeredBadge"></span>
                 <div class="timer d-none" id="timer"><i class="bi bi-clock"></i> <span class="t">00:00</span></div>
+                <a href="{{ route('tests.show', $test->slug) }}" class="btn btn-outline btn-sm" id="btnExit"><i class="bi bi-box-arrow-left"></i> Exit</a>
             </div>
         </div>
     </header>

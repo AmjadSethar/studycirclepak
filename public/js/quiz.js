@@ -151,6 +151,24 @@
   }
   window.addEventListener('beforeunload', warnOnLeave);
 
+  // ---------- Exit ----------
+  // Leaving with no answers needs no warning; otherwise confirm in our own dialog, then skip the browser's "Leave site?".
+  $('#btnExit').on('click', function (e) {
+    if (state.submitting || answeredCount() === 0) return;
+    e.preventDefault();
+    var href = this.href;
+    var $modal = $('#confirmModal');
+    $modal.find('.modal-title').text(isPractice ? 'Exit practice?' : 'Exit test?');
+    $modal.find('.confirm-message').text('You have answered ' + answeredCount() + ' of ' + questions.length + ' questions. '
+      + (isPractice ? 'Your progress in this session will not be saved.' : 'This attempt will not be submitted or scored.'));
+    $modal.find('.confirm-go').text('Exit').off('click.exit').on('click.exit', function () {
+      window.removeEventListener('beforeunload', warnOnLeave);
+      window.location.href = href;
+    });
+    $modal.one('hidden.bs.modal', function () { $modal.find('.confirm-go').off('click.exit'); });
+    bootstrap.Modal.getOrCreateInstance($modal[0]).show();
+  });
+
   // ---------- Timer ----------
   if (cfg.timeLimitSeconds > 0) {
     var remaining = cfg.timeLimitSeconds;

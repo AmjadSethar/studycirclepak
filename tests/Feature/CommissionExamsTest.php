@@ -91,6 +91,24 @@ class CommissionExamsTest extends TestCase
         $this->assertContains('exam-css', $old->first()->tags);
     }
 
+    public function test_practice_and_tests_have_an_exit_back_to_where_the_user_came_from(): void
+    {
+        $slug = 'css-mpt-full-length-mock';
+        $testPage = route('tests.show', $slug);
+        $exit = fn ($response) => preg_match('/href="([^"]+)"[^>]*id="btnExit"/', $response->getContent(), $m) ? html_entity_decode($m[1]) : null;
+
+        // Test warm-up and the timed test both go back to the test page.
+        $this->assertSame($testPage, $exit($this->get("/tests/{$slug}/practice?count=10")));
+        $this->assertSame($testPage, $exit($this->get("/tests/{$slug}/take")));
+
+        // Ordinary practice returns to the page on this site that started it...
+        $subjectPage = url('/subjects/english');
+        $this->assertSame($subjectPage, $exit($this->withHeader('referer', $subjectPage)->get('/practice/session?category=english&count=5')));
+        // ...but never to another site; then it falls back to the practice setup for that category.
+        $this->assertSame(route('practice', ['category' => 'english']),
+            $exit($this->withHeader('referer', 'https://example.com/x')->get('/practice/session?category=english&count=5')));
+    }
+
     public function test_voltmeter_explanations_show_the_real_meter_current(): void
     {
         $this->assertFalse(Question::where('explanation', 'like', '%÷ 0 −%')->exists());
