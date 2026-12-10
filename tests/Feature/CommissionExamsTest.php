@@ -70,4 +70,32 @@ class CommissionExamsTest extends TestCase
             $this->get("/tests/{$slug}/take")->assertOk();
         }
     }
+
+    public function test_exam_pattern_duplicates_are_retired_and_the_wrong_pakistan_answer_is_hidden(): void
+    {
+        $this->assertSame(1, Question::approved()->where('text', 'How many chambers does the human heart have?')->count());
+        $this->assertFalse(Question::approved()->where('text', 'like', '%letters of the word "PAKISTAN" be arranged%')->exists());
+        $this->assertSame('20,160', Question::approved()->where('text', 'In how many ways can the letters of the word PAKISTAN be arranged?')
+            ->firstOrFail()->correctOptionText());
+    }
+
+    public function test_a_test_can_be_practised_untimed_before_taking_it(): void
+    {
+        $slug = 'css-mpt-full-length-mock';
+        $this->get("/tests/{$slug}")->assertOk()
+            ->assertSee('Practice MCQs first')
+            ->assertSee(route('tests.practice', [$slug, 'count' => 25]), false)
+            ->assertSee(route('tests.take', $slug), false);
+
+        foreach ([10 => 10, 50 => 50, 999 => 25] as $asked => $expected) {
+            $questions = $this->get("/tests/{$slug}/practice?count={$asked}")->assertOk()
+                ->assertSee('Practice', false)->viewData('questions');
+            $this->assertCount($expected, $questions, "count={$asked}");
+            // Practice shows the answer and explanation straight away.
+            $this->assertArrayHasKey('explanation', $questions[0]);
+        }
+
+        // The home page offers both actions for every featured test.
+        $this->get('/')->assertOk()->assertSee(route('tests.practice', [$slug, 'count' => 25]), false);
+    }
 }

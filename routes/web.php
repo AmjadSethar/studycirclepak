@@ -45,6 +45,7 @@ Route::get('/terms', [PageController::class, 'terms'])->name('terms');
 Route::get('/practice', [PracticeController::class, 'setup'])->name('practice');
 Route::get('/practice/session', [PracticeController::class, 'session'])->name('practice.session');
 Route::get('/tests/{slug}', [PracticeController::class, 'testDetail'])->name('tests.show');
+Route::get('/tests/{slug}/practice', [PracticeController::class, 'practiceTest'])->name('tests.practice');
 Route::get('/tests/{slug}/take', [PracticeController::class, 'take'])->name('tests.take');
 Route::post('/tests/submit', [PracticeController::class, 'submit'])->middleware('throttle:30,15')->name('tests.submit');
 Route::get('/results/{result}', [PracticeController::class, 'result'])->name('results.show');

@@ -40,16 +40,49 @@
             </div>
         @endif
 
-        <div class="mt-4 rounded-xl bg-slate-50 p-3">
-            <p class="mb-0 small fw-semibold text-slate-700"><i class="bi bi-shield-check text-brand"></i> Before you begin</p>
-            <ul class="mt-2 mb-0 small text-slate-500 ps-4">
-                <li>The timer starts as soon as you click "Start Test" and cannot be paused.</li>
-                <li>You can mark questions for review and revisit them before submitting.</li>
-                <li>Explanations and your detailed score are shown after you submit.</li>
-            </ul>
+        <h2 class="mt-4 mb-3 fs-6 fw-bold text-slate-900">How would you like to begin?</h2>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="test-choice h-100 d-flex flex-column">
+                    <p class="mb-0 fw-bold text-slate-900"><i class="bi bi-lightbulb text-brand me-1"></i> Practice MCQs first</p>
+                    <ul class="mt-2 mb-3 small text-slate-500 ps-4">
+                        <li>No timer, so take as long as you like.</li>
+                        <li>See the correct answer and explanation after each question.</li>
+                        <li>Questions come from the same subjects as this test.</li>
+                    </ul>
+                    <p class="mt-auto mb-2 small-xs fw-semibold text-slate-500 text-uppercase">Number of questions</p>
+                    <div class="d-flex gap-2">
+                        @foreach (\App\Http\Controllers\PracticeController::TEST_PRACTICE_SIZES as $size)
+                            @if ($size <= $test->question_count || $loop->first)
+                                <a href="{{ route('tests.practice', [$test->slug, 'count' => $size]) }}" class="btn btn-outline btn-md flex-fill">{{ min($size, $test->question_count) }}</a>
+                            @endif
+                        @endforeach
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="test-choice is-test h-100 d-flex flex-column">
+                    <p class="mb-0 fw-bold text-slate-900"><i class="bi bi-stopwatch text-accent me-1"></i> Take the timed test</p>
+                    <ul class="mt-2 mb-3 small text-slate-500 ps-4">
+                        <li>The timer starts when you click "Start Test" and cannot be paused.</li>
+                        <li>You can mark questions for review before submitting.</li>
+                        <li>Your score and explanations are shown after you submit.</li>
+                    </ul>
+                    <a href="{{ route('tests.take', $test->slug) }}" class="btn btn-primary btn-lg w-100 mt-auto">Start Test ({{ $test->duration_minutes }} min)</a>
+                </div>
+            </div>
         </div>
 
-        <a href="{{ route('tests.take', $test->slug) }}" class="btn btn-primary btn-lg w-100 mt-4">Start Test</a>
+        @if ($test->isMixed())
+            <div class="mt-4">
+                <p class="mb-2 small fw-semibold text-slate-700">Or practise one section at a time</p>
+                <div class="d-flex flex-wrap gap-2">
+                    @foreach ($test->sections() as $section)
+                        <a href="{{ route('practice.session', ['category' => $section['category']->slug, 'count' => 20]) }}" class="chip">{{ $section['category']->name }}</a>
+                    @endforeach
+                </div>
+            </div>
+        @endif
     </div>
 </div>
 @endsection

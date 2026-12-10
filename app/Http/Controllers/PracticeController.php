@@ -12,6 +12,9 @@ use Illuminate\Validation\Rule;
 
 class PracticeController extends Controller
 {
+    /** Question counts offered for practising before a test. */
+    public const TEST_PRACTICE_SIZES = [10, 25, 50];
+
     public function setup(Request $request)
     {
         return view('mcq.setup', [
@@ -45,6 +48,24 @@ class PracticeController extends Controller
     public function testDetail(string $slug)
     {
         return view('mcq.test-detail', ['test' => PracticeTest::with('category')->where('slug', $slug)->firstOrFail()]);
+    }
+
+    /** Untimed warm-up for a test: questions drawn the same way as the test, with instant answers and explanations. */
+    public function practiceTest(Request $request, string $slug)
+    {
+        $test = PracticeTest::with('category')->where('slug', $slug)->firstOrFail();
+        $count = in_array((int) $request->query('count'), self::TEST_PRACTICE_SIZES, true) ? (int) $request->query('count') : 25;
+        $questions = $test->drawQuestions()->shuffle()->take(min($count, $test->question_count))->values();
+        $title = "{$test->title} — Practice";
+
+        return view('mcq.session', [
+            'questions' => $questions->map->toClientArray(true)->values(),
+            'heading' => $test->title,
+            'title' => $title,
+            // No test id: a warm-up is practice, so it does not count as a test attempt.
+            'sittingToken' => Sitting::start($questions->pluck('id')->all(), null, $title, 'practice'),
+            'timeLimitMinutes' => 0,
+        ]);
     }
 
     /** Timed test — answers and explanations are NOT sent to the browser; scoring happens on submit. */

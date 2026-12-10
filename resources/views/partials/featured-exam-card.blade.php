@@ -11,16 +11,20 @@
     <div class="row g-3 p-3 p-md-4 pt-md-3 featured-tests-row">
         @foreach ($exam->tests as $test)
             <div class="col-12 col-sm-6 col-lg-4 col-xl">
-                <a href="{{ route('tests.show', $test->slug) }}" class="featured-test d-flex flex-column h-100">
+                {{-- Two actions per test: an untimed warm-up, or the test page (rules, then the timed start). --}}
+                <div class="featured-test d-flex flex-column h-100">
                     <span class="sc-badge {{ $test->kind === 'Mock' ? 'accent' : 'brand' }} align-self-start">{{ $test->kind === 'Mock' ? 'Mock Test' : 'Practice' }}</span>
                     {{-- The count is shown below, so a "(100 MCQs)" or "(50)" suffix in the title is dropped here. --}}
-                    <span class="d-block mt-2 fw-semibold text-slate-900 lh-sm featured-test-title">{{ preg_replace('/\s*\(\d+( MCQs)?\)$/', '', $test->title) }}</span>
+                    <a href="{{ route('tests.show', $test->slug) }}" class="d-block mt-2 fw-semibold text-slate-900 lh-sm featured-test-title text-decoration-none">{{ preg_replace('/\s*\(\d+( MCQs)?\)$/', '', $test->title) }}</a>
                     <span class="d-flex gap-3 mt-2 small-xs fw-medium text-slate-500">
                         <span><i class="bi bi-list-check me-1"></i>{{ $test->question_count }} MCQs</span>
                         <span><i class="bi bi-clock me-1"></i>{{ $test->duration_minutes }} min</span>
                     </span>
-                    <span class="featured-test-start mt-auto">Start test <i class="bi bi-arrow-right"></i></span>
-                </a>
+                    <div class="d-flex gap-2 mt-auto pt-3">
+                        <a href="{{ route('tests.practice', [$test->slug, 'count' => min(25, $test->question_count)]) }}" class="btn btn-outline btn-sm flex-fill" title="Untimed, with answers and explanations"><i class="bi bi-lightbulb"></i> Practice</a>
+                        <a href="{{ route('tests.show', $test->slug) }}" class="btn btn-primary btn-sm flex-fill"><i class="bi bi-stopwatch"></i> Take test</a>
+                    </div>
+                </div>
             </div>
         @endforeach
     </div>
