@@ -79,6 +79,12 @@ class CommissionExamsTest extends TestCase
             ->firstOrFail()->correctOptionText());
     }
 
+    public function test_voltmeter_explanations_show_the_real_meter_current(): void
+    {
+        $this->assertFalse(Question::where('explanation', 'like', '%÷ 0 −%')->exists());
+        $this->assertSame(1, Question::where('explanation', 'R_s = V ÷ I_m − R_m = 50 ÷ 0.002 − 10 = 24990 Ω.')->count());
+    }
+
     public function test_a_test_can_be_practised_untimed_before_taking_it(): void
     {
         $slug = 'css-mpt-full-length-mock';
