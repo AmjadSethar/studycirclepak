@@ -6,7 +6,7 @@
     $pageSuffix = $page > 1 ? " (Page {$page})" : '';
     $title = "{$topic->name} MCQs with Answers ({$category->name}){$pageSuffix}";
     $description = "Practice {$total} {$topic->name} MCQs from {$category->name} with correct answers and explanations. "
-        . 'Useful for FPSC, PPSC, NTS, CSS and other competitive exams in Pakistan.' . ($page > 1 ? " Page {$page}." : '');
+        . 'Useful for FPSC, PPSC, SPSC, NTS, CSS and other competitive exams in Pakistan.' . ($page > 1 ? " Page {$page}." : '');
     $canonical = route('mcqs.topic', [$category->slug, $topic->slug]) . ($page > 1 ? '?page=' . $page : '');
 @endphp
 

@@ -127,7 +127,7 @@ class SocialPosts extends Command
             'general-knowledge' => '#GK', 'english' => '#EnglishGrammar', 'mathematics' => '#Maths', 'everyday-science' => '#Science',
             'analytical-reasoning' => '#IQ', 'verbal-reasoning' => '#IQ', 'current-affairs' => '#Pakistan',
         ][$category->slug] ?? '';
-        $hashtags = preg_replace('/\s+/', ' ', "#StudyCirclePak #MCQs $tag $extra #CSS #PMS #FPSC #PPSC #NTS #CompetitiveExams #Pakistan");
+        $hashtags = preg_replace('/\s+/', ' ', "#StudyCirclePak #MCQs $tag $extra #CSS #PMS #FPSC #PPSC #SPSC #NTS #CompetitiveExams #Pakistan");
         $question = trim($q->text);
 
         $facebook = <<<TXT
@@ -140,7 +140,7 @@ class SocialPosts extends Command
         🤔 Comment your answer! Swipe to the 2nd picture for the answer and explanation.
 
         ✅ This MCQ with explanation: {$link}
-        📖 {$count} free MCQs with answers for CSS, PMS, FPSC, PPSC, NTS and more: {$site}
+        📖 {$count} free MCQs with answers for CSS, PMS, FPSC, PPSC, SPSC, NTS and more: {$site}
 
         {$hashtags}
         TXT;
@@ -154,7 +154,7 @@ class SocialPosts extends Command
 
         🤔 Comment your answer, then swipe ➡️ for the answer and explanation.
 
-        📖 {$count} free MCQs with answers for CSS, PMS, FPSC, PPSC, NTS and more.
+        📖 {$count} free MCQs with answers for CSS, PMS, FPSC, PPSC, SPSC, NTS and more.
         🔗 Link in bio: studycirclepak.com
 
         {$hashtags}

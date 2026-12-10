@@ -5,7 +5,7 @@
     $total = $questions->total();
     $pageSuffix = $page > 1 ? " (Page {$page})" : '';
     $title = "{$config['name']} MCQs{$pageSuffix}";
-    $description = "{$total} {$config['name']} MCQs with answers and explanations for CSS, PMS, FPSC, PPSC and NTS. " . $config['intro'];
+    $description = "{$total} {$config['name']} MCQs with answers and explanations for CSS, PMS, FPSC, PPSC, SPSC and NTS. " . $config['intro'];
     $canonical = route('current-affairs', $section) . ($page > 1 ? '?page=' . $page : '');
 @endphp
 

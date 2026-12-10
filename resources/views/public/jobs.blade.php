@@ -3,7 +3,7 @@
 @section('title', $group ? "{$group->name} — Latest Jobs" : 'Latest Jobs & Exams in Pakistan')
 @section('description', $group
     ? "Latest {$group->name} job advertisements with last dates, eligibility and links to apply — plus free mock tests to prepare."
-    : 'Latest government and private job advertisements in Pakistan with last dates, eligibility and apply links — plus free mock tests for FPSC, PPSC, NTS, police, banking and more.')
+    : 'Latest government and private job advertisements in Pakistan with last dates, eligibility and apply links — plus free mock tests for FPSC, PPSC, SPSC, NTS, police, banking and more.')
 @if ($postings->currentPage() > 1)@section('noindex', '1')@endif
 
 @section('content')

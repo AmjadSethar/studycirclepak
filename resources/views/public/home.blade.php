@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title', 'Free MCQs and Mock Tests for CSS, PPSC, NTS')
-@section('description', 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, NTS and job tests. Practise, find weak areas and track your progress.')
+@section('description', 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, SPSC, NTS and job tests. Practise, find weak areas and track your progress.')
 
 @php
     $examples = ['General Knowledge', 'English', 'Mathematics', 'Computer Science', 'Current Affairs', 'Pakistan Studies', 'Islamiat', 'Everyday Science'];
@@ -41,7 +41,7 @@
                     <span class="sc-badge solid-brand"><i class="bi bi-stars"></i> Free MCQs with answers · No sign-up needed</span>
                     <h1 class="mt-4">Prepare Smarter with Free MCQs and Mock Tests</h1>
                     <p class="mt-4 fs-5 text-slate-600 lh-relaxed" style="max-width: 36rem;">
-                        Practice thousands of MCQs with explanations for CSS, PMS, FPSC, PPSC, NTS and other job tests, take realistic mock tests, find your weak areas and track your progress.
+                        Practice thousands of MCQs with explanations for CSS, PMS, FPSC, PPSC, SPSC, NTS and other job tests, take realistic mock tests, find your weak areas and track your progress.
                     </p>
                     <div class="mt-4 d-flex flex-wrap gap-3">
                         <a href="{{ route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]) }}" rel="nofollow" class="btn btn-primary btn-lg"><i class="bi bi-lightning-charge"></i> Start a 10-Question Warm-Up</a>

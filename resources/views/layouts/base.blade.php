@@ -2,7 +2,7 @@
     // Inline @section values arrive already escaped; decode once so {{ }} below escapes them exactly once.
     $pageTitle = html_entity_decode(trim($__env->yieldContent('title')), ENT_QUOTES | ENT_HTML5, 'UTF-8');
     $fullTitle = $pageTitle && $pageTitle !== 'StudyCirclePak' ? "{$pageTitle} — StudyCirclePak" : 'StudyCirclePak';
-    $metaDescription = html_entity_decode(trim($__env->yieldContent('description')), ENT_QUOTES | ENT_HTML5, 'UTF-8') ?: 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, NTS and job tests. Practise, find weak areas and track your progress.';
+    $metaDescription = html_entity_decode(trim($__env->yieldContent('description')), ENT_QUOTES | ENT_HTML5, 'UTF-8') ?: 'Free MCQs with explanations and mock tests for CSS, PMS, FPSC, PPSC, SPSC, NTS and job tests. Practise, find weak areas and track your progress.';
     // Pages may set @section('canonical'); otherwise the current URL without query string is used.
     $canonical = trim($__env->yieldContent('canonical')) ?: url()->current();
 @endphp
