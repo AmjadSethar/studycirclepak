@@ -35,7 +35,24 @@ done
 echo "==> Swapping folders"
 rm -rf "$PREV"
 mv "$APP" "$PREV"
-mv "$NEXT" "$APP"
+# A web request can recreate $APP (e.g. writing error_log) in the instant between the two moves; a plain
+# `mv "$NEXT" "$APP"` would then move the release INSIDE it and take the site down. -T never nests: it
+# renames onto a missing or empty folder and fails on a non-empty one, so clear any stray folder and retry.
+swapped=0
+for attempt in 1 2 3 4 5; do
+    if [ -e "$APP" ]; then echo "    $APP reappeared (attempt $attempt), removing it"; rm -rf "$APP"; fi
+    if mv -T "$NEXT" "$APP" 2>/dev/null; then swapped=1; break; fi
+    sleep 1
+done
+if [ "$swapped" != 1 ]; then
+    # $NEXT (with the real storage) is untouched here; $APP is at most a stray folder.
+    echo "Swap failed - putting the previous release back"
+    rm -rf "$APP"
+    mv -T "$PREV" "$APP"
+    mv "$NEXT/storage" "$APP/storage" 2>/dev/null || true
+    (cd "$APP" && "$PHP" artisan up) || true
+    exit 1
+fi
 
 echo "==> Migrating and caching"
 cd "$APP"

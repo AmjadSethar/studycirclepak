@@ -16,7 +16,13 @@ mv "$APP/storage" "$PREV/storage"
 cp -p "$APP/.env" "$PREV/.env"
 rm -rf "$BROKEN"
 mv "$APP" "$BROKEN"
-mv "$PREV" "$APP"
+# Same guard as activate.sh: a request may recreate $APP between the moves; -T never nests the folder.
+for attempt in 1 2 3 4 5; do
+    if [ -e "$APP" ]; then rm -rf "$APP"; fi
+    mv -T "$PREV" "$APP" 2>/dev/null && break
+    test "$attempt" = 5 && { echo "Could not move $PREV into place"; exit 1; }
+    sleep 1
+done
 
 cd "$APP"
 "$PHP" artisan optimize:clear
