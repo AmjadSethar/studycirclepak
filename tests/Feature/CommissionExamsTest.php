@@ -109,6 +109,20 @@ class CommissionExamsTest extends TestCase
             $exit($this->withHeader('referer', 'https://example.com/x')->get('/practice/session?category=english&count=5')));
     }
 
+    public function test_the_shortest_explanations_were_expanded(): void
+    {
+        $president = Question::approved()
+            ->where('text', 'The President must give assent to a bill passed by Parliament, or return it, within:')->firstOrFail();
+        $this->assertStringContainsString('Article 75', $president->explanation);
+        $this->assertGreaterThan(150, mb_strlen($president->explanation));
+
+        $items = json_decode(file_get_contents(database_path('seeders/data/explanations/explanations-1.json')), true);
+        $this->assertCount(520, $items);
+        foreach ($items as $item) {
+            $this->assertGreaterThan(mb_strlen($item['old']), mb_strlen($item['new']), $item['question']);
+        }
+    }
+
     public function test_voltmeter_explanations_show_the_real_meter_current(): void
     {
         $this->assertFalse(Question::where('explanation', 'like', '%÷ 0 −%')->exists());

@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "The kinetic energy of a moving body depends on its:",
+  "old": "KE = ½mv².",
+  "new": "Kinetic energy is the energy of motion: KE = ½mv². It depends on mass (m) and speed (v). Because speed is squared, doubling the speed makes the kinetic energy four times as large, while doubling the mass only doubles it."
+ },
+ {
+  "question": "In indirect speech, \"now\" usually changes to:",
+  "old": "Now → then.",
+  "new": "In indirect (reported) speech, words of nearness in time and place shift to distance: now → then, today → that day, here → there, tomorrow → the next day. Example: He said, \"I am busy now\" → He said that he was busy then."
+ },
+ {
+  "question": "The President must give assent to a bill passed by Parliament, or return it, within:",
+  "old": "Article 75.",
+  "new": "Under Article 75 of the Constitution, the President must, within 10 days, either assent to a bill or return it to Parliament for reconsideration (money bills cannot be returned). If Parliament passes it again, the President must assent within 10 days, or assent is deemed to have been given."
+ },
+ {
+  "question": "Choose the correct indirect speech: He said, \"I can swim.\"",
+  "old": "Can → could.",
+  "new": "When the reporting verb is in the past (\"said\"), the modal \"can\" shifts back to \"could\", and the pronoun \"I\" changes to match the speaker (\"he\"). So \"I can swim\" becomes \"he could swim\"."
+ },
+ {
+  "question": "Choose the correct indirect speech: She said, \"I may come late.\"",
+  "old": "May → might.",
+  "new": "With a past reporting verb, \"may\" changes to \"might\" in indirect speech, and \"I\" changes to \"she\" to match the speaker. Other modal shifts: can → could, will → would, shall → should."
+ },
+ {
+  "question": "One litre is equal to:",
+  "old": "1 mL = 1 cm³.",
+  "new": "A litre is defined as one cubic decimetre (10 cm × 10 cm × 10 cm), which is 1,000 cubic centimetres. So 1 millilitre is exactly 1 cm³."
+ },
+ {
+  "question": "Bases generally taste:",
+  "old": "Soap is basic.",
+  "new": "Bases (alkalis) taste bitter and feel slippery or soapy because they react with the oils on the skin. Soap itself is slightly basic. Acids, by contrast, taste sour, like lemon juice or vinegar. (Never taste chemicals in a lab.)"
+ },
+ {
+  "question": "Choose the correct preposition: \"The stars shine brightly ___ night.\"",
+  "old": "Use \"at\" night.",
+  "new": "We say \"at night\" but \"in the morning\", \"in the afternoon\" and \"in the evening\". \"At\" is also used for exact times (at 5 o'clock) and festivals (at Eid)."
+ },
+ {
+  "question": "The carrot we eat is a modified:",
+  "old": "It stores food.",
+  "new": "The carrot is a taproot that has swollen to store food, mainly sugars and starch. Other modified roots that store food include radish, turnip and beetroot. By contrast, the potato is a modified stem."
+ },
+ {
+  "question": "What does the Islamic term \"Sabr\" mean?",
+  "old": "Sabr: Patience.",
+  "new": "Sabr means patience: staying steadfast in hardship, holding back from what is wrong, and persevering in doing good. The Quran says, \"Indeed, Allah is with the patient\" (Al-Baqarah 2:153)."
+ },
+ {
+  "question": "Which Islamic term means \"Patience\"?",
+  "old": "Sabr: Patience.",
+  "new": "The Islamic term for patience is Sabr. It covers patience in hardship, patience in obeying Allah and patience in avoiding sin. The Quran promises the patient their reward \"without measure\" (Az-Zumar 39:10)."
+ },
+ {
+  "question": "Choose the correct preposition: \"The two nations want to live ___ peace.\"",
+  "old": "\"Live in peace\".",
+  "new": "The fixed expression is \"to live in peace\". Similarly: in harmony, in comfort, in poverty. \"Live with\" is used for people (live with one's parents)."
+ },
+ {
+  "question": "Which tense is used in: \"He had been working all night\"?",
+  "old": "had been + -ing.",
+  "new": "\"Had been + verb-ing\" is the past perfect continuous. It shows an action that went on for some time before another point in the past, as in: He had been working all night, so he was tired in the morning."
+ },
+ {
+  "question": "Which tense is used in: \"I was watching television\"?",
+  "old": "was/were + -ing.",
+  "new": "\"Was/were + verb-ing\" is the past continuous. It describes an action in progress at a certain time in the past, often interrupted by another action: I was watching television when the phone rang."
+ },
+ {
+  "question": "What does the Islamic term \"Khutbah\" mean?",
+  "old": "Khutbah: Sermon.",
+  "new": "A Khutbah is a sermon. It is delivered by the imam before the Friday (Jumu'ah) prayer and after the two Eid prayers, and also at Arafat during Hajj and at the nikah (marriage) ceremony."
+ },
+ {
+  "question": "Which Islamic term means \"Sermon\"?",
+  "old": "Khutbah: Sermon.",
+  "new": "Khutbah is the Islamic term for a sermon. The Friday Khutbah is part of the Jumu'ah prayer and is given before it; the Eid Khutbah is given after the Eid prayer."
+ },
+ {
+  "question": "According to hadith, a worker should be paid his wages:",
+  "old": "Sunan Ibn Majah.",
+  "new": "A hadith in Sunan Ibn Majah says, \"Give the worker his wages before his sweat dries.\" It teaches that workers must be paid fully and promptly, without delay or excuses."
+ },
+ {
+  "question": "Angoor Adda is a border crossing between Afghanistan and:",
+  "old": "It is near Wana.",
+  "new": "Angoor Adda is a border crossing in South Waziristan, near Wana, on Pakistan's border with Afghanistan's Paktika province. It has been used for trade and travel between the two countries."
+ },
+ {
+  "question": "What is the past participle of \"go\"?",
+  "old": "go – went – gone.",
+  "new": "\"Go\" is an irregular verb: go – went – gone. \"Went\" is the simple past (I went home); \"gone\" is used with have/has/had (I have gone home)."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"Both of them is doctors.\"",
+  "old": "\"Both\" is plural.",
+  "new": "\"Both\" always refers to two people or things, so it takes a plural verb: \"Both of them are doctors.\" \"Is\" would be correct only with a singular subject."
+ },
+ {
+  "question": "The red pigment in blood that carries oxygen is:",
+  "old": "It contains iron.",
+  "new": "Haemoglobin is the red, iron-containing protein in red blood cells. In the lungs it picks up oxygen, and it releases it in body tissues. A lack of iron reduces haemoglobin and causes anaemia."
+ },
+ {
+  "question": "Pregnant women are advised to take folic acid mainly to:",
+  "old": "It is vitamin B9.",
+  "new": "Folic acid (vitamin B9) taken before conception and in early pregnancy greatly lowers the risk of neural tube defects such as spina bifida, which affect the baby's spine and brain. These defects form in the first weeks, often before a woman knows she is pregnant."
+ },
+ {
+  "question": "The Human Genome Project, which mapped human DNA, was completed in:",
+  "old": "It began in 1990.",
+  "new": "The Human Genome Project was an international effort that began in 1990 and was declared complete in April 2003. It sequenced the roughly 3 billion DNA base pairs of the human genome."
+ },
+ {
+  "question": "One mile is about:",
+  "old": "Exactly 1.609 km.",
+  "new": "One mile equals 1.609 km, so it is about 1.6 km. To convert miles to kilometres, multiply by 1.6; to convert kilometres to miles, multiply by about 0.62."
+ },
+ {
+  "question": "Earth Day is observed every year on:",
+  "old": "It began in 1970.",
+  "new": "Earth Day is marked every year on 22 April to raise awareness about protecting the environment. It was first held in the United States in 1970 and is now observed in over 190 countries."
+ },
+ {
+  "question": "Hazrat Ali (RA) was martyred in 40 AH in Kufa by:",
+  "old": "He was a Khariji.",
+  "new": "Hazrat Ali (RA), the fourth Caliph, was struck with a poisoned sword by Abdur Rahman ibn Muljam, a Khariji, while going to the Fajr prayer in the mosque of Kufa in Ramadan 40 AH. He died of the wound two days later."
+ },
+ {
+  "question": "What does the Islamic term \"Shukr\" mean?",
+  "old": "Shukr: Gratitude.",
+  "new": "Shukr means gratitude: thanking Allah with the heart, tongue and actions. The Quran says, \"If you are grateful, I will surely increase you [in favour]\" (Ibrahim 14:7)."
+ },
+ {
+  "question": "Which Islamic term means \"Gratitude\"?",
+  "old": "Shukr: Gratitude.",
+  "new": "The Islamic term for gratitude is Shukr. Its opposite is kufr an-ni'mah, ingratitude for Allah's blessings. Saying \"Alhamdulillah\" is an expression of shukr."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Vex\".",
+  "old": "\"Vex\" means annoy.",
+  "new": "To vex is to annoy, irritate or worry someone, as in \"The constant noise vexed the neighbours.\" A \"vexed question\" is one that is difficult and much debated."
+ },
+ {
+  "question": "What does the Islamic term \"Ikhlas\" mean?",
+  "old": "Ikhlas: Sincerity.",
+  "new": "Ikhlas means sincerity: doing good deeds purely to please Allah, not to impress people. The 112th surah of the Quran, about the pure oneness of Allah, is also called Surah Al-Ikhlas."
+ },
+ {
+  "question": "Which Islamic term means \"Sincerity\"?",
+  "old": "Ikhlas: Sincerity.",
+  "new": "The Islamic term for sincerity is Ikhlas. A deed done for show (riya) loses its reward, while a deed done with ikhlas is accepted by Allah."
+ },
+ {
+  "question": "What does the Islamic term \"Dua\" mean?",
+  "old": "Dua: Supplication.",
+  "new": "Dua means supplication: calling on Allah and asking Him for help, forgiveness or any need. The Quran says, \"Call upon Me; I will respond to you\" (Ghafir 40:60)."
+ },
+ {
+  "question": "Which Islamic term means \"Supplication\"?",
+  "old": "Dua: Supplication.",
+  "new": "The Islamic term for supplication is Dua. It can be made at any time and in any language. Certain times are especially recommended, such as during sujood (prostration) and the last part of the night."
+ },
+ {
+  "question": "According to hadith, \"He is not one of us who does not show mercy to our young and ___.\"",
+  "old": "Jami' at-Tirmidhi.",
+  "new": "The hadith in Jami' at-Tirmidhi says, \"He is not one of us who does not show mercy to our young and does not respect our elders.\" It teaches kindness to children and respect for the elderly."
+ },
+ {
+  "question": "The Pakistan Monument stands on which hill in Islamabad?",
+  "old": "It opened in 2007.",
+  "new": "The Pakistan Monument stands on the Shakarparian hills in Islamabad and was opened in 2007. Its four large petals represent the four provinces, and its three smaller petals represent Azad Kashmir, Gilgit-Baltistan and the former FATA."
+ },
+ {
+  "question": "Which is the second-highest peak in Pakistan?",
+  "old": "K2 is the highest.",
+  "new": "Nanga Parbat (8,126 m), in the western Himalayas in Gilgit-Baltistan, is Pakistan's second-highest peak and the ninth-highest in the world. K2 (8,611 m), in the Karakoram, is the highest. Nanga Parbat is nicknamed \"Killer Mountain\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"He is fully aware ___ the danger.\"",
+  "old": "\"Aware\" takes \"of\".",
+  "new": "\"Aware\" is followed by \"of\": aware of the danger, aware of the facts. The same is true of the noun: awareness of something."
+ },
+ {
+  "question": "What is the past participle of \"swim\"?",
+  "old": "swim – swam – swum.",
+  "new": "\"Swim\" is irregular: swim – swam – swum. \"Swam\" is the simple past (She swam yesterday); \"swum\" follows have/has/had (She has swum across the river)."
+ },
+ {
+  "question": "What is the comparative of \"many\"?",
+  "old": "many – more – most.",
+  "new": "\"Many\" is irregular in comparison: many – more – most. \"Much\" has the same forms: much – more – most. \"Manier\" is not a word."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"The bell rung at eight.\"",
+  "old": "Ring – rang – rung.",
+  "new": "\"Ring\" is irregular: ring – rang – rung. The simple past is \"rang\" (The bell rang at eight). \"Rung\" is the past participle and needs have/has/had (The bell has rung)."
+ },
+ {
+  "question": "Fill in the blank: Each of the students ___ a laptop.",
+  "old": "\"Each\" is singular.",
+  "new": "\"Each\" refers to individuals one at a time, so it takes a singular verb, even when followed by \"of the students\": Each of the students has a laptop."
+ },
+ {
+  "question": "Absolute zero, the lowest possible temperature, is about:",
+  "old": "It equals 0 kelvin.",
+  "new": "Absolute zero is −273.15 °C (0 kelvin), the temperature at which particles have the least possible energy. Nothing can be cooled below it, and the Kelvin scale starts from it."
+ },
+ {
+  "question": "A balanced diet is one that contains:",
+  "old": "Variety is the key.",
+  "new": "A balanced diet contains all the nutrients—carbohydrates, proteins, fats, vitamins, minerals, fibre and water—in the right proportions for a person's age and activity. No single food provides all of them, so variety is essential."
+ },
+ {
+  "question": "One kilogram is about:",
+  "old": "1 pound ≈ 0.454 kg.",
+  "new": "1 kilogram equals about 2.2 pounds (2.2046 lb). Going the other way, 1 pound is about 0.454 kg."
+ },
+ {
+  "question": "Phobos is a moon of which planet?",
+  "old": "Phobos orbits Mars.",
+  "new": "Phobos is the larger and closer of Mars's two small moons; the other is Deimos. Both were discovered in 1877 by Asaph Hall. Phobos orbits so close to Mars that it goes round it three times a day."
+ },
+ {
+  "question": "Which of these is a moon of Mars?",
+  "old": "Phobos orbits Mars.",
+  "new": "Mars has two small, potato-shaped moons, Phobos and Deimos. Titan belongs to Saturn, Europa to Jupiter and Charon to Pluto."
+ },
+ {
+  "question": "Which planet has the shortest day, about 10 hours?",
+  "old": "It spins very fast.",
+  "new": "Jupiter spins faster than any other planet: one rotation takes about 10 hours (9 h 56 min). The fast spin makes it bulge at the equator. Venus has the longest day, at 243 Earth days."
+ },
+ {
+  "question": "A HEPA filter in an air purifier is designed to trap:",
+  "old": "Useful during smog.",
+  "new": "A HEPA (High-Efficiency Particulate Air) filter traps at least 99.97% of particles 0.3 micrometres across, including dust, pollen, smoke and fine smog particles (PM2.5). It does not remove gases."
+ },
+ {
+  "question": "Who was the first woman to perform a spacewalk?",
+  "old": "She did so in 1984.",
+  "new": "Soviet cosmonaut Svetlana Savitskaya became the first woman to walk in space on 25 July 1984, outside the Salyut 7 space station. She was also the second woman in space, after Valentina Tereshkova."
+ },
+ {
+  "question": "The main palace of the Ottoman sultans in Istanbul was the:",
+  "old": "It is now a museum.",
+  "new": "Topkapi Palace in Istanbul was the main residence and seat of government of the Ottoman sultans for about 400 years. They moved to Dolmabahçe Palace in the 1850s, and Topkapi became a museum in 1924. It holds sacred relics of the Holy Prophet (PBUH)."
+ },
+ {
+  "question": "What does the Islamic term \"Tawbah\" mean?",
+  "old": "Tawbah: Repentance.",
+  "new": "Tawbah means repentance: sincerely turning back to Allah after a sin, with regret, stopping the sin, and resolving not to repeat it. Surah 9 of the Quran is named At-Tawbah."
+ },
+ {
+  "question": "Which Islamic term means \"Repentance\"?",
+  "old": "Tawbah: Repentance.",
+  "new": "The Islamic term for repentance is Tawbah. True tawbah needs regret, giving up the sin and resolving not to return to it. If the sin wronged another person, it also requires putting that wrong right."
+ },
+ {
+  "question": "Quaid-e-Azam died on:",
+  "old": "He died in Karachi.",
+  "new": "Quaid-e-Azam Muhammad Ali Jinnah died in Karachi on 11 September 1948, about 13 months after independence. He had tuberculosis and lung disease. He is buried at the Mazar-e-Quaid in Karachi."
+ },
+ {
+  "question": "Cutlery is a famous industry/landmark of which place?",
+  "old": "Cutlery: Wazirabad.",
+  "new": "Wazirabad, in Gujranwala district of Punjab, is famous for its cutlery—knives, scissors and kitchen tools. Its metalworking tradition goes back to the Sikh and Mughal periods."
+ },
+ {
+  "question": "Which industry is Wazirabad famous for?",
+  "old": "Cutlery: Wazirabad.",
+  "new": "Wazirabad, in Gujranwala district, is Pakistan's best-known centre for cutlery: knives, scissors and kitchen utensils. Sialkot, nearby, is famous for surgical instruments and sports goods."
+ },
+ {
+  "question": "Kumrat Valley is famous for its forests and the:",
+  "old": "It is in Upper Dir.",
+  "new": "Kumrat Valley, in Upper Dir district of Khyber Pakhtunkhwa, is known for its thick deodar forests and the Panjkora River, which flows through it. It is a popular tourist destination in summer."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Gulmit?",
+  "old": "Gulmit is in Hunza.",
+  "new": "Gulmit is a village in the Gojal area of upper Hunza, in Hunza district, Gilgit-Baltistan. It lies on the Karakoram Highway near Attabad Lake and the Passu Cones."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Gupis?",
+  "old": "Gupis is in Ghizer.",
+  "new": "Gupis is a town in Ghizer district, in western Gilgit-Baltistan, on the Ghizer River. It is known for Khalti Lake nearby."
+ },
+ {
+  "question": "Which is the largest dam in Pakistan?",
+  "old": "It is on the Indus.",
+  "new": "Tarbela Dam on the Indus River in Khyber Pakhtunkhwa is Pakistan's largest dam. Completed in 1976, it is one of the largest earth-filled dams in the world and a major source of hydroelectric power and irrigation water."
+ },
+ {
+  "question": "Choose the correct preposition: \"The child is afraid ___ dogs.\"",
+  "old": "\"Afraid\" takes \"of\".",
+  "new": "\"Afraid\" is followed by \"of\": afraid of dogs, afraid of the dark. If a verb follows, use \"of + -ing\" (afraid of falling) or \"to + verb\" (afraid to ask)."
+ },
+ {
+  "question": "Choose the correct preposition: \"The jury found him guilty ___ murder.\"",
+  "old": "\"Guilty\" takes \"of\".",
+  "new": "We say \"guilty of\" a crime or offence: found guilty of murder, guilty of theft. Its opposite, \"innocent\", also takes \"of\": innocent of the charge."
+ },
+ {
+  "question": "What is the past tense of \"bear\"?",
+  "old": "bear – bore – borne.",
+  "new": "\"Bear\" is irregular: bear – bore – borne. \"Bore\" is the simple past (She bore the pain bravely). \"Borne\" is the past participle (The costs were borne by the company)."
+ },
+ {
+  "question": "What is the comparative form of \"bad\"?",
+  "old": "bad – worse – worst.",
+  "new": "\"Bad\" has irregular forms: bad – worse – worst. \"Worse\" compares two things (This road is worse than that one); \"worst\" is for three or more (the worst road in the city)."
+ },
+ {
+  "question": "Find the odd one out: Iron, Copper, Silver, Wood",
+  "old": "Wood is not a metal.",
+  "new": "Iron, copper and silver are metals: they are good conductors of heat and electricity, shiny and malleable. Wood is a plant material and is not a metal, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Lucid\".",
+  "old": "\"Lucid\" means clear.",
+  "new": "Lucid means clear and easy to understand, as in \"a lucid explanation\". It can also describe a person who is thinking clearly, for example during an illness."
+ },
+ {
+  "question": "The rate of change of velocity is called:",
+  "old": "Its SI unit is m/s².",
+  "new": "Acceleration is the rate at which velocity changes: a = (change in velocity) ÷ time. Its SI unit is metres per second squared (m/s²). Slowing down is negative acceleration, or deceleration."
+ },
+ {
+  "question": "The normal range of human hearing is about:",
+  "old": "It narrows with age.",
+  "new": "Healthy young people can usually hear frequencies from about 20 Hz to 20,000 Hz (20 kHz). Sound above 20 kHz is ultrasound; below 20 Hz is infrasound. The upper limit falls with age."
+ },
+ {
+  "question": "Which gas is produced when baking soda reacts with vinegar?",
+  "old": "The bubbles are CO₂.",
+  "new": "Baking soda (sodium bicarbonate) reacts with the acetic acid in vinegar to produce carbon dioxide gas, water and sodium acetate. The fizzing bubbles are carbon dioxide."
+ },
+ {
+  "question": "In plants, xylem tissue carries:",
+  "old": "Phloem carries food.",
+  "new": "Xylem carries water and dissolved minerals upwards from the roots to the stem and leaves. Phloem carries food (sugars made by photosynthesis) from the leaves to other parts of the plant."
+ },
+ {
+  "question": "The potato we eat is a modified:",
+  "old": "Its \"eyes\" are buds.",
+  "new": "The potato is a stem tuber: a swollen underground stem that stores starch. Its \"eyes\" are buds that can grow into new shoots, which shows it is a stem and not a root."
+ },
+ {
+  "question": "COVID-19 is caused by the virus:",
+  "old": "It is a coronavirus.",
+  "new": "COVID-19 is caused by SARS-CoV-2 (Severe Acute Respiratory Syndrome Coronavirus 2), a coronavirus first identified in Wuhan, China, in December 2019. It spreads mainly through respiratory droplets and aerosols."
+ },
+ {
+  "question": "Titan is a moon of which planet?",
+  "old": "Titan orbits Saturn.",
+  "new": "Titan is Saturn's largest moon and the second-largest moon in the Solar System. It is the only moon with a thick atmosphere, and it has lakes of liquid methane and ethane."
+ },
+ {
+  "question": "Which of these is a moon of Saturn?",
+  "old": "Titan orbits Saturn.",
+  "new": "Titan is Saturn's largest moon. Phobos belongs to Mars, Ganymede and Europa to Jupiter, and Charon to Pluto."
+ },
+ {
+  "question": "Charon is a moon of which planet?",
+  "old": "Charon orbits Pluto.",
+  "new": "Charon is Pluto's largest moon, discovered in 1978. It is about half Pluto's size, so the two are sometimes described as a double system."
+ },
+ {
+  "question": "Which of these is a moon of Pluto?",
+  "old": "Charon orbits Pluto.",
+  "new": "Charon is the largest of Pluto's five known moons. Titan belongs to Saturn, Triton to Neptune and Phobos to Mars."
+ },
+ {
+  "question": "Which of these is a renewable source of energy?",
+  "old": "It will not run out.",
+  "new": "Wind is renewable because it is naturally replenished and will not run out. Other renewable sources include solar, hydro and geothermal energy. Coal, oil and natural gas are non-renewable fossil fuels."
+ },
+ {
+  "question": "A fuse or MCB cuts off electricity when:",
+  "old": "This prevents fires.",
+  "new": "A fuse or miniature circuit breaker (MCB) cuts the supply when too much current flows, for example in a short circuit or overload. A fuse wire melts; an MCB trips and can be reset. This protects wiring from overheating and prevents fires."
+ },
+ {
+  "question": "Who first estimated the speed of light by observing Jupiter's moons?",
+  "old": "He did this in 1676.",
+  "new": "In 1676 the Danish astronomer Ole Rømer noticed that eclipses of Jupiter's moon Io came earlier or later depending on Earth's distance from Jupiter. He reasoned that light takes time to travel, which gave the first estimate of its speed."
+ },
+ {
+  "question": "Which wife of the Holy Prophet (PBUH) was the daughter of Abu Sufyan?",
+  "old": "Her name was Ramlah.",
+  "new": "Hazrat Umm Habibah (RA), whose name was Ramlah, was the daughter of Abu Sufyan. She embraced Islam early and migrated to Abyssinia. The Holy Prophet (PBUH) married her while she was still there."
+ },
+ {
+  "question": "What does the term \"Qazi\" mean?",
+  "old": "Qazi: Islamic judge.",
+  "new": "A Qazi (qadi) is a judge in an Islamic court who decides cases according to Shariah. Under the early caliphs, qazis were appointed in each province, and the office continued under later Muslim rulers."
+ },
+ {
+  "question": "Which term means \"Islamic judge\"?",
+  "old": "Qazi: Islamic judge.",
+  "new": "The Islamic term for a judge is Qazi (qadi). Hazrat Umar (RA) appointed separate qazis in the provinces so that the judiciary was independent of governors."
+ },
+ {
+  "question": "Maharaja Ranjit Singh was born in:",
+  "old": "He was born in 1780.",
+  "new": "Maharaja Ranjit Singh, founder of the Sikh Empire, was born in Gujranwala in 1780. He captured Lahore in 1799 and ruled Punjab from there until his death in 1839."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Jaglot?",
+  "old": "Jaglot is in Gilgit.",
+  "new": "Jaglot is a town in Gilgit district, near the meeting point of the Gilgit and Indus rivers. A viewpoint nearby marks where the Himalaya, Karakoram and Hindu Kush ranges meet."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Danyor?",
+  "old": "Danyor is in Gilgit.",
+  "new": "Danyor is a town in Gilgit district, just across the Gilgit River from Gilgit city. A cemetery there honours Chinese workers who died building the Karakoram Highway."
+ },
+ {
+  "question": "Choose the correct preposition: \"He was deprived ___ his rights.\"",
+  "old": "\"Deprive\" takes \"of\".",
+  "new": "\"Deprive\" is followed by \"of\": to be deprived of one's rights, deprived of sleep. It means to take something away from someone or keep it from them."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is capable ___ doing this job.\"",
+  "old": "\"Capable\" takes \"of\".",
+  "new": "\"Capable\" is followed by \"of\" and then a noun or an -ing verb: capable of doing this job. Do not say \"capable to do\". (\"Able\" uses \"to\": able to do.)"
+ },
+ {
+  "question": "Choose the correct preposition: \"She is ashamed ___ her behaviour.\"",
+  "old": "\"Ashamed\" takes \"of\".",
+  "new": "\"Ashamed\" is followed by \"of\": ashamed of her behaviour, ashamed of himself. With a verb, use \"ashamed to\": ashamed to admit it."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is jealous ___ her sister's success.\"",
+  "old": "\"Jealous\" takes \"of\".",
+  "new": "\"Jealous\" is followed by \"of\": jealous of her sister's success. \"Envious\" also takes \"of\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is devoted ___ her work.\"",
+  "old": "\"Devoted\" takes \"to\".",
+  "new": "\"Devoted\" is followed by \"to\": devoted to her work, devoted to his family. If a verb follows, it takes the -ing form: devoted to helping others."
+ },
+ {
+  "question": "Choose the correct preposition: \"Let us hope ___ the best.\"",
+  "old": "\"Hope for\" something.",
+  "new": "The expression is \"hope for\" something: hope for the best, hope for rain. Before a clause we use \"hope that\": I hope that you win."
+ },
+ {
+  "question": "What is the past participle of \"ride\"?",
+  "old": "ride – rode – ridden.",
+  "new": "\"Ride\" is irregular: ride – rode – ridden. \"Rode\" is the simple past (He rode a horse); \"ridden\" follows have/has/had (He has ridden a horse)."
+ },
+ {
+  "question": "What is the superlative form of \"good\"?",
+  "old": "good – better – best.",
+  "new": "\"Good\" has irregular forms: good – better – best. \"Best\" is the superlative, used when comparing three or more (the best student in the class)."
+ },
+ {
+  "question": "Which tense is used in: \"She has been reading since morning\"?",
+  "old": "has/have been + -ing.",
+  "new": "\"Has/have been + verb-ing\" is the present perfect continuous. It shows an action that began in the past and is still going on, usually with \"since\" or \"for\": She has been reading since morning."
+ },
+ {
+  "question": "Fill in the blank: The trousers ___ too long for me.",
+  "old": "\"Trousers\" is plural.",
+  "new": "\"Trousers\" is always plural because it refers to two legs, like scissors, spectacles and pliers. So it takes a plural verb: The trousers are too long. (But \"a pair of trousers is\".)"
+ },
+ {
+  "question": "Fill in the blank: I ___ you to save some money.",
+  "old": "\"Advise\" is the verb.",
+  "new": "\"Advise\" (with s, rhyming with \"size\") is the verb: I advise you to save. \"Advice\" (with c, rhyming with \"ice\") is the noun: She gave me good advice."
+ },
+ {
+  "question": "Fill in the blank: I do not know ___ he will come.",
+  "old": "\"Whether\" means \"if\".",
+  "new": "\"Whether\" introduces a doubt or choice between possibilities: I do not know whether he will come (or not). Do not confuse it with \"weather\", which means rain, sunshine and so on."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Candid\".",
+  "old": "\"Candid\" means frank.",
+  "new": "Candid means frank and honest, even when the truth is uncomfortable: a candid opinion. A \"candid photo\" is one taken naturally, without posing."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Prudent\".",
+  "old": "\"Prudent\" means wise.",
+  "new": "Prudent means wise and careful, especially in thinking ahead and avoiding risk: a prudent decision to save money. The noun is prudence."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Conceal\".",
+  "old": "\"Conceal\" means hide.",
+  "new": "To conceal is to hide something or keep it secret: He concealed the money under the floor. Its opposite is reveal or disclose."
+ },
+ {
+  "question": "At what temperature do the Celsius and Fahrenheit scales show the same reading?",
+  "old": "−40 °C equals −40 °F.",
+  "new": "−40 is the only temperature at which the two scales agree. From F = (9/5)C + 32, setting F = C gives C = (9/5)C + 32, so −(4/5)C = 32 and C = −40."
+ },
+ {
+  "question": "Sound cannot travel through:",
+  "old": "Sound needs a medium.",
+  "new": "Sound is a mechanical wave: it needs particles (solid, liquid or gas) to pass on vibrations, so it cannot travel through a vacuum. That is why there is no sound in space, though light and radio waves can cross it."
+ },
+ {
+  "question": "Two like magnetic poles:",
+  "old": "Unlike poles attract.",
+  "new": "Like poles (north–north or south–south) repel each other, and unlike poles (north–south) attract. Repulsion is the surest test of whether a material is a magnet, because a magnet will also attract plain iron."
+ },
+ {
+  "question": "What is the chemical name of \"Marsh gas\"?",
+  "old": "Marsh gas is Methane.",
+  "new": "Methane (CH₄) is called marsh gas because it bubbles up from marshes and swamps, where bacteria break down plant matter without oxygen. It is the main component of natural gas."
+ },
+ {
+  "question": "Which substance is commonly known by the chemical name Methane?",
+  "old": "Marsh gas is Methane.",
+  "new": "Methane is commonly called marsh gas, because it forms in marshes from rotting plants. It is the main part of natural gas (Sui gas) and biogas."
+ },
+ {
+  "question": "How many chromosomes are present in a normal human body cell?",
+  "old": "They are in 23 pairs.",
+  "new": "A normal human body cell has 46 chromosomes, arranged in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes (XX in females, XY in males). Sperm and egg cells have 23 each."
+ },
+ {
+  "question": "Chlorine is added to drinking water supplies to:",
+  "old": "It is a disinfectant.",
+  "new": "Chlorine is a disinfectant: it kills bacteria and other germs in drinking water and so prevents waterborne diseases such as cholera and typhoid. A small residual amount keeps the water safe in the pipes."
+ },
+ {
+  "question": "Cutaneous leishmaniasis is spread by the bite of the:",
+  "old": "It causes skin sores.",
+  "new": "Cutaneous leishmaniasis is caused by a Leishmania parasite and spread by the bite of infected female sandflies. It causes skin sores and ulcers that can leave scars, and it is common in parts of Pakistan such as Balochistan and Khyber Pakhtunkhwa."
+ },
+ {
+  "question": "Eating too much salt over a long time can raise the risk of:",
+  "old": "Salt contains sodium.",
+  "new": "Salt contains sodium. Too much sodium makes the body hold extra water, which raises blood pressure. Over time, high blood pressure increases the risk of heart disease and stroke. The WHO advises less than 5 g of salt a day."
+ },
+ {
+  "question": "What does \"EV\" stand for?",
+  "old": "EV: Electric vehicle.",
+  "new": "EV stands for electric vehicle: a vehicle driven by an electric motor powered by batteries instead of a petrol or diesel engine. EVs produce no exhaust fumes on the road."
+ },
+ {
+  "question": "Which abbreviation stands for \"Electric vehicle\"?",
+  "old": "EV: Electric vehicle.",
+  "new": "The abbreviation for electric vehicle is EV. Hybrid vehicles combine a petrol engine with an electric motor, while battery EVs run on electricity alone."
+ },
+ {
+  "question": "The WHO recommends that adults do at least how much moderate physical activity per week?",
+  "old": "Brisk walking counts.",
+  "new": "The WHO recommends that adults do 150–300 minutes of moderate activity, such as brisk walking, each week, or 75–150 minutes of vigorous activity, plus muscle-strengthening exercise on two or more days."
+ },
+ {
+  "question": "What is the duty of Malik?",
+  "old": "Malik: Guarding Hell.",
+  "new": "In Islamic belief, Malik is the angel in charge of Hell (Jahannam). The Quran mentions him in Surah Az-Zukhruf (43:77), where the people of Hell call out to him. Ridwan is the angel associated with Paradise."
+ },
+ {
+  "question": "Which angel(s) are responsible for Guarding Hell?",
+  "old": "Malik: Guarding Hell.",
+  "new": "Malik is the angel appointed as the keeper of Hell, mentioned by name in Surah Az-Zukhruf (43:77). Other angels include Jibrael (revelation), Mikael (rain and provision) and Israfil (blowing the trumpet)."
+ },
+ {
+  "question": "The Black Stone (Hajr-e-Aswad) is set in which corner of the Kaaba?",
+  "old": "Tawaf begins from it.",
+  "new": "The Black Stone (Hajr-e-Aswad) is set in the eastern corner of the Kaaba. Each circuit of Tawaf begins and ends there, and pilgrims kiss it, touch it, or point towards it."
+ },
+ {
+  "question": "The stone bearing the footprints of Hazrat Ibrahim (AS) is called:",
+  "old": "It is near the Kaaba.",
+  "new": "Maqam Ibrahim is the stone on which Hazrat Ibrahim (AS) stood while building the Kaaba, and it bears his footprints. It stands near the Kaaba, and pilgrims pray two rak'ahs behind it after Tawaf."
+ },
+ {
+  "question": "The army of Tabuk is called \"Jaish-ul-Usrah\" because:",
+  "old": "Usrah means hardship.",
+  "new": "The expedition to Tabuk (9 AH) is called Jaish-ul-Usrah, \"the army of hardship\", because it was prepared in intense summer heat, at harvest time, and when the Muslims were short of money, mounts and supplies."
+ },
+ {
+  "question": "At the Battle of Ankara (1402), Timur defeated the Ottoman Sultan:",
+  "old": "Bayezid was captured.",
+  "new": "At the Battle of Ankara in 1402, Timur defeated the Ottoman Sultan Bayezid I and captured him. Bayezid died in captivity in 1403, and the Ottoman state went through a decade of civil war before it recovered."
+ },
+ {
+  "question": "The abbreviation \"AH\" used with Islamic dates stands for:",
+  "old": "For example, 1447 AH.",
+  "new": "AH stands for \"After Hijrah\" (Latin: Anno Hegirae). The Islamic calendar counts years from the Hijrah of the Holy Prophet (PBUH) from Makkah to Madinah in 622 CE. Hazrat Umar (RA) introduced this calendar."
+ },
+ {
+  "question": "The Mamluk sultans who ruled Egypt and Syria were originally:",
+  "old": "Mamluk means \"owned\".",
+  "new": "Mamluk means \"owned\". The Mamluks were slave-soldiers, mostly of Turkic and Circassian origin, trained for the army. In 1250 they seized power in Egypt and ruled Egypt and Syria until the Ottomans conquered them in 1517. They defeated the Mongols at Ain Jalut in 1260."
+ },
+ {
+  "question": "10 Dhul Hijjah, the day of sacrifice, is called:",
+  "old": "Nahr means sacrifice.",
+  "new": "10 Dhul Hijjah is called Yawm-un-Nahr, \"the day of sacrifice\", because animals are sacrificed on it. It is also the day of Eid-ul-Adha, and pilgrims at Mina stone the largest Jamarah on it."
+ },
+ {
+  "question": "The Kotri Barrage is also known as the:",
+  "old": "It is near Hyderabad.",
+  "new": "The Kotri Barrage on the Indus, between Hyderabad and Jamshoro in Sindh, was completed in 1955. It is also called the Ghulam Muhammad Barrage, after the Governor-General of the time, and it irrigates lower Sindh."
+ },
+ {
+  "question": "Where is Naran?",
+  "old": "Naran is in Mansehra.",
+  "new": "Naran is a town in the Kaghan Valley, Mansehra district, Khyber Pakhtunkhwa. It is the base for visiting Lake Saiful Muluk and Babusar Pass."
+ },
+ {
+  "question": "Which is the main town of Baltistan?",
+  "old": "It lies on the Indus.",
+  "new": "Skardu, on the Indus River, is the main town of Baltistan in Gilgit-Baltistan. It is the gateway to K2 and the other Karakoram peaks, and to the Deosai Plains and Shangrila Lake."
+ },
+ {
+  "question": "Where is BUITEMS?",
+  "old": "BUITEMS is in Quetta.",
+  "new": "BUITEMS, the Balochistan University of Information Technology, Engineering and Management Sciences, is a public university in Quetta, the capital of Balochistan."
+ },
+ {
+  "question": "Which of these institutions is in Quetta?",
+  "old": "BUITEMS is in Quetta.",
+  "new": "BUITEMS (Balochistan University of Information Technology, Engineering and Management Sciences) is in Quetta. The University of Balochistan is also in Quetta."
+ },
+ {
+  "question": "What was the name of Quaid-e-Azam's wife?",
+  "old": "They married in 1918.",
+  "new": "Quaid-e-Azam married Rattanbai Petit (Ruttie), daughter of the Parsi businessman Sir Dinshaw Petit, in April 1918 after she embraced Islam and took the name Maryam. They had one daughter, Dina. Ruttie died in 1929."
+ },
+ {
+  "question": "Choose the correct preposition: \"He has been absent ___ school for a week.\"",
+  "old": "\"Absent\" takes \"from\".",
+  "new": "\"Absent\" is followed by \"from\": absent from school, absent from the meeting. (\"Present\", by contrast, takes \"at\": present at the meeting.)"
+ },
+ {
+  "question": "Choose the correct preposition: \"He is addicted ___ smoking.\"",
+  "old": "\"Addicted\" takes \"to\".",
+  "new": "\"Addicted\" is followed by \"to\": addicted to smoking, addicted to drugs. Because \"to\" here is a preposition, any verb after it takes the -ing form."
+ },
+ {
+  "question": "Choose the correct preposition: \"All employees must comply ___ the regulations.\"",
+  "old": "\"Comply\" takes \"with\".",
+  "new": "\"Comply\" is followed by \"with\": comply with the rules, comply with an order. The noun works the same way: compliance with the regulations."
+ },
+ {
+  "question": "Choose the correct preposition: \"Every retired employee is entitled ___ a pension.\"",
+  "old": "\"Entitled\" takes \"to\".",
+  "new": "\"Entitled\" is followed by \"to\": entitled to a pension, entitled to leave. It means having a right to something."
+ },
+ {
+  "question": "Choose the correct preposition: \"The workers objected ___ the new rules.\"",
+  "old": "\"Object to\" something.",
+  "new": "\"Object\" is followed by \"to\": object to the rules, object to a decision. Because \"to\" is a preposition here, a verb after it takes -ing: I object to being treated like this."
+ },
+ {
+  "question": "What is the comparative of \"little\" (in quantity)?",
+  "old": "little – less – least.",
+  "new": "For quantity, \"little\" compares as little – less – least: There is less water today. (When \"little\" means small in size, it compares as little – smaller – smallest.)"
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"He drunk a glass of milk.\"",
+  "old": "Drink – drank – drunk.",
+  "new": "\"Drink\" is irregular: drink – drank – drunk. The simple past is \"drank\" (He drank a glass of milk). \"Drunk\" is the past participle and needs have/has/had (He has drunk his milk)."
+ },
+ {
+  "question": "Fill in the blank: He is ___ heir to a large fortune.",
+  "old": "\"Heir\" has a silent h.",
+  "new": "\"Heir\" begins with a silent h, so it starts with a vowel sound and takes \"an\": an heir. The same applies to an hour, an honest man and an honour."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Sombre\".",
+  "old": "\"Sombre\" means gloomy.",
+  "new": "Sombre means dark, gloomy or serious in mood: a sombre atmosphere at the funeral. It can also describe dull, dark colours."
+ },
+ {
+  "question": "How many colours make up the visible spectrum of white light?",
+  "old": "Remembered as VIBGYOR.",
+  "new": "White light splits into seven colours: violet, indigo, blue, green, yellow, orange and red, remembered as VIBGYOR. Newton showed this with a glass prism; a rainbow forms the same way in raindrops."
+ },
+ {
+  "question": "Which acid is found in tamarind (imli) and grapes?",
+  "old": "It gives a sour taste.",
+  "new": "Tartaric acid gives tamarind (imli) and grapes their sour taste. Cream of tartar, used in baking, comes from it. Citric acid is found in citrus fruits, and malic acid in apples."
+ },
+ {
+  "question": "How many legs does a spider have?",
+  "old": "Spiders are arachnids.",
+  "new": "Spiders have eight legs because they are arachnids, not insects. Insects have six legs and three body parts; spiders have two body parts and no antennae or wings."
+ },
+ {
+  "question": "A fruit develops from the:",
+  "old": "It protects the seeds.",
+  "new": "After fertilisation, the ovary of a flower develops into the fruit, and the ovules inside it become the seeds. The fruit protects the seeds and helps scatter them."
+ },
+ {
+  "question": "Which is the smallest bone in the human body?",
+  "old": "It is about 3 mm long.",
+  "new": "The stapes (stirrup), in the middle ear, is the smallest bone in the body at about 3 mm. Together with the malleus and incus, it passes sound vibrations from the eardrum to the inner ear. The femur (thigh bone) is the longest."
+ },
+ {
+  "question": "Which mineral is part of haemoglobin?",
+  "old": "It helps carry oxygen.",
+  "new": "Iron is at the centre of each haem group in haemoglobin, and it is the iron that binds oxygen. A lack of iron leads to iron-deficiency anaemia, causing tiredness and pale skin."
+ },
+ {
+  "question": "Which stimulant is found in tea and coffee?",
+  "old": "It reduces sleepiness.",
+  "new": "Caffeine is a stimulant found in tea, coffee, cola drinks and chocolate. It blocks the brain chemical that causes drowsiness, so it makes people feel more alert. Too much can cause sleeplessness and a fast heartbeat."
+ },
+ {
+  "question": "Triton is a moon of which planet?",
+  "old": "Triton orbits Neptune.",
+  "new": "Triton is Neptune's largest moon. It orbits backwards (in the opposite direction to Neptune's spin), which suggests it was a captured object from the Kuiper Belt."
+ },
+ {
+  "question": "Which of these is a moon of Neptune?",
+  "old": "Triton orbits Neptune.",
+  "new": "Triton is Neptune's largest moon. Titan belongs to Saturn, Ganymede to Jupiter and Miranda to Uranus."
+ },
+ {
+  "question": "Miranda is a moon of which planet?",
+  "old": "Miranda orbits Uranus.",
+  "new": "Miranda is one of the five main moons of Uranus and has an unusually jumbled surface of cliffs and grooves. Uranus's moons are mostly named after characters from Shakespeare and Alexander Pope."
+ },
+ {
+  "question": "Which of these is a moon of Uranus?",
+  "old": "Miranda orbits Uranus.",
+  "new": "Miranda is a moon of Uranus. Uranus's moons are named after characters in Shakespeare and Pope, such as Titania, Oberon, Ariel and Miranda."
+ },
+ {
+  "question": "The coils at the back of a refrigerator feel warm because they:",
+  "old": "This is the condenser.",
+  "new": "A refrigerator works by moving heat from inside the cabinet to the outside. The refrigerant absorbs heat inside, is compressed, and gives that heat out through the condenser coils at the back, which is why they feel warm."
+ },
+ {
+  "question": "A pressure cooker has a safety valve and a whistle that:",
+  "old": "Never block the valve.",
+  "new": "A pressure cooker raises the pressure inside, which raises the boiling point of water above 100 °C so food cooks faster. The whistle and safety valve let out extra steam so the pressure never becomes dangerous."
+ },
+ {
+  "question": "Which animal's calf did the Children of Israel worship while Hazrat Musa (AS) was away?",
+  "old": "It was made by Samiri.",
+  "new": "While Hazrat Musa (AS) was on Mount Tur for 40 nights, Samiri made a golden calf from the people's ornaments, and many of the Children of Israel worshipped it. The story is told in Surah Ta-Ha (20:85–97)."
+ },
+ {
+  "question": "Which was the last expedition led by the Holy Prophet (PBUH)?",
+  "old": "It took place in 9 AH.",
+  "new": "The expedition to Tabuk in 9 AH, against the Byzantine (Roman) Empire, was the last one the Holy Prophet (PBUH) led in person. The Byzantine army did not come out to fight, and several tribes on the way made treaties with the Muslims."
+ },
+ {
+  "question": "What is meant by \"Tahara\"?",
+  "old": "Tahara: Ritual purity.",
+  "new": "Tahara means ritual purity: being clean of physical impurity (najasah) and of the states that require wudu or ghusl. It is a condition for salah. A hadith says, \"Purity is half of faith\" (Sahih Muslim)."
+ },
+ {
+  "question": "What is the name for \"Ritual purity\"?",
+  "old": "Tahara: Ritual purity.",
+  "new": "The Islamic term for ritual purity is Tahara. It is achieved through wudu (ablution), ghusl (full bath) or tayammum (dry ablution) when water is not available."
+ },
+ {
+  "question": "The Muslims of Madinah who welcomed and helped the emigrants are called:",
+  "old": "Ansar means \"helpers\".",
+  "new": "Ansar means \"helpers\". It refers to the Muslims of Madinah, from the Aws and Khazraj tribes, who welcomed and supported the Muhajirun, the emigrants from Makkah. The Holy Prophet (PBUH) paired them as brothers (Mu'akhat)."
+ },
+ {
+  "question": "A \"Sahabi\" (companion) is a person who:",
+  "old": "The plural is Sahabah.",
+  "new": "A Sahabi (companion) is someone who met the Holy Prophet (PBUH) while believing in him, and died as a Muslim. The plural is Sahabah. Those who came after them and met a companion are called Tabi'in."
+ },
+ {
+  "question": "A \"Tabi'i\" (successor) is a Muslim who:",
+  "old": "The plural is Tabi'in.",
+  "new": "A Tabi'i (successor) is a Muslim who met at least one companion (Sahabi) of the Holy Prophet (PBUH) but did not meet the Prophet himself. The generation after them is called Taba' al-Tabi'in."
+ },
+ {
+  "question": "The consensus of qualified Muslim scholars on a matter is called:",
+  "old": "Ijma' means consensus.",
+  "new": "Ijma' means the consensus of qualified Muslim scholars of an age on a religious matter. It is the third source of Islamic law, after the Quran and the Sunnah; the fourth is Qiyas (analogy)."
+ },
+ {
+  "question": "The People of Madyan were destroyed after rejecting which prophet, who told them to give full weight and measure?",
+  "old": "They cheated in trade.",
+  "new": "Hazrat Shu'aib (AS) was sent to the people of Madyan, who cheated in trade by giving short weight and measure. They rejected him and were destroyed by a punishment from Allah. The story appears in Surah Al-A'raf and Surah Hud."
+ },
+ {
+  "question": "According to Surah Al-Anfal (8:41), what share of the spoils of war (Khums) goes to Allah, the Prophet and those in need?",
+  "old": "Khums means one-fifth.",
+  "new": "Surah Al-Anfal (8:41) says that one-fifth (khums) of the spoils of war belongs to Allah and the Messenger, his near relatives, orphans, the needy and travellers. The remaining four-fifths went to the fighters."
+ },
+ {
+  "question": "Where is Rush Lake?",
+  "old": "Rush Lake is in Nagar.",
+  "new": "Rush Lake is a high-altitude lake in Nagar district, Gilgit-Baltistan, at about 4,700 m near Rush Peak and the Miar Glacier. It is one of the highest alpine lakes in the world and is reached by a trek from Nagar."
+ },
+ {
+  "question": "Which lake is in Nagar?",
+  "old": "Rush Lake is in Nagar.",
+  "new": "Rush Lake is in Nagar district, Gilgit-Baltistan. At around 4,700 m it is among the highest lakes in the world and gives views of the peaks of the Karakoram, including Spantik."
+ },
+ {
+  "question": "Sports goods is a famous industry/landmark of which place?",
+  "old": "Sports goods: Sialkot.",
+  "new": "Sialkot is world-famous for hand-stitched footballs and other sports goods, as well as surgical instruments and leather goods. Footballs made in Sialkot have been used in FIFA World Cups."
+ },
+ {
+  "question": "Electric fans is a famous industry/landmark of which place?",
+  "old": "Electric fans: Gujrat.",
+  "new": "Gujrat, in Punjab, is Pakistan's main centre for making electric fans, and it is also known for furniture and pottery."
+ },
+ {
+  "question": "Which industry is Gujrat famous for?",
+  "old": "Electric fans: Gujrat.",
+  "new": "Gujrat is famous for manufacturing electric fans, along with furniture and pottery. (Do not confuse it with Gujranwala, which is known for metal and steel goods.)"
+ },
+ {
+  "question": "The Lansdowne Bridge at Sukkur spans the:",
+  "old": "It was opened in 1889.",
+  "new": "The Lansdowne Bridge spans the Indus between Rohri and Sukkur. Opened in 1889, it was one of the longest rigid steel bridges in the world when built, and it carried the railway across the river."
+ },
+ {
+  "question": "Ziarat Residency, a national monument, was badly damaged in an attack in:",
+  "old": "It was later restored.",
+  "new": "The Ziarat Residency in Balochistan, where Quaid-e-Azam spent his last weeks in 1948, was set on fire in a militant attack in June 2013. It was restored and reopened as a national monument."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Karimabad?",
+  "old": "Karimabad is in Hunza.",
+  "new": "Karimabad is the main town of central Hunza, in Hunza district, Gilgit-Baltistan. It is famous for the old Baltit Fort and its views of Rakaposhi and Ultar Sar peaks."
+ },
+ {
+  "question": "Which is the largest desert of Pakistan?",
+  "old": "It extends into India.",
+  "new": "The Thar Desert, in south-eastern Sindh (Tharparkar and nearby districts), is Pakistan's largest desert and extends into India. Thar also has large coal reserves. Other deserts include Cholistan, Thal and Kharan."
+ },
+ {
+  "question": "Which national body registers citizens and issues computerised national identity cards?",
+  "old": "It was set up in 2000.",
+  "new": "NADRA, the National Database and Registration Authority, set up in 2000, registers citizens and issues computerised national identity cards (CNICs), B-forms and other documents."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Minimarg?",
+  "old": "Minimarg is in Astore.",
+  "new": "Minimarg is a valley in Astore district, Gilgit-Baltistan, close to the Line of Control. It is known for its green meadows and Rainbow Lake."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is very sensitive ___ criticism.\"",
+  "old": "\"Sensitive\" takes \"to\".",
+  "new": "\"Sensitive\" is followed by \"to\": sensitive to criticism, sensitive to light, sensitive to other people's feelings."
+ },
+ {
+  "question": "Choose the correct preposition: \"There is no cure ___ this disease yet.\"",
+  "old": "A cure \"for\" a disease.",
+  "new": "We speak of a \"cure for\" a disease, a \"remedy for\" a problem and a \"solution to\" a problem. So: There is no cure for this disease yet."
+ },
+ {
+  "question": "Choose the correct preposition: \"Your answer is similar ___ mine.\"",
+  "old": "\"Similar to\" something.",
+  "new": "\"Similar\" is followed by \"to\": similar to mine. (Do not say \"similar with\" or \"similar than\".) In contrast, \"different\" is usually followed by \"from\"."
+ },
+ {
+  "question": "What is the past participle of \"seek\"?",
+  "old": "seek – sought – sought.",
+  "new": "\"Seek\" is irregular: seek – sought – sought. Example: He has sought advice from a lawyer. Similar verbs include buy – bought, think – thought, bring – brought."
+ },
+ {
+  "question": "Fill in the blank: Everyone in the class ___ present today.",
+  "old": "\"Everyone\" is singular.",
+  "new": "\"Everyone\" means each person taken individually, so it takes a singular verb: Everyone in the class is present today. The same applies to everybody, anyone, someone and no one."
+ },
+ {
+  "question": "Fill in the blank: Somebody ___ left the gate open.",
+  "old": "\"Somebody\" is singular.",
+  "new": "\"Somebody\" is singular, so it takes \"has\", not \"have\": Somebody has left the gate open. Indefinite pronouns like somebody, everybody and nobody are all singular."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Steadfast\".",
+  "old": "\"Steadfast\" means firm.",
+  "new": "Steadfast means firm, loyal and unwavering: steadfast in his faith, a steadfast friend. Its opposite is wavering or fickle."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Verify\".",
+  "old": "\"Verify\" means confirm.",
+  "new": "To verify is to confirm that something is true or correct by checking it: verify the facts, verify a person's identity. The noun is verification."
+ },
+ {
+  "question": "The acceleration due to gravity on the Earth's surface is about:",
+  "old": "It is represented by g.",
+  "new": "Near the Earth's surface, a falling object speeds up by about 9.8 m/s every second, so g ≈ 9.8 m/s² (often rounded to 10). On the Moon it is about one-sixth of this, about 1.6 m/s²."
+ },
+ {
+  "question": "Which is the hardest natural substance?",
+  "old": "It is a form of carbon.",
+  "new": "Diamond is the hardest natural substance, scoring 10 on the Mohs scale. It is pure carbon, with each atom strongly bonded to four others in a rigid 3-D network. It is used in cutting and drilling tools."
+ },
+ {
+  "question": "Which is the largest gland in the human body?",
+  "old": "It weighs about 1.5 kg.",
+  "new": "The liver is the largest gland in the body, weighing about 1.5 kg in adults. It makes bile, stores glycogen, removes toxins from the blood and makes many proteins. The skin is the largest organ overall."
+ },
+ {
+  "question": "The largest part of the human brain, responsible for thinking and memory, is the:",
+  "old": "It has two hemispheres.",
+  "new": "The cerebrum is the largest part of the brain. It is divided into left and right hemispheres and controls thinking, memory, speech, the senses and voluntary movement. The cerebellum controls balance, and the medulla controls breathing and heartbeat."
+ },
+ {
+  "question": "Which cells in the retina allow us to see colours?",
+  "old": "Rods work in dim light.",
+  "new": "Cones are retina cells that work in bright light and detect colour; there are three types, sensitive to red, green and blue light. Rods work in dim light but do not detect colour. Colour blindness is due to faulty cones."
+ },
+ {
+  "question": "Hepatitis B spreads mainly through:",
+  "old": "A vaccine is available.",
+  "new": "Hepatitis B is a virus that attacks the liver. It spreads through infected blood and body fluids: unsafe injections, reused razors or needles, unscreened blood, sexual contact, and from mother to baby at birth. A safe vaccine prevents it."
+ },
+ {
+  "question": "The addictive substance in tobacco is:",
+  "old": "It makes quitting hard.",
+  "new": "Nicotine is the addictive drug in tobacco. It acts on the brain's reward system within seconds, so smokers crave more. Most of the harm from smoking, such as cancer, comes from tar and other chemicals in the smoke."
+ },
+ {
+  "question": "Fats are broken down in digestion into:",
+  "old": "Lipase enzymes do this.",
+  "new": "In the small intestine, bile breaks fats into tiny droplets, and lipase enzymes (mainly from the pancreas) then break them down into fatty acids and glycerol, which can be absorbed."
+ },
+ {
+  "question": "Jane Goodall became famous for her long study of:",
+  "old": "She worked in Tanzania.",
+  "new": "Jane Goodall studied wild chimpanzees in Gombe, Tanzania, from 1960. She discovered that chimpanzees make and use tools and have complex social lives, and she became a leading campaigner for conservation."
+ },
+ {
+  "question": "A fathom is a unit used to measure the:",
+  "old": "One fathom is six feet.",
+  "new": "A fathom is a unit for measuring the depth of water, equal to six feet (about 1.83 m). It was based on the span of a man's outstretched arms and is still used on nautical charts."
+ },
+ {
+  "question": "One hectare is equal to:",
+  "old": "It is about 2.47 acres.",
+  "new": "A hectare is 10,000 square metres: a square 100 m by 100 m. It equals about 2.47 acres, and 100 hectares make one square kilometre."
+ },
+ {
+  "question": "Which description fits Mars?",
+  "old": "Mars: The \"Red Planet\".",
+  "new": "Mars is called the \"Red Planet\" because its surface is covered in iron oxide (rust) dust, which gives it a reddish colour. It is the fourth planet from the Sun."
+ },
+ {
+  "question": "Which planet is described as: The \"Red Planet\"?",
+  "old": "Mars: The \"Red Planet\".",
+  "new": "Mars is known as the Red Planet because iron oxide (rust) in its soil and dust makes it look red. It has two small moons, Phobos and Deimos."
+ },
+ {
+  "question": "Olympus Mons, the tallest volcano in the solar system, is on:",
+  "old": "It is about 22 km high.",
+  "new": "Olympus Mons on Mars is the tallest volcano in the Solar System, about 22 km high, roughly two and a half times the height of Mount Everest. Its base is about as wide as Pakistan's Punjab province."
+ },
+ {
+  "question": "On which planet is a day longer than its year?",
+  "old": "It rotates very slowly.",
+  "new": "Venus spins so slowly that one rotation takes about 243 Earth days, while one orbit of the Sun takes about 225 days, so its day is longer than its year. It also spins backwards compared with most planets."
+ },
+ {
+  "question": "The chemical formula of ozone is:",
+  "old": "It is a form of oxygen.",
+  "new": "Ozone is a molecule of three oxygen atoms, O₃; ordinary oxygen is O₂. The ozone layer in the stratosphere absorbs most of the Sun's harmful ultraviolet (UV) radiation."
+ },
+ {
+  "question": "Dust on solar panels:",
+  "old": "Regular cleaning helps.",
+  "new": "A layer of dust blocks some of the sunlight reaching the solar cells, so the panels produce less electricity. In dusty places, regular cleaning keeps output up."
+ },
+ {
+  "question": "Who was the first African American President of the United States?",
+  "old": "He took office in 2009.",
+  "new": "Barack Obama became the first African American President of the United States in January 2009 and served two terms, until 2017. He won the Nobel Peace Prize in 2009."
+ },
+ {
+  "question": "Who was the first bowler to take 500 Test wickets?",
+  "old": "He reached 500 in 2001.",
+  "new": "West Indies fast bowler Courtney Walsh became the first bowler to take 500 Test wickets, in March 2001 against South Africa. He finished his career with 519 wickets."
+ },
+ {
+  "question": "What was Pakistan's first motorway?",
+  "old": "The M-2 opened in 1997.",
+  "new": "The M-2 motorway between Lahore and Islamabad, opened in 1997, was Pakistan's first motorway and one of the first in South Asia. It is about 367 km long and crosses the Salt Range."
+ },
+ {
+  "question": "How many fard rak'ahs are there in Asr prayer?",
+  "old": "Asr has 4 fard rak'ahs.",
+  "new": "Asr prayer has 4 fard rak'ahs. The daily fard rak'ahs are: Fajr 2, Zuhr 4, Asr 4, Maghrib 3 and Isha 4, making 17 in total."
+ },
+ {
+  "question": "The Battle of Nahawand is called \"Fath al-Futuh\" (Victory of Victories) because it:",
+  "old": "It was fought in 21 AH.",
+  "new": "The Battle of Nahawand (21 AH / 642 CE), in the caliphate of Hazrat Umar (RA), destroyed the last large army of the Sasanian Persian Empire. Persia could no longer resist, so the battle is called Fath al-Futuh, the Victory of Victories."
+ },
+ {
+  "question": "On which date is/was the Eid-ul-Fitr?",
+  "old": "Eid-ul-Fitr: 1 Shawwal.",
+  "new": "Eid-ul-Fitr is celebrated on 1 Shawwal, the day after Ramadan ends. Fasting on that day is forbidden, and Sadaqat-ul-Fitr must be paid before the Eid prayer."
+ },
+ {
+  "question": "Which occasion falls on 1 Shawwal?",
+  "old": "Eid-ul-Fitr: 1 Shawwal.",
+  "new": "1 Shawwal is Eid-ul-Fitr, which marks the end of the month of fasting. Eid-ul-Adha falls on 10 Dhul Hijjah."
+ },
+ {
+  "question": "In which city is Masjid al-Haram?",
+  "old": "It surrounds the Kaaba.",
+  "new": "Masjid al-Haram, the Sacred Mosque, is in Makkah and surrounds the Kaaba. It is the holiest mosque in Islam; Masjid an-Nabawi in Madinah is second and Masjid al-Aqsa in Jerusalem is third."
+ },
+ {
+  "question": "In Islamic law, what does \"Haram\" mean?",
+  "old": "Haram means: Forbidden.",
+  "new": "In Islamic law, haram means forbidden: something whose doing earns sin and punishment, such as drinking alcohol or eating pork. Its opposite is halal (permitted). Makruh means disliked but not forbidden."
+ },
+ {
+  "question": "Which ruling is defined as \"Forbidden\"?",
+  "old": "Haram means: Forbidden.",
+  "new": "The ruling for something forbidden is haram. The five rulings of Islamic law are: fard/wajib (obligatory), mustahab (recommended), mubah (permitted), makruh (disliked) and haram (forbidden)."
+ },
+ {
+  "question": "Mahr is:",
+  "old": "It is the wife's right.",
+  "new": "Mahr is the gift, usually money or property, that a husband must give his wife at marriage. It belongs to her alone and is her right under Islamic law; the Quran commands it in Surah An-Nisa (4:4)."
+ },
+ {
+  "question": "The boycott document hung in the Kaaba against the Banu Hashim was found to have been eaten by:",
+  "old": "The boycott then ended.",
+  "new": "The Quraysh boycotted the Banu Hashim for about three years, confining them in the valley of Shi'b Abi Talib. When the boycott document hung in the Kaaba was examined, termites had eaten all of it except the words \"Bismika Allahumma\" (in Your name, O Allah), and the boycott ended."
+ },
+ {
+  "question": "Which companion was the first to shoot an arrow in the path of Allah?",
+  "old": "He was a famous archer.",
+  "new": "Hazrat Sa'd bin Abi Waqqas (RA), one of the ten promised Paradise, was the first to shoot an arrow in the path of Allah. He was a famous archer, and he later commanded the Muslim army at the Battle of Qadisiyyah against Persia."
+ },
+ {
+  "question": "Which woman companion died during the first naval expedition, to Cyprus, as the Prophet (PBUH) had foretold?",
+  "old": "Her grave is in Cyprus.",
+  "new": "Hazrat Umm Haram (RA) joined the first Muslim naval expedition, to Cyprus, around 28 AH, as the Holy Prophet (PBUH) had foretold. She fell from her mount and died there. Her tomb near Larnaca, Cyprus, is known as Hala Sultan Tekke."
+ },
+ {
+  "question": "At the siege of Ta'if, the Muslims used which weapon for the first time?",
+  "old": "Ta'if had strong walls.",
+  "new": "At the siege of Ta'if in 8 AH, the Muslims used the catapult (manjaniq) for the first time, against the city's strong walls. The siege was lifted, and the people of Ta'if accepted Islam the following year."
+ },
+ {
+  "question": "Who founded the Safavid dynasty in Iran?",
+  "old": "It was founded in 1501.",
+  "new": "Shah Ismail I founded the Safavid dynasty in 1501 and made Twelver Shi'ism the state religion of Iran. The Safavids ruled until 1736; Isfahan was their famous capital under Shah Abbas I."
+ },
+ {
+  "question": "The tragedy of Karbala took place during the rule of:",
+  "old": "It took place in 61 AH.",
+  "new": "The tragedy of Karbala took place on 10 Muharram 61 AH (680 CE), during the rule of Yazid bin Mu'awiya. Hazrat Imam Husain (RA) and many of his family and companions were martyred after refusing to pledge allegiance to Yazid."
+ },
+ {
+  "question": "Surah Al-Jinn describes a group of jinn who:",
+  "old": "Surah Al-Jinn (72:1–2).",
+  "new": "Surah Al-Jinn (72:1–2) describes a group of jinn who heard the Quran being recited, recognised it as guidance, and believed in Allah. A similar event is described in Surah Al-Ahqaf (46:29–31)."
+ },
+ {
+  "question": "Allama Iqbal was born on 9 November of which year?",
+  "old": "He was born in Sialkot.",
+  "new": "Allama Muhammad Iqbal was born on 9 November 1877 in Sialkot. The day is marked as Iqbal Day. He died in Lahore on 21 April 1938 and is buried beside the Badshahi Mosque."
+ },
+ {
+  "question": "Quaid-e-Azam was born on 25 December of which year?",
+  "old": "He was born in Karachi.",
+  "new": "Quaid-e-Azam Muhammad Ali Jinnah was born on 25 December 1876 in Karachi, at Wazir Mansion. The day is a public holiday in Pakistan."
+ },
+ {
+  "question": "Which is the highest peak in Balochistan?",
+  "old": "Zarghun is near Quetta.",
+  "new": "Zarghun Ghar, at about 3,578 m, is the highest peak in Balochistan. It lies near Quetta and is known for its juniper forests."
+ },
+ {
+  "question": "Ruby is found mainly at/in:",
+  "old": "Ruby is found at Hunza.",
+  "new": "Hunza, in Gilgit-Baltistan, is known for its rubies, which form in marble rock in the Karakoram. Gilgit-Baltistan is also rich in other gemstones, such as aquamarine, topaz and tourmaline."
+ },
+ {
+  "question": "Which of these is found at Hunza?",
+  "old": "Ruby is found at Hunza.",
+  "new": "Rubies are mined in Hunza, in Gilgit-Baltistan. The region also produces aquamarine, topaz and tourmaline."
+ },
+ {
+  "question": "Leather tanning is a famous industry/landmark of which place?",
+  "old": "Leather tanning: Kasur.",
+  "new": "Kasur, in Punjab near the Indian border, is known for its leather tanning industry. It is also famous as the resting place of the Sufi poet Bulleh Shah and for its fried fish and \"Kasuri methi\"."
+ },
+ {
+  "question": "Which industry is Kasur famous for?",
+  "old": "Leather tanning: Kasur.",
+  "new": "Kasur is a major centre of leather tanning in Pakistan. It is also known for the shrine of Bulleh Shah and for Kasuri methi (dried fenugreek leaves)."
+ },
+ {
+  "question": "Which is the second-largest city of Pakistan?",
+  "old": "Karachi is the largest.",
+  "new": "Lahore, the capital of Punjab, is Pakistan's second-largest city after Karachi. It is famous for Mughal landmarks such as the Badshahi Mosque, the Lahore Fort and the Shalimar Gardens."
+ },
+ {
+  "question": "Faisalabad was renamed after:",
+  "old": "It was renamed in 1979.",
+  "new": "Faisalabad was originally called Lyallpur, after Sir James Lyall, a British Lieutenant-Governor of Punjab. It was renamed to honour King Faisal of Saudi Arabia, a close friend of Pakistan. It is a major textile centre."
+ },
+ {
+  "question": "Where is Shogran?",
+  "old": "Shogran is in Mansehra.",
+  "new": "Shogran is a hill station in the Kaghan Valley, Mansehra district, Khyber Pakhtunkhwa. It is the starting point for the meadows of Siri Paye."
+ },
+ {
+  "question": "Who was the first Chief Minister of Sindh after independence?",
+  "old": "He took office in 1947.",
+  "new": "Muhammad Ayub Khuhro was Chief Minister of Sindh at independence in 1947. He was one of the main Sindhi leaders of the Pakistan Movement and served as Chief Minister three times."
+ },
+ {
+  "question": "Who was the first Governor of Balochistan as a province?",
+  "old": "He took office in 1972.",
+  "new": "When Balochistan became a full province in 1970, Mir Ghaus Bakhsh Bizenjo, of the National Awami Party, became its first Governor in 1972."
+ },
+ {
+  "question": "Who was the first Chief Minister of Balochistan?",
+  "old": "He took office in 1972.",
+  "new": "Sardar Attaullah Mengal, of the National Awami Party, became the first elected Chief Minister of Balochistan in 1972. His government was dismissed by the federal government in 1973."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Altit Fort?",
+  "old": "Altit Fort is in Hunza.",
+  "new": "Altit Fort, in Hunza district, is about 900 years old, making it one of the oldest buildings in Gilgit-Baltistan. It stands above the Hunza River near Karimabad and has been restored as a museum."
+ },
+ {
+  "question": "Before 2009, Gilgit-Baltistan was officially called:",
+  "old": "It was renamed in 2009.",
+  "new": "Until 2009 the region was called the Northern Areas. The Gilgit-Baltistan (Empowerment and Self-Governance) Order of 2009 renamed it Gilgit-Baltistan and gave it its own assembly and Chief Minister."
+ },
+ {
+  "question": "Daman-e-Koh is a famous viewpoint on the:",
+  "old": "It overlooks Islamabad.",
+  "new": "Daman-e-Koh is a viewpoint and garden on the Margalla Hills, north of Islamabad. It gives a panoramic view of the city and the Faisal Mosque."
+ },
+ {
+  "question": "Rawalakot is the main town of which district?",
+  "old": "Banjosa Lake is nearby.",
+  "new": "Rawalakot, in Azad Jammu and Kashmir, is the headquarters of Poonch district. Banjosa Lake and Toli Pir are popular tourist spots nearby."
+ },
+ {
+  "question": "Allama Iqbal Open University is known as the first open university in:",
+  "old": "It was founded in 1974.",
+  "new": "Allama Iqbal Open University in Islamabad, founded in 1974, was the first open university in Asia and the second in the world after the UK's Open University. It teaches mainly through distance learning."
+ },
+ {
+  "question": "Cadet College Hasan Abdal is notable as:",
+  "old": "It was founded in 1954.",
+  "new": "Cadet College Hasan Abdal, in Attock district, was founded in 1954 and was Pakistan's first cadet college. It prepares students for careers in the armed forces and other fields."
+ },
+ {
+  "question": "Pakistan's national airline is:",
+  "old": "It was founded in 1955.",
+  "new": "Pakistan International Airlines (PIA) was formed in 1955 by taking over Orient Airways. In the 1960s it was among the leading airlines in Asia, and it helped set up Emirates airline in 1985."
+ },
+ {
+  "question": "Which institution regulates television and radio channels?",
+  "old": "It was created in 2002.",
+  "new": "PEMRA, the Pakistan Electronic Media Regulatory Authority, was set up in 2002. It licenses and regulates private television channels and FM radio stations in Pakistan."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Nagar Khas?",
+  "old": "Nagar Khas is in Nagar.",
+  "new": "Nagar Khas is the main town of Nagar district, Gilgit-Baltistan, across the Hunza River from Karimabad. The former Nagar state was ruled by its own Mirs until 1974."
+ },
+ {
+  "question": "The classic PTV drama \"Tanhaiyan\" was written by:",
+  "old": "It first aired in 1985.",
+  "new": "\"Tanhaiyan\" (1985), a PTV drama about two sisters, was written by Haseena Moin and is one of the most loved serials in Pakistan. She also wrote \"Ankahi\" and \"Dhoop Kinare\"."
+ },
+ {
+  "question": "The Federal Board of Revenue (FBR) was previously called the:",
+  "old": "It was renamed in 2007.",
+  "new": "Until 2007, the Federal Board of Revenue was called the Central Board of Revenue (CBR). It collects federal taxes such as income tax, sales tax and customs duty."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is proficient ___ French.\"",
+  "old": "\"Proficient\" takes \"in\".",
+  "new": "\"Proficient\" is followed by \"in\": proficient in French, proficient in mathematics. It means skilled and competent at something."
+ },
+ {
+  "question": "Choose the correct preposition: \"He is not interested ___ politics.\"",
+  "old": "\"Interested\" takes \"in\".",
+  "new": "\"Interested\" is followed by \"in\": interested in politics. If a verb follows, use -ing: interested in learning. The noun is \"interest in\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"She has a passion ___ music.\"",
+  "old": "\"Passion for\" something.",
+  "new": "\"Passion\" is followed by \"for\": a passion for music, a passion for cricket. Similarly: love for, fondness for, enthusiasm for."
+ },
+ {
+  "question": "Choose the correct preposition: \"The road runs parallel ___ the railway line.\"",
+  "old": "\"Parallel to\" something.",
+  "new": "\"Parallel\" is followed by \"to\" (or \"with\"): The road runs parallel to the railway line. Parallel lines never meet."
+ },
+ {
+  "question": "What is the past tense of \"teach\"?",
+  "old": "teach – taught – taught.",
+  "new": "\"Teach\" is irregular: teach – taught – taught. Example: She taught English for twenty years. Do not confuse it with \"learn\"."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"He has been laying in bed all morning.\"",
+  "old": "\"Lie\" (recline) → lying.",
+  "new": "\"Lie\" (to recline) becomes \"lying\", while \"lay\" (to put something down) becomes \"laying\". A person lies in bed, so the correct form is \"has been lying in bed\"."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"She has wrote three letters.\"",
+  "old": "Write – wrote – written.",
+  "new": "After has/have/had, the past participle is used. \"Write\" is irregular: write – wrote – written. So \"She has written three letters\" is correct."
+ },
+ {
+  "question": "Fill in the blank: These trousers are too ___ around the waist.",
+  "old": "\"Loose\" means not tight.",
+  "new": "\"Loose\" (one o) is an adjective meaning not tight: loose trousers. \"Lose\" (rhymes with \"choose\") is a verb meaning to misplace or fail to win."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Hinder\".",
+  "old": "\"Hinder\" means obstruct.",
+  "new": "To hinder is to obstruct or delay: Bad weather hindered the rescue work. The noun is hindrance."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Benevolent\".",
+  "old": "\"Benevolent\" means kind.",
+  "new": "Benevolent means kind, generous and wishing good for others: a benevolent ruler. Its opposite is malevolent (wishing harm)."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Deceive\".",
+  "old": "\"Deceive\" means mislead.",
+  "new": "To deceive is to mislead someone by making them believe something false: He deceived his customers. The noun is deception or deceit."
+ },
+ {
+  "question": "A sharp knife cuts better than a blunt one because it:",
+  "old": "Pressure = force ÷ area.",
+  "new": "Pressure = force ÷ area. A sharp knife has a very thin edge, so the same push acts on a much smaller area, producing much greater pressure and cutting easily. A blunt knife spreads the force over a wider area."
+ },
+ {
+  "question": "What is the chemical symbol of Tin?",
+  "old": "The symbol of Tin is Sn.",
+  "new": "Tin's symbol, Sn, comes from its Latin name, stannum. Other symbols from Latin include Fe (iron, ferrum), Pb (lead, plumbum), Cu (copper, cuprum) and Ag (silver, argentum)."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Sn\"?",
+  "old": "The symbol of Tin is Sn.",
+  "new": "Sn is the symbol for tin, from the Latin \"stannum\". Tin resists rusting and is used to coat steel cans (tinplate) and in solder."
+ },
+ {
+  "question": "In a cactus, the leaves are modified into:",
+  "old": "This reduces water loss.",
+  "new": "In a cactus the leaves are reduced to spines, which cuts water loss through transpiration and protects the plant from animals. The green, fleshy stem takes over photosynthesis and stores water."
+ },
+ {
+  "question": "Bile is stored in the:",
+  "old": "It is made in the liver.",
+  "new": "Bile is made in the liver and stored and concentrated in the gall bladder. After a fatty meal, the gall bladder releases bile into the small intestine, where it breaks fats into small droplets for digestion."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Eczema?",
+  "old": "Eczema affects the skin.",
+  "new": "Eczema (atopic dermatitis) affects the skin, making it dry, itchy, red and inflamed. It is not contagious, and it is often linked to allergies and asthma."
+ },
+ {
+  "question": "Which disease mainly affects the skin?",
+  "old": "Eczema affects the skin.",
+  "new": "Eczema is a skin condition that causes dry, itchy and inflamed patches. It often starts in childhood and can be controlled with moisturisers and avoiding triggers."
+ },
+ {
+  "question": "Diabetes mellitus is a condition in which there is:",
+  "old": "It is linked to insulin.",
+  "new": "In diabetes mellitus, blood sugar (glucose) is too high because the pancreas makes too little insulin (type 1) or the body does not respond to it properly (type 2). Insulin normally moves sugar from the blood into cells."
+ },
+ {
+  "question": "Paracetamol is commonly used to:",
+  "old": "It is not an antibiotic.",
+  "new": "Paracetamol (acetaminophen) relieves pain and lowers fever. It does not kill bacteria, so it is not an antibiotic. Taking more than the recommended dose can seriously damage the liver."
+ },
+ {
+  "question": "Vitamin D helps the body to absorb:",
+  "old": "This keeps bones strong.",
+  "new": "Vitamin D helps the intestines absorb calcium (and phosphorus) from food, which keeps bones and teeth strong. Without it, children can develop rickets. The skin makes vitamin D in sunlight."
+ },
+ {
+  "question": "A spring balance measures:",
+  "old": "It works on Hooke's law.",
+  "new": "A spring balance measures weight, which is a force, usually in newtons. It works on Hooke's law: the spring stretches in proportion to the force pulling on it. A beam balance measures mass instead."
+ },
+ {
+  "question": "Ganymede is a moon of which planet?",
+  "old": "Ganymede orbits Jupiter.",
+  "new": "Ganymede, a moon of Jupiter, is the largest moon in the Solar System and is even bigger than the planet Mercury. It was discovered by Galileo in 1610."
+ },
+ {
+  "question": "Which of these is a moon of Jupiter?",
+  "old": "Ganymede orbits Jupiter.",
+  "new": "Ganymede is a moon of Jupiter and the largest moon in the Solar System. Jupiter's four big moons—Io, Europa, Ganymede and Callisto—are called the Galilean moons."
+ },
+ {
+  "question": "The \"ozone hole\" was first discovered over:",
+  "old": "It was reported in 1985.",
+  "new": "The ozone hole over Antarctica was reported in 1985 by scientists of the British Antarctic Survey. It is caused mainly by CFCs and similar chemicals. The Montreal Protocol (1987) phased these chemicals out, and the ozone layer is slowly recovering."
+ },
+ {
+  "question": "Seoul is located on the banks of which river?",
+  "old": "Seoul stands on the Han.",
+  "new": "Seoul, the capital of South Korea, lies on the Han River, which flows through the city to the Yellow Sea. South Korea's rapid post-war growth is often called the \"Miracle on the Han River\"."
+ },
+ {
+  "question": "What does the name of Allah \"Al-Adl\" mean?",
+  "old": "Al-Adl means \"The Just\".",
+  "new": "Al-Adl means \"The Just\": Allah is perfectly just, never wronging anyone even by the weight of an atom (Surah An-Nisa 4:40). It is one of the 99 beautiful names of Allah."
+ },
+ {
+  "question": "Which of Allah's names means \"The Just\"?",
+  "old": "Al-Adl means \"The Just\".",
+  "new": "Al-Adl, \"The Just\", is the name of Allah that describes His perfect justice. Muslims are commanded to be just as well: \"Indeed, Allah commands justice and good conduct\" (An-Nahl 16:90)."
+ },
+ {
+  "question": "How many fard rak'ahs are there in Fajr prayer?",
+  "old": "Fajr has 2 fard rak'ahs.",
+  "new": "Fajr has 2 fard rak'ahs. They are preceded by 2 sunnah rak'ahs, which the Holy Prophet (PBUH) never left out. The daily fard total is 17: Fajr 2, Zuhr 4, Asr 4, Maghrib 3, Isha 4."
+ },
+ {
+  "question": "How many fard rak'ahs are there in Zuhr prayer?",
+  "old": "Zuhr has 4 fard rak'ahs.",
+  "new": "Zuhr has 4 fard rak'ahs. It is usually prayed with 4 sunnah before and 2 sunnah after. On Fridays, Jumu'ah prayer (2 fard with a khutbah) replaces Zuhr."
+ },
+ {
+  "question": "How many fard rak'ahs are there in Isha prayer?",
+  "old": "Isha has 4 fard rak'ahs.",
+  "new": "Isha has 4 fard rak'ahs, followed by sunnah and the Witr prayer. Maghrib has 3 fard rak'ahs and Fajr 2; the rest have 4."
+ },
+ {
+  "question": "The nisab of silver for Zakat is:",
+  "old": "For gold it is 7.5 tola.",
+  "new": "The nisab of silver is 52.5 tolas (about 612.36 g), and of gold 7.5 tolas (about 87.48 g). A Muslim whose savings reach the nisab and are held for a full lunar year pays 2.5% as Zakat."
+ },
+ {
+  "question": "Laylat al-Qadr is to be sought mainly in:",
+  "old": "This is based on hadith.",
+  "new": "The Holy Prophet (PBUH) said, \"Seek Laylat al-Qadr in the odd nights of the last ten days of Ramadan\" (Sahih al-Bukhari). The Quran says this night is better than a thousand months (Surah Al-Qadr 97:3)."
+ },
+ {
+  "question": "The Battle of Siffin (37 AH) was fought between Hazrat Ali (RA) and:",
+  "old": "It ended in arbitration.",
+  "new": "The Battle of Siffin (37 AH), on the Euphrates, was fought between the forces of Hazrat Ali (RA) and Hazrat Mu'awiya (RA). When Mu'awiya's soldiers raised copies of the Quran on their spears, fighting stopped and the matter went to arbitration."
+ },
+ {
+  "question": "The expiation for breaking an oath includes feeding ten poor people or, if unable, fasting for:",
+  "old": "Surah Al-Ma'idah (5:89).",
+  "new": "Surah Al-Ma'idah (5:89) sets the expiation (kaffarah) for a broken oath: feed ten poor people, or clothe them, or free a slave. Only someone unable to do any of these fasts for three days instead."
+ },
+ {
+  "question": "Gambling, forbidden in the Quran together with alcohol, is called:",
+  "old": "Surah Al-Ma'idah (5:90).",
+  "new": "Maysir means gambling: games of chance in which wealth is gained or lost by luck. Surah Al-Ma'idah (5:90) calls alcohol, gambling, idols and divining arrows \"filth from the work of Satan\"."
+ },
+ {
+  "question": "Where is Hanna Lake?",
+  "old": "Hanna Lake is in Quetta.",
+  "new": "Hanna Lake is a reservoir in the hills just east of Quetta, Balochistan. It was built in the British era and is a popular picnic spot. The nearby Urak Valley is known for its orchards."
+ },
+ {
+  "question": "Which lake is in Quetta?",
+  "old": "Hanna Lake is in Quetta.",
+  "new": "Hanna Lake lies just outside Quetta, Balochistan, surrounded by hills. It was built during British rule to store water."
+ },
+ {
+  "question": "The word \"Punjab\" means:",
+  "old": "Panj = five, ab = water.",
+  "new": "\"Punjab\" comes from Persian: panj (five) and ab (water or river), meaning \"land of five rivers\": the Jhelum, Chenab, Ravi, Beas and Sutlej, all tributaries of the Indus."
+ },
+ {
+  "question": "Where is Kalam valley?",
+  "old": "Kalam valley is in Swat.",
+  "new": "Kalam is a valley in upper Swat, Khyber Pakhtunkhwa, at about 2,000 m on the Swat River. It is known for its forests and as the gateway to Mahodand Lake and Ushu Forest."
+ },
+ {
+  "question": "Where is Saidu Sharif?",
+  "old": "Saidu Sharif is in Swat.",
+  "new": "Saidu Sharif is the administrative capital of Swat district, Khyber Pakhtunkhwa, and adjoins Mingora, the district's largest city. It was the capital of the former princely state of Swat."
+ },
+ {
+  "question": "Malala Yousafzai comes from which valley?",
+  "old": "She was born in Mingora.",
+  "new": "Malala Yousafzai was born in 1997 in Mingora, Swat. She campaigned for girls' education, survived an attack in 2012, and in 2014 became the youngest-ever Nobel Peace Prize laureate."
+ },
+ {
+  "question": "The Panjkora River flows through:",
+  "old": "It joins the Swat River.",
+  "new": "The Panjkora River flows south through Upper and Lower Dir in Khyber Pakhtunkhwa and joins the Swat River. The Kumrat Valley lies along its upper course."
+ },
+ {
+  "question": "Which place is known as the \"City of Lights\"?",
+  "old": "City of Lights: Karachi.",
+  "new": "Karachi is called the \"City of Lights\" for its bright, busy nightlife and because it never sleeps. It is Pakistan's largest city and main seaport."
+ },
+ {
+  "question": "Which nickname belongs to Karachi?",
+  "old": "City of Lights: Karachi.",
+  "new": "Karachi is known as the \"City of Lights\". It is also called the city of the Quaid, as Quaid-e-Azam was born and is buried there."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Baltit Fort?",
+  "old": "Baltit Fort is in Hunza.",
+  "new": "Baltit Fort in Karimabad, Hunza district, is about 700 years old and was the palace of the Mirs of Hunza. It was restored by the Aga Khan Trust for Culture and is now a museum."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Passu Cones?",
+  "old": "Passu Cones is in Hunza.",
+  "new": "The Passu Cones (Passu Cathedral) are sharp granite peaks near Passu village in upper Hunza (Gojal), Hunza district. They are among the most photographed sights on the Karakoram Highway."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Borith Lake?",
+  "old": "Borith Lake is in Hunza.",
+  "new": "Borith Lake is a small lake near Husseini and Passu villages in upper Hunza, Hunza district. It is known for its birdlife and views of the Passu Glacier."
+ },
+ {
+  "question": "Simly Dam supplies drinking water to:",
+  "old": "It is on the Soan River.",
+  "new": "Simly Dam on the Soan River, east of Islamabad, was completed in 1983 and is the main source of drinking water for Islamabad. Khanpur Dam also supplies water to Islamabad and Rawalpindi."
+ },
+ {
+  "question": "The Pakistan Museum of Natural History is located in:",
+  "old": "It is near Shakarparian.",
+  "new": "The Pakistan Museum of Natural History is in Islamabad, near Shakarparian. It displays fossils, minerals, plants and animals of Pakistan, including the skeleton of a blue whale."
+ },
+ {
+  "question": "Pakistan's first metro train service, the Orange Line, began in 2020 in:",
+  "old": "It runs for about 27 km.",
+  "new": "The Orange Line in Lahore, Pakistan's first metro train service, began operating in October 2020. Built under CPEC, it runs about 27 km from Ali Town to Dera Gujran with 26 stations."
+ },
+ {
+  "question": "\"Azad Kashmir\" means:",
+  "old": "Azad means free in Urdu.",
+  "new": "\"Azad\" means free in Urdu, so Azad Jammu and Kashmir (AJK) means \"Free Kashmir\". It has its own President, Prime Minister and Legislative Assembly; its capital is Muzaffarabad."
+ },
+ {
+  "question": "Who was Pakistan's first woman Foreign Minister?",
+  "old": "She took office in 2011.",
+  "new": "Hina Rabbani Khar became Pakistan's first woman Foreign Minister in July 2011. At 34 she was also the youngest person to hold the post."
+ },
+ {
+  "question": "Choose the correct preposition: \"He is fond ___ music.\"",
+  "old": "\"Fond\" always takes \"of\".",
+  "new": "\"Fond\" is always followed by \"of\": fond of music, fond of reading. It means liking something or someone very much."
+ },
+ {
+  "question": "Choose the correct preposition: \"Do not laugh ___ the poor.\"",
+  "old": "\"Laugh at\" means to mock.",
+  "new": "\"Laugh at\" means to mock or make fun of someone: Do not laugh at the poor. \"Laugh with\" someone means sharing the joke with them."
+ },
+ {
+  "question": "Choose the correct preposition: \"Who is in charge ___ this department?\"",
+  "old": "\"In charge of\" something.",
+  "new": "The phrase is \"in charge of\": in charge of a department, in charge of the children. It means having responsibility for and control over something."
+ },
+ {
+  "question": "What is the past participle of \"spring\"?",
+  "old": "spring – sprang – sprung.",
+  "new": "\"Spring\" is irregular: spring – sprang – sprung. Example: A leak has sprung in the pipe. (\"Sprang\" is the simple past: The cat sprang onto the wall.)"
+ },
+ {
+  "question": "Fill in the blank: Everyone came ___ Bilal.",
+  "old": "\"Except\" means \"but not\".",
+  "new": "\"Except\" means \"not including\" or \"but not\": Everyone came except Bilal (Bilal did not come). Do not confuse it with \"accept\", which means to receive or agree to."
+ },
+ {
+  "question": "Sound of frequency above 20,000 Hz is called:",
+  "old": "Bats and dolphins use it.",
+  "new": "Ultrasound is sound above 20,000 Hz, too high for humans to hear. Bats and dolphins use it for echolocation, and doctors use it for scans, such as looking at a baby in the womb."
+ },
+ {
+  "question": "A see-saw is an example of which simple machine?",
+  "old": "It turns about a fulcrum.",
+  "new": "A see-saw is a lever: a rigid bar that turns about a fixed point called the fulcrum. Other levers include scissors, crowbars and wheelbarrows."
+ },
+ {
+  "question": "What is the chemical symbol of Iron?",
+  "old": "The symbol of Iron is Fe.",
+  "new": "Iron's symbol, Fe, comes from its Latin name, ferrum. Iron is the most used metal and is the main ingredient of steel."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Fe\"?",
+  "old": "The symbol of Iron is Fe.",
+  "new": "Fe is the symbol for iron, from the Latin \"ferrum\". Iron is essential in the body too, as part of haemoglobin in red blood cells."
+ },
+ {
+  "question": "What is the chemical symbol of Gold?",
+  "old": "The symbol of Gold is Au.",
+  "new": "Gold's symbol, Au, comes from its Latin name, aurum (\"shining dawn\"). Gold does not rust or tarnish, which is why it keeps its shine."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Au\"?",
+  "old": "The symbol of Gold is Au.",
+  "new": "Au is the symbol for gold, from the Latin \"aurum\". Purity is measured in carats: 24-carat gold is pure."
+ },
+ {
+  "question": "What is the chemical symbol of Lead?",
+  "old": "The symbol of Lead is Pb.",
+  "new": "Lead's symbol, Pb, comes from its Latin name, plumbum. The word \"plumber\" comes from it, because water pipes were once made of lead. Lead is toxic, especially to children."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Pb\"?",
+  "old": "The symbol of Lead is Pb.",
+  "new": "Pb is the symbol for lead, from the Latin \"plumbum\". Lead is a heavy, soft metal used in car batteries; it is toxic, so it has been removed from petrol and paint."
+ },
+ {
+  "question": "What is the chemical symbol of Zinc?",
+  "old": "The symbol of Zinc is Zn.",
+  "new": "Zinc's symbol is Zn. Zinc is used to coat iron and steel (galvanising) to stop rust, and it is an essential mineral for the immune system."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Zn\"?",
+  "old": "The symbol of Zinc is Zn.",
+  "new": "Zn is the symbol for zinc. Galvanised iron sheets are coated with zinc to stop them rusting."
+ },
+ {
+  "question": "What is the chemical symbol of Neon?",
+  "old": "The symbol of Neon is Ne.",
+  "new": "Neon's symbol is Ne. Neon is a noble gas that glows reddish-orange when electricity passes through it, which is why it is used in advertising signs."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Ne\"?",
+  "old": "The symbol of Neon is Ne.",
+  "new": "Ne is the symbol for neon, a noble gas used in glowing advertising signs. Like other noble gases, it hardly reacts with anything."
+ },
+ {
+  "question": "The most common ore of aluminium is:",
+  "old": "Haematite is an iron ore.",
+  "new": "Bauxite is the main ore of aluminium; aluminium is extracted from it by electrolysis. Haematite and magnetite are ores of iron, and galena is an ore of lead."
+ },
+ {
+  "question": "Which is the largest animal that has ever lived?",
+  "old": "It can be over 30 m long.",
+  "new": "The blue whale is the largest animal ever known to have lived, larger even than the biggest dinosaurs. It can grow over 30 m long and weigh around 150 tonnes, yet it feeds on tiny krill."
+ },
+ {
+  "question": "The natural pacemaker of the heart is the:",
+  "old": "It starts each heartbeat.",
+  "new": "The sinoatrial (SA) node, a small group of cells in the right atrium, sends out the electrical signal that starts each heartbeat and sets its rhythm. An artificial pacemaker is used when it fails."
+ },
+ {
+  "question": "Which acid is produced in the human stomach to help digestion?",
+  "old": "It also kills many germs.",
+  "new": "The stomach lining produces hydrochloric acid (HCl). It creates the acidic conditions the enzyme pepsin needs to digest protein, and it kills many germs swallowed with food."
+ },
+ {
+  "question": "People with colour blindness most commonly cannot tell apart:",
+  "old": "It is more common in men.",
+  "new": "The most common colour blindness is red–green, caused by faulty cone cells. It is inherited through the X chromosome, so it is much more common in men than in women."
+ },
+ {
+  "question": "Which vitamin contains the metal cobalt?",
+  "old": "Hence the name cobalamin.",
+  "new": "Vitamin B12 contains the metal cobalt at its centre, which is why it is called cobalamin. It is needed to make red blood cells and keep nerves healthy; it comes mainly from animal foods."
+ },
+ {
+  "question": "Penicillin is obtained from a:",
+  "old": "The mould is Penicillium.",
+  "new": "Penicillin comes from the mould (fungus) Penicillium. Alexander Fleming discovered it in 1928, when the mould killed bacteria on one of his culture plates. It was the first widely used antibiotic."
+ },
+ {
+  "question": "Halley's Comet is visible from Earth about once every:",
+  "old": "It was last seen in 1986.",
+  "new": "Halley's Comet returns about every 75–76 years. It was last seen in 1986 and will next be visible in 2061. Edmond Halley correctly predicted its return, which is how it got his name."
+ },
+ {
+  "question": "Non-stick frying pans are usually coated with:",
+  "old": "It has very low friction.",
+  "new": "Non-stick pans are coated with PTFE, sold as Teflon. It is very slippery and does not react with food, so food does not stick. It should not be overheated or scratched."
+ },
+ {
+  "question": "Who coined the term \"gene\"?",
+  "old": "He introduced it in 1909.",
+  "new": "The Danish botanist Wilhelm Johannsen coined the word \"gene\" in 1909 for the unit of heredity. He also introduced the terms genotype and phenotype."
+ },
+ {
+  "question": "Which two planets have no moons?",
+  "old": "Mars has two small moons.",
+  "new": "Mercury and Venus, the two planets closest to the Sun, have no moons. Earth has one, Mars has two, and the giant planets have dozens each."
+ },
+ {
+  "question": "The grooves (tread) on car tyres help to:",
+  "old": "Bald tyres are dangerous.",
+  "new": "The grooves in a tyre's tread channel water away from under the tyre, so the rubber stays in contact with the road. Worn (bald) tyres can skid or aquaplane on wet roads."
+ },
+ {
+  "question": "An air fryer cooks food mainly by:",
+  "old": "It uses little or no oil.",
+  "new": "An air fryer is a small convection oven: a fan blows very hot air around the food, which cooks it and makes the outside crisp with little or no oil."
+ },
+ {
+  "question": "Severe iodine deficiency in pregnant women can cause which condition in their babies?",
+  "old": "Iodised salt prevents it.",
+  "new": "Iodine is needed to make thyroid hormones. Severe iodine deficiency in pregnancy can cause cretinism in the baby: stunted growth and serious mental disability. Iodised salt prevents it, as well as goitre."
+ },
+ {
+  "question": "Ghee is made from butter by:",
+  "old": "Ghee is clarified butter.",
+  "new": "Ghee is clarified butter: butter is heated so that the water evaporates and the milk solids separate and are removed, leaving pure butterfat. It keeps longer and can be heated to higher temperatures."
+ },
+ {
+  "question": "Rome is located on the banks of which river?",
+  "old": "Rome stands on the Tiber.",
+  "new": "Rome, the capital of Italy, stands on the Tiber River. According to legend, the city's founders, Romulus and Remus, were abandoned on the banks of the Tiber."
+ },
+ {
+  "question": "Cairo is located on the banks of which river?",
+  "old": "Cairo stands on the Nile.",
+  "new": "Cairo, the capital of Egypt, stands on the Nile, the longest river in Africa. The Nile flows north into the Mediterranean, and almost all of Egypt's people live along it."
+ },
+ {
+  "question": "Which painter created \"Muraqqa-e-Chughtai\", illustrating Ghalib's poetry?",
+  "old": "It was published in 1928.",
+  "new": "The painter Abdur Rahman Chughtai published \"Muraqqa-e-Chughtai\" in 1928, illustrating the Urdu poetry of Mirza Ghalib in his distinctive Mughal-inspired style. Chughtai also designed Pakistan's early stamps and the PTV logo."
+ },
+ {
+  "question": "Who became the first woman Lieutenant General in the Pakistan Army?",
+  "old": "She was promoted in 2020.",
+  "new": "Nigar Johar, an army doctor, became the first woman to reach the rank of Lieutenant General in the Pakistan Army in 2020. She was also appointed the army's Surgeon General."
+ },
+ {
+  "question": "What does the term \"Maslaha\" mean?",
+  "old": "Maslaha: Public interest.",
+  "new": "Maslaha means public interest or welfare. In Islamic law, rulings may consider what brings benefit and prevents harm to the community, as long as it does not contradict the Quran and Sunnah."
+ },
+ {
+  "question": "Which term means \"Public interest\"?",
+  "old": "Maslaha: Public interest.",
+  "new": "The term for public interest in Islamic law is Maslaha (al-maslaha al-mursalah). Jurists, especially of the Maliki school, used it to decide new matters on the basis of the common good."
+ },
+ {
+  "question": "A \"Munqati'\" hadith is one whose chain:",
+  "old": "Munqati' means \"cut off\".",
+  "new": "A munqati' (\"cut off\") hadith has a break somewhere in its chain of narrators, where a narrator is missing. Because the chain is incomplete, such a hadith is classed as weak."
+ },
+ {
+  "question": "Which prayer is offered between dawn and sunrise?",
+  "old": "Its time ends at sunrise.",
+  "new": "Fajr is prayed between true dawn and sunrise. Its time ends at sunrise; Zuhr begins after midday, Asr in the afternoon, Maghrib after sunset and Isha at night."
+ },
+ {
+  "question": "Hazrat Yusuf (AS) was sent to prison in Egypt after he:",
+  "old": "He chose prison over sin.",
+  "new": "Hazrat Yusuf (AS) refused the advances of the wife of the Aziz of Egypt and said, \"My Lord, prison is dearer to me than what they invite me to\" (Surah Yusuf 12:33). He was jailed though innocent, and later became a minister of Egypt."
+ },
+ {
+  "question": "Which caliph was the first to be martyred?",
+  "old": "He was martyred in 23 AH.",
+  "new": "Hazrat Umar (RA) was the first caliph to be martyred. Abu Lu'lu'a, a Persian slave, stabbed him while he led the Fajr prayer in Madinah in 23 AH. Hazrat Uthman (RA) and Hazrat Ali (RA) were later martyred too."
+ },
+ {
+  "question": "Which woman companion fought to defend the Prophet (PBUH) at Uhud?",
+  "old": "She received many wounds.",
+  "new": "At the Battle of Uhud (3 AH), when the Muslim line broke, Hazrat Nusaybah bint Ka'b (Umm Umarah) (RA) fought with a sword and shield to protect the Holy Prophet (PBUH) and received many wounds."
+ },
+ {
+  "question": "The elite infantry corps of the Ottoman Empire was called the:",
+  "old": "It was abolished in 1826.",
+  "new": "The Janissaries were the elite infantry of the Ottoman army, recruited as boys and trained as soldiers. Over time they became powerful and rebellious, and Sultan Mahmud II abolished them in 1826."
+ },
+ {
+  "question": "Which battle is also called \"Ghazwa-e-Ahzab\" and was fought without major direct combat?",
+  "old": "Ahzab means confederates.",
+  "new": "The Battle of the Trench (5 AH) is called Ghazwa-e-Ahzab, \"Battle of the Confederates\", because several Arab tribes joined forces against Madinah. A trench, dug on the suggestion of Hazrat Salman Farsi (RA), stopped them, and a storm finally drove them away."
+ },
+ {
+  "question": "Surah At-Tin swears by the fig, the olive, Mount Sinai and:",
+  "old": "Surah At-Tin, verses 1–3.",
+  "new": "Surah At-Tin (95:1–3) opens with oaths by the fig, the olive, Mount Sinai and \"this secure city\", meaning Makkah. It goes on to say that humans were created in the best of forms."
+ },
+ {
+  "question": "Which Surah says the weakest of houses is the house of the spider?",
+  "old": "Surah Al-Ankabut (29:41).",
+  "new": "Surah Al-Ankabut (The Spider, 29:41) compares those who take protectors other than Allah to a spider that builds a house, and says \"the weakest of houses is the house of the spider\"."
+ },
+ {
+  "question": "How many Surahs are there in the Holy Quran?",
+  "old": "The Quran has 114 Surahs.",
+  "new": "The Holy Quran has 114 Surahs. The longest is Surah Al-Baqarah (286 verses) and the shortest is Surah Al-Kawthar (3 verses). Every Surah except At-Tawbah begins with Bismillah."
+ },
+ {
+  "question": "The One Unit scheme, which merged the provinces of West Pakistan, was introduced in:",
+  "old": "It was abolished in 1970.",
+  "new": "Under the One Unit scheme (1955), the provinces and states of West Pakistan were merged into a single province to balance East Pakistan. It was unpopular in the smaller provinces and was abolished in 1970, restoring Punjab, Sindh, KP and Balochistan."
+ },
+ {
+  "question": "Emerald is found mainly at/in:",
+  "old": "Emerald is found at Swat.",
+  "new": "Swat, in Khyber Pakhtunkhwa, is known for its emerald mines near Mingora. Swat emeralds are prized for their deep green colour."
+ },
+ {
+  "question": "Which of these is found at Swat?",
+  "old": "Emerald is found at Swat.",
+  "new": "Swat is known for emeralds, mined in the hills near Mingora. Hunza, by contrast, is known for rubies."
+ },
+ {
+  "question": "Glass bangles is a famous industry/landmark of which place?",
+  "old": "Glass bangles: Hyderabad.",
+  "new": "Hyderabad, Sindh, is famous for its colourful glass bangles (choorian), made by hand in small workshops. Thousands of families in the city work in the industry."
+ },
+ {
+  "question": "Which industry is Hyderabad famous for?",
+  "old": "Glass bangles: Hyderabad.",
+  "new": "Hyderabad is Pakistan's main centre for making glass bangles, a craft carried out largely as a cottage industry."
+ },
+ {
+  "question": "The fertilizer industry in Pakistan mainly uses which raw material?",
+  "old": "Gas is used to make urea.",
+  "new": "Pakistan's fertilizer plants use natural gas both as fuel and as the raw material for making ammonia, which is then turned into urea. That is why gas shortages can disrupt fertilizer production."
+ },
+ {
+  "question": "The J-10C fighter used by Pakistan's armed forces is from / developed with:",
+  "old": "The J-10C fighter: China.",
+  "new": "The J-10C is a Chinese multirole fighter jet. Pakistan acquired it from China, its closest defence partner, which has also co-developed the JF-17 Thunder with Pakistan."
+ },
+ {
+  "question": "Which city is known as the \"City of Saints\"?",
+  "old": "City of Saints is Multan.",
+  "new": "Multan is called the \"City of Saints\" because of its many Sufi shrines, including those of Bahauddin Zakariya and Shah Rukn-e-Alam. It is one of the oldest cities in South Asia."
+ },
+ {
+  "question": "Which city is known as the \"City of Iqbal\"?",
+  "old": "City of Iqbal is Sialkot.",
+  "new": "Sialkot is called the \"City of Iqbal\" because Allama Muhammad Iqbal was born there in 1877. It is also known for sports goods and surgical instruments."
+ },
+ {
+  "question": "Which nickname belongs to Sialkot?",
+  "old": "City of Iqbal is Sialkot.",
+  "new": "Sialkot's nickname is the \"City of Iqbal\", after the poet-philosopher Allama Iqbal, who was born there."
+ },
+ {
+  "question": "Where is Kohat Tunnel?",
+  "old": "Kohat Tunnel is in Kohat.",
+  "new": "The Kohat Tunnel, about 1.9 km long, carries the Indus Highway through the Kohat Pass between Peshawar and Kohat. It was built with Japanese help and opened in 2003, avoiding the steep pass road."
+ },
+ {
+  "question": "Where is Frere Hall?",
+  "old": "Frere Hall is in Karachi.",
+  "new": "Frere Hall in Karachi was built in 1865 and named after Sir Bartle Frere, a British Commissioner of Sindh. It is known for its Venetian-Gothic style and the ceiling murals painted by Sadequain."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Shigar Fort?",
+  "old": "Shigar Fort is in Shigar.",
+  "new": "Shigar Fort (Fong Khar), in Shigar district near Skardu, was the palace of the local Raja and dates back about 400 years. It has been restored by the Aga Khan Trust for Culture and now operates as a heritage hotel."
+ },
+ {
+  "question": "Which of these is in Shigar district?",
+  "old": "Shigar Fort is in Shigar.",
+  "new": "Shigar Fort is in Shigar district, Gilgit-Baltistan, in the valley north of Skardu. The restored 17th-century palace won a UNESCO award for heritage conservation."
+ },
+ {
+  "question": "Where in Azad Kashmir is Ramkot Fort?",
+  "old": "Ramkot Fort is in Mirpur.",
+  "new": "Ramkot Fort stands on a hill overlooking the Mangla Dam reservoir in Mirpur district, Azad Kashmir. It is usually reached by boat across the lake."
+ },
+ {
+  "question": "Which of these is in Mirpur?",
+  "old": "Ramkot Fort is in Mirpur.",
+  "new": "Ramkot Fort is in Mirpur district, Azad Kashmir, on the edge of the Mangla Dam lake. Mirpur is also known for its large expatriate community in the UK."
+ },
+ {
+  "question": "In which year was LUMS founded?",
+  "old": "LUMS was founded in 1984.",
+  "new": "The Lahore University of Management Sciences (LUMS) was founded in 1984 by business leaders, with Syed Babar Ali as its main founder. It is a leading private university in Lahore."
+ },
+ {
+  "question": "In which year was NUST founded?",
+  "old": "NUST was founded in 1991.",
+  "new": "The National University of Sciences and Technology (NUST) was founded in 1991. Its main campus is in Islamabad, and its colleges include the Military College of Signals and the College of Electrical and Mechanical Engineering."
+ },
+ {
+  "question": "The Federal Board of Intermediate and Secondary Education was established in:",
+  "old": "It is based in Islamabad.",
+  "new": "The Federal Board of Intermediate and Secondary Education (FBISE) was set up in 1975 and is based in Islamabad. It holds matric and intermediate exams for federal schools and many schools abroad."
+ },
+ {
+  "question": "Which body recruits officers for the federal civil services (CSS)?",
+  "old": "It is based in Islamabad.",
+  "new": "The Federal Public Service Commission (FPSC), based in Islamabad, conducts the CSS competitive exam and recruits officers for the federal civil services. It is set up under Article 242 of the Constitution."
+ },
+ {
+  "question": "Allama Iqbal's first collection of poetry, in Persian, was:",
+  "old": "It was published in 1915.",
+  "new": "Allama Iqbal's first collection of poetry, \"Asrar-e-Khudi\" (Secrets of the Self), was published in Persian in 1915. It sets out his philosophy of khudi (selfhood). His first Urdu collection, \"Bang-e-Dra\", came out in 1924."
+ },
+ {
+  "question": "The 1996 Cricket World Cup final was played at:",
+  "old": "Sri Lanka beat Australia.",
+  "new": "The 1996 Cricket World Cup final was played at the Gaddafi Stadium in Lahore. Sri Lanka, led by Arjuna Ranatunga, beat Australia by 7 wickets, with Aravinda de Silva scoring an unbeaten century."
+ },
+ {
+  "question": "The 2023 census of Pakistan was notable as the country's first:",
+  "old": "Enumerators used tablets.",
+  "new": "Pakistan's 2023 census was its first digital census: enumerators recorded data on tablets, and people could also count themselves online. It was the country's seventh census."
+ },
+ {
+  "question": "Ayub Khan's autobiography, which discusses Pakistan's foreign relations, is titled:",
+  "old": "It was published in 1967.",
+  "new": "Field Marshal Ayub Khan's autobiography, \"Friends Not Masters\" (1967), explains his view that Pakistan wanted friendship, not domination, in its relations with the great powers."
+ },
+ {
+  "question": "Gomal Zam Dam is located in:",
+  "old": "It is on the Gomal River.",
+  "new": "Gomal Zam Dam is on the Gomal River in South Waziristan, Khyber Pakhtunkhwa. Completed in 2013, it provides irrigation water and electricity for the Dera Ismail Khan area."
+ },
+ {
+  "question": "The Jinnah Barrage on the Indus is located near:",
+  "old": "It was completed in 1946.",
+  "new": "Jinnah Barrage on the Indus, near Kalabagh in Mianwali district, was completed in 1946. It feeds the Thal Canal, which irrigates the Thal Desert region."
+ },
+ {
+  "question": "Muslim League's report on the excesses of Congress ministries (1937–39), prepared by Raja Syed Muhammad Mehdi, is called the:",
+  "old": "It was published in 1938.",
+  "new": "In 1938 the All-India Muslim League published the Pirpur Report, prepared by a committee under Raja Syed Muhammad Mehdi of Pirpur. It listed complaints about the treatment of Muslims under the Congress ministries of 1937–39."
+ },
+ {
+  "question": "Choose the correct preposition: \"She congratulated him ___ his success.\"",
+  "old": "\"Congratulate\" takes \"on\".",
+  "new": "\"Congratulate\" is followed by \"on\": congratulate someone on their success, on passing the exam. Do not say \"congratulate for\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"She takes great pride ___ her work.\"",
+  "old": "\"Take pride in\" something.",
+  "new": "The phrase is \"take pride in\": She takes great pride in her work. (Compare \"be proud of\": She is proud of her work.)"
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 and so on, what is the value of BAD?",
+  "old": "B + A + D = 2 + 1 + 4 = 7.",
+  "new": "With A = 1, B = 2, C = 3 and D = 4, BAD = B + A + D = 2 + 1 + 4 = 7."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"They have finished there work.\"",
+  "old": "\"Their\" is the possessive.",
+  "new": "\"Their\" is the possessive (belonging to them): their work. \"There\" refers to a place (over there), and \"they're\" means \"they are\"."
+ },
+ {
+  "question": "Fill in the blank: The thief was caught and his ___ was recovered.",
+  "old": "\"Loot\" means stolen goods.",
+  "new": "Loot means stolen goods or money, especially things taken by thieves or in war. It can also be a verb: to loot shops. Do not confuse it with \"lute\", a musical instrument."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Obsolete\".",
+  "old": "\"Obsolete\" means outdated.",
+  "new": "Obsolete means no longer used or out of date: Typewriters are now obsolete. Its opposite is current or modern."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Reticent\".",
+  "old": "\"Reticent\" means reserved.",
+  "new": "Reticent means reserved: not willing to say much or reveal one's thoughts and feelings. A reticent person keeps things to themselves."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Tranquil\".",
+  "old": "\"Tranquil\" means peaceful.",
+  "new": "Tranquil means calm, peaceful and free from disturbance: a tranquil lake. The noun is tranquillity."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Wholesome\".",
+  "old": "\"Wholesome\" means healthy.",
+  "new": "Wholesome means good for health or for moral well-being: wholesome food, wholesome entertainment."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Rudimentary\".",
+  "old": "\"Rudimentary\" means basic.",
+  "new": "Rudimentary means basic or elementary, involving only the first principles: a rudimentary knowledge of French. It can also mean undeveloped."
+ },
+ {
+  "question": "Heat from the Sun reaches the Earth by:",
+  "old": "Radiation needs no medium.",
+  "new": "Space between the Sun and the Earth is almost empty, so heat cannot arrive by conduction or convection, which need matter. It comes by radiation (electromagnetic waves), which can cross a vacuum."
+ },
+ {
+  "question": "Small gaps are left between railway rails to allow for:",
+  "old": "Metals expand when heated.",
+  "new": "Steel rails expand when they heat up in summer. Small gaps between them leave room for that expansion; without the gaps, the rails could buckle and cause derailments."
+ },
+ {
+  "question": "Stainless steel is mainly iron mixed with:",
+  "old": "Chromium prevents rusting.",
+  "new": "Stainless steel is iron mixed with at least 10.5% chromium, and often nickel. The chromium forms a thin, invisible oxide layer on the surface that stops rust."
+ },
+ {
+  "question": "The unit of heredity that passes characteristics from parents to offspring is the:",
+  "old": "Genes are segments of DNA.",
+  "new": "A gene is a segment of DNA that carries the instructions for a particular trait, such as eye colour. Genes are found on chromosomes and are passed from parents to offspring."
+ },
+ {
+  "question": "Which part of the ear helps maintain the body's balance?",
+  "old": "They are in the inner ear.",
+  "new": "The semicircular canals in the inner ear are three fluid-filled loops. As the head moves, the fluid moves and signals are sent to the brain, which helps maintain balance."
+ },
+ {
+  "question": "Ligaments connect:",
+  "old": "They hold joints together.",
+  "new": "Ligaments are tough bands of tissue that connect bone to bone and hold joints together. Tendons connect muscles to bones."
+ },
+ {
+  "question": "The normal length of a human pregnancy is about:",
+  "old": "This is about nine months.",
+  "new": "A normal pregnancy lasts about 40 weeks (around nine months), counted from the first day of the mother's last menstrual period. Babies born before 37 weeks are called premature."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Glaucoma?",
+  "old": "Glaucoma affects the eyes.",
+  "new": "Glaucoma affects the eyes: raised pressure inside the eye damages the optic nerve and gradually narrows the field of vision. It is a leading cause of blindness, but early treatment can slow it."
+ },
+ {
+  "question": "Which disease mainly affects the eyes?",
+  "old": "Glaucoma affects the eyes.",
+  "new": "Glaucoma is an eye disease that damages the optic nerve, often because of high pressure in the eye. It may cause no symptoms early on, so regular eye checks are important."
+ },
+ {
+  "question": "Hepatitis A and E spread mainly through:",
+  "old": "Clean water prevents them.",
+  "new": "Hepatitis A and E viruses spread by the faecal–oral route: through food and water contaminated with sewage. Clean drinking water, proper sanitation and hand-washing prevent them. A vaccine exists for hepatitis A."
+ },
+ {
+  "question": "Kwashiorkor in children is caused mainly by a deficiency of:",
+  "old": "It causes a swollen belly.",
+  "new": "Kwashiorkor is a form of malnutrition caused mainly by too little protein, often when a child is weaned onto a starchy diet. Signs include a swollen belly and legs (oedema), skin changes and poor growth."
+ },
+ {
+  "question": "Polishing rice removes its outer layer, which is rich in:",
+  "old": "This can lead to beriberi.",
+  "new": "The outer bran layer of rice is rich in vitamin B1 (thiamine). Polishing removes it, and people who live mainly on polished rice can develop beriberi, a disease of the nerves and heart."
+ },
+ {
+  "question": "Alfred Wegener is known for proposing the theory of:",
+  "old": "It led to plate tectonics.",
+  "new": "In 1912 the German scientist Alfred Wegener proposed continental drift: that the continents were once joined in a supercontinent, Pangaea, and slowly moved apart. It later led to the theory of plate tectonics."
+ },
+ {
+  "question": "A screw gauge is used to measure:",
+  "old": "It is accurate to 0.01 mm.",
+  "new": "A screw gauge (micrometer) measures very small lengths, such as the diameter of a wire or the thickness of a sheet, to an accuracy of about 0.01 mm. A vernier calliper is accurate to about 0.1 mm."
+ },
+ {
+  "question": "Hard water contains dissolved salts of:",
+  "old": "It makes lather difficult.",
+  "new": "Hard water contains dissolved calcium and magnesium salts. These react with soap to form scum instead of lather, and they leave scale in kettles and pipes."
+ },
+ {
+  "question": "The thin, clear front layer of the eye that lets light in is the:",
+  "old": "It also helps focus light.",
+  "new": "The cornea is the clear, dome-shaped front layer of the eye. It lets light in and does most of the focusing; the lens behind it fine-tunes the focus. Cornea transplants can restore sight."
+ },
+ {
+  "question": "Paris is located on the banks of which river?",
+  "old": "Paris stands on the Seine.",
+  "new": "Paris, the capital of France, stands on the Seine, which flows through the city and on to the English Channel. Famous landmarks such as Notre-Dame and the Eiffel Tower are on or near its banks."
+ },
+ {
+  "question": "Lahore is located on the banks of which river?",
+  "old": "Lahore stands on the Ravi.",
+  "new": "Lahore stands on the Ravi River, one of the five rivers of Punjab. Under the Indus Waters Treaty (1960) the Ravi was allocated to India, so its flow past Lahore is now much reduced."
+ },
+ {
+  "question": "Who co-founded Apple with Steve Wozniak?",
+  "old": "Apple was founded in 1976.",
+  "new": "Steve Jobs and Steve Wozniak founded Apple in 1976 (with Ronald Wayne, who left soon after). Wozniak designed the early computers, while Jobs led the company's products, later including the iPhone."
+ },
+ {
+  "question": "Who led the Cuban Revolution and ruled Cuba for nearly 50 years?",
+  "old": "Castro took power in 1959.",
+  "new": "Fidel Castro led the revolution that overthrew Fulgencio Batista in 1959 and ruled Cuba as a communist state until he handed power to his brother Raúl in 2008."
+ },
+ {
+  "question": "Which Tunisian-born scholar is regarded as a founder of the study of history and society?",
+  "old": "He wrote the \"Muqaddimah\".",
+  "new": "Ibn Khaldun (1332–1406), born in Tunis, wrote the \"Muqaddimah\", an introduction to history that analyses how societies and states rise and fall. He is regarded as a founder of sociology and the scientific study of history."
+ },
+ {
+  "question": "The Bharat Ratna is the highest civilian award of:",
+  "old": "It was instituted in 1954.",
+  "new": "The Bharat Ratna (\"Jewel of India\"), instituted in 1954, is India's highest civilian award. Pakistan's equivalent is the Nishan-e-Pakistan."
+ },
+ {
+  "question": "Who was the first woman Governor of the State Bank of Pakistan?",
+  "old": "She was appointed in 2006.",
+  "new": "Dr. Shamshad Akhtar became the first woman Governor of the State Bank of Pakistan in January 2006 and served until 2009. She later served as caretaker Finance Minister in 2018."
+ },
+ {
+  "question": "How many verses (ayat) does Surah An-Nas have?",
+  "old": "Surah An-Nas has 6 verses.",
+  "new": "Surah An-Nas, the last surah of the Quran, has 6 verses. It and Surah Al-Falaq (5 verses) are called Al-Mu'awwidhatayn, the two surahs of seeking refuge in Allah."
+ },
+ {
+  "question": "What was the name of the Prophet's (PBUH) grandfather?",
+  "old": "His real name was Shaybah.",
+  "new": "The Holy Prophet's (PBUH) grandfather was Abdul Muttalib, whose real name was Shaybah. He was a chief of Makkah and the custodian of the Kaaba, and he raised the Prophet (PBUH) after his mother died, until his own death about two years later."
+ },
+ {
+  "question": "What is the duty of Ridwan?",
+  "old": "Ridwan: Guarding Paradise.",
+  "new": "In Islamic tradition, Ridwan is the angel who guards Paradise (Jannah). Malik is the angel in charge of Hell."
+ },
+ {
+  "question": "Which angel(s) are responsible for Guarding Paradise?",
+  "old": "Ridwan: Guarding Paradise.",
+  "new": "Ridwan is the angel traditionally named as the keeper of Paradise. (Ridwan also means \"Allah's pleasure\", the greatest reward of the people of Paradise.)"
+ },
+ {
+  "question": "What does the name of Allah \"Al-Malik\" mean?",
+  "old": "Al-Malik means \"The King\".",
+  "new": "Al-Malik means \"The King\" or \"The Sovereign\": Allah owns and rules everything, with no partner. It appears in Surah Al-Hashr (59:23), among other names of Allah."
+ },
+ {
+  "question": "Which of Allah's names means \"The King\"?",
+  "old": "Al-Malik means \"The King\".",
+  "new": "Al-Malik, \"The King\", describes Allah's absolute sovereignty over all creation. A related name, Malik-ul-Mulk, means \"Owner of all sovereignty\" (Aal-e-Imran 3:26)."
+ },
+ {
+  "question": "Which prophet's son refused to board the ark and drowned?",
+  "old": "The story is in Surah Hud.",
+  "new": "Hazrat Nuh's (AS) son refused to board the ark, saying he would climb a mountain to escape the flood, and he drowned. The story is told in Surah Hud (11:42–43) and shows that faith, not family ties, saves a person."
+ },
+ {
+  "question": "Hazrat Hasan (RA) made peace with Hazrat Mu'awiya (RA) in 41 AH. That year is called:",
+  "old": "It ended the civil strife.",
+  "new": "In 41 AH, Hazrat Hasan (RA) gave up the caliphate in favour of Hazrat Mu'awiya (RA) to end the bloodshed among Muslims. The Ummah was reunited, so that year is called Aam-ul-Jama'ah, the Year of Unity."
+ },
+ {
+  "question": "Which young companion did the Prophet (PBUH) appoint to command an army shortly before his passing?",
+  "old": "He was about 18 years old.",
+  "new": "Shortly before his passing, the Holy Prophet (PBUH) appointed Hazrat Usamah bin Zaid (RA), aged about 18, to command an army against the Byzantine frontier, though senior companions served under him. Hazrat Abu Bakr (RA) sent the army off as soon as he became caliph."
+ },
+ {
+  "question": "The cloth covering the Kaaba is called:",
+  "old": "It is replaced every year.",
+  "new": "The cloth covering the Kaaba is the Kiswah. It is made of black silk embroidered with Quranic verses in gold and silver thread, and it is replaced with a new one every year."
+ },
+ {
+  "question": "Damascus was conquered by the Muslims during the caliphate of:",
+  "old": "It fell in 14 AH (635 CE).",
+  "new": "Damascus surrendered to the Muslim army, led by Hazrat Khalid bin Walid (RA) and Hazrat Abu Ubaidah (RA), in 14 AH (635 CE), during the caliphate of Hazrat Umar (RA). It later became the Umayyad capital."
+ },
+ {
+  "question": "The title \"Ummahat-ul-Momineen\" given to the Prophet's (PBUH) wives means:",
+  "old": "It is from Surah Al-Ahzab.",
+  "new": "Ummahat-ul-Momineen means \"Mothers of the Believers\". Surah Al-Ahzab (33:6) says the Prophet's (PBUH) wives are the mothers of the believers, so they are owed the respect due to mothers, and no one could marry them after him."
+ },
+ {
+  "question": "Which Surah of the Quran discusses the Battle of Badr in detail?",
+  "old": "Anfal means spoils of war.",
+  "new": "Surah Al-Anfal (Chapter 8), revealed after the Battle of Badr (2 AH), discusses the battle in detail: the help of angels, the conduct of war, and how the spoils (anfal) are to be shared."
+ },
+ {
+  "question": "The Hijri calendar counts its years from:",
+  "old": "Year 1 AH began in 622 CE.",
+  "new": "The Hijri calendar starts from the Hijrah, the Holy Prophet's (PBUH) migration from Makkah to Madinah in 622 CE. Hazrat Umar (RA) adopted it officially; it is a lunar calendar of about 354 days a year."
+ },
+ {
+  "question": "Being content with what one has is called:",
+  "old": "Qana'at means contentment.",
+  "new": "Qana'at means contentment: being satisfied with what Allah has given and not being greedy for more. A hadith says, \"Richness is not having many possessions; true richness is richness of the soul\" (Sahih al-Bukhari)."
+ },
+ {
+  "question": "The husband's duty to provide food, clothing and housing for his wife and children is called:",
+  "old": "Nafaqah means maintenance.",
+  "new": "Nafaqah means maintenance: a husband's duty to provide food, clothing and housing for his wife and children according to his means. It is set out in the Quran, for example in Surah Al-Baqarah (2:233) and At-Talaq (65:7)."
+ },
+ {
+  "question": "The Quran calls the Muslim Ummah \"the best nation raised for mankind\" because it:",
+  "old": "Surah Aal-e-Imran (3:110).",
+  "new": "Surah Aal-e-Imran (3:110) says: \"You are the best nation produced for mankind: you enjoin what is right, forbid what is wrong, and believe in Allah.\" The Ummah's excellence is linked to these duties, not to birth or race."
+ },
+ {
+  "question": "Which is the second-longest glacier in Pakistan?",
+  "old": "Biafo is about 67 km long.",
+  "new": "The Biafo Glacier in the Karakoram, about 67 km long, is Pakistan's second-longest glacier after the Siachen. Together with the Hispar Glacier it forms an ice route of over 100 km."
+ },
+ {
+  "question": "Where is Satpara Lake?",
+  "old": "Satpara Lake is in Skardu.",
+  "new": "Satpara Lake is just south of Skardu in Gilgit-Baltistan. It supplies water to Skardu, and the Satpara Dam built on it also produces electricity."
+ },
+ {
+  "question": "Which lake is in Skardu?",
+  "old": "Satpara Lake is in Skardu.",
+  "new": "Satpara Lake lies near Skardu, Gilgit-Baltistan. Skardu is also near Shangrila (Lower Kachura) Lake and Upper Kachura Lake."
+ },
+ {
+  "question": "Mangla Dam is located in:",
+  "old": "It is on the Jhelum River.",
+  "new": "Mangla Dam is on the Jhelum River in Mirpur district, Azad Kashmir. Completed in 1967 under the Indus Basin Project, it is Pakistan's second-largest dam after Tarbela."
+ },
+ {
+  "question": "Chilam Joshi is a spring festival celebrated by the:",
+  "old": "It welcomes spring in May.",
+  "new": "Chilam Joshi is the Kalash spring festival, held in May in the Kalash valleys of Chitral (Bumburet, Rumbur and Birir). It features music, dancing and the blessing of herds before they go to summer pastures."
+ },
+ {
+  "question": "Wooden furniture is a famous industry/landmark of which place?",
+  "old": "Wooden furniture: Chiniot.",
+  "new": "Chiniot, in Punjab, is famous for its finely carved wooden furniture and woodwork. Its craftsmen have been known for centuries for intricate designs and inlay work."
+ },
+ {
+  "question": "Which industry is Chiniot famous for?",
+  "old": "Wooden furniture: Chiniot.",
+  "new": "Chiniot is known for carved wooden furniture. The town also has the Umar Hayat Mahal, a palace famous for its woodwork."
+ },
+ {
+  "question": "Who was the first Chief of Army Staff (after the title replaced Commander-in-Chief in 1972)?",
+  "old": "The title changed in 1972.",
+  "new": "In March 1972 the title Commander-in-Chief was replaced by Chief of Army Staff, and General Tikka Khan became the first COAS. The change placed the army chief more clearly under the civilian government."
+ },
+ {
+  "question": "Where is Tilla Jogian?",
+  "old": "Tilla Jogian is in Jhelum.",
+  "new": "Tilla Jogian is a hill in Jhelum district, Punjab. It is one of the highest points of the Salt Range area and has ruins of an ancient Hindu monastery of yogis (jogis), which gave it its name."
+ },
+ {
+  "question": "Which of these is in Jhelum?",
+  "old": "Tilla Jogian is in Jhelum.",
+  "new": "Tilla Jogian, in Jhelum district, is a hill with the remains of an ancient yogi monastery. Rohtas Fort and the Khewra salt mine are also in Jhelum district."
+ },
+ {
+  "question": "Where is Namal Lake?",
+  "old": "Namal Lake is in Mianwali.",
+  "new": "Namal Lake is in Mianwali district, Punjab, surrounded by hills of the Salt Range. Namal University is on its shore."
+ },
+ {
+  "question": "Which of these is in Mianwali?",
+  "old": "Namal Lake is in Mianwali.",
+  "new": "Namal Lake is in Mianwali district, Punjab. It is a wetland visited by migratory birds in winter."
+ },
+ {
+  "question": "Which city is known as the \"City of Gardens\"?",
+  "old": "City of Gardens is Lahore.",
+  "new": "Lahore is called the \"City of Gardens\" because of its many historic gardens, such as the Shalimar Gardens, Lawrence Garden (Bagh-e-Jinnah) and the gardens around Jahangir's tomb."
+ },
+ {
+  "question": "Which nickname belongs to Lahore?",
+  "old": "City of Gardens is Lahore.",
+  "new": "Lahore's nickname is the \"City of Gardens\". It is also called the heart of Pakistan and is the capital of Punjab."
+ },
+ {
+  "question": "Where is Faiz Mahal?",
+  "old": "Faiz Mahal is in Khairpur.",
+  "new": "Faiz Mahal is a palace in Khairpur, Sindh, built in 1798 by the Talpur Mirs, the rulers of the former princely state of Khairpur."
+ },
+ {
+  "question": "Which place is known as the \"Paris of Sindh\"?",
+  "old": "Paris of Sindh: Shikarpur.",
+  "new": "Shikarpur, in northern Sindh, was called the \"Paris of Sindh\" because in the 18th and 19th centuries it was a rich trading and banking centre with fine buildings. Its traders were known as far as Central Asia."
+ },
+ {
+  "question": "Which nickname belongs to Shikarpur?",
+  "old": "Paris of Sindh: Shikarpur.",
+  "new": "Shikarpur was nicknamed the \"Paris of Sindh\" for its past wealth and elegant buildings. It is also famous for its pickles (achar)."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Passu Glacier?",
+  "old": "Passu Glacier is in Hunza.",
+  "new": "The Passu Glacier is in upper Hunza (Gojal), Hunza district, and comes down close to the Karakoram Highway near Passu village."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Hopar Glacier?",
+  "old": "Hopar Glacier is in Nagar.",
+  "new": "The Hopar Glacier (also called the Bualtar Glacier) is in Nagar district, Gilgit-Baltistan. The Hopar valley is a popular spot for viewing it."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Rama Meadows?",
+  "old": "Rama Meadows is in Astore.",
+  "new": "Rama Meadows lie near Astore town in Astore district, Gilgit-Baltistan, with views of Nanga Parbat. Rama Lake is a short trek above them."
+ },
+ {
+  "question": "Which of these is in Astore district?",
+  "old": "Rama Meadows is in Astore.",
+  "new": "Rama Meadows are in Astore district, Gilgit-Baltistan, close to Nanga Parbat. Astore also includes the Deosai Plains and Minimarg."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Phander Lake?",
+  "old": "Phander Lake is in Ghizer.",
+  "new": "Phander Lake is in Ghizer district, Gilgit-Baltistan, on the road from Gilgit to Shandur. Its blue water and the surrounding valley make it a well-known beauty spot."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Yasin Valley?",
+  "old": "Yasin Valley is in Ghizer.",
+  "new": "Yasin Valley is in Ghizer district, Gilgit-Baltistan. It is the home of Hawaldar Lalak Jan, who was awarded the Nishan-e-Haider for the Kargil conflict of 1999."
+ },
+ {
+  "question": "Where in Azad Kashmir is Keran?",
+  "old": "Keran is in Neelum Valley.",
+  "new": "Keran is a village in the Neelum Valley of Azad Kashmir, right on the Line of Control and the Neelum River. Its counterpart village lies across the river on the Indian-administered side."
+ },
+ {
+  "question": "Pakistan Standard Time is ahead of GMT/UTC by:",
+  "old": "India's time is UTC +5:30.",
+  "new": "Pakistan Standard Time (PKT) is UTC+5: when it is noon in London (GMT), it is 5 p.m. in Pakistan. India uses UTC+5:30, so Indian time is half an hour ahead of Pakistan."
+ },
+ {
+  "question": "The town of Topi is in which district of Khyber Pakhtunkhwa?",
+  "old": "Topi is in Swabi district.",
+  "new": "Topi is a town in Swabi district, Khyber Pakhtunkhwa. It is home to the Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)."
+ },
+ {
+  "question": "Which festival in Sibi features cattle shows and folk performances?",
+  "old": "It is held every February.",
+  "new": "Sibi Mela is a festival held every February in Sibi, Balochistan. It features cattle and horse shows, camel races and folk music, a tradition dating back centuries."
+ },
+ {
+  "question": "The town of Kel is in which district of Azad Kashmir?",
+  "old": "Kel is in Neelum district.",
+  "new": "Kel is a town in Neelum district, Azad Kashmir, high in the Neelum Valley. A chairlift from Kel goes up to the meadow village of Arang Kel."
+ },
+ {
+  "question": "Which town is in Neelum district of AJK?",
+  "old": "Kel is in Neelum district.",
+  "new": "Kel is in Neelum district, AJK, near the upper end of the Neelum Valley. Nearby Arang Kel is a popular tourist spot."
+ },
+ {
+  "question": "The wrestler known as \"The Great Gama\" was undefeated in a career of over 50 years and was from:",
+  "old": "He died in Lahore in 1960.",
+  "new": "Ghulam Muhammad Baksh, \"The Great Gama\", was a Punjabi wrestler who was never defeated in more than 50 years of wrestling. He won the world heavyweight title in London in 1910 and died in Lahore in 1960."
+ },
+ {
+  "question": "Dhabeji Special Economic Zone is in which district?",
+  "old": "It is close to Port Qasim.",
+  "new": "Dhabeji Special Economic Zone is in Thatta district, Sindh, close to Port Qasim and Karachi. It is one of the special economic zones planned under CPEC."
+ },
+ {
+  "question": "Choose the correct preposition: \"I completely agree ___ you.\"",
+  "old": "One agrees \"with\" a person.",
+  "new": "We agree \"with\" a person (I agree with you), \"to\" a proposal or plan (agree to the terms), and \"on\" a matter decided together (agree on a date)."
+ },
+ {
+  "question": "Fill in the blank: \"It rained heavily all day; ___, the match was cancelled.\"",
+  "old": "\"Therefore\" shows a result.",
+  "new": "\"Therefore\" introduces a result: the heavy rain caused the cancellation. Other linkers of result are so, thus, hence, consequently and as a result."
+ },
+ {
+  "question": "Choose the collective noun for bees.",
+  "old": "A group of bees is a swarm.",
+  "new": "A group of bees is a swarm (bees also live in a hive or colony). Other collective nouns: a flock of sheep, a herd of cattle, a pride of lions."
+ },
+ {
+  "question": "In a queue, Hamza is 5th from the front and Usman is 3 places behind Hamza. What is Usman's position from the front?",
+  "old": "5 + 3 = 8th from the front.",
+  "new": "Hamza is 5th from the front. Being 3 places behind him means adding 3: 5 + 3 = 8. So Usman is 8th from the front."
+ },
+ {
+  "question": "Choose the correct indirect speech: He said, \"I saw a snake in the garden.\"",
+  "old": "Simple past → past perfect.",
+  "new": "With a past reporting verb, the simple past (\"saw\") moves back to the past perfect (\"had seen\"), and \"I\" becomes \"he\": He said that he had seen a snake in the garden."
+ },
+ {
+  "question": "In indirect speech, \"this\" usually changes to:",
+  "old": "This → that; these → those.",
+  "new": "In indirect speech, words showing nearness shift to distance: this → that, these → those, here → there, now → then. Example: He said, \"This book is mine\" → He said that that book was his."
+ },
+ {
+  "question": "Fill in the blank: ___ Himalayas are the highest mountains in the world.",
+  "old": "Mountain ranges take \"the\".",
+  "new": "Names of mountain ranges take \"the\": the Himalayas, the Alps, the Karakoram. Single peaks do not: K2, Mount Everest."
+ },
+ {
+  "question": "Fill in the blank: The furniture in these rooms ___ new.",
+  "old": "\"Furniture\" is uncountable.",
+  "new": "\"Furniture\" is uncountable—it has no plural form—so it takes a singular verb: The furniture is new. Similar nouns include information, luggage, advice and equipment."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Abundant\".",
+  "old": "\"Abundant\" means plentiful.",
+  "new": "Abundant means existing in large quantities, more than enough: abundant rainfall. The noun is abundance, and its opposite is scarce."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Fortify\".",
+  "old": "\"Fortify\" means strengthen.",
+  "new": "To fortify is to strengthen, especially against attack: They fortified the city with walls. It also means adding nutrients to food: fortified flour."
+ },
+ {
+  "question": "As we go higher above sea level, atmospheric pressure:",
+  "old": "There is less air above us.",
+  "new": "Air pressure is caused by the weight of the air above us. Higher up there is less air overhead, so the pressure is lower. This is why water boils below 100 °C on mountains and climbers can feel short of breath."
+ },
+ {
+  "question": "Water in an earthen pot (matka) stays cool because of:",
+  "old": "Evaporation causes cooling.",
+  "new": "An earthen pot has tiny pores through which some water seeps out. This water evaporates from the outer surface, taking heat from the pot and the water inside, so the water stays cool."
+ },
+ {
+  "question": "What is the chemical symbol of Copper?",
+  "old": "The symbol of Copper is Cu.",
+  "new": "Copper's symbol, Cu, comes from its Latin name, cuprum, from Cyprus, where the Romans mined it. Copper is an excellent conductor and is used in electrical wires."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Cu\"?",
+  "old": "The symbol of Copper is Cu.",
+  "new": "Cu is the symbol for copper, from the Latin \"cuprum\". It is used in electric wiring because it conducts electricity very well."
+ },
+ {
+  "question": "What is the chemical symbol of Silver?",
+  "old": "The symbol of Silver is Ag.",
+  "new": "Silver's symbol, Ag, comes from its Latin name, argentum. Silver is the best conductor of electricity of all metals."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Ag\"?",
+  "old": "The symbol of Silver is Ag.",
+  "new": "Ag is the symbol for silver, from the Latin \"argentum\". (Argentina was named after silver.)"
+ },
+ {
+  "question": "What is the chemical symbol of Helium?",
+  "old": "The symbol of Helium is He.",
+  "new": "Helium's symbol is He. It is the second-lightest element and a noble gas. It is used to fill balloons and airships because it is lighter than air and does not burn."
+ },
+ {
+  "question": "Which element has the chemical symbol \"He\"?",
+  "old": "The symbol of Helium is He.",
+  "new": "He is the symbol for helium, a light, unreactive gas. It was first discovered in the Sun, which is why its name comes from \"helios\", Greek for Sun."
+ },
+ {
+  "question": "What is the chemical symbol of Barium?",
+  "old": "The symbol of Barium is Ba.",
+  "new": "Barium's symbol is Ba. A barium sulphate drink, known as a \"barium meal\", is used in X-rays of the digestive system, because barium shows up clearly on X-ray images."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Ba\"?",
+  "old": "The symbol of Barium is Ba.",
+  "new": "Ba is the symbol for barium, an alkaline earth metal. Barium compounds also give fireworks a green colour."
+ },
+ {
+  "question": "Which substance turns blue litmus paper red?",
+  "old": "Bases turn red litmus blue.",
+  "new": "Acids turn blue litmus paper red, and bases (alkalis) turn red litmus paper blue. A neutral substance such as pure water does not change either."
+ },
+ {
+  "question": "Which acid causes the sting of ants and bees?",
+  "old": "It causes pain and itching.",
+  "new": "Ant stings inject formic acid (methanoic acid), which causes pain and itching; its name comes from the Latin \"formica\", meaning ant. It is the standard answer for ant and bee stings, though bee venom also contains other substances."
+ },
+ {
+  "question": "Which is the tallest living animal?",
+  "old": "It can be about 5.5 m tall.",
+  "new": "The giraffe is the tallest living animal; adult males can reach about 5.5 m. Despite its long neck, a giraffe has seven neck bones, the same number as humans."
+ },
+ {
+  "question": "The normal resting heart rate of an adult is about:",
+  "old": "The normal range is 60–100.",
+  "new": "A typical adult resting heart rate is about 72 beats per minute; the normal range is 60–100. Trained athletes often have lower rates because their hearts pump more blood with each beat."
+ },
+ {
+  "question": "Gas exchange in the lungs takes place in tiny air sacs called:",
+  "old": "There are millions of them.",
+  "new": "The lungs contain millions of tiny air sacs called alveoli, which are surrounded by capillaries. Oxygen passes from them into the blood, and carbon dioxide passes out to be breathed out."
+ },
+ {
+  "question": "The light-sensitive layer of the eye on which the image forms is the:",
+  "old": "It contains rods and cones.",
+  "new": "The retina is the light-sensitive layer at the back of the eye, where the image forms. Its rods and cones turn light into nerve signals, which the optic nerve carries to the brain."
+ },
+ {
+  "question": "Honey rarely spoils because it has:",
+  "old": "Microbes cannot grow in it.",
+  "new": "Honey contains very little water and a lot of sugar, so it draws water out of microbes, which cannot survive in it. It is also slightly acidic. Properly stored honey can keep for many years."
+ },
+ {
+  "question": "Who is credited with the QR code?",
+  "old": "the QR code: Masahiro Hara.",
+  "new": "The QR (Quick Response) code was invented in 1994 by Masahiro Hara, an engineer at the Japanese company Denso Wave. It was first used to track car parts and is now used everywhere, including for digital payments."
+ },
+ {
+  "question": "What is Masahiro Hara best known for inventing or developing?",
+  "old": "the QR code: Masahiro Hara.",
+  "new": "Masahiro Hara, a Japanese engineer at Denso Wave, invented the QR code in 1994. A QR code stores far more data than an ordinary barcode and can be read quickly from any angle."
+ },
+ {
+  "question": "The astronomical unit (AU) is the average distance between the:",
+  "old": "It is about 150 million km.",
+  "new": "One astronomical unit (AU) is the average distance from the Earth to the Sun, about 150 million km. Astronomers use it to measure distances within the Solar System; Jupiter, for example, is about 5.2 AU from the Sun."
+ },
+ {
+  "question": "A sudden fall in barometer reading usually indicates:",
+  "old": "Low pressure brings storms.",
+  "new": "A barometer measures air pressure. A sudden fall in pressure means a low-pressure system is approaching, which often brings clouds, wind, rain and storms. Rising pressure usually means fair weather."
+ },
+ {
+  "question": "The Kyoto Protocol (1997) required industrialised countries to:",
+  "old": "It came into force in 2005.",
+  "new": "The Kyoto Protocol, adopted in 1997 and in force from 2005, set binding targets for industrialised countries to cut greenhouse gas emissions. The Paris Agreement of 2015 later replaced it with targets for all countries."
+ },
+ {
+  "question": "The kneecap is also called the:",
+  "old": "It protects the knee joint.",
+  "new": "The kneecap is the patella, a small triangular bone at the front of the knee. It protects the knee joint and improves the leverage of the thigh muscles."
+ },
+ {
+  "question": "Ultrasound scans used during pregnancy work with:",
+  "old": "They are safe for the baby.",
+  "new": "Ultrasound scans use high-frequency sound waves, above the range of human hearing. The echoes bouncing off tissues are turned into an image. Unlike X-rays they use no radiation, so they are safe in pregnancy."
+ },
+ {
+  "question": "Dr. Ishfaq Ahmad, a Pakistani nuclear physicist, served as chairman of the:",
+  "old": "He led it during the 1990s.",
+  "new": "Dr. Ishfaq Ahmad, a nuclear physicist, was chairman of the Pakistan Atomic Energy Commission (PAEC) from 1991 to 2001, including the time of Pakistan's 1998 nuclear tests."
+ },
+ {
+  "question": "It is harder to stop a loaded truck than an empty one at the same speed because the loaded truck has greater:",
+  "old": "Momentum = mass × velocity.",
+  "new": "Momentum = mass × velocity. At the same speed, a loaded truck has much more mass and therefore much more momentum, so a larger force or a longer time is needed to stop it."
+ },
+ {
+  "question": "Milk curdles when lemon juice is added because the acid:",
+  "old": "This is how paneer is made.",
+  "new": "Lemon juice is acidic. The acid makes casein, the main milk protein, clump together into curds, leaving watery whey. Paneer is made by curdling hot milk this way and pressing the curds."
+ },
+ {
+  "question": "Which imaginary line divides the Earth into the Northern and Southern Hemispheres?",
+  "old": "The Equator is 0° latitude.",
+  "new": "The Equator is the imaginary line at 0° latitude that divides the Earth into the Northern and Southern Hemispheres. It passes through countries such as Ecuador, Kenya and Indonesia. The Prime Meridian (0° longitude) divides east from west."
+ },
+ {
+  "question": "Berlin is located on the banks of which river?",
+  "old": "Berlin stands on the Spree.",
+  "new": "Berlin, the capital of Germany, stands on the Spree River. Museum Island, in the city centre, lies in the middle of the Spree."
+ },
+ {
+  "question": "Delhi is located on the banks of which river?",
+  "old": "Delhi stands on the Yamuna.",
+  "new": "Delhi stands on the Yamuna River, a major tributary of the Ganges. The Taj Mahal, further downstream in Agra, also stands on the Yamuna."
+ },
+ {
+  "question": "Lisbon is located on the banks of which river?",
+  "old": "Lisbon stands on the Tagus.",
+  "new": "Lisbon, the capital of Portugal, stands where the Tagus River meets the Atlantic Ocean. The Tagus is the longest river of the Iberian Peninsula."
+ },
+ {
+  "question": "Kyiv is located on the banks of which river?",
+  "old": "Kyiv stands on the Dnieper.",
+  "new": "Kyiv, the capital of Ukraine, stands on the Dnieper River, which flows south into the Black Sea."
+ },
+ {
+  "question": "Sukkur is located on the banks of which river?",
+  "old": "Sukkur stands on the Indus.",
+  "new": "Sukkur stands on the Indus River in northern Sindh. The Sukkur Barrage (1932) there is one of the largest irrigation systems in the world, and the Lansdowne Bridge crosses the river nearby."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Yusuf have?",
+  "old": "Surah Yusuf has 111 verses.",
+  "new": "Surah Yusuf (Chapter 12) has 111 verses. It tells the whole story of Hazrat Yusuf (AS) in one surah, and the Quran calls it \"the best of stories\" (12:3)."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Ya-Sin have?",
+  "old": "Surah Ya-Sin has 83 verses.",
+  "new": "Surah Ya-Sin (Chapter 36) has 83 verses. It is often called the \"heart of the Quran\" and is commonly recited for the sick and the dying."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Maryam have?",
+  "old": "Surah Maryam has 98 verses.",
+  "new": "Surah Maryam (Chapter 19) has 98 verses. It is named after Hazrat Maryam (AS), mother of Hazrat Isa (AS), and is the only surah named after a woman."
+ },
+ {
+  "question": "What is meant by \"Rawi\"?",
+  "old": "Rawi: A narrator of hadith.",
+  "new": "A Rawi is a narrator who passes on a hadith. The chain of narrators is called the isnad, and the text itself is the matn. Scholars examined each rawi's honesty and memory to judge a hadith."
+ },
+ {
+  "question": "Which term means: A narrator of hadith?",
+  "old": "Rawi: A narrator of hadith.",
+  "new": "The term for a narrator of hadith is Rawi (plural: Ruwat). The study of narrators' reliability is called \"Asma' al-Rijal\"."
+ },
+ {
+  "question": "\"Fath al-Bari\", the famous commentary on Sahih al-Bukhari, was written by:",
+  "old": "It took him about 25 years.",
+  "new": "Ibn Hajar al-Asqalani (d. 852 AH / 1449 CE), an Egyptian scholar, wrote \"Fath al-Bari\", the most famous commentary on Sahih al-Bukhari. It took him about 25 years to complete."
+ },
+ {
+  "question": "Which prophet prayed from inside the fish: \"There is no god but You; glory be to You; I was among the wrongdoers\"?",
+  "old": "It is called Ayat-e-Karima.",
+  "new": "Hazrat Yunus (AS) made this supplication from inside the fish: \"La ilaha illa anta subhanaka inni kuntu minaz-zalimin\" (Surah Al-Anbiya 21:87). Known as Ayat-e-Karima, it is recited in times of distress."
+ },
+ {
+  "question": "Who was the first child to accept Islam?",
+  "old": "He was about ten years old.",
+  "new": "Hazrat Ali (RA) was the first child to accept Islam, at about ten years of age. Hazrat Khadijah (RA) was the first woman, Hazrat Abu Bakr (RA) the first free adult man, and Hazrat Zaid bin Harithah (RA) the first freed slave."
+ },
+ {
+  "question": "On which date is/was the Day of Ashura?",
+  "old": "Day of Ashura: 10 Muharram.",
+  "new": "The Day of Ashura falls on 10 Muharram. Hazrat Musa (AS) and the Children of Israel were saved from Pharaoh on that day, and Imam Husain (RA) was martyred at Karbala on it in 61 AH. Fasting on Ashura is a Sunnah."
+ },
+ {
+  "question": "Which occasion falls on 10 Muharram?",
+  "old": "Day of Ashura: 10 Muharram.",
+  "new": "10 Muharram is the Day of Ashura. It marks both the deliverance of Hazrat Musa (AS) from Pharaoh and the martyrdom of Imam Husain (RA) at Karbala."
+ },
+ {
+  "question": "On which date is/was the Battle of Badr?",
+  "old": "Battle of Badr: 17 Ramadan.",
+  "new": "The Battle of Badr was fought on 17 Ramadan, 2 AH (624 CE). About 313 Muslims defeated a Quraysh army of about 1,000, and the Quran calls the day Yawm al-Furqan, the Day of Criterion (8:41)."
+ },
+ {
+  "question": "Which occasion falls on 17 Ramadan?",
+  "old": "Battle of Badr: 17 Ramadan.",
+  "new": "17 Ramadan is the date of the Battle of Badr (2 AH), the first major battle of Islam, in which the outnumbered Muslims defeated the Quraysh."
+ },
+ {
+  "question": "What is the difference between Fard Ain and Fard Kifayah?",
+  "old": "Daily prayers are Fard Ain.",
+  "new": "Fard Ain is an obligation on every individual Muslim, such as the five daily prayers and fasting in Ramadan. Fard Kifayah is a duty on the community as a whole: if enough people carry it out, such as the funeral prayer, the rest are excused."
+ },
+ {
+  "question": "A \"Mashhur\" hadith is narrated by:",
+  "old": "It is also called Mustafid.",
+  "new": "A Mashhur (well-known) hadith is one narrated by at least three narrators at every stage of its chain, but not by so many as to reach tawatur, where a hadith is mass-transmitted. It is also called Mustafid."
+ },
+ {
+  "question": "In Hanafi fiqh, how many Sunnah Mu'akkadah rak'ahs are offered after the fard of Isha?",
+  "old": "Witr is offered after them.",
+  "new": "In Hanafi fiqh, 2 Sunnah Mu'akkadah rak'ahs are prayed after the 4 fard of Isha, followed by the Witr prayer (3 rak'ahs, wajib in Hanafi fiqh)."
+ },
+ {
+  "question": "The period of the Khulafa-e-Rashideen lasted about:",
+  "old": "It ran from 11 AH to 40 AH.",
+  "new": "The Khulafa-e-Rashideen (the Rightly Guided Caliphs: Abu Bakr, Umar, Uthman and Ali, RA) ruled from 11 AH to 40 AH, about 30 years. A hadith says the caliphate would last thirty years."
+ },
+ {
+  "question": "Which companion served as the Prophet's (PBUH) spokesman (khatib) to delegations?",
+  "old": "He had a loud, clear voice.",
+  "new": "Hazrat Thabit bin Qais (RA), of the Ansar, was known as the Khatib (orator) of the Holy Prophet (PBUH). His loud, clear voice made him the one who answered visiting delegations on the Prophet's behalf."
+ },
+ {
+  "question": "At Uhud, the Prophet (PBUH) was wounded in the face and lost part of a:",
+  "old": "His helmet was also broken.",
+  "new": "At the Battle of Uhud (3 AH), the Holy Prophet (PBUH) was struck in the face: one of his teeth was broken, his lip was cut, and rings of his helmet were driven into his cheek."
+ },
+ {
+  "question": "About how long did Hazrat Umar bin Abdul Aziz rule as caliph?",
+  "old": "He ruled from 99 to 101 AH.",
+  "new": "Hazrat Umar bin Abdul Aziz ruled as Umayyad caliph for only about two and a half years (99–101 AH). He is famous for his justice and simple living, and he is often called the fifth Rightly Guided Caliph."
+ },
+ {
+  "question": "Muslim-ruled Spain is known in history as:",
+  "old": "It lasted from 711 to 1492.",
+  "new": "Al-Andalus is the Arabic name for Muslim-ruled Spain and Portugal. Muslim rule began with Tariq bin Ziyad's landing in 711 and ended when Granada fell in 1492. Cordoba was its great centre of learning."
+ },
+ {
+  "question": "Karbala is located in present-day:",
+  "old": "Karbala is in central Iraq.",
+  "new": "Karbala is a city in central Iraq, south-west of Baghdad. It is the site of the martyrdom of Imam Husain (RA) in 61 AH, and his shrine there is visited by millions every year."
+ },
+ {
+  "question": "Which range runs along the Pakistan–Afghanistan border in northern Balochistan?",
+  "old": "The Khojak Pass crosses it.",
+  "new": "The Toba Kakar Range runs along the Pakistan–Afghanistan border in northern Balochistan. The Khojak Pass, with its railway tunnel completed in 1891, crosses it on the route from Quetta to Chaman."
+ },
+ {
+  "question": "Where is Khanpur Lake?",
+  "old": "Khanpur Lake is in Haripur.",
+  "new": "Khanpur Lake is the reservoir of Khanpur Dam on the Haro River, in Haripur district, Khyber Pakhtunkhwa. It supplies water to Islamabad and Rawalpindi and is popular for boating."
+ },
+ {
+  "question": "Which lake is in Haripur?",
+  "old": "Khanpur Lake is in Haripur.",
+  "new": "Khanpur Lake is in Haripur district, Khyber Pakhtunkhwa, about an hour from Islamabad. The dam that forms it supplies drinking and irrigation water to the twin cities and surrounding areas."
+ },
+ {
+  "question": "Which is Pakistan's second-largest port?",
+  "old": "Port Qasim is near Karachi.",
+  "new": "Port Muhammad Bin Qasim (Port Qasim), east of Karachi, is Pakistan's second-largest port after Karachi Port. It began operating in 1980 and handles much of the country's oil, coal and LNG imports."
+ },
+ {
+  "question": "The multinational naval exercise hosted by the Pakistan Navy since 2007 is called:",
+  "old": "AMAN means \"peace\" in Urdu.",
+  "new": "AMAN (\"peace\" in Urdu) is a multinational naval exercise hosted by the Pakistan Navy off Karachi since 2007, usually every two years. Navies from dozens of countries take part."
+ },
+ {
+  "question": "The Mushshak trainer aircraft is produced at:",
+  "old": "It is used to train pilots.",
+  "new": "The Mushshak, a two-seat basic training aircraft, is produced at the Pakistan Aeronautical Complex, Kamra, based on the Swedish Saab Safari. It is used to train new pilots, and an improved version is called the Super Mushshak."
+ },
+ {
+  "question": "Which Punjab district is home to the Khewra salt mine?",
+  "old": "It is near Pind Dadan Khan.",
+  "new": "The Khewra salt mine, near Pind Dadan Khan in Jhelum district, is the second-largest salt mine in the world. It produces pink Himalayan salt and is a popular tourist site."
+ },
+ {
+  "question": "Where is Sethi House?",
+  "old": "Sethi House is in Peshawar.",
+  "new": "Sethi House (Sethi Mohallah) is a 19th-century mansion in old Peshawar, built by the Sethi trading family. It is famous for its carved wooden doors, stained glass and fine woodwork."
+ },
+ {
+  "question": "Where is Chitral Fort?",
+  "old": "Chitral Fort is in Chitral.",
+  "new": "Chitral Fort stands on the bank of the Chitral River in Chitral town, Khyber Pakhtunkhwa. It was the seat of the Mehtars (rulers) of Chitral and was besieged in 1895."
+ },
+ {
+  "question": "Where is Thandiani?",
+  "old": "Thandiani is in Abbottabad.",
+  "new": "Thandiani is a hill station in Abbottabad district, Khyber Pakhtunkhwa. Its name means \"cold\", and it is known for pine forests and views of the Kashmir mountains."
+ },
+ {
+  "question": "Where is Darra Adamkhel?",
+  "old": "Darra Adamkhel is in Kohat.",
+  "new": "Darra Adam Khel is a town in Kohat district, Khyber Pakhtunkhwa, on the road between Peshawar and Kohat. It is famous for its traditional gun-making workshops."
+ }
+]
