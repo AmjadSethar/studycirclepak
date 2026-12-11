@@ -123,6 +123,18 @@ class CommissionExamsTest extends TestCase
         }
     }
 
+    public function test_the_second_batch_of_explanations_was_expanded(): void
+    {
+        $hajira = Question::approved()->where('text', 'Which town is in Poonch district of AJK?')->firstOrFail();
+        $this->assertStringContainsString('Rawalakot', $hajira->explanation);
+
+        $items = json_decode(file_get_contents(database_path('seeders/data/explanations/explanations-2.json')), true);
+        $this->assertCount(520, $items);
+        foreach ($items as $item) {
+            $this->assertGreaterThan(mb_strlen($item['old']), mb_strlen($item['new']), $item['question']);
+        }
+    }
+
     public function test_voltmeter_explanations_show_the_real_meter_current(): void
     {
         $this->assertFalse(Question::where('explanation', 'like', '%÷ 0 −%')->exists());

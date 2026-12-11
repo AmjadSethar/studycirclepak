@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "Khan Abdul Ghaffar Khan's movement, whose members wore red shirts, was called:",
+  "old": "It means \"Servants of God\".",
+  "new": "Khudai Khidmatgar (\"Servants of God\"), founded in 1929 by Khan Abdul Ghaffar Khan, was a non-violent movement in the North-West Frontier Province. Its members wore red uniforms, so the British called them the \"Red Shirts\"."
+ },
+ {
+  "question": "Where is Pakka Qila?",
+  "old": "Pakka Qila is in Hyderabad.",
+  "new": "Pakka Qila is a fort in Hyderabad, Sindh, built in 1768 by Mian Ghulam Shah Kalhoro when he made Hyderabad his capital. Its name means \"strong fort\", because it was built of fired brick."
+ },
+ {
+  "question": "Where is Umerkot Fort?",
+  "old": "Umerkot Fort is in Umerkot.",
+  "new": "Umerkot Fort is in the town of Umerkot in Sindh, near the Thar Desert. The Mughal emperor Akbar was born there in 1542, while his father Humayun was in exile."
+ },
+ {
+  "question": "Which of these is in Umerkot?",
+  "old": "Umerkot Fort is in Umerkot.",
+  "new": "Umerkot Fort is in Umerkot, Sindh. It is famous as the birthplace of the Mughal emperor Akbar (1542) and for the folk tale of Umar Marvi."
+ },
+ {
+  "question": "Where is Moola Chotok?",
+  "old": "Moola Chotok is in Khuzdar.",
+  "new": "Moola Chotok is a valley with waterfalls and clear pools in Khuzdar district, Balochistan. It is in the Moola River gorge and is known for its natural beauty."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Hispar village?",
+  "old": "Hispar village is in Nagar.",
+  "new": "Hispar is a village at the head of the Hispar Valley in Nagar district, Gilgit-Baltistan. It is the starting point for treks onto the Hispar Glacier."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Hushe Valley?",
+  "old": "Hushe Valley is in Ghanche.",
+  "new": "The Hushe Valley is in Ghanche district, Gilgit-Baltistan, north of Khaplu. It is the gateway for climbing Masherbrum (K1) and other peaks of the Karakoram."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Naltar Valley?",
+  "old": "Naltar Valley is in Gilgit.",
+  "new": "The Naltar Valley is in Gilgit district, Gilgit-Baltistan. It is known for its pine forests, colourful lakes and a ski resort run by the Pakistan Air Force."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Fairy Meadows?",
+  "old": "Fairy Meadows is in Diamer.",
+  "new": "Fairy Meadows is a grassland in Diamer district, Gilgit-Baltistan, at the foot of Nanga Parbat. It is reached by jeep from Raikot Bridge on the Karakoram Highway, followed by a short trek."
+ },
+ {
+  "question": "The design of the Faisal Mosque was inspired by:",
+  "old": "It has no traditional dome.",
+  "new": "The Faisal Mosque in Islamabad was designed by the Turkish architect Vedat Dalokay to look like a Bedouin desert tent, with four minarets and no traditional dome. It was completed in 1986 and named after King Faisal of Saudi Arabia, who helped fund it."
+ },
+ {
+  "question": "Fatima Jinnah Park, one of the largest public parks in Pakistan, is in sector:",
+  "old": "It is also called F-9 Park.",
+  "new": "Fatima Jinnah Park, commonly called F-9 Park, is in sector F-9 of Islamabad. It is one of the largest public parks in Pakistan."
+ },
+ {
+  "question": "Fatima Jinnah Women University is notable as:",
+  "old": "It was established in 1998.",
+  "new": "Fatima Jinnah Women University in Rawalpindi, established in 1998, was Pakistan's first university for women. It is named after Mohtarma Fatima Jinnah, the Quaid's sister."
+ },
+ {
+  "question": "The world's highest ATM, operated by the National Bank of Pakistan, is at:",
+  "old": "It stands at about 4,700 m.",
+  "new": "The National Bank of Pakistan runs an ATM at the Khunjerab Pass, on the Pakistan–China border, at about 4,700 m. It is recognised as the world's highest ATM."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Ganish village?",
+  "old": "Ganish village is in Hunza.",
+  "new": "Ganish is a village in Hunza district, Gilgit-Baltistan, said to be the oldest settlement in Hunza. Its old watchtowers and mosques have been restored."
+ },
+ {
+  "question": "The tripartite agreement of April 1974 between Pakistan, India and Bangladesh provided for:",
+  "old": "It was signed in New Delhi.",
+  "new": "The Delhi Agreement of April 1974 between Pakistan, India and Bangladesh provided for the repatriation of Pakistani prisoners of war and civilians held after the 1971 war. Pakistan recognised Bangladesh that same year."
+ },
+ {
+  "question": "Karot Hydropower Project, the first hydropower project under CPEC, is on which river?",
+  "old": "It began operating in 2022.",
+  "new": "The Karot Hydropower Project, on the Jhelum River near the Punjab–AJK border, was the first hydropower project built under CPEC. The 720 MW plant began commercial operation in 2022."
+ },
+ {
+  "question": "Choose the correct preposition: \"Translate this paragraph ___ English.\"",
+  "old": "\"Translate into\" a language.",
+  "new": "We translate a text \"into\" another language: Translate this paragraph into English. We translate \"from\" the original language: from Urdu into English."
+ },
+ {
+  "question": "Choose the correct preposition: \"They succeeded ___ reaching the summit.\"",
+  "old": "\"Succeed\" takes \"in\" + -ing.",
+  "new": "\"Succeed\" is followed by \"in\" and an -ing verb: succeeded in reaching the summit. Do not say \"succeeded to reach\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"The patient is ___ the care of a specialist.\"",
+  "old": "\"Under the care of\" someone.",
+  "new": "The phrase is \"under the care of\" someone: The patient is under the care of a specialist. Similarly: under the supervision of, under the guidance of."
+ },
+ {
+  "question": "Fill in the blank: \"Run fast, ___ you will miss the bus.\"",
+  "old": "\"Or\" here means \"otherwise\".",
+  "new": "Here \"or\" means \"otherwise\": if you do not run fast, you will miss the bus. Compare \"and\", which shows a positive result: Run fast and you will catch the bus."
+ },
+ {
+  "question": "Choose the collective noun for wolves.",
+  "old": "A group of wolves is a pack.",
+  "new": "A group of wolves is a pack. Wolves live and hunt in packs. \"Pack\" is also used for dogs and for cards (a pack of cards)."
+ },
+ {
+  "question": "Choose the collective noun for lions.",
+  "old": "A group of lions is a pride.",
+  "new": "A group of lions is a pride. A pride usually has a few males, several females and their cubs."
+ },
+ {
+  "question": "Choose the collective noun for cattle.",
+  "old": "A group of cattle is a herd.",
+  "new": "A group of cattle is a herd. \"Herd\" is also used for elephants, deer and goats."
+ },
+ {
+  "question": "Choose the collective noun for ships.",
+  "old": "A group of ships is a fleet.",
+  "new": "A group of ships is a fleet. \"Fleet\" is also used for a company's vehicles: a fleet of buses."
+ },
+ {
+  "question": "Which tense is used in: \"They will have left by noon\"?",
+  "old": "will have + past participle.",
+  "new": "\"Will have + past participle\" is the future perfect. It shows an action that will be completed before a certain time in the future: They will have left by noon."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Immaculate\".",
+  "old": "\"Immaculate\" means spotless.",
+  "new": "Immaculate means perfectly clean and tidy, without a spot: an immaculate white shirt. It can also mean free from any fault or mistake."
+ },
+ {
+  "question": "Computer chips are mostly made from which semiconductor?",
+  "old": "Silicon is abundant in sand.",
+  "new": "Computer chips are made mostly from silicon, a semiconductor obtained from sand (silicon dioxide). This is why California's chip-making region is called Silicon Valley."
+ },
+ {
+  "question": "A man holding a heavy box without moving does no work in physics because:",
+  "old": "Work = force × displacement.",
+  "new": "In physics, work = force × displacement in the direction of the force. Holding a box still involves a force but no displacement, so no work is done, even though the person gets tired."
+ },
+ {
+  "question": "What is the chemical symbol of Mercury?",
+  "old": "The symbol of Mercury is Hg.",
+  "new": "Mercury's symbol, Hg, comes from its Latin name, hydrargyrum (\"liquid silver\"). Mercury is the only metal that is liquid at room temperature."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Hg\"?",
+  "old": "The symbol of Mercury is Hg.",
+  "new": "Hg is the symbol for mercury, from the Latin \"hydrargyrum\". It is a liquid metal once used in thermometers, but it is toxic."
+ },
+ {
+  "question": "What is the chemical symbol of Calcium?",
+  "old": "The symbol of Calcium is Ca.",
+  "new": "Calcium's symbol is Ca. It is the main mineral in bones and teeth, and it is found in milk, cheese and limestone."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Ca\"?",
+  "old": "The symbol of Calcium is Ca.",
+  "new": "Ca is the symbol for calcium. Calcium carbonate is the main compound in limestone, marble and chalk."
+ },
+ {
+  "question": "What is the chemical symbol of Tungsten?",
+  "old": "The symbol of Tungsten is W.",
+  "new": "Tungsten's symbol, W, comes from its German name, wolfram. Tungsten has the highest melting point of any metal (about 3,400 °C), so it was used for light-bulb filaments."
+ },
+ {
+  "question": "Which element has the chemical symbol \"W\"?",
+  "old": "The symbol of Tungsten is W.",
+  "new": "W is the symbol for tungsten, from its other name, wolfram. Its very high melting point makes it useful for bulb filaments and cutting tools."
+ },
+ {
+  "question": "A solution with a pH less than 7 is:",
+  "old": "Above 7 is basic (alkaline).",
+  "new": "On the pH scale (0–14), 7 is neutral, values below 7 are acidic, and values above 7 are basic (alkaline). Lemon juice (about pH 2) is acidic; soap (about pH 10) is basic."
+ },
+ {
+  "question": "The process of a solid changing directly into a gas, as with camphor or naphthalene balls, is called:",
+  "old": "No liquid stage is involved.",
+  "new": "Sublimation is a change from solid directly to gas, with no liquid stage. Camphor, naphthalene balls, dry ice and iodine all sublime. The reverse change, gas to solid, is called deposition."
+ },
+ {
+  "question": "The green pigment in plants that absorbs sunlight is:",
+  "old": "It is found in chloroplasts.",
+  "new": "Chlorophyll is the green pigment in the chloroplasts of plant cells. It absorbs sunlight, mainly red and blue light, to power photosynthesis. It reflects green light, which is why leaves look green."
+ },
+ {
+  "question": "Which mammal can truly fly?",
+  "old": "Flying squirrels only glide.",
+  "new": "Bats are the only mammals capable of true, powered flight; their wings are skin stretched between long finger bones. Flying squirrels and colugos can only glide."
+ },
+ {
+  "question": "Animals that are active at night are called:",
+  "old": "Owls and bats are nocturnal.",
+  "new": "Nocturnal animals are active at night and rest by day. Owls, bats and many cats are nocturnal. Animals active by day are diurnal."
+ },
+ {
+  "question": "Which group of organisms has no cell nucleus?",
+  "old": "They are called prokaryotes.",
+  "new": "Bacteria are prokaryotes: their DNA floats freely in the cell instead of being enclosed in a nucleus. Plants, animals and fungi are eukaryotes, whose cells have a nucleus."
+ },
+ {
+  "question": "How many permanent teeth does an adult normally have?",
+  "old": "Children have 20 milk teeth.",
+  "new": "An adult normally has 32 permanent teeth: 8 incisors, 4 canines, 8 premolars and 12 molars (including 4 wisdom teeth). Children have 20 milk teeth."
+ },
+ {
+  "question": "The voice box in the throat is called the:",
+  "old": "It contains the vocal cords.",
+  "new": "The larynx, or voice box, is in the throat at the top of the windpipe. It contains the vocal cords, which vibrate to produce the voice. The bump it makes in men's necks is called the Adam's apple."
+ },
+ {
+  "question": "In an eye donation, which part of the eye is usually transplanted?",
+  "old": "It is the clear front layer.",
+  "new": "In an eye donation, the cornea—the clear front layer of the eye—is usually transplanted. A corneal transplant can restore sight to people whose corneas are damaged or cloudy."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Hepatitis?",
+  "old": "Hepatitis affects the liver.",
+  "new": "Hepatitis means inflammation of the liver. It is most often caused by viruses (hepatitis A, B, C, D and E), but alcohol and some medicines can also cause it."
+ },
+ {
+  "question": "Which disease mainly affects the liver?",
+  "old": "Hepatitis affects the liver.",
+  "new": "Hepatitis is a disease of the liver. Hepatitis B and C spread through blood and can cause long-term liver damage; A and E spread through contaminated food and water."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Pneumonia?",
+  "old": "Pneumonia affects the lungs.",
+  "new": "Pneumonia is an infection of the lungs, caused by bacteria, viruses or fungi. The air sacs fill with fluid or pus, causing cough, fever and difficulty breathing."
+ },
+ {
+  "question": "Which disease mainly affects the lungs?",
+  "old": "Pneumonia affects the lungs.",
+  "new": "Pneumonia is a lung infection in which the air sacs (alveoli) fill with fluid. It is a leading cause of death among young children worldwide, but vaccines and antibiotics can prevent or treat many cases."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Gingivitis?",
+  "old": "Gingivitis affects the gums.",
+  "new": "Gingivitis is inflammation of the gums, usually caused by plaque building up on the teeth. Gums become red, swollen and bleed easily. Brushing and flossing prevent it."
+ },
+ {
+  "question": "Which disease mainly affects the gums?",
+  "old": "Gingivitis affects the gums.",
+  "new": "Gingivitis affects the gums. If it is not treated, it can lead to periodontitis, which damages the bone that holds the teeth."
+ },
+ {
+  "question": "Malaria is spread by the bite of the:",
+  "old": "Only female mosquitoes bite.",
+  "new": "Malaria is caused by the Plasmodium parasite and spread by the bite of infected female Anopheles mosquitoes. Only females bite, because they need blood to produce eggs."
+ },
+ {
+  "question": "An ECG records the:",
+  "old": "ECG means electrocardiogram.",
+  "new": "An ECG (electrocardiogram) records the electrical activity of the heart through electrodes on the skin. It helps doctors detect irregular heartbeats and heart attacks."
+ },
+ {
+  "question": "A deficiency of Iron in the diet mainly causes:",
+  "old": "Lack of Iron causes Anaemia.",
+  "new": "Iron is needed to make haemoglobin, which carries oxygen in red blood cells. Too little iron causes iron-deficiency anaemia, with tiredness, weakness and pale skin."
+ },
+ {
+  "question": "A deficiency of which mineral mainly causes Anaemia?",
+  "old": "Lack of Iron causes Anaemia.",
+  "new": "Iron deficiency is the most common cause of anaemia. Iron-rich foods include red meat, liver, lentils and green leafy vegetables, and vitamin C helps the body absorb iron."
+ },
+ {
+  "question": "Which vitamins are fat-soluble?",
+  "old": "They are stored in body fat.",
+  "new": "Vitamins A, D, E and K are fat-soluble: they dissolve in fat and can be stored in body fat and the liver. The B vitamins and vitamin C are water-soluble and are not stored in large amounts."
+ },
+ {
+  "question": "Marasmus is caused by a severe lack of:",
+  "old": "The child becomes very thin.",
+  "new": "Marasmus is severe malnutrition caused by a lack of both protein and calories (energy). The child becomes extremely thin, with wasted muscles. Kwashiorkor, by contrast, comes mainly from a lack of protein and causes swelling."
+ },
+ {
+  "question": "Which vitamin deficiency is linked with bleeding gums and slow wound healing?",
+  "old": "Severe deficiency is scurvy.",
+  "new": "Vitamin C is needed to make collagen, which holds tissues together. Without it, gums bleed and wounds heal slowly; severe deficiency causes scurvy. Citrus fruits, guava and tomatoes are good sources."
+ },
+ {
+  "question": "Who is credited with Teflon (PTFE)?",
+  "old": "Teflon (PTFE): Roy Plunkett.",
+  "new": "Roy Plunkett, a chemist at DuPont, discovered Teflon (PTFE) by accident in 1938 while working with refrigerant gases. It is now used for non-stick pans."
+ },
+ {
+  "question": "What is Roy Plunkett best known for inventing or developing?",
+  "old": "Teflon (PTFE): Roy Plunkett.",
+  "new": "Roy Plunkett is known for discovering Teflon (PTFE) in 1938. It is very slippery and heat-resistant, which makes it ideal for non-stick cookware."
+ },
+ {
+  "question": "One angstrom (Å) is equal to:",
+  "old": "It is used for atomic sizes.",
+  "new": "One angstrom (Å) equals 10⁻¹⁰ metre, a ten-billionth of a metre. It is a convenient unit for atomic sizes and wavelengths of light; an atom is roughly 1–3 Å across."
+ },
+ {
+  "question": "How many planets are there in the solar system?",
+  "old": "Pluto is now a dwarf planet.",
+  "new": "There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. In 2006 the International Astronomical Union reclassified Pluto as a dwarf planet."
+ },
+ {
+  "question": "The asteroid belt lies between the orbits of:",
+  "old": "Ceres is its largest object.",
+  "new": "The asteroid belt lies between the orbits of Mars and Jupiter and contains millions of rocky bodies. Its largest member, Ceres, is classed as a dwarf planet."
+ },
+ {
+  "question": "The Great Red Spot, a giant storm, is found on:",
+  "old": "It is larger than the Earth.",
+  "new": "The Great Red Spot is a giant storm in Jupiter's atmosphere that is larger than the Earth. It has been raging for at least 150 years, and possibly much longer."
+ },
+ {
+  "question": "In the northern hemisphere, the longest day of the year is around:",
+  "old": "This is the summer solstice.",
+  "new": "In the northern hemisphere, the longest day is around 21 June, the summer solstice, when the North Pole is tilted most towards the Sun. The shortest day is around 21–22 December."
+ },
+ {
+  "question": "Paper is made mainly from:",
+  "old": "Recycled paper is also used.",
+  "new": "Most paper is made from wood pulp: wood is broken into fibres, mixed with water, spread into thin sheets and dried. Recycled paper and other plant fibres are also used."
+ },
+ {
+  "question": "A satellite TV dish is curved so that it can:",
+  "old": "It is a parabolic reflector.",
+  "new": "A satellite dish is a parabolic reflector: its curved shape reflects the weak incoming signals and focuses them onto the receiver (LNB) at its focal point, making them strong enough to use."
+ },
+ {
+  "question": "Osteoporosis is a condition in which:",
+  "old": "It is common in older women.",
+  "new": "In osteoporosis, bones lose density and become weak and brittle, so they break easily. It is most common in older women after menopause. Calcium, vitamin D and exercise help prevent it."
+ },
+ {
+  "question": "Scabies, which causes intense itching, is caused by:",
+  "old": "It spreads by close contact.",
+  "new": "Scabies is caused by tiny mites that burrow into the skin and lay eggs, causing intense itching, especially at night. It spreads through close skin contact and shared bedding."
+ },
+ {
+  "question": "Herbivores in a food chain are called:",
+  "old": "They eat producers directly.",
+  "new": "In a food chain, plants are producers. Herbivores, which eat plants directly, are primary consumers; animals that eat herbivores are secondary consumers."
+ },
+ {
+  "question": "The accelerometer in a smartphone allows it to:",
+  "old": "It senses changes in motion.",
+  "new": "An accelerometer senses changes in motion and the direction of gravity. Smartphones use it to rotate the screen when the phone is turned and to count steps."
+ },
+ {
+  "question": "Which is the only mammal capable of true flight?",
+  "old": "Flying squirrels only glide.",
+  "new": "The bat is the only mammal capable of true flight, flapping wings of skin stretched over its finger bones. Flying squirrels can only glide."
+ },
+ {
+  "question": "A full set of adult teeth numbers:",
+  "old": "Children have 20 milk teeth.",
+  "new": "A full adult set has 32 teeth: 8 incisors, 4 canines, 8 premolars and 12 molars, including the 4 wisdom teeth that appear last."
+ },
+ {
+  "question": "The order for using a fire extinguisher is remembered by \"PASS\", which stands for:",
+  "old": "Aim at the base of the fire.",
+  "new": "PASS: Pull the pin, Aim the nozzle at the base of the fire, Squeeze the handle, and Sweep from side to side. Aiming at the base puts out the fuel that is burning, not just the flames."
+ },
+ {
+  "question": "London is located on the banks of which river?",
+  "old": "London stands on the Thames.",
+  "new": "London, the capital of the United Kingdom, stands on the River Thames, which flows east into the North Sea. Tower Bridge and the Houses of Parliament stand on its banks."
+ },
+ {
+  "question": "Vienna is located on the banks of which river?",
+  "old": "Vienna stands on the Danube.",
+  "new": "Vienna, the capital of Austria, stands on the Danube, Europe's second-longest river. The Danube also flows through Budapest, Bratislava and Belgrade."
+ },
+ {
+  "question": "Prague is located on the banks of which river?",
+  "old": "Prague stands on the Vltava.",
+  "new": "Prague, the capital of the Czech Republic, stands on the Vltava River. The famous Charles Bridge crosses it in the old city."
+ },
+ {
+  "question": "Moscow is located on the banks of which river?",
+  "old": "Moscow stands on the Moskva.",
+  "new": "Moscow, the capital of Russia, stands on the Moskva River, from which the city takes its name. The Kremlin stands on its bank."
+ },
+ {
+  "question": "The Hundred Years' War was fought between:",
+  "old": "It lasted from 1337 to 1453.",
+  "new": "The Hundred Years' War (1337–1453) was a series of wars between England and France over the French throne. Despite its name it lasted 116 years. Joan of Arc led the French to key victories."
+ },
+ {
+  "question": "Who was the last active ruler of Ptolemaic Egypt?",
+  "old": "Cleopatra VII died in 30 BC.",
+  "new": "Cleopatra VII was the last active ruler of the Ptolemaic dynasty of Egypt. After her defeat by Octavian, she died in 30 BC, and Egypt became a province of Rome."
+ },
+ {
+  "question": "Who was the only woman to rule the Delhi Sultanate?",
+  "old": "She ruled from 1236 to 1240.",
+  "new": "Razia Sultana, daughter of Iltutmish, was the only woman to rule the Delhi Sultanate, from 1236 to 1240. She was an able ruler, but the nobles opposed her and she was overthrown."
+ },
+ {
+  "question": "Who founded the space company SpaceX?",
+  "old": "Musk founded SpaceX in 2002.",
+  "new": "Elon Musk founded SpaceX in 2002. It developed the reusable Falcon 9 rocket and the Dragon spacecraft, and in 2020 it became the first private company to send astronauts to the International Space Station."
+ },
+ {
+  "question": "What was Pakistan's first satellite?",
+  "old": "Badr-1 was launched in 1990.",
+  "new": "Badr-1, Pakistan's first satellite, was launched on 16 July 1990 from China. It was an experimental satellite built by SUPARCO. Pakistan's first communication satellite, PakSat-1R, followed in 2011."
+ },
+ {
+  "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+  "old": "She made the flight in 1932.",
+  "new": "Amelia Earhart, an American aviator, became the first woman to fly solo across the Atlantic Ocean, in 1932. She disappeared over the Pacific in 1937 while trying to fly around the world."
+ },
+ {
+  "question": "Who was the first black President of South Africa?",
+  "old": "He became president in 1994.",
+  "new": "Nelson Mandela became South Africa's first black president in 1994, after the country's first fully democratic election ended apartheid. He had spent 27 years in prison and shared the 1993 Nobel Peace Prize."
+ },
+ {
+  "question": "What is the currency of Qatar?",
+  "old": "Qatar uses the Qatari riyal.",
+  "new": "Qatar's currency is the Qatari riyal. Saudi Arabia also uses a riyal (written \"riyal\"), and Oman uses the rial."
+ },
+ {
+  "question": "What is the capital of Fiji?",
+  "old": "Suva is the capital of Fiji.",
+  "new": "Suva is the capital and largest city of Fiji, on the south-east coast of Viti Levu, the country's largest island."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Al-Mulk have?",
+  "old": "Surah Al-Mulk has 30 verses.",
+  "new": "Surah Al-Mulk (Chapter 67) has 30 verses. A hadith says it intercedes for whoever recites it until they are forgiven (Jami' at-Tirmidhi)."
+ },
+ {
+  "question": "A person who has memorised the whole Quran is called a:",
+  "old": "A Qari is an expert reciter.",
+  "new": "A Hafiz is someone who has memorised the whole Quran. A Qari is an expert in reciting the Quran correctly with tajweed, but need not have memorised all of it."
+ },
+ {
+  "question": "Surah Al-Mulk is recommended to be recited at night because it is linked with:",
+  "old": "This is mentioned in hadith.",
+  "new": "Hadith reports describe Surah Al-Mulk as \"the protector\" that saves its reciter from the punishment of the grave. The Holy Prophet (PBUH) used to recite it every night before sleeping (Jami' at-Tirmidhi)."
+ },
+ {
+  "question": "At what age did the Holy Prophet (PBUH) receive the first revelation?",
+  "old": "It came in the Cave of Hira.",
+  "new": "The Holy Prophet (PBUH) received the first revelation at the age of 40, in 610 CE, in the Cave of Hira near Makkah. Jibrael brought the first verses of Surah Al-Alaq: \"Read in the name of your Lord...\"."
+ },
+ {
+  "question": "The Holy Prophet's (PBUH) kunya (honorific name) was:",
+  "old": "It comes from his son Qasim.",
+  "new": "The Holy Prophet's (PBUH) kunya was Abul Qasim, \"father of Qasim\", after his son Qasim, who died in infancy. A kunya names a person as the father or mother of their child."
+ },
+ {
+  "question": "What is meant by \"Da'if hadith\"?",
+  "old": "Da'if hadith: A weak hadith.",
+  "new": "A Da'if (weak) hadith is one that fails the conditions for being authentic: a narrator may be unreliable, or the chain may be broken. Scholars do not use weak hadith to establish rulings."
+ },
+ {
+  "question": "Which term means: A weak hadith?",
+  "old": "Da'if hadith: A weak hadith.",
+  "new": "The term for a weak hadith is Da'if. Hadith are graded as Sahih (authentic), Hasan (good) or Da'if (weak) according to the reliability of the narrators and the continuity of the chain."
+ },
+ {
+  "question": "Complete the hadith: \"Seeking knowledge is obligatory upon every ___.\"",
+  "old": "It is reported by Ibn Majah.",
+  "new": "The hadith \"Seeking knowledge is obligatory upon every Muslim\" is reported in Sunan Ibn Majah. It applies to men and women alike and shows the importance Islam gives to learning."
+ },
+ {
+  "question": "The special night prayers offered in Ramadan are called:",
+  "old": "They are offered after Isha.",
+  "new": "Taraweeh are the special night prayers offered in Ramadan after Isha, usually in congregation. Many mosques complete the recitation of the whole Quran in them during the month."
+ },
+ {
+  "question": "The pre-dawn meal before fasting is called:",
+  "old": "Iftar is the meal at sunset.",
+  "new": "Suhoor (Sehri) is the meal eaten before dawn, before the fast begins. The Holy Prophet (PBUH) said there is blessing in suhoor. Iftar is the meal that breaks the fast at sunset."
+ },
+ {
+  "question": "Which prophet was known for his beauty and became a minister of Egypt?",
+  "old": "Surah Yusuf tells his story.",
+  "new": "Hazrat Yusuf (AS) was given exceptional beauty. Sold into slavery and later imprisoned, he was eventually made a minister in charge of Egypt's storehouses. Surah Yusuf tells his story."
+ },
+ {
+  "question": "The Battle of Jamal (36 AH) is named after the:",
+  "old": "Jamal means camel in Arabic.",
+  "new": "The Battle of Jamal (36 AH), near Basra, is named after the camel (jamal) on which Hazrat Aisha (RA) rode in a litter during the battle. It was fought between the forces of Hazrat Ali (RA) and those of Hazrat Talha, Zubair and Aisha (RA)."
+ },
+ {
+  "question": "The Battle of the Trench is also called the Battle of:",
+  "old": "Surah Al-Ahzab describes it.",
+  "new": "The Battle of the Trench (5 AH) is also called the Battle of Ahzab (the Confederates), because many tribes joined forces against Madinah. Surah Al-Ahzab (33:9–27) describes it."
+ },
+ {
+  "question": "The Miqat for people coming from Madinah is:",
+  "old": "It is also called Abyar Ali.",
+  "new": "Dhul-Hulaifah, near Madinah, is the miqat for pilgrims coming from Madinah: they must enter ihram there. It is now known as Abyar Ali, and it is the farthest miqat from Makkah."
+ },
+ {
+  "question": "The hill in Arafat where the Prophet (PBUH) stood is called:",
+  "old": "It means the Mount of Mercy.",
+  "new": "Jabal ar-Rahmah, the \"Mount of Mercy\", is a hill on the plain of Arafat. Pilgrims gather around it on 9 Dhul Hijjah, the Day of Arafat, which is the central rite of Hajj."
+ },
+ {
+  "question": "Hazrat Ayyub (AS) was cured after Allah told him to strike the ground with his foot, and there came forth:",
+  "old": "He washed and drank from it.",
+  "new": "After his long illness, Allah told Hazrat Ayyub (AS) to strike the ground with his foot, and a spring of cool water came out for him to wash in and drink (Surah Sad 38:42). He was healed, and he is remembered as a model of patience."
+ },
+ {
+  "question": "The Ghazwa of Dhat-ur-Riqa got its name because the companions:",
+  "old": "Riqa means patches of cloth.",
+  "new": "The expedition of Dhat-ur-Riqa got its name because the companions' feet were so injured by the rough ground that they wrapped them in rags (riqa'). The prayer of fear (Salat al-Khawf) was first offered on it."
+ },
+ {
+  "question": "Razia Sultana, the first woman ruler of Delhi, was the daughter of:",
+  "old": "She ruled from 1236 to 1240.",
+  "new": "Razia Sultana was the daughter of Sultan Iltutmish, who chose her as his heir above his sons. She ruled the Delhi Sultanate from 1236 to 1240, the only woman to do so."
+ },
+ {
+  "question": "Which Delhi Sultan shifted his capital from Delhi to Daulatabad?",
+  "old": "The move was later reversed.",
+  "new": "In 1327, Muhammad bin Tughlaq moved his capital from Delhi to Daulatabad in the Deccan and ordered many people to move there. The move caused great hardship and was soon reversed."
+ },
+ {
+  "question": "What does the Islamic term \"Dhikr\" mean?",
+  "old": "Dhikr: Remembrance of Allah.",
+  "new": "Dhikr means remembrance of Allah, through phrases such as SubhanAllah, Alhamdulillah, Allahu Akbar and La ilaha illallah. The Quran says, \"Verily, in the remembrance of Allah do hearts find rest\" (Ar-Ra'd 13:28)."
+ },
+ {
+  "question": "Which Islamic term means \"Remembrance of Allah\"?",
+  "old": "Dhikr: Remembrance of Allah.",
+  "new": "The Islamic term for remembrance of Allah is Dhikr. It can be done at any time, with the tongue and the heart."
+ },
+ {
+  "question": "Surah Al-Buruj tells the story of the believers burnt by their persecutors, known as:",
+  "old": "Surah Al-Buruj, verses 4–10.",
+  "new": "Surah Al-Buruj (85:4–10) describes Ashab-ul-Ukhdud, the \"People of the Ditch\", who threw believers into a fiery trench because they believed in Allah. The Quran curses the persecutors and promises them punishment."
+ },
+ {
+  "question": "Who was Pakistan's first Foreign Minister?",
+  "old": "He served from 1947 to 1954.",
+  "new": "Sir Muhammad Zafarullah Khan was Pakistan's first Foreign Minister, from 1947 to 1954. He presented Pakistan's case on Kashmir at the UN and later served as President of the International Court of Justice."
+ },
+ {
+  "question": "Who became the first Pakistani Commander-in-Chief of the Army in 1951?",
+  "old": "He succeeded General Gracey.",
+  "new": "In January 1951, General Ayub Khan became the first Pakistani Commander-in-Chief of the Army, succeeding the British General Douglas Gracey. He later seized power in 1958."
+ },
+ {
+  "question": "Which is the longest glacier in Pakistan?",
+  "old": "Siachen is about 76 km long.",
+  "new": "The Siachen Glacier in the eastern Karakoram, about 76 km long, is the longest glacier in Pakistan and the second-longest outside the polar regions. It is also the world's highest battleground."
+ },
+ {
+  "question": "The Biafo and Hispar glaciers together form a glacial highway about how long?",
+  "old": "They meet at Hispar La pass.",
+  "new": "The Biafo and Hispar glaciers meet at the Hispar La pass (about 5,100 m), forming an ice route of over 100 km. It is one of the longest glacial trekking routes outside the polar regions."
+ },
+ {
+  "question": "Manora Island lies next to:",
+  "old": "It shelters Karachi harbour.",
+  "new": "Manora Island lies just south of Karachi and shelters Karachi harbour from the open sea. It is reached by boat or by a causeway, and it has a historic lighthouse."
+ },
+ {
+  "question": "Crops sown in winter and harvested in spring are called:",
+  "old": "Wheat is the main Rabi crop.",
+  "new": "Rabi crops are sown in winter (October–December) and harvested in spring (April–May). Wheat is the main Rabi crop; others include gram, barley and mustard. Kharif crops grow in summer."
+ },
+ {
+  "question": "Ship-breaking yard is a famous industry/landmark of which place?",
+  "old": "Ship-breaking yard: Gaddani.",
+  "new": "Gaddani, on the Balochistan coast near Karachi, has one of the largest ship-breaking yards in the world, where old ships are beached and dismantled for scrap steel."
+ },
+ {
+  "question": "Which industry is Gaddani famous for?",
+  "old": "Ship-breaking yard: Gaddani.",
+  "new": "Gaddani is famous for its ship-breaking yard, where old ships are run onto the beach and cut up by hand. The steel recovered is sold to Pakistan's industry."
+ },
+ {
+  "question": "The Mirage fighters used by Pakistan's armed forces is from / developed with:",
+  "old": "The Mirage fighters: France.",
+  "new": "Pakistan's Mirage fighter jets were built by Dassault Aviation of France. The PAF bought Mirage III and Mirage 5 aircraft from the late 1960s onwards and later bought used Mirages from other countries."
+ },
+ {
+  "question": "The Indian pilot captured in February 2019 and later released as a peace gesture was:",
+  "old": "He was handed back at Wagah.",
+  "new": "Indian Wing Commander Abhinandan Varthaman was captured after his aircraft was shot down over Azad Kashmir on 27 February 2019. Pakistan released him on 1 March 2019 as a peace gesture, handing him back at Wagah."
+ },
+ {
+  "question": "Who was the first Pakistani to command the Pakistan Air Force?",
+  "old": "He became Air Chief in 1957.",
+  "new": "Asghar Khan became the first Pakistani Commander-in-Chief of the Pakistan Air Force in 1957, at the age of 36. He later founded the Tehreek-e-Istiqlal party."
+ },
+ {
+  "question": "Which city is known as the \"Madinat-ul-Auliya\"?",
+  "old": "Madinat-ul-Auliya is Multan.",
+  "new": "Multan is called \"Madinat-ul-Auliya\", the City of Saints, because of the shrines of many Sufi saints, including Bahauddin Zakariya and Shah Rukn-e-Alam."
+ },
+ {
+  "question": "Before independence, the Unionist Party leader and Premier of Punjab who signed the Sikandar–Jinnah Pact was:",
+  "old": "The pact was signed in 1937.",
+  "new": "Sir Sikandar Hayat Khan, Unionist Premier of Punjab, signed the Sikandar–Jinnah Pact with Quaid-e-Azam in 1937 at Lucknow. Under it, Muslim members of the Unionist Party joined the Muslim League, which strengthened the League in Punjab."
+ },
+ {
+  "question": "Where is Gor Khuttree?",
+  "old": "Gor Khuttree is in Peshawar.",
+  "new": "Gor Khuttree is an archaeological site in old Peshawar. Excavations there have revealed layers of settlement over about 2,500 years. Its current buildings include a Mughal-era caravanserai."
+ },
+ {
+  "question": "Abbottabad is named after:",
+  "old": "He founded the town in 1853.",
+  "new": "Abbottabad is named after Major James Abbott, a British officer who founded the town in 1853 as the headquarters of Hazara district. It is home to the Pakistan Military Academy, Kakul."
+ },
+ {
+  "question": "Where is Mazar-e-Quaid?",
+  "old": "Mazar-e-Quaid is in Karachi.",
+  "new": "Mazar-e-Quaid, the tomb of Quaid-e-Azam Muhammad Ali Jinnah, is in Karachi. Its white marble dome was completed in 1970. Fatima Jinnah and Liaquat Ali Khan are also buried in its grounds."
+ },
+ {
+  "question": "Where is Ranikot Fort?",
+  "old": "Ranikot Fort is in Jamshoro.",
+  "new": "Ranikot Fort, in Jamshoro district, Sindh, is one of the largest forts in the world. Its walls run for about 30 km over the Kirthar hills, so it is called the \"Great Wall of Sindh\"."
+ },
+ {
+  "question": "Jacobabad is named after:",
+  "old": "He founded the town in 1847.",
+  "new": "Jacobabad, in northern Sindh, is named after General John Jacob, a British officer who founded the town in 1847. It is one of the hottest places in Pakistan."
+ },
+ {
+  "question": "Flagstaff House in Karachi, Quaid-e-Azam's residence, is now known as:",
+  "old": "He bought the house in 1943.",
+  "new": "Flagstaff House in Karachi, which Quaid-e-Azam bought in 1943, is now the Quaid-e-Azam House Museum. It displays his furniture and personal belongings."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Shimshal Valley?",
+  "old": "Shimshal Valley is in Hunza.",
+  "new": "The Shimshal Valley is in upper Hunza (Gojal), Hunza district, Gilgit-Baltistan, near the Chinese border. It is famous for producing many of Pakistan's best mountaineers."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Khaplu Palace?",
+  "old": "Khaplu Palace is in Ghanche.",
+  "new": "Khaplu Palace is in Ghanche district, Gilgit-Baltistan, on the Shyok River. Built in the 19th century as the residence of the local Raja, it has been restored and now operates as a heritage hotel."
+ },
+ {
+  "question": "What is the term of the National Assembly?",
+  "old": "It can be dissolved earlier.",
+  "new": "The National Assembly's term is five years from its first meeting (Article 52 of the Constitution). It can be dissolved earlier, for example on the Prime Minister's advice."
+ },
+ {
+  "question": "The town of Hala is in which district of Sindh?",
+  "old": "Hala is in Matiari district.",
+  "new": "Hala is a town in Matiari district, Sindh, famous for its handicrafts: glazed tiles and pottery, ajrak and lacquered woodwork. The shrine of the Sufi saint Makhdoom Nooh is also there."
+ },
+ {
+  "question": "Which town is in Matiari district?",
+  "old": "Hala is in Matiari district.",
+  "new": "Hala is a town in Matiari district, Sindh. It is famous for its traditional crafts: glazed blue tiles and pottery, ajrak printing and lacquered woodwork."
+ },
+ {
+  "question": "The town of Rohri is in which district of Sindh?",
+  "old": "Rohri is in Sukkur district.",
+  "new": "Rohri is in Sukkur district, Sindh, on the east bank of the Indus opposite Sukkur. The Lansdowne Bridge joins the two, and the Rohri Hills nearby contain Stone Age flint-working sites."
+ },
+ {
+  "question": "Which town is in Sukkur district?",
+  "old": "Rohri is in Sukkur district.",
+  "new": "Rohri is a town in Sukkur district, across the Indus from Sukkur city. It is an important railway junction."
+ },
+ {
+  "question": "The town of Daggar is in which district of Khyber Pakhtunkhwa?",
+  "old": "Daggar is in Buner district.",
+  "new": "Daggar is the headquarters of Buner district, Khyber Pakhtunkhwa. Buner lies between Swat and Mardan and is known for its marble."
+ },
+ {
+  "question": "The town of Pasni is in which district of Balochistan?",
+  "old": "Pasni is in Gwadar district.",
+  "new": "Pasni is a fishing town and small port on the Makran coast in Gwadar district, Balochistan."
+ },
+ {
+  "question": "The town of Wadh is in which district of Balochistan?",
+  "old": "Wadh is in Khuzdar district.",
+  "new": "Wadh is a town in Khuzdar district, Balochistan, on the road between Karachi and Quetta."
+ },
+ {
+  "question": "The town of Dhirkot is in which district of Azad Kashmir?",
+  "old": "Dhirkot is in Bagh district.",
+  "new": "Dhirkot is a hill town in Bagh district, Azad Jammu and Kashmir, known for its pine forests and cool climate."
+ },
+ {
+  "question": "Which town is in Bagh district of AJK?",
+  "old": "Dhirkot is in Bagh district.",
+  "new": "Dhirkot is in Bagh district, AJK. Bagh district also includes the hill resort of Sudhan Gali."
+ },
+ {
+  "question": "Lake View Park in Islamabad is on the banks of:",
+  "old": "It is a popular family park.",
+  "new": "Lake View Park in Islamabad is on the banks of Rawal Lake, the reservoir of Rawal Dam. It has gardens, play areas and boating, and is popular with families."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Amburik Mosque?",
+  "old": "Amburik Mosque is in Shigar.",
+  "new": "Amburik Mosque in Shigar district, Gilgit-Baltistan, is one of the oldest mosques in the region, dating to around the 14th century. Its restoration won a UNESCO heritage award."
+ },
+ {
+  "question": "The famous PTV drama \"Waris\" was written by:",
+  "old": "It was broadcast in 1979–80.",
+  "new": "\"Waris\" (1979–80), a PTV drama about a feudal family in Punjab, was written by the poet and playwright Amjad Islam Amjad. It is considered a classic of Pakistani television."
+ },
+ {
+  "question": "The National Stadium, Karachi, hosted its first Test match in:",
+  "old": "Pakistan played India there.",
+  "new": "The National Stadium in Karachi hosted its first Test match in February 1955, against India. Pakistan went decades without losing a Test there."
+ },
+ {
+  "question": "The Regional Cooperation for Development (RCD), set up in 1964 by Pakistan, Iran and Turkey, became:",
+  "old": "RCD was renamed ECO in 1985.",
+  "new": "Pakistan, Iran and Turkey set up the Regional Cooperation for Development (RCD) in 1964. It was renamed the Economic Cooperation Organisation (ECO) in 1985 and expanded in 1992 to ten members, including Afghanistan and the Central Asian republics."
+ },
+ {
+  "question": "Choose the correct preposition: \"We will meet ___ Monday.\"",
+  "old": "Use \"on\" with days and dates.",
+  "new": "Use \"on\" with days and dates (on Monday, on 14 August), \"at\" with clock times (at 9 a.m.), and \"in\" with months, years and parts of the day (in June, in the morning)."
+ },
+ {
+  "question": "Choose the correct preposition: \"This secret is ___ you and me.\"",
+  "old": "Use \"between\" for two people.",
+  "new": "\"Between\" is used for two people or things: between you and me. \"Among\" is for three or more. Note \"me\", not \"I\", after a preposition."
+ },
+ {
+  "question": "Choose the correct preposition: \"Keep the children away ___ the fire.\"",
+  "old": "\"Away from\" shows separation.",
+  "new": "\"Away from\" shows separation or distance: Keep the children away from the fire."
+ },
+ {
+  "question": "Choose the correct preposition: \"He was born ___ 5 May 2001.\"",
+  "old": "Use \"on\" with specific dates.",
+  "new": "Use \"on\" with a specific date: born on 5 May 2001. With only a month or year, use \"in\": born in May, born in 2001."
+ },
+ {
+  "question": "What is the past participle of \"forbid\"?",
+  "old": "forbid – forbade – forbidden.",
+  "new": "\"Forbid\" is irregular: forbid – forbade – forbidden. Example: Smoking is forbidden here."
+ },
+ {
+  "question": "Complete the analogy: Cow : Moo :: Lion : ?",
+  "old": "A cow moos, and a lion roars.",
+  "new": "The analogy is animal : its sound. A cow moos and a lion roars. Others: a dog barks, a horse neighs, a donkey brays."
+ },
+ {
+  "question": "Choose the correct indirect speech: She said, \"I like mangoes.\"",
+  "old": "Simple present → simple past.",
+  "new": "When the reporting verb is past (\"said\"), the simple present \"like\" moves back to the simple past \"liked\", and \"I\" becomes \"she\": She said that she liked mangoes."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"He can't hardly read without glasses.\"",
+  "old": "\"Hardly\" is already negative.",
+  "new": "\"Hardly\" already has a negative meaning (almost not), so it should not be combined with another negative like \"can't\". Correct: He can hardly read without glasses."
+ },
+ {
+  "question": "Fill in the blank: Next year my sister ___ 18.",
+  "old": "A future fact: simple future.",
+  "new": "For a future fact that does not depend on anyone's plans, use the simple future: Next year my sister will be 18."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Feasible\".",
+  "old": "\"Feasible\" means practicable.",
+  "new": "Feasible means possible and practical to do: a feasible plan. Its opposite is impracticable or unworkable."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Hilarious\".",
+  "old": "\"Hilarious\" means very funny.",
+  "new": "Hilarious means extremely funny: a hilarious comedy show."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Magnanimous\".",
+  "old": "\"Magnanimous\" means generous.",
+  "new": "Magnanimous means generous and forgiving, especially towards a rival or someone weaker: He was magnanimous in victory."
+ },
+ {
+  "question": "Fill in the blank: He was accused ___ leaking the documents.",
+  "old": "The verb \"accuse\" takes \"of\".",
+  "new": "\"Accuse\" is followed by \"of\": accused of leaking, accused of theft. Compare \"charge with\": He was charged with theft."
+ },
+ {
+  "question": "Choose the correct preposition: \"She is good ___ mathematics.\"",
+  "old": "\"Good at\" a skill or subject.",
+  "new": "\"Good\" is followed by \"at\" for a skill or subject: good at mathematics, good at cricket. (\"Good for\" means beneficial: Exercise is good for you.)"
+ },
+ {
+  "question": "The weight of a body on the Moon is about what fraction of its weight on Earth?",
+  "old": "The Moon's gravity is weaker.",
+  "new": "The Moon's surface gravity is about one-sixth of the Earth's, so a body weighs about one-sixth as much there. Its mass stays the same; only its weight changes."
+ },
+ {
+  "question": "What is the chemical symbol of Potassium?",
+  "old": "The symbol of Potassium is K.",
+  "new": "Potassium's symbol, K, comes from its Latin name, kalium. Potassium is an essential mineral found in bananas and potatoes, and it is used in fertilisers."
+ },
+ {
+  "question": "Which element has the chemical symbol \"K\"?",
+  "old": "The symbol of Potassium is K.",
+  "new": "K is the symbol for potassium, from the Latin \"kalium\". It is a soft, very reactive metal that is never found free in nature."
+ },
+ {
+  "question": "What is the chemical symbol of Chlorine?",
+  "old": "The symbol of Chlorine is Cl.",
+  "new": "Chlorine's symbol is Cl. It is a greenish-yellow poisonous gas used to disinfect drinking water and swimming pools, and it is part of common salt (sodium chloride)."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Cl\"?",
+  "old": "The symbol of Chlorine is Cl.",
+  "new": "Cl is the symbol for chlorine, a halogen used to disinfect water. Combined with sodium, it forms common salt (NaCl)."
+ },
+ {
+  "question": "What is the chemical symbol of Antimony?",
+  "old": "The symbol of Antimony is Sb.",
+  "new": "Antimony's symbol, Sb, comes from its Latin name, stibium. Antimony is used in alloys, flame retardants and batteries, and Pakistan has deposits in Chitral."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Sb\"?",
+  "old": "The symbol of Antimony is Sb.",
+  "new": "Sb is the symbol for antimony, from the Latin \"stibium\". In ancient times antimony compounds were used as kohl (surma) for the eyes."
+ },
+ {
+  "question": "Which acid is found in lemons and oranges?",
+  "old": "Citrus fruits are rich in it.",
+  "new": "Citric acid gives lemons, oranges and other citrus fruits their sour taste. It is also used as a natural preservative and flavouring in food and drinks."
+ },
+ {
+  "question": "Which is the most abundant metal in the Earth's crust?",
+  "old": "It is extracted from bauxite.",
+  "new": "Aluminium is the most abundant metal in the Earth's crust, making up about 8% by weight. It is extracted from bauxite ore by electrolysis. (Oxygen and silicon are the most abundant elements overall.)"
+ },
+ {
+  "question": "What is the main function of the Ribosome in a cell?",
+  "old": "The Ribosome: makes proteins.",
+  "new": "Ribosomes are tiny structures that make proteins by joining amino acids in the order coded by messenger RNA. They float in the cytoplasm or are attached to the rough endoplasmic reticulum."
+ },
+ {
+  "question": "Which part of the cell makes proteins?",
+  "old": "The Ribosome: makes proteins.",
+  "new": "Ribosomes are the cell's protein factories. They read instructions carried from the DNA and join amino acids into proteins."
+ },
+ {
+  "question": "How many chambers does the human heart have?",
+  "old": "Two atria and two ventricles.",
+  "new": "The human heart has four chambers: two upper atria, which receive blood, and two lower ventricles, which pump it out. The right side pumps blood to the lungs; the left side pumps it to the rest of the body."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Arthritis?",
+  "old": "Arthritis affects the joints.",
+  "new": "Arthritis means inflammation of the joints, causing pain, swelling and stiffness. The most common types are osteoarthritis (wear and tear) and rheumatoid arthritis (an autoimmune disease)."
+ },
+ {
+  "question": "Which disease mainly affects the joints?",
+  "old": "Arthritis affects the joints.",
+  "new": "Arthritis is a disease of the joints. Osteoarthritis comes from wear of the cartilage with age, while rheumatoid arthritis happens when the immune system attacks the joints."
+ },
+ {
+  "question": "The BCG vaccine protects against:",
+  "old": "It is given soon after birth.",
+  "new": "The BCG (Bacillus Calmette–Guérin) vaccine protects against tuberculosis, especially its severe forms in children. In Pakistan it is given soon after birth as part of routine immunisation."
+ },
+ {
+  "question": "A deficiency of Iodine in the diet mainly causes:",
+  "old": "Lack of Iodine causes Goitre.",
+  "new": "Iodine is needed to make thyroid hormones. Without enough iodine, the thyroid gland enlarges, forming a swelling in the neck called goitre. Iodised salt prevents it."
+ },
+ {
+  "question": "A deficiency of which mineral mainly causes Goitre?",
+  "old": "Lack of Iodine causes Goitre.",
+  "new": "A lack of iodine causes goitre, a swelling of the thyroid gland in the neck. Iodised salt is the simplest way to prevent it, and it was once common in Pakistan's northern areas."
+ },
+ {
+  "question": "The 2015 Nobel Prize in Medicine was shared by Tu Youyou for discovering a malaria drug called:",
+  "old": "It comes from sweet wormwood.",
+  "new": "Tu Youyou, a Chinese scientist, discovered artemisinin, a malaria drug extracted from sweet wormwood (Artemisia annua), inspired by an ancient Chinese remedy. She shared the 2015 Nobel Prize in Medicine."
+ },
+ {
+  "question": "Ibn al-Haytham's famous work on light and vision is called:",
+  "old": "It was translated into Latin.",
+  "new": "Ibn al-Haytham (Alhazen, c. 965–1040) wrote Kitab al-Manazir (the Book of Optics). He showed that we see because light enters the eye, and he used careful experiments, which makes him a pioneer of the scientific method."
+ },
+ {
+  "question": "One horsepower is about:",
+  "old": "It was defined by James Watt.",
+  "new": "One horsepower is about 746 watts. James Watt defined it by measuring how much work a horse could do, in order to compare his steam engines with horses."
+ },
+ {
+  "question": "One calorie of heat is about:",
+  "old": "Food labels use kilocalories.",
+  "new": "One calorie is the heat needed to raise 1 g of water by 1 °C, about 4.2 joules (4.184 J). The \"Calories\" on food labels are actually kilocalories (1,000 calories)."
+ },
+ {
+  "question": "A Mach number of 2 means a speed of:",
+  "old": "Mach 1 is the speed of sound.",
+  "new": "The Mach number is speed divided by the speed of sound. Mach 1 is the speed of sound (about 343 m/s in air at 20 °C), so Mach 2 is twice that."
+ },
+ {
+  "question": "Our solar system is part of which galaxy?",
+  "old": "It is a barred spiral galaxy.",
+  "new": "Our solar system is in the Milky Way, a barred spiral galaxy about 100,000 light-years across, with hundreds of billions of stars. The Sun lies in one of its spiral arms, far from the centre."
+ },
+ {
+  "question": "We always see the same side of the Moon because:",
+  "old": "This is called tidal locking.",
+  "new": "The Moon is tidally locked: it rotates once on its axis in the same time it takes to orbit the Earth (about 27.3 days). So the same side always faces us."
+ },
+ {
+  "question": "The AQI (Air Quality Index) tells us about:",
+  "old": "Higher values mean worse air.",
+  "new": "The Air Quality Index (AQI) shows how polluted the air is, combining measurements such as PM2.5, PM10 and ozone. Below 50 is good; above 300 is hazardous, as often happens in Lahore during winter smog."
+ },
+ {
+  "question": "Organisms that are introduced to a new region and harm local species are called:",
+  "old": "Water hyacinth is an example.",
+  "new": "Invasive species are organisms brought into a new region, often by humans, where they spread quickly and harm local species. Water hyacinth, which chokes lakes and canals, is an example."
+ },
+ {
+  "question": "Mothballs used to protect clothes are usually made of:",
+  "old": "They slowly turn into vapour.",
+  "new": "Mothballs are usually made of naphthalene (or paradichlorobenzene). They slowly sublime—turn straight from solid to vapour—and the vapour keeps moths and insects away from clothes."
+ },
+ {
+  "question": "Natural gas has no smell, so a strong-smelling chemical is added to it. This chemical is:",
+  "old": "It helps people detect leaks.",
+  "new": "Natural gas (methane) has no smell, so a strong-smelling sulphur compound called mercaptan is added. Its rotten-egg smell lets people detect a gas leak before it is dangerous."
+ },
+ {
+  "question": "Ordinary glass is made mainly from:",
+  "old": "Soda and lime are also added.",
+  "new": "Ordinary (soda-lime) glass is made by melting sand (silica) with soda ash and limestone at high temperature. The soda lowers the melting point, and the lime makes the glass durable."
+ },
+ {
+  "question": "The skull mainly protects the:",
+  "old": "Its bones are fused together.",
+  "new": "The skull protects the brain. Its bones are fused together at joints called sutures. In babies, soft gaps between them (fontanelles) allow the head to grow."
+ },
+ {
+  "question": "The backbone (vertebral column) of a child is made up of about how many vertebrae?",
+  "old": "Some fuse together in adults.",
+  "new": "A child's backbone has about 33 vertebrae. In adults, the five sacral vertebrae fuse into the sacrum and the four tailbone vertebrae into the coccyx, leaving 26 bones."
+ },
+ {
+  "question": "Whose swan-neck flask experiment showed that life does not arise spontaneously?",
+  "old": "Germs came only from the air.",
+  "new": "In 1859 Louis Pasteur boiled broth in flasks with long S-shaped (swan) necks. Microbes from the air were trapped in the bend, so the broth stayed clear. This showed that microbes come from other microbes, not from nothing."
+ },
+ {
+  "question": "The auroras (northern and southern lights) are caused by:",
+  "old": "They are seen near the poles.",
+  "new": "Auroras form when charged particles from the Sun (the solar wind) are guided by Earth's magnetic field towards the poles, where they collide with gases in the upper atmosphere and make them glow."
+ },
+ {
+  "question": "Gas heaters and geysers in closed rooms can be deadly because they may release:",
+  "old": "Always keep rooms ventilated.",
+  "new": "Gas heaters and geysers burning in a poorly ventilated room can produce carbon monoxide, a colourless, odourless and deadly gas. It stops the blood carrying oxygen. Keep rooms ventilated and switch heaters off before sleeping."
+ },
+ {
+  "question": "A 3D printer makes objects by:",
+  "old": "It often uses melted plastic.",
+  "new": "A 3D printer builds an object layer by layer from a digital design, often by melting plastic filament and laying it down in thin lines. This is called additive manufacturing."
+ },
+ {
+  "question": "Barcode scanners read barcodes by detecting:",
+  "old": "Dark bars reflect less light.",
+  "new": "A barcode scanner shines light on the code and detects the reflection: white bars reflect light and black bars absorb it. The pattern of reflections is decoded into numbers."
+ },
+ {
+  "question": "Nail polish remover usually contains:",
+  "old": "Acetone dissolves the polish.",
+  "new": "Most nail polish removers contain acetone, a solvent that dissolves the dried polish. Acetone-free removers use other solvents, such as ethyl acetate."
+ },
+ {
+  "question": "A dog bite wound should first be:",
+  "old": "Then seek rabies vaccination.",
+  "new": "A dog bite should first be washed thoroughly with soap and running water for about 15 minutes, which greatly reduces the risk of rabies. The person must then get medical care and the rabies vaccine quickly, because rabies is almost always fatal once symptoms appear."
+ },
+ {
+  "question": "Baghdad is located on the banks of which river?",
+  "old": "Baghdad stands on the Tigris.",
+  "new": "Baghdad, the capital of Iraq, stands on the Tigris River. It was founded in 762 CE by the Abbasid caliph al-Mansur as his capital."
+ },
+ {
+  "question": "Warsaw is located on the banks of which river?",
+  "old": "Warsaw stands on the Vistula.",
+  "new": "Warsaw, the capital of Poland, stands on the Vistula, Poland's longest river."
+ },
+ {
+  "question": "What is the capital of Qatar?",
+  "old": "Doha is the capital of Qatar.",
+  "new": "Doha is the capital of Qatar, on the Persian Gulf. It hosted the 2022 FIFA World Cup."
+ },
+ {
+  "question": "Who was the first woman to become Chancellor of Germany?",
+  "old": "She served from 2005 to 2021.",
+  "new": "Angela Merkel became Germany's first woman Chancellor in 2005 and served until 2021, for 16 years."
+ },
+ {
+  "question": "Who was the first American to orbit the Earth?",
+  "old": "He orbited the Earth in 1962.",
+  "new": "John Glenn became the first American to orbit the Earth, on 20 February 1962, aboard Friendship 7. He circled the Earth three times. Yuri Gagarin of the USSR had been the first person in orbit, in 1961."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Al-Fatiha have?",
+  "old": "Surah Al-Fatiha has 7 verses.",
+  "new": "Surah Al-Fatiha, the opening surah of the Quran, has 7 verses. It is recited in every rak'ah of salah and is also called Umm-ul-Kitab (Mother of the Book) and As-Sab' al-Mathani."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Al-Ikhlas have?",
+  "old": "Surah Al-Ikhlas has 4 verses.",
+  "new": "Surah Al-Ikhlas has 4 verses. It declares the pure oneness of Allah, and a hadith says it equals one-third of the Quran (Sahih al-Bukhari)."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Al-Kahf have?",
+  "old": "Surah Al-Kahf has 110 verses.",
+  "new": "Surah Al-Kahf (Chapter 18) has 110 verses. It tells the stories of the People of the Cave, Musa and Khizr, and Dhul-Qarnayn. Reciting it on Friday is recommended."
+ },
+ {
+  "question": "The pond given to the Prophet (PBUH) in the Hereafter is called:",
+  "old": "Believers will drink from it.",
+  "new": "Hawd al-Kawthar is the pond that Allah will give the Holy Prophet (PBUH) on the Day of Judgement. Its water is whiter than milk and sweeter than honey, and whoever drinks from it will never thirst again."
+ },
+ {
+  "question": "Ushr on crops irrigated artificially (with cost) is:",
+  "old": "For rain-fed crops it is 10%.",
+  "new": "Ushr on crops irrigated at the farmer's own cost (by wells, tube wells or bought water) is 5%, or one-twentieth. On rain-fed or naturally irrigated land it is 10%."
+ },
+ {
+  "question": "Khaibar was a fortified oasis located:",
+  "old": "It belonged to Jewish tribes.",
+  "new": "Khaibar was a fortified oasis about 150 km north of Madinah, held by Jewish tribes. The Muslims conquered it in 7 AH; Hazrat Ali (RA) is famous for taking the fort of Qamus."
+ },
+ {
+  "question": "When did this happen: Battle of Manzikert?",
+  "old": "Battle of Manzikert: 1071 CE.",
+  "new": "At the Battle of Manzikert in 1071 CE, the Seljuk Sultan Alp Arslan defeated the Byzantine Emperor Romanos IV and captured him. The victory opened Anatolia to Turkish settlement."
+ },
+ {
+  "question": "Which event happened in 1071 CE?",
+  "old": "Battle of Manzikert: 1071 CE.",
+  "new": "The Battle of Manzikert (1071 CE) was the Seljuk Turks' great victory over the Byzantine Empire. It opened Anatolia (modern Turkey) to the Turks."
+ },
+ {
+  "question": "When did this happen: Fatimids found Cairo?",
+  "old": "Fatimids found Cairo: 969 CE.",
+  "new": "The Fatimid general Jawhar founded Cairo (al-Qahira, \"the Victorious\") in 969 CE, after the Fatimids conquered Egypt. The Fatimids also founded Al-Azhar Mosque there in 970 CE."
+ },
+ {
+  "question": "Which event happened in 969 CE?",
+  "old": "Fatimids found Cairo: 969 CE.",
+  "new": "In 969 CE the Fatimids conquered Egypt and founded Cairo as their new capital. Soon after, they built Al-Azhar, which became one of the world's oldest universities."
+ },
+ {
+  "question": "On which date is/was the Day of Arafah?",
+  "old": "Day of Arafah: 9 Dhul-Hijjah.",
+  "new": "The Day of Arafah is 9 Dhul-Hijjah, when pilgrims stand on the plain of Arafat, the most important rite of Hajj. For those not on Hajj, fasting that day is highly recommended."
+ },
+ {
+  "question": "Which occasion falls on 9 Dhul-Hijjah?",
+  "old": "Day of Arafah: 9 Dhul-Hijjah.",
+  "new": "9 Dhul-Hijjah is the Day of Arafah. The Holy Prophet (PBUH) said, \"Hajj is Arafah.\" Eid-ul-Adha follows on 10 Dhul-Hijjah."
+ },
+ {
+  "question": "On which date is/was the Islamic New Year?",
+  "old": "Islamic New Year: 1 Muharram.",
+  "new": "The Islamic (Hijri) New Year begins on 1 Muharram, the first month of the Islamic calendar. The calendar counts from the Hijrah of the Holy Prophet (PBUH) in 622 CE."
+ },
+ {
+  "question": "Which occasion falls on 1 Muharram?",
+  "old": "Islamic New Year: 1 Muharram.",
+  "new": "1 Muharram is the Islamic New Year. Muharram is one of the four sacred months, and its 10th day is Ashura."
+ },
+ {
+  "question": "What is meant by \"Masah\"?",
+  "old": "Masah: Wiping with wet hands.",
+  "new": "Masah means wiping with wet hands. In wudu, masah is done over the head (and, by many scholars, the ears and neck). It can also be done over leather socks (khuffain) instead of washing the feet."
+ },
+ {
+  "question": "What is the name for \"Wiping with wet hands\"?",
+  "old": "Masah: Wiping with wet hands.",
+  "new": "The term for wiping with wet hands is Masah. Wiping over part of the head is one of the fard (obligatory) acts of wudu."
+ },
+ {
+  "question": "What is the minimum number of goats or sheep on which Zakat becomes due?",
+  "old": "One goat is due on 40 to 120.",
+  "new": "Zakat on goats and sheep becomes due when a person owns at least 40 that graze freely for most of the year. On 40 to 120, one goat is due; on 121 to 200, two."
+ },
+ {
+  "question": "Which prophet spoke as a baby in the cradle to defend his mother?",
+  "old": "This is told in Surah Maryam.",
+  "new": "Hazrat Isa (AS) spoke as a baby in the cradle to defend his mother, Hazrat Maryam (AS), when her people accused her. He said, \"I am the servant of Allah; He has given me the Scripture and made me a prophet\" (Surah Maryam 19:29–30)."
+ },
+ {
+  "question": "Which prophet's people lived at Al-Ahqaf (the sand dunes)?",
+  "old": "These were the people of 'Ad.",
+  "new": "Hazrat Hud (AS) was sent to the people of 'Ad, who lived at Al-Ahqaf, the region of sand dunes in southern Arabia (Surah Al-Ahqaf 46:21). They were destroyed by a violent wind for rejecting him."
+ },
+ {
+  "question": "Which wife of Hazrat Uthman (RA) was injured defending him when rebels attacked his house?",
+  "old": "She lost some of her fingers.",
+  "new": "Hazrat Na'ilah (RA), wife of Hazrat Uthman (RA), shielded him with her hands when rebels attacked his house in 35 AH, and some of her fingers were cut off. Hazrat Uthman (RA) was martyred while reading the Quran."
+ },
+ {
+  "question": "Which son of Hazrat Husain (RA) survived Karbala?",
+  "old": "He was ill and did not fight.",
+  "new": "Hazrat Ali Zain-ul-Abidin, son of Imam Husain (RA), was too ill to fight at Karbala and survived. Known for his long prostrations (hence \"Sajjad\"), he is the compiler of the supplications in Sahifa Sajjadiya."
+ },
+ {
+  "question": "Salahuddin Ayyubi rose to power while serving under:",
+  "old": "Nur-ud-Din sent him to Egypt.",
+  "new": "Salahuddin Ayyubi rose under Nur-ud-Din Zangi, the ruler of Syria, who sent him to Egypt with his uncle Shirkuh. He became vizier of Egypt in 1169, and after Nur-ud-Din's death he united Egypt and Syria. He recaptured Jerusalem in 1187."
+ },
+ {
+  "question": "The part of the Kaaba wall between the Black Stone and the door, where pilgrims make dua, is called:",
+  "old": "Dua there is highly regarded.",
+  "new": "The Multazam is the part of the Kaaba's wall between the Black Stone and the door. Pilgrims press against it and make heartfelt supplications there, following the practice of the Holy Prophet (PBUH)."
+ },
+ {
+  "question": "The word \"Kaaba\" in Arabic literally refers to its shape, meaning:",
+  "old": "It is a cube-shaped building.",
+  "new": "\"Kaaba\" comes from the Arabic for cube, because of the building's cube-like shape. It is also called Baitullah, the House of Allah."
+ },
+ {
+  "question": "The Abbasid city built as a new capital north of Baghdad in 836 CE was:",
+  "old": "Its spiral minaret is famous.",
+  "new": "The Abbasid caliph al-Mu'tasim built Samarra, north of Baghdad, in 836 CE as his new capital. Its Great Mosque, with the spiral minaret called al-Malwiya, was built later by al-Mutawakkil."
+ },
+ {
+  "question": "Which month is known in the subcontinent as the month of Shab-e-Barat?",
+  "old": "It comes just before Ramadan.",
+  "new": "Shab-e-Barat (the night of 15 Sha'ban) falls in Sha'ban, the month just before Ramadan. Many Muslims of the subcontinent observe it with prayer and fasting the next day."
+ },
+ {
+  "question": "The Urdu tafsir \"Tafheem-ul-Quran\" was written by:",
+  "old": "Maududi completed it in 1972.",
+  "new": "\"Tafheem-ul-Quran\", an Urdu translation and commentary of the Quran, was written by Maulana Abul A'la Maududi over about 30 years and completed in 1972. It is widely read and has been translated into many languages."
+ },
+ {
+  "question": "The devastating earthquake that struck Kashmir and northern Pakistan occurred on:",
+  "old": "More than 70,000 people died.",
+  "new": "On 8 October 2005 a magnitude-7.6 earthquake struck Azad Kashmir and northern Khyber Pakhtunkhwa. More than 70,000 people died in Pakistan, and Muzaffarabad and Balakot were devastated."
+ },
+ {
+  "question": "The newspaper \"Zamindar\" was edited by:",
+  "old": "It was published from Lahore.",
+  "new": "\"Zamindar\" was an Urdu newspaper from Lahore, edited by Maulana Zafar Ali Khan, the poet and journalist. It strongly supported the Khilafat Movement and the Muslim cause."
+ },
+ {
+  "question": "The peak Sakesar belongs to which mountain range?",
+  "old": "Sakesar is in the Salt Range.",
+  "new": "Sakesar, about 1,520 m high, is the highest peak in the Salt Range, in Khushab district, Punjab. It was once a summer hill station."
+ },
+ {
+  "question": "The peak Haramosh belongs to which mountain range?",
+  "old": "Haramosh is in the Karakoram.",
+  "new": "Haramosh (7,409 m) is a peak in the Karakoram, in Gilgit-Baltistan. It rises steeply above the Indus near Gilgit."
+ },
+ {
+  "question": "Fairy Meadows is a famous base for viewing which peak?",
+  "old": "It lies in the Raikot valley.",
+  "new": "Fairy Meadows, in the Raikot valley of Diamer district, is the best-known base for viewing Nanga Parbat (8,126 m). It is also the start of the trek to Nanga Parbat Base Camp."
+ },
+ {
+  "question": "Antimony is found mainly at/in:",
+  "old": "Antimony is found at Chitral.",
+  "new": "Antimony ore is found mainly in Chitral district, Khyber Pakhtunkhwa, especially near Krinj. Antimony is used in alloys, batteries and flame retardants."
+ },
+ {
+  "question": "Which of these is found at Chitral?",
+  "old": "Antimony is found at Chitral.",
+  "new": "Chitral is known for its antimony deposits. The district also has tin and other minerals."
+ },
+ {
+  "question": "What is the motto on Pakistan's state emblem?",
+  "old": "In Urdu: Iman, Ittehad, Nazm.",
+  "new": "Pakistan's motto is \"Faith, Unity, Discipline\" (Iman, Ittehad, Nazm), given by Quaid-e-Azam. It appears on the state emblem."
+ },
+ {
+  "question": "How long does the national anthem of Pakistan take to play?",
+  "old": "The anthem has three stanzas.",
+  "new": "The national anthem, the \"Qaumi Tarana\", takes about 80 seconds to play. It was written by Hafeez Jalandhari, its music was composed by Ahmed G. Chagla, and it was adopted in 1954."
+ },
+ {
+  "question": "Lok Virsa, the national institute of folk and traditional heritage, is in:",
+  "old": "It hosts the annual Lok Mela.",
+  "new": "Lok Virsa, the National Institute of Folk and Traditional Heritage, is in Islamabad. Founded in 1974, it runs a heritage museum and holds the annual Lok Mela folk festival."
+ },
+ {
+  "question": "Gwadar Port has been operated since 2013 by:",
+  "old": "It is a central part of CPEC.",
+  "new": "Since 2013 Gwadar Port has been operated by China Overseas Port Holding Company. The deep-sea port in Balochistan is a key part of CPEC."
+ },
+ {
+  "question": "Pakistan is one of the world's largest producers of which hand-made product?",
+  "old": "Most are stitched in Sialkot.",
+  "new": "Pakistan, mainly Sialkot, is one of the world's largest producers of hand-stitched footballs. Sialkot footballs have been used in FIFA World Cups."
+ },
+ {
+  "question": "Where is Gaddafi Stadium?",
+  "old": "Gaddafi Stadium is in Lahore.",
+  "new": "Gaddafi Stadium in Lahore, one of Pakistan's main cricket grounds, was renamed in 1974 after the Libyan leader Muammar Gaddafi. It hosted the 1996 World Cup final."
+ },
+ {
+  "question": "Where is Nathia Gali?",
+  "old": "Nathia Gali is in Abbottabad.",
+  "new": "Nathia Gali is a hill station in the Galyat area of Abbottabad district, Khyber Pakhtunkhwa, at about 2,500 m. It is known for its pine forests and the Miranjani trail."
+ },
+ {
+  "question": "Where is Akora Khattak?",
+  "old": "Akora Khattak is in Nowshera.",
+  "new": "Akora Khattak is a town in Nowshera district, Khyber Pakhtunkhwa. It is the birthplace of the Pashto poet Khushal Khan Khattak and home to the Darul Uloom Haqqania seminary."
+ },
+ {
+  "question": "Which of these is in Nowshera?",
+  "old": "Akora Khattak is in Nowshera.",
+  "new": "Akora Khattak is in Nowshera district, KP, on the Grand Trunk Road between Peshawar and Attock. It is linked with the poet Khushal Khan Khattak."
+ },
+ {
+  "question": "Where is Empress Market?",
+  "old": "Empress Market is in Karachi.",
+  "new": "Empress Market in Karachi's Saddar area was built in 1889 and named after Queen Victoria, Empress of India. It is one of the city's oldest and busiest markets."
+ },
+ {
+  "question": "Where is Mohatta Palace?",
+  "old": "Mohatta Palace is in Karachi.",
+  "new": "Mohatta Palace in Karachi was built in 1927 for the businessman Shivratan Mohatta. Fatima Jinnah later lived there, and it is now a museum of art and culture."
+ },
+ {
+  "question": "Where is Sindh Museum?",
+  "old": "Sindh Museum is in Hyderabad.",
+  "new": "The Sindh Museum is in Hyderabad, Sindh. It displays the history, archaeology and culture of Sindh, from the Indus Valley Civilisation onwards."
+ },
+ {
+  "question": "Where is Kot Diji Fort?",
+  "old": "Kot Diji Fort is in Khairpur.",
+  "new": "Kot Diji Fort, in Khairpur district, Sindh, was built by the Talpur Mirs in the late 18th century. Near it is the Kot Diji archaeological site, which is older than Mohenjo-daro."
+ },
+ {
+  "question": "Which place is known as the \"City of Mangoes\"?",
+  "old": "City of Mangoes: Mirpur Khas.",
+  "new": "Mirpur Khas, in Sindh, is called the \"City of Mangoes\" because of its many mango orchards and its annual mango festival. The Sindhri mango is its most famous variety."
+ },
+ {
+  "question": "Which nickname belongs to Mirpur Khas?",
+  "old": "City of Mangoes: Mirpur Khas.",
+  "new": "Mirpur Khas is nicknamed the \"City of Mangoes\" for its orchards and mango festival. The town is also near the Buddhist stupa of Kahu-jo-Daro."
+ },
+ {
+  "question": "Which place is known as the \"Murree of Sindh\"?",
+  "old": "Murree of Sindh: Gorakh Hill.",
+  "new": "Gorakh Hill, at about 1,730 m in the Kirthar Range of Dadu district, is called the \"Murree of Sindh\" because it stays cool in summer when the plains are extremely hot."
+ },
+ {
+  "question": "Which nickname belongs to Gorakh Hill?",
+  "old": "Murree of Sindh: Gorakh Hill.",
+  "new": "Gorakh Hill, in the Kirthar Range of Dadu district, is known as the \"Murree of Sindh\" for its cool climate."
+ },
+ {
+  "question": "Islamabad's residential areas are divided into:",
+  "old": "For example F-7, G-9 and I-8.",
+  "new": "Islamabad is divided into sectors named with a letter and a number, such as F-7, G-9 and I-8. Each sector has its own markaz (commercial centre) and green areas."
+ },
+ {
+  "question": "Allama Iqbal was knighted by the British in:",
+  "old": "He became Sir Muhammad Iqbal.",
+  "new": "Allama Muhammad Iqbal was knighted by the British in 1922 and became Sir Muhammad Iqbal. He is said to have accepted only after his teacher, Mir Hassan, was honoured as well."
+ },
+ {
+  "question": "The town of Oghi is in which district of Khyber Pakhtunkhwa?",
+  "old": "Oghi is in Mansehra district.",
+  "new": "Oghi is a town in Mansehra district, Khyber Pakhtunkhwa, in the hills of the Agror valley."
+ },
+ {
+  "question": "Which town is in Mansehra district?",
+  "old": "Oghi is in Mansehra district.",
+  "new": "Oghi is in Mansehra district, KP. Mansehra also includes the Kaghan Valley, Naran and Shogran."
+ },
+ {
+  "question": "The town of Uthal is in which district of Balochistan?",
+  "old": "Uthal is in Lasbela district.",
+  "new": "Uthal is a town in Lasbela district, Balochistan. It is home to the Lasbela University of Agriculture, Water and Marine Sciences."
+ },
+ {
+  "question": "The town of Jiwani is in which district of Balochistan?",
+  "old": "Jiwani is in Gwadar district.",
+  "new": "Jiwani is a town on the Makran coast in Gwadar district, Balochistan, close to the Iranian border. It is known for its views of the sunset over the sea."
+ },
+ {
+  "question": "Balochistan's coastline is known as the:",
+  "old": "It runs for more than 700 km.",
+  "new": "Balochistan's coastline, called the Makran coast, runs for more than 700 km along the Arabian Sea, from near Karachi to Iran. It includes Gwadar, Ormara, Pasni and Jiwani."
+ },
+ {
+  "question": "The town of Dadyal is in which district of Azad Kashmir?",
+  "old": "Dadyal is in Mirpur district.",
+  "new": "Dadyal is a town in Mirpur district, Azad Kashmir, near the Mangla Dam reservoir. Many families from the area have settled in the United Kingdom."
+ },
+ {
+  "question": "The town of Hajira is in which district of Azad Kashmir?",
+  "old": "Hajira is in Poonch district.",
+  "new": "Hajira is a town in Poonch district, Azad Kashmir, close to the Line of Control."
+ },
+ {
+  "question": "Which town is in Poonch district of AJK?",
+  "old": "Hajira is in Poonch district.",
+  "new": "Hajira is a town in Poonch district, Azad Kashmir. Poonch's headquarters is Rawalakot."
+ },
+ {
+  "question": "The town of Taobat is in which district of Azad Kashmir?",
+  "old": "Taobat is in Neelum district.",
+  "new": "Taobat is the last village at the upper end of the Neelum Valley in Neelum district, Azad Kashmir. It is known for its green meadows and the Neelum River flowing through it."
+ },
+ {
+  "question": "The National Library of Pakistan is located in:",
+  "old": "It is on Constitution Avenue.",
+  "new": "The National Library of Pakistan stands on Constitution Avenue in Islamabad, near Parliament House. It holds the country's national collection of books, manuscripts and official publications."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Ishkoman Valley?",
+  "old": "Ishkoman Valley is in Ghizer.",
+  "new": "Ishkoman Valley is in Ghizer district, in the west of Gilgit-Baltistan. Ghizer borders Chitral and is known for its lakes and trout streams."
+ },
+ {
+  "question": "Mohammad Asif became the IBSF World Snooker Champion in:",
+  "old": "He won the title in Bulgaria.",
+  "new": "Mohammad Asif won the IBSF World Snooker Championship in 2012, held in Sofia, Bulgaria. He was the second Pakistani to win the title, after Mohammad Yousuf in 1994."
+ },
+ {
+  "question": "The body that regulates the distribution of Indus waters among the provinces is:",
+  "old": "IRSA was established in 1992.",
+  "new": "The Indus River System Authority (IRSA) was set up in 1992 to share the Indus waters among the four provinces according to the Water Apportionment Accord of 1991."
+ },
+ {
+  "question": "Choose the correct preposition: \"You can always rely ___ me.\"",
+  "old": "\"Rely\" takes \"on\" (or \"upon\").",
+  "new": "The verb \"rely\" is always followed by \"on\" or \"upon\": You can always rely on me. Similar verbs: depend on, count on."
+ },
+ {
+  "question": "Choose the correct indirect speech: He said to her, \"How old are you?\"",
+  "old": "Statement order and backshift.",
+  "new": "In indirect speech, a question becomes a statement: the word order changes to subject + verb (\"she was\", not \"was she\"), \"said to\" becomes \"asked\", and the present tense moves back to the past."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"This is the most best book I have ever read.\"",
+  "old": "\"Best\" is already superlative.",
+  "new": "\"Best\" is already the superlative of \"good\", so adding \"most\" is a double superlative and is wrong. Say \"the best book\", just as you say \"the tallest boy\", not \"the most tallest\"."
+ },
+ {
+  "question": "Fill in the blank: She ___ to school every day by bus.",
+  "old": "Habits use the simple present.",
+  "new": "Daily habits and routines take the simple present tense. With a singular subject (she, he, it), add -s or -es to the verb: she goes, he walks."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Diligent\".",
+  "old": "\"Diligent\" means hard-working.",
+  "new": "Diligent means hard-working and careful in one's work. A diligent student studies regularly. Its opposite is lazy or negligent."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Eminent\".",
+  "old": "\"Eminent\" means distinguished.",
+  "new": "Eminent means famous and respected in a particular field: an eminent scientist. Do not confuse it with \"imminent\", which means about to happen."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Negligible\".",
+  "old": "\"Negligible\" means very small.",
+  "new": "Negligible means so small or unimportant that it can be ignored: The damage was negligible."
+ },
+ {
+  "question": "A passenger in a moving bus falls forward when the bus stops suddenly because of:",
+  "old": "The body tends to keep moving.",
+  "new": "Inertia of motion is the tendency of a moving body to keep moving. When the bus stops, the passenger's feet stop with it but the upper body keeps moving forward. This is Newton's first law, and it is why seat belts are needed."
+ },
+ {
+  "question": "Light-coloured clothes are preferred in summer because they:",
+  "old": "Dark colours absorb more heat.",
+  "new": "Light colours reflect most of the sunlight that falls on them, while dark colours absorb it and get hotter. That is why white clothes feel cooler in summer and dark clothes are warmer in winter."
+ },
+ {
+  "question": "The image formed in a plane mirror is:",
+  "old": "Left and right appear swapped.",
+  "new": "A plane mirror forms an image that is virtual (it cannot be caught on a screen), upright, the same size as the object, and as far behind the mirror as the object is in front. It is laterally inverted, so left and right appear swapped."
+ },
+ {
+  "question": "What is the chemical symbol of Magnesium?",
+  "old": "The symbol of Magnesium is Mg.",
+  "new": "Magnesium's symbol is Mg. It is a light metal that burns with a dazzling white flame, and it is the central atom in chlorophyll."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Mg\"?",
+  "old": "The symbol of Magnesium is Mg.",
+  "new": "Mg is the symbol for magnesium. Magnesium burns with a bright white light, which is why it is used in fireworks and flares."
+ },
+ {
+  "question": "What is the chemical symbol of Aluminium?",
+  "old": "The symbol of Aluminium is Al.",
+  "new": "Aluminium's symbol is Al. It is a light, strong metal that resists corrosion, used in aircraft, cans, foil and cooking pots."
+ },
+ {
+  "question": "Which element has the chemical symbol \"Al\"?",
+  "old": "The symbol of Aluminium is Al.",
+  "new": "Al is the symbol for aluminium, the most abundant metal in the Earth's crust. It is extracted from bauxite ore."
+ },
+ {
+  "question": "Rusting of iron needs both:",
+  "old": "Paint and oil keep these away.",
+  "new": "Iron rusts only when both oxygen and water are present; it forms hydrated iron oxide. Painting, oiling or galvanising (coating with zinc) prevents rust by keeping air and moisture away."
+ },
+ {
+  "question": "When an acid reacts with a base, the products are:",
+  "old": "This is called neutralisation.",
+  "new": "An acid and a base react to form a salt and water. This is called neutralisation. For example, hydrochloric acid + sodium hydroxide → sodium chloride + water. Antacids neutralise excess stomach acid in the same way."
+ },
+ {
+  "question": "Which is the largest single cell?",
+  "old": "A bird's egg yolk is one cell.",
+  "new": "Strictly, the yolk of an unfertilised bird's egg is a single cell. The ostrich lays the largest eggs, so its egg yolk is usually called the largest single cell."
+ },
+ {
+  "question": "Which gas is released by plants during photosynthesis?",
+  "old": "It comes from splitting water.",
+  "new": "Plants release oxygen during photosynthesis. This oxygen comes from water molecules, which are split using light energy. The plant uses carbon dioxide to make glucose."
+ },
+ {
+  "question": "Animals that eat only plants are called:",
+  "old": "Cows and goats are herbivores.",
+  "new": "Herbivores are animals that eat only plants, such as cows, goats, deer and rabbits. Carnivores eat meat, and omnivores, such as humans and bears, eat both."
+ },
+ {
+  "question": "Which gland is called the \"master gland\" of the body?",
+  "old": "It controls many other glands.",
+  "new": "The pituitary gland, a pea-sized gland at the base of the brain, is called the master gland because its hormones control other glands, such as the thyroid, the adrenal glands and the reproductive glands. It also releases growth hormone."
+ },
+ {
+  "question": "About how much blood does an adult human body contain?",
+  "old": "It is about 7% of body weight.",
+  "new": "An adult has about 5 litres of blood, roughly 7% of body weight. Blood carries oxygen, nutrients and hormones around the body and removes waste."
+ },
+ {
+  "question": "Antibodies that fight germs are produced by:",
+  "old": "They recognise specific germs.",
+  "new": "Antibodies are made by B-lymphocytes, a type of white blood cell. Each antibody recognises and attaches to a particular germ or toxin, marking it for destruction. Vaccines work by training lymphocytes to make the right antibodies."
+ },
+ {
+  "question": "What causes Polio?",
+  "old": "Polio is caused by Poliovirus.",
+  "new": "Polio is caused by the poliovirus, which spreads mainly through contaminated food and water. It can attack the nerves and cause permanent paralysis. It is prevented by the polio vaccine."
+ },
+ {
+  "question": "Which disease is caused by Poliovirus?",
+  "old": "Polio is caused by Poliovirus.",
+  "new": "The poliovirus causes polio (poliomyelitis), which can cause paralysis, mostly in young children. Pakistan and Afghanistan are the last countries where wild poliovirus still circulates."
+ },
+ {
+  "question": "Which part of the body is mainly affected by Nephritis?",
+  "old": "Nephritis affects the kidneys.",
+  "new": "Nephritis is inflammation of the kidneys. It can damage the tiny filters (nephrons) that clean the blood, so waste and fluid build up in the body."
+ },
+ {
+  "question": "Which disease mainly affects the kidneys?",
+  "old": "Nephritis affects the kidneys.",
+  "new": "Nephritis is a kidney disease: inflammation of the kidneys' filtering units. Its signs can include swelling, high blood pressure and blood or protein in the urine."
+ },
+ {
+  "question": "In Pakistan's campaigns, the polio vaccine is usually given as:",
+  "old": "Repeated doses build immunity.",
+  "new": "In Pakistan's polio campaigns, children under five are given the oral polio vaccine (OPV) as two drops in the mouth. Several doses are needed for full immunity, so it is given repeatedly in campaigns."
+ },
+ {
+  "question": "Cancer is a disease in which:",
+  "old": "It can spread to other organs.",
+  "new": "Cancer is a disease in which cells divide uncontrollably and form a lump called a tumour. Malignant tumours can invade nearby tissue and spread to other organs through the blood or lymph (metastasis)."
+ },
+ {
+  "question": "Which nutrients are called \"body-building\" foods?",
+  "old": "They build and repair tissues.",
+  "new": "Proteins are called body-building foods because they build and repair muscles, skin and other tissues. Good sources are meat, eggs, milk, pulses (daal) and beans."
+ },
+ {
+  "question": "Who is credited with the vacuum flask?",
+  "old": "the vacuum flask: James Dewar.",
+  "new": "James Dewar, a Scottish scientist, invented the vacuum flask in 1892. The vacuum between its two walls stops heat moving by conduction and convection, so hot drinks stay hot and cold drinks stay cold."
+ },
+ {
+  "question": "What is James Dewar best known for inventing or developing?",
+  "old": "the vacuum flask: James Dewar.",
+  "new": "James Dewar invented the vacuum flask (Dewar flask) in 1892. It is the basis of the household thermos flask."
+ },
+ {
+  "question": "Who is credited with neon lighting?",
+  "old": "neon lighting: Georges Claude.",
+  "new": "The French engineer Georges Claude developed neon lighting and displayed the first neon lamp in Paris in 1910. Electricity passed through neon gas in a sealed tube makes it glow red-orange."
+ },
+ {
+  "question": "What is Georges Claude best known for inventing or developing?",
+  "old": "neon lighting: Georges Claude.",
+  "new": "Georges Claude developed neon lighting. Electricity makes neon gas glow, and neon signs became popular for advertising from the 1920s."
+ },
+ {
+  "question": "Who is known as the \"Father of Botany\"?",
+  "old": "He was a student of Aristotle.",
+  "new": "Theophrastus, a Greek philosopher and student of Aristotle, is called the Father of Botany. He wrote two major books on plants, describing and classifying hundreds of them."
+ },
+ {
+  "question": "The tail of a comet always points:",
+  "old": "The solar wind pushes it away.",
+  "new": "A comet's tail always points away from the Sun, because the solar wind and the pressure of sunlight push the gas and dust away. So when a comet moves away from the Sun, its tail goes in front of it."
+ },
+ {
+  "question": "The ozone layer protects life on Earth from:",
+  "old": "UV rays can cause skin cancer.",
+  "new": "The ozone layer in the stratosphere absorbs most of the Sun's harmful ultraviolet radiation. UV rays can cause skin cancer, eye cataracts and damage to plants. CFCs damaged the ozone layer until the Montreal Protocol (1987) banned them."
+ },
+ {
+  "question": "An animal at the top of a food chain with no natural predators is called:",
+  "old": "Lions and eagles are examples.",
+  "new": "An apex predator sits at the top of its food chain and has no natural predators as an adult. Examples are lions, tigers, eagles, killer whales and great white sharks. They help keep the numbers of other animals in balance."
+ },
+ {
+  "question": "What does \"NFC\" stand for?",
+  "old": "NFC: Near-field communication.",
+  "new": "NFC stands for near-field communication: wireless data transfer over a few centimetres. It is used for contactless card payments, tap-to-pay on phones and smart cards."
+ },
+ {
+  "question": "Which abbreviation stands for \"Near-field communication\"?",
+  "old": "NFC: Near-field communication.",
+  "new": "NFC means near-field communication. It lets two devices exchange data when held very close together, as in contactless payments."
+ },
+ {
+  "question": "What does \"CFL\" stand for?",
+  "old": "CFL: Compact fluorescent lamp.",
+  "new": "CFL stands for compact fluorescent lamp. These energy-saving bulbs use about a quarter of the electricity of an ordinary filament bulb, but they contain a little mercury. LED bulbs have now largely replaced them."
+ },
+ {
+  "question": "Which abbreviation stands for \"Compact fluorescent lamp\"?",
+  "old": "CFL: Compact fluorescent lamp.",
+  "new": "CFL means compact fluorescent lamp, a folded fluorescent tube that fits an ordinary bulb holder and uses much less power than a filament bulb."
+ },
+ {
+  "question": "In a three-pin plug, the longest and thickest pin is the:",
+  "old": "It connects first, for safety.",
+  "new": "The earth pin is the longest and thickest pin of a three-pin plug. It enters the socket first and leaves last, so the appliance is always earthed while live. Being thicker, it cannot fit into the live or neutral hole by mistake."
+ },
+ {
+  "question": "The main raw material for making cement is:",
+  "old": "Clay and gypsum are also used.",
+  "new": "Cement is made mainly from limestone heated with clay in a kiln to form clinker. The clinker is ground with a little gypsum, which controls how fast the cement sets."
+ },
+ {
+  "question": "A hybrid car is powered by:",
+  "old": "It saves fuel in city driving.",
+  "new": "A hybrid car combines a petrol engine with an electric motor and a battery. The battery is recharged by the engine and by braking (regenerative braking), so the car uses less fuel, especially in stop-start city traffic."
+ },
+ {
+  "question": "Influenza (flu) is caused by a:",
+  "old": "A yearly vaccine is available.",
+  "new": "Influenza (flu) is caused by influenza viruses, which spread through coughs and sneezes. The virus changes every year, so the flu vaccine is updated yearly. Antibiotics do not work against viruses."
+ },
+ {
+  "question": "A fingerprint scanner on a phone is a type of:",
+  "old": "It uses a unique body feature.",
+  "new": "A fingerprint scanner uses biometric security: it identifies a person by a unique body feature. Face recognition and iris scans are other biometric methods. NADRA uses fingerprints to verify identity."
+ },
+ {
+  "question": "Engine oil in a car is used mainly to:",
+  "old": "It also helps cool the engine.",
+  "new": "Engine oil lubricates the engine, forming a thin film that reduces friction and wear between moving metal parts such as pistons and bearings. It also carries away heat and dirt."
+ },
+ {
+  "question": "Salt is spread on icy roads because it:",
+  "old": "Salt water freezes below 0 °C.",
+  "new": "Salt dissolved in water lowers its freezing point, so salty water stays liquid below 0 °C. Spreading salt on icy roads melts the ice and stops new ice forming."
+ },
+ {
+  "question": "Dhaka is located on the banks of which river?",
+  "old": "Dhaka stands on the Buriganga.",
+  "new": "Dhaka, the capital of Bangladesh, stands on the banks of the Buriganga River, a river of the Ganges delta."
+ },
+ {
+  "question": "New York is located on the banks of which river?",
+  "old": "New York stands on the Hudson.",
+  "new": "New York City stands at the mouth of the Hudson River, where it meets the Atlantic Ocean. Manhattan lies between the Hudson and the East River."
+ },
+ {
+  "question": "Tokyo is the capital of which country?",
+  "old": "Tokyo is the capital of Japan.",
+  "new": "Tokyo is the capital of Japan and one of the world's largest cities. It was called Edo until 1868, when the emperor moved there."
+ },
+ {
+  "question": "What is the capital of Cuba?",
+  "old": "Havana is the capital of Cuba.",
+  "new": "Havana is the capital and largest city of Cuba, the largest island in the Caribbean."
+ },
+ {
+  "question": "Who co-founded Microsoft with Paul Allen?",
+  "old": "Microsoft was founded in 1975.",
+  "new": "Bill Gates and his childhood friend Paul Allen founded Microsoft in 1975. Its MS-DOS and Windows operating systems came to dominate personal computers."
+ },
+ {
+  "question": "Which of these books was written by Omar Khayyam?",
+  "old": "Omar Khayyam wrote \"Rubaiyat\".",
+  "new": "The Rubaiyat (\"quatrains\") is a collection of four-line Persian poems by Omar Khayyam. He was also a great mathematician and astronomer who worked on an accurate calendar. Edward FitzGerald's English translation made the poems famous in the West."
+ },
+ {
+  "question": "Who became the first female judge of the Supreme Court of Pakistan?",
+  "old": "She took oath in January 2022.",
+  "new": "Justice Ayesha Malik became the first woman judge of the Supreme Court of Pakistan when she took oath in January 2022. She was previously a judge of the Lahore High Court."
+ },
+ {
+  "question": "Pakistan played its first Test match in 1952 against:",
+  "old": "The match was played in Delhi.",
+  "new": "Pakistan played its first Test match against India in Delhi in October 1952, led by Abdul Hafeez Kardar. India won that match, but Pakistan won the second Test at Lucknow."
+ },
+ {
+  "question": "Which was the first country to launch a satellite into space?",
+  "old": "It launched Sputnik 1 in 1957.",
+  "new": "The Soviet Union launched Sputnik 1, the world's first artificial satellite, on 4 October 1957. Its launch began the space race with the United States."
+ },
+ {
+  "question": "The North Atlantic Treaty that created NATO was signed in:",
+  "old": "It was signed on 4 April 1949.",
+  "new": "The North Atlantic Treaty, which created NATO, was signed in Washington, D.C., on 4 April 1949 by 12 countries. Its key principle (Article 5) is that an attack on one member is an attack on all."
+ },
+ {
+  "question": "What is the capital of Latvia?",
+  "old": "Riga is the capital of Latvia.",
+  "new": "Riga is the capital of Latvia, one of the three Baltic states, on the Gulf of Riga. Its old town is a UNESCO World Heritage Site."
+ },
+ {
+  "question": "What is the capital of Japan?",
+  "old": "Tokyo is the capital of Japan.",
+  "new": "Tokyo is the capital of Japan. It hosted the Summer Olympics in 1964 and 2021."
+ },
+ {
+  "question": "What is the capital of Mali?",
+  "old": "Bamako is the capital of Mali.",
+  "new": "Bamako, on the Niger River, is the capital of Mali in West Africa. Mali's historic city of Timbuktu was a famous centre of Islamic learning."
+ },
+ {
+  "question": "What does the name of Surah Al-Asr mean?",
+  "old": "Surah Al-Asr means \"The Time\".",
+  "new": "\"Al-Asr\" means \"The Time\" (or the declining day). In this short surah Allah swears by time that mankind is in loss, except those who believe, do good, and urge one another to truth and patience."
+ },
+ {
+  "question": "Which Surah's name means \"The Time\"?",
+  "old": "Surah Al-Asr means \"The Time\".",
+  "new": "Surah Al-Asr (Chapter 103) means \"The Time\". With only three verses, it is one of the shortest surahs. Imam ash-Shafi'i said that if people reflected on it alone, it would be enough for them."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Ar-Rahman have?",
+  "old": "Surah Ar-Rahman has 78 verses.",
+  "new": "Surah Ar-Rahman (Chapter 55) has 78 verses. It repeats the verse \"Which, then, of the favours of your Lord will you deny?\" 31 times."
+ },
+ {
+  "question": "How many verses (ayat) does Surah Al-Kawthar have?",
+  "old": "Surah Al-Kawthar has 3 verses.",
+  "new": "Surah Al-Kawthar (Chapter 108) has 3 verses and is the shortest surah in the Quran. It gives the Holy Prophet (PBUH) the good news of al-Kawthar, abundant good."
+ },
+ {
+  "question": "The mosque where the Qiblah was changed during prayer is called:",
+  "old": "Qiblatain means \"two qiblahs\".",
+  "new": "Masjid al-Qiblatain (\"the mosque of the two qiblahs\") is in Madinah. In 2 AH, during a prayer there, the command came to change the qiblah from Jerusalem to the Kaaba, and the congregation turned round mid-prayer."
+ },
+ {
+  "question": "Which companion narrated the largest number of hadith?",
+  "old": "He narrated over 5,000 hadith.",
+  "new": "Hazrat Abu Hurairah (RA) narrated the largest number of hadith, more than 5,000. Though he accepted Islam only in 7 AH, he stayed constantly with the Holy Prophet (PBUH) and memorised his words."
+ },
+ {
+  "question": "Complete the hadith: \"Religion is ___.\"",
+  "old": "It is reported by Imam Muslim.",
+  "new": "\"Religion is sincerity (an-naseehah)\" is reported by Tamim ad-Dari (RA) in Sahih Muslim. When asked \"to whom?\", the Prophet (PBUH) said: to Allah, His Book, His Messenger, the leaders of the Muslims and the common people."
+ },
+ {
+  "question": "What does the name of Allah \"Al-Khaliq\" mean?",
+  "old": "Al-Khaliq means \"The Creator\".",
+  "new": "Al-Khaliq means \"The Creator\": the One who brings all things into existence from nothing. It is mentioned in the last verses of Surah Al-Hashr, together with Al-Bari and Al-Musawwir."
+ },
+ {
+  "question": "Which of Allah's names means \"The Creator\"?",
+  "old": "Al-Khaliq means \"The Creator\".",
+  "new": "Al-Khaliq is the name of Allah meaning \"The Creator\". Only Allah creates from nothing; humans can only shape what already exists."
+ },
+ {
+  "question": "What does the name of Allah \"Al-Hakim\" mean?",
+  "old": "Al-Hakim means \"The All-Wise\".",
+  "new": "Al-Hakim means \"The All-Wise\": everything Allah commands and does has perfect wisdom. It often comes paired with Al-Aziz (the Almighty) or Al-Alim (the All-Knowing) in the Quran."
+ },
+ {
+  "question": "Which of Allah's names means \"The All-Wise\"?",
+  "old": "Al-Hakim means \"The All-Wise\".",
+  "new": "Al-Hakim is the name of Allah meaning \"The All-Wise\". It appears many times in the Quran, often as \"Al-Aziz al-Hakim\"."
+ },
+ {
+  "question": "Belief in the oneness of Allah is called:",
+  "old": "It is the foundation of Islam.",
+  "new": "Tawheed is belief in the oneness of Allah: He alone is the Lord, alone deserves worship, and has no partner in His names and attributes. It is the foundation of Islam, and its opposite, shirk, is the gravest sin."
+ },
+ {
+  "question": "The Quranic term \"Yawm ad-Din\" means:",
+  "old": "It appears in Surah Al-Fatiha.",
+  "new": "\"Yawm ad-Din\" means the Day of Judgement (the Day of Recompense). In Surah Al-Fatiha, Allah is called \"Maliki Yawm ad-Din\", Master of the Day of Judgement."
+ },
+ {
+  "question": "How many categories of people can receive Zakat, according to Surah At-Tawbah?",
+  "old": "They are listed in verse 9:60.",
+  "new": "Surah At-Tawbah (9:60) names eight categories of Zakat recipients: the poor, the needy, Zakat collectors, those whose hearts are to be won over, freeing slaves, debtors, in the cause of Allah, and stranded travellers."
+ },
+ {
+  "question": "Pilgrims stone the Jamarat (pillars) at:",
+  "old": "It symbolises rejecting Satan.",
+  "new": "Pilgrims stone the three Jamarat pillars at Mina during the days of Hajj. It recalls how Hazrat Ibrahim (AS) rejected Satan's temptations, and symbolises rejecting evil."
+ },
+ {
+  "question": "The Queen of Sheba (Bilqis) accepted Islam after meeting:",
+  "old": "The story is in Surah An-Naml.",
+  "new": "Bilqis, the Queen of Sheba, visited Hazrat Sulaiman (AS) and saw his miracles, including her own throne brought to him. She then said, \"I submit with Sulaiman to Allah, Lord of the worlds\" (Surah An-Naml 27:44)."
+ },
+ {
+  "question": "How did the siege of Madinah during the Battle of the Trench end?",
+  "old": "The confederate army withdrew.",
+  "new": "In the Battle of the Trench (5 AH), the confederate army besieged Madinah for about a month but could not cross the trench. Disunity among them and a fierce, cold wind sent by Allah forced them to withdraw (Surah Al-Ahzab 33:9)."
+ },
+ {
+  "question": "Near which mountain was the Battle of Uhud fought?",
+  "old": "It lies just north of Madinah.",
+  "new": "The Battle of Uhud (3 AH) was fought at the foot of Mount Uhud, just north of Madinah. Hazrat Hamza (RA) was martyred there, and the Holy Prophet (PBUH) said, \"Uhud is a mountain that loves us and we love it.\""
+ },
+ {
+  "question": "Which prayer is NOT shortened during travel?",
+  "old": "Maghrib remains three rak'ahs.",
+  "new": "When travelling, the four-rak'ah prayers (Zuhr, Asr and Isha) are shortened to two. Maghrib stays at three rak'ahs and Fajr at two."
+ },
+ {
+  "question": "What was engraved on the Prophet's (PBUH) seal ring used for letters?",
+  "old": "It was written in three lines.",
+  "new": "The Holy Prophet's (PBUH) silver seal ring was engraved \"Muhammad Rasul Allah\" in three lines: Muhammad, then Rasul, then Allah at the top. He used it to seal letters to kings and rulers, who would not accept unsealed letters."
+ },
+ {
+  "question": "In Hanafi fiqh, how many extra (zawa'id) takbirs are said in the Eid prayer in total?",
+  "old": "Three are said in each rak'ah.",
+  "new": "In Hanafi fiqh, the Eid prayer has six extra takbirs: three in the first rak'ah before the recitation, and three in the second rak'ah before going into ruku."
+ },
+ {
+  "question": "Which bird brought Hazrat Sulaiman (AS) news of the Queen of Sheba?",
+  "old": "The story is in Surah An-Naml.",
+  "new": "The hoopoe (hud-hud) told Hazrat Sulaiman (AS) about a queen in Sheba whose people worshipped the sun. He then sent it with a letter inviting her to Islam (Surah An-Naml 27:20–31)."
+ },
+ {
+  "question": "Dhul-Qarnayn built a barrier of iron and copper to hold back:",
+  "old": "The story is in Surah Al-Kahf.",
+  "new": "In Surah Al-Kahf, Dhul-Qarnayn built a barrier of iron, covered with molten copper, between two mountains to hold back Yajuj and Majuj (Gog and Magog). He said it would stand until Allah's promise comes."
+ },
+ {
+  "question": "Hazrat Ali (RA) was attacked in the mosque of Kufa at the time of:",
+  "old": "He passed away two days later.",
+  "new": "Hazrat Ali (RA) was struck with a poisoned sword by the Kharijite Abdur Rahman ibn Muljam in the mosque of Kufa at the time of Fajr, in Ramadan 40 AH. He died of his wounds two days later."
+ },
+ {
+  "question": "Which early Muslim was made to lie on burning coals for his faith?",
+  "old": "He was a blacksmith in Makkah.",
+  "new": "Hazrat Khabbab bin al-Aratt (RA) was a blacksmith in Makkah and one of the first to accept Islam. His mistress had him laid on burning coals to force him to give up his faith; the scars stayed on his back for life."
+ },
+ {
+  "question": "Hazrat Asma bint Umais (RA) was married successively to Ja'far (RA), Abu Bakr (RA) and:",
+  "old": "She had migrated to Abyssinia.",
+  "new": "Hazrat Asma bint Umais (RA) was first married to Ja'far bin Abi Talib (RA), with whom she migrated to Abyssinia. After his martyrdom at Mu'tah she married Abu Bakr (RA), and after his death she married Ali (RA)."
+ },
+ {
+  "question": "The Islamic calendar is based on the:",
+  "old": "It is a purely lunar calendar.",
+  "new": "The Islamic (Hijri) calendar is purely lunar: each month begins with the sighting of the new moon. Its year of about 354 days is shorter than the solar year, so Ramadan and Eid move about 11 days earlier each year."
+ },
+ {
+  "question": "What does the Islamic term \"Takbir\" mean?",
+  "old": "Takbir: Saying \"Allahu Akbar\".",
+  "new": "Takbir means saying \"Allahu Akbar\" (Allah is the Greatest). Every prayer begins with it (Takbir-e-Tahrimah), and it is repeated at each movement of the prayer and on the days of Eid."
+ },
+ {
+  "question": "Which Islamic term means \"Saying \"Allahu Akbar\"\"?",
+  "old": "Takbir: Saying \"Allahu Akbar\".",
+  "new": "Takbir is the name for saying \"Allahu Akbar\". The opening takbir of salah is called Takbirat al-Ihram, after which a person must not talk or eat until the prayer ends."
+ },
+ {
+  "question": "The Umayyad general Qutaibah bin Muslim is known for spreading Islam in:",
+  "old": "He took Bukhara and Samarkand.",
+  "new": "Qutaibah bin Muslim, the Umayyad governor of Khurasan, conquered Bukhara, Samarkand and much of Transoxiana (Central Asia) in the early 8th century. This led to Islam spreading across Central Asia."
+ },
+ {
+  "question": "Surah Az-Zalzalah says that whoever does good equal to the weight of ___ will see it.",
+  "old": "Surah Az-Zalzalah, verses 7–8.",
+  "new": "Surah Az-Zalzalah (99:7–8) says that whoever does an atom's weight of good will see it, and whoever does an atom's weight of evil will see it. Nothing, however small, is lost on the Day of Judgement."
+ },
+ {
+  "question": "What does the name of Allah \"Al-Mujib\" mean?",
+  "old": "Al-Mujib means the Responsive.",
+  "new": "Al-Mujib means \"The Responsive\", the One who answers prayers. Allah says in the Quran, \"Call upon Me; I will respond to you\" (Surah Ghafir 40:60)."
+ },
+ {
+  "question": "Masjid al-Khayf is located in:",
+  "old": "It is the main mosque of Mina.",
+  "new": "Masjid al-Khayf is the main mosque of Mina, near the smallest Jamarah. Pilgrims pray there during the days of Hajj; according to a hadith, many prophets prayed in this place."
+ },
+ {
+  "question": "The plan for the partition of India announced on 3 June 1947 is known as the:",
+  "old": "Lord Mountbatten announced it.",
+  "new": "The 3 June Plan, also called the Mountbatten Plan, was announced by the last Viceroy, Lord Mountbatten. It set out the partition of British India into India and Pakistan, and the division of Punjab and Bengal."
+ },
+ {
+  "question": "A referendum held in July 1947 decided the future of which province?",
+  "old": "Voters chose to join Pakistan.",
+  "new": "In July 1947 a referendum was held in the North-West Frontier Province (now Khyber Pakhtunkhwa) on whether to join Pakistan or India. The vote was overwhelmingly for Pakistan; the Khudai Khidmatgars boycotted it."
+ },
+ {
+  "question": "The peak Rakaposhi belongs to which mountain range?",
+  "old": "Rakaposhi is in the Karakoram.",
+  "new": "Rakaposhi (7,788 m) is in the Karakoram Range, in the Nagar valley of Gilgit-Baltistan. It is famous for rising almost straight up from the valley floor."
+ },
+ {
+  "question": "What is the approximate height of Sakesar?",
+  "old": "Sakesar is about 1,522 m high.",
+  "new": "Sakesar is about 1,522 m high and is the highest point of the Salt Range in Punjab. It lies in Khushab district, near Uchhali Lake."
+ },
+ {
+  "question": "Which peak is approximately 1,522 m high?",
+  "old": "Sakesar is about 1,522 m high.",
+  "new": "Sakesar, the highest peak of the Salt Range, is about 1,522 m high. It overlooks the Soon Valley in Khushab district."
+ },
+ {
+  "question": "Which mountain range forms much of Pakistan's border with China?",
+  "old": "The Khunjerab Pass crosses it.",
+  "new": "The Karakoram Range forms much of the border between Pakistan's Gilgit-Baltistan and China's Xinjiang. The Karakoram Highway crosses it at the Khunjerab Pass, about 4,700 m high."
+ },
+ {
+  "question": "Which is the largest plateau of Pakistan?",
+  "old": "It covers most of Balochistan.",
+  "new": "The Balochistan Plateau is the largest plateau in Pakistan, covering most of Balochistan at about 600–900 m. It is dry and rugged, with mountain ranges and desert basins. The Potohar Plateau in northern Punjab is much smaller."
+ },
+ {
+  "question": "Astola Island is also known as:",
+  "old": "It is a protected marine area.",
+  "new": "Astola Island, off the Makran coast, is called Haft Talar (\"Island of Seven Hills\"). It is Pakistan's largest offshore island and in 2017 became its first Marine Protected Area, as a nesting site for green turtles."
+ },
+ {
+  "question": "The Quaid-e-Azam Solar Park is located in:",
+  "old": "It is in the Cholistan desert.",
+  "new": "The Quaid-e-Azam Solar Park is in the Cholistan desert near Bahawalpur, Punjab. It is one of Pakistan's largest solar power projects; its first 100 MW began working in 2015."
+ },
+ {
+  "question": "Surgical instruments is a famous industry/landmark of which place?",
+  "old": "Surgical instruments: Sialkot.",
+  "new": "Sialkot is world-famous for surgical instruments, as well as sports goods (especially footballs) and leather goods. Much of its output is exported."
+ },
+ {
+  "question": "Major industries and banks were nationalised in Pakistan in the 1970s under:",
+  "old": "Nationalisation began in 1972.",
+  "new": "Zulfikar Ali Bhutto's government nationalised major industries from 1972 and banks in 1974, along with schools and colleges. The aim was to reduce the concentration of wealth, but it also discouraged private investment."
+ },
+ {
+  "question": "A Brigadier in the Army is equal to which rank in the Air Force?",
+  "old": "In the Navy it is a Commodore.",
+  "new": "A Brigadier in the Army is equal to an Air Commodore in the Air Force and a Commodore in the Navy. It is the rank between Colonel and Major General."
+ },
+ {
+  "question": "Where is Minar-e-Pakistan?",
+  "old": "Minar-e-Pakistan is in Lahore.",
+  "new": "Minar-e-Pakistan stands in Greater Iqbal Park, Lahore, where the Lahore Resolution was passed on 23 March 1940. It was completed in 1968."
+ },
+ {
+  "question": "Who was the first Chief Minister of Punjab after independence?",
+  "old": "He took office in August 1947.",
+  "new": "Nawab Iftikhar Hussain Khan Mamdot became the first Chief Minister of West Punjab in August 1947. He had led the Punjab Muslim League in the struggle for Pakistan."
+ },
+ {
+  "question": "Where is Kumrat Valley?",
+  "old": "Kumrat Valley is in Upper Dir.",
+  "new": "Kumrat Valley is in Upper Dir district, Khyber Pakhtunkhwa, along the Panjkora River. It is known for its tall deodar forests, meadows and waterfalls."
+ },
+ {
+  "question": "Which of these is in Upper Dir?",
+  "old": "Kumrat Valley is in Upper Dir.",
+  "new": "Kumrat Valley is in Upper Dir, KP. Upper Dir also includes the Lowari Pass and its tunnel, which lead to Chitral."
+ },
+ {
+  "question": "The Hazara Division of Khyber Pakhtunkhwa includes:",
+  "old": "Hindko is widely spoken there.",
+  "new": "Hazara Division of Khyber Pakhtunkhwa includes Abbottabad, Mansehra, Haripur, Battagram, Torghar and Kohistan districts. Hindko is the main language of much of the region."
+ },
+ {
+  "question": "Where is Lansdowne Bridge?",
+  "old": "Lansdowne Bridge is in Sukkur.",
+  "new": "Lansdowne Bridge crosses the Indus between Sukkur and Rohri. Opened in 1889, it was once the longest rigid-girder bridge in the world. The Ayub Bridge stands beside it."
+ },
+ {
+  "question": "The Ranikot Fort is often called the:",
+  "old": "Its walls run for about 30 km.",
+  "new": "Ranikot Fort, in Jamshoro district of Sindh, is called the Great Wall of Sindh because its walls run for about 30 km over the hills. It is believed to be one of the largest forts in the world."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Siachen Glacier?",
+  "old": "Siachen Glacier is in Ghanche.",
+  "new": "The Siachen Glacier lies in the eastern Karakoram, which Pakistan counts as part of Ghanche district, Gilgit-Baltistan. At over 70 km, it is one of the longest glaciers outside the polar regions, and it has been a battleground with India since 1984."
+ },
+ {
+  "question": "The Shandur Polo Festival is held on the border of Gilgit-Baltistan and:",
+  "old": "It is played at about 3,700 m.",
+  "new": "The Shandur Polo Festival is held each July on the Shandur Pass (about 3,700 m), between Chitral and Gilgit-Baltistan. Teams from the two regions play freestyle polo on one of the highest polo grounds in the world."
+ },
+ {
+  "question": "Where in Azad Kashmir is Arang Kel?",
+  "old": "Arang Kel is in Neelum Valley.",
+  "new": "Arang Kel is a hilltop village above Kel in the Neelum Valley, Azad Kashmir. Visitors reach it by a chairlift over the Neelum River followed by a steep walk. It is known for its meadows and wooden houses."
+ },
+ {
+  "question": "Which artist is known for his abstract paintings and calligraphy and was named \"Gulgee\"?",
+  "old": "He was originally an engineer.",
+  "new": "Ismail Gulgee, an engineer by training, became one of Pakistan's best-known painters. He was famous for his abstract calligraphy paintings and for portraits of world leaders."
+ },
+ {
+  "question": "The town of Kotri is in which district of Sindh?",
+  "old": "Kotri is in Jamshoro district.",
+  "new": "Kotri is in Jamshoro district, Sindh, on the west bank of the Indus opposite Hyderabad. Kotri Barrage (Ghulam Muhammad Barrage) is there."
+ },
+ {
+  "question": "The town of Daharki is in which district of Sindh?",
+  "old": "Daharki is in Ghotki district.",
+  "new": "Daharki is in Ghotki district, northern Sindh. It is known for its large fertiliser plants and nearby gas fields."
+ },
+ {
+  "question": "Which town is in Ghotki district?",
+  "old": "Daharki is in Ghotki district.",
+  "new": "Daharki is a town in Ghotki district, Sindh. Ghotki is a major gas-producing district with fertiliser and power industries."
+ },
+ {
+  "question": "The town of Besham is in which district of Khyber Pakhtunkhwa?",
+  "old": "Besham is in Shangla district.",
+  "new": "Besham is in Shangla district, Khyber Pakhtunkhwa, on the Karakoram Highway beside the Indus. It is a common stopping point for travellers to the north."
+ },
+ {
+  "question": "The town of Alpuri is in which district of Khyber Pakhtunkhwa?",
+  "old": "Alpuri is in Shangla district.",
+  "new": "Alpuri is the headquarters of Shangla district, Khyber Pakhtunkhwa. Shangla lies between Swat and the Indus."
+ },
+ {
+  "question": "Which town is in Shangla district?",
+  "old": "Alpuri is in Shangla district.",
+  "new": "Alpuri is the headquarters of Shangla district, KP. The district also includes Besham and the Shangla Pass."
+ },
+ {
+  "question": "The town of Pabbi is in which district of Khyber Pakhtunkhwa?",
+  "old": "Pabbi is in Nowshera district.",
+  "new": "Pabbi is a town in Nowshera district, Khyber Pakhtunkhwa, on the Grand Trunk Road between Peshawar and Nowshera."
+ },
+ {
+  "question": "The town of Sui is in which district of Balochistan?",
+  "old": "Sui is in Dera Bugti district.",
+  "new": "Sui is in Dera Bugti district, Balochistan. Natural gas was discovered there in 1952, and the Sui gas field became Pakistan's main gas supply, which is why piped gas is commonly called \"Sui gas\"."
+ },
+ {
+  "question": "In which district of Gilgit-Baltistan is Chaqchan Mosque?",
+  "old": "Chaqchan Mosque is in Ghanche.",
+  "new": "Chaqchan Mosque is in Khaplu, Ghanche district, Gilgit-Baltistan. It is one of the oldest mosques in the region, traditionally linked with the 14th-century Sufi Mir Sayyid Ali Hamadani, and is built in a mixed Tibetan and Kashmiri style."
+ },
+ {
+  "question": "Which is the third-highest peak in Pakistan?",
+  "old": "It is also called Hidden Peak.",
+  "new": "Gasherbrum I (8,080 m), in the Karakoram, is Pakistan's third-highest peak, after K2 and Nanga Parbat. It is also called Hidden Peak because it is hidden behind other mountains."
+ },
+ {
+  "question": "Choose the correct preposition: \"He was acquitted ___ the charge of theft.\"",
+  "old": "One is acquitted \"of\" a charge.",
+  "new": "\"Acquit\" takes \"of\": a person is acquitted of a charge when the court finds them not guilty. Compare \"convicted of\" and \"accused of\"."
+ },
+ {
+  "question": "Choose the correct preposition: \"He was ignorant ___ the facts of the case.\"",
+  "old": "\"Ignorant of\" means unaware of.",
+  "new": "\"Ignorant\" is followed by \"of\": ignorant of the facts means unaware of them. Similar: aware of, conscious of."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"You had better to leave now.\"",
+  "old": "\"Had better\" + bare infinitive.",
+  "new": "\"Had better\" is followed by the bare infinitive (the verb without \"to\"): You had better leave now. The same rule applies to modal verbs: You must leave, not \"must to leave\"."
+ },
+ {
+  "question": "Fill in the blank: ___ Quran was revealed to the Holy Prophet (PBUH).",
+  "old": "Names of holy books take \"the\".",
+  "new": "The definite article \"the\" is used before the names of holy books: the Quran, the Bible, the Torah."
+ },
+ {
+  "question": "Fill in the blank: She plays ___ sitar beautifully.",
+  "old": "Musical instruments take \"the\".",
+  "new": "Use \"the\" before musical instruments when talking about playing them: She plays the sitar, he plays the guitar. (Games take no article: He plays cricket.)"
+ },
+ {
+  "question": "Fill in the blank: Gulliver's Travels ___ a famous book.",
+  "old": "A title is one thing: singular.",
+  "new": "The title of a book is treated as one thing, so it takes a singular verb even if it looks plural: \"Gulliver's Travels\" is a famous book."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Inevitable\".",
+  "old": "\"Inevitable\" means unavoidable.",
+  "new": "Inevitable means certain to happen and impossible to avoid: Change is inevitable. Its opposite is avoidable or uncertain."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Perpetual\".",
+  "old": "\"Perpetual\" means never-ending.",
+  "new": "Perpetual means never-ending or continuing for ever: perpetual snow on high peaks. A related word is \"permanent\"."
+ },
+ {
+  "question": "Fill in the blank: The committee is composed ___ five senior officers.",
+  "old": "\"Composed of\" means made up of.",
+  "new": "\"Composed of\" means made up of: The committee is composed of five officers. Compare \"consists of\" (no passive) and \"comprises\" (no \"of\")."
+ },
+ {
+  "question": "The loudness of a sound depends on its:",
+  "old": "Larger vibrations sound louder.",
+  "new": "Loudness depends on amplitude, the size of the vibration: bigger vibrations sound louder. Pitch, by contrast, depends on frequency. Loudness is measured in decibels (dB)."
+ },
+ {
+  "question": "Light is a/an:",
+  "old": "It can travel through a vacuum.",
+  "new": "Light is a transverse electromagnetic wave: its electric and magnetic fields vibrate at right angles to the direction it travels. Unlike sound, it needs no medium and can travel through a vacuum at about 300,000 km/s."
+ },
+ {
+  "question": "Which mirror is used as a rear-view mirror in vehicles?",
+  "old": "It gives a wider field of view.",
+  "new": "A convex mirror is used as a rear-view mirror because it always gives an upright, smaller image and shows a much wider area of the road behind. That is why some car mirrors warn that objects are closer than they appear."
+ },
+ {
+  "question": "The frequency of the domestic AC supply in Pakistan is:",
+  "old": "The voltage is about 220–230 V.",
+  "new": "Pakistan's household AC supply has a frequency of 50 hertz (the current changes direction 100 times a second) at about 220–230 volts. The USA uses 60 Hz at about 120 V."
+ },
+ {
+  "question": "A stretched bow or a wound-up spring stores:",
+  "old": "It is elastic potential energy.",
+  "new": "A stretched bow or a wound-up spring stores elastic potential energy because of its changed shape. When it is released, this energy turns into kinetic energy, for example in the flying arrow."
+ },
+ {
+  "question": "Which acid is used in car batteries?",
+  "old": "Lead-acid batteries contain it.",
+  "new": "Car batteries are lead-acid batteries that use dilute sulphuric acid as the electrolyte, with lead and lead dioxide plates. They can be recharged many times."
+ },
+ {
+  "question": "Which gas gives fizz to soft drinks?",
+  "old": "It is dissolved under pressure.",
+  "new": "Soft drinks get their fizz from carbon dioxide dissolved under high pressure. When the bottle is opened, the pressure falls and the gas escapes as bubbles."
+ },
+ {
+  "question": "Which plant traps and digests insects?",
+  "old": "It grows in nitrogen-poor soil.",
+  "new": "The pitcher plant is a carnivorous plant with jug-shaped leaves. Insects slip into the pitcher and drown in a liquid that digests them. Carnivorous plants grow in poor soil and get extra nitrogen this way."
+ },
+ {
+  "question": "Animals that eat both plants and animals are called:",
+  "old": "Bears and humans are omnivores.",
+  "new": "Omnivores eat both plants and animals, for example humans, bears, crows and chickens. Herbivores eat only plants and carnivores eat only meat."
+ },
+ {
+  "question": "The sprouting of a seed into a young plant is called:",
+  "old": "It needs water, air and warmth.",
+  "new": "Germination is the sprouting of a seed into a seedling. A seed needs water, oxygen and a suitable temperature to germinate; most seeds do not need light at first."
+ },
+ {
+  "question": "Which hormone is produced by the ovaries?",
+  "old": "The ovaries produces Oestrogen.",
+  "new": "The ovaries produce oestrogen and progesterone, the female sex hormones. Oestrogen controls female body development and, with progesterone, the menstrual cycle."
+ },
+ {
+  "question": "Which gland produces Oestrogen?",
+  "old": "The ovaries produces Oestrogen.",
+  "new": "Oestrogen is produced mainly by the ovaries. In males, the testes produce the male hormone testosterone."
+ },
+ {
+  "question": "Blood vessels that carry blood away from the heart are called:",
+  "old": "They have thick, elastic walls.",
+  "new": "Arteries carry blood away from the heart, under high pressure, so they have thick, muscular and elastic walls. Most carry oxygen-rich blood; the pulmonary artery is the exception, taking blood to the lungs."
+ },
+ {
+  "question": "The smallest blood vessels, where exchange with tissues takes place, are:",
+  "old": "Their walls are one cell thick.",
+  "new": "Capillaries are the smallest blood vessels, with walls only one cell thick. Oxygen, food and waste pass through these thin walls between the blood and the body's cells."
+ },
+ {
+  "question": "Which part of the brain controls balance and coordination?",
+  "old": "It is at the back of the brain.",
+  "new": "The cerebellum, at the back of the brain below the cerebrum, controls balance, posture and the coordination of movements. Damage to it makes movements clumsy and unsteady."
+ },
+ {
+  "question": "What causes Ringworm?",
+  "old": "Ringworm is caused by a fungus.",
+  "new": "Ringworm is caused by a fungus, not a worm. It forms itchy, ring-shaped red patches on the skin and spreads by touch or shared towels. It is treated with antifungal creams."
+ },
+ {
+  "question": "Which disease is caused by a fungus?",
+  "old": "Ringworm is caused by a fungus.",
+  "new": "Ringworm is a fungal skin infection. Athlete's foot is caused by similar fungi. Both are treated with antifungal medicines."
+ },
+ {
+  "question": "Dengue fever is spread by which mosquito?",
+  "old": "It bites mostly during the day.",
+  "new": "Dengue is spread by the Aedes aegypti mosquito, which bites mostly in the daytime, especially early morning and evening. It breeds in clean standing water, such as in flower pots, tyres and water tanks."
+ },
+ {
+  "question": "Hypertension means:",
+  "old": "It is called a \"silent killer\".",
+  "new": "Hypertension means high blood pressure, usually 140/90 mmHg or higher. It is called a silent killer because it often has no symptoms but can cause heart attacks, strokes and kidney damage."
+ },
+ {
+  "question": "A stroke happens when:",
+  "old": "Quick treatment reduces damage.",
+  "new": "A stroke happens when the blood supply to part of the brain is cut off by a clot or a burst blood vessel, so brain cells die from lack of oxygen. Signs include a drooping face, a weak arm and slurred speech. Quick hospital treatment reduces the damage."
+ },
+ {
+  "question": "Which vitamin is most easily destroyed by cooking and heat?",
+  "old": "Fresh fruit is the best source.",
+  "new": "Vitamin C is easily destroyed by heat, long cooking and exposure to air, and it dissolves into cooking water. Fresh, raw fruits and vegetables such as oranges, guavas and lemons are the best sources."
+ },
+ {
+  "question": "The sugar carried in the blood and used by cells for energy is:",
+  "old": "Insulin helps cells take it in.",
+  "new": "Glucose is the sugar carried in the blood and used by cells for energy in respiration. The hormone insulin helps cells absorb glucose; in diabetes this does not work properly, so blood sugar rises."
+ },
+ {
+  "question": "The Archimedes screw was used mainly for:",
+  "old": "It is still used in some pumps.",
+  "new": "The Archimedes screw is a large screw inside a tube. When it is turned, it lifts water from a low level to a higher one. It was used for irrigation and is still used in some pumps and water treatment plants."
+ },
+ {
+  "question": "ARPANET, created in the USA in 1969, was the forerunner of the:",
+  "old": "It linked university computers.",
+  "new": "ARPANET, funded by the US Department of Defense, linked its first computers in 1969. It was the first network to use packet switching and later the TCP/IP protocols, and it grew into the Internet."
+ },
+ {
+  "question": "A periscope, used in submarines, works by:",
+  "old": "It lets you see over obstacles.",
+  "new": "A periscope uses two mirrors (or prisms) set at 45° at each end of a tube. Light reflects off the top mirror, down the tube and off the bottom mirror into the eye, so you can see over obstacles or above water from a submarine."
+ },
+ {
+  "question": "Which is the brightest star in the night sky?",
+  "old": "It is also called the Dog Star.",
+  "new": "Sirius, the Dog Star in the constellation Canis Major, is the brightest star in the night sky. It looks so bright because it is fairly close, about 8.6 light-years away."
+ },
+ {
+  "question": "The Pole Star, which stays almost fixed in the northern sky, is:",
+  "old": "It helps travellers find north.",
+  "new": "Polaris, the Pole Star, lies almost directly above the Earth's North Pole, so it seems to stay fixed while other stars circle around it. Travellers have used it to find north for centuries."
+ },
+ {
+  "question": "A solar eclipse happens when:",
+  "old": "It can only happen at new moon.",
+  "new": "A solar eclipse happens when the Moon passes between the Sun and the Earth and its shadow falls on the Earth. This can happen only at new moon. Never look directly at an eclipse without proper protection."
+ },
+ {
+  "question": "Seasons on Earth are caused by:",
+  "old": "The axis is tilted about 23.5°.",
+  "new": "Seasons happen because the Earth's axis is tilted by about 23.5°. As the Earth orbits the Sun, each hemisphere in turn leans towards the Sun (summer: more direct sunlight and longer days) and away from it (winter)."
+ },
+ {
+  "question": "Rain is considered acid rain when its pH is below about:",
+  "old": "Normal rain is slightly acidic.",
+  "new": "Normal rain has a pH of about 5.6, because carbon dioxide dissolves in it to form weak carbonic acid. Rain more acidic than this is called acid rain, caused by sulphur dioxide and nitrogen oxides from burning fuel."
+ },
+ {
+  "question": "What does \"MCB\" stand for?",
+  "old": "MCB: Miniature circuit breaker.",
+  "new": "MCB stands for miniature circuit breaker. It automatically switches off the circuit when too much current flows, because of an overload or short circuit. Unlike a fuse, it can simply be switched back on."
+ },
+ {
+  "question": "Which abbreviation stands for \"Miniature circuit breaker\"?",
+  "old": "MCB: Miniature circuit breaker.",
+  "new": "MCB means miniature circuit breaker, a switch that trips to protect wiring from overload and short circuits. It has replaced fuses in most modern buildings."
+ },
+ {
+  "question": "A UPS supplies AC power from a battery using a/an:",
+  "old": "An inverter changes DC into AC.",
+  "new": "A UPS stores energy in a battery as direct current (DC). An inverter changes this DC into alternating current (AC) so it can power computers and household appliances during load shedding."
+ },
+ {
+  "question": "A cataract is the clouding of the eye's:",
+  "old": "It can be treated with surgery.",
+  "new": "A cataract is clouding of the eye's lens, which makes vision blurry, especially in old age. It is treated with surgery that replaces the cloudy lens with an artificial one."
+ },
+ {
+  "question": "A planet that orbits a star other than the Sun is called an:",
+  "old": "Thousands have been discovered.",
+  "new": "An exoplanet is a planet that orbits a star other than the Sun. The first ones around Sun-like stars were found in the 1990s; thousands have since been discovered, many by space telescopes such as Kepler."
+ },
+ {
+  "question": "Photochemical smog forms when sunlight acts on:",
+  "old": "It contains ground-level ozone.",
+  "new": "Photochemical smog forms when sunlight acts on vehicle exhaust gases (nitrogen oxides and hydrocarbons). The reaction produces ground-level ozone and other irritants that harm the lungs and eyes."
+ },
+ {
+  "question": "Night-vision cameras work by detecting:",
+  "old": "Warm objects give off infrared.",
+  "new": "All warm objects, including people and animals, give off infrared radiation. Thermal night-vision cameras detect this invisible radiation and turn it into a visible image, so they work even in total darkness."
+ },
+ {
+  "question": "A laser printer prints using:",
+  "old": "Inkjet printers use liquid ink.",
+  "new": "A laser printer uses a laser to draw the page as an electric charge on a drum. Toner powder sticks to the charged areas, is transferred to the paper and is fused on by heated rollers. Inkjet printers spray liquid ink instead."
+ },
+ {
+  "question": "A cut apple turns brown because:",
+  "old": "Lemon juice slows the browning.",
+  "new": "A cut apple turns brown because enzymes in its cells react with oxygen in the air, making brown compounds. Lemon juice slows this, because its acid and vitamin C reduce the enzymes' effect."
+ },
+ {
+  "question": "Where is the Atacama Desert located?",
+  "old": "The Atacama Desert is in Chile.",
+  "new": "The Atacama Desert in northern Chile is one of the driest places on Earth; some weather stations there have hardly ever recorded rain. Its clear skies make it a major site for astronomical observatories."
+ },
+ {
+  "question": "Where is the Namib Desert located?",
+  "old": "The Namib Desert is in Namibia.",
+  "new": "The Namib Desert runs along the Atlantic coast of Namibia and is thought to be one of the oldest deserts in the world. It has some of the tallest sand dunes on Earth."
+ },
+ {
+  "question": "Madrid is the capital of which country?",
+  "old": "Madrid is the capital of Spain.",
+  "new": "Madrid is the capital and largest city of Spain, in the centre of the Iberian Peninsula. It is home to the Prado museum and the football club Real Madrid."
+ },
+ {
+  "question": "Which of these is associated with Alfred Nobel?",
+  "old": "Alfred Nobel invented dynamite.",
+  "new": "Alfred Nobel, a Swedish chemist, invented dynamite in 1867. In his will he left his fortune to create the Nobel Prizes, first awarded in 1901."
+ },
+ {
+  "question": "Which of these books was written by Abul Fazl?",
+  "old": "Abul Fazl wrote \"Ain-i-Akbari\".",
+  "new": "Abul Fazl, a minister and historian at Akbar's court, wrote the Ain-i-Akbari, a detailed account of Akbar's empire and its administration. It is the third part of his history of Akbar's reign, the Akbarnama."
+ },
+ {
+  "question": "Which of these books was written by Munshi Premchand?",
+  "old": "Munshi Premchand wrote \"Godan\".",
+  "new": "Munshi Premchand, the great Hindi–Urdu writer, wrote the novel Godan (1936), about the hardships of a poor peasant. He is also known for many short stories, such as \"Kafan\"."
+ },
+ {
+  "question": "Which of these books was written by Sun Tzu?",
+  "old": "Sun Tzu wrote \"The Art of War\".",
+  "new": "Sun Tzu, an ancient Chinese general and strategist, is credited with The Art of War. Its ideas on strategy, deception and knowing your enemy are still studied by military and business leaders."
+ },
+ {
+  "question": "The Economic Cooperation Organization (ECO) was founded in 1985 by Pakistan, Iran and:",
+  "old": "It grew to ten members in 1992.",
+  "new": "ECO grew out of the Regional Cooperation for Development (RCD), set up in 1964 by Pakistan, Iran and Turkey. It was renamed ECO in 1985, and in 1992 it expanded to ten members by adding Afghanistan, Azerbaijan and five Central Asian republics."
+ },
+ {
+  "question": "What does \"VAT\" stand for?",
+  "old": "VAT stands for Value Added Tax.",
+  "new": "VAT means Value Added Tax, charged at each stage of production and sale on the value added at that stage. The final consumer bears the cost. Pakistan's general sales tax works in a similar way."
+ },
+ {
+  "question": "Which was Pakistan's first nuclear power plant?",
+  "old": "KANUPP began operating in 1972.",
+  "new": "KANUPP, the Karachi Nuclear Power Plant, was Pakistan's first nuclear power plant. Built with Canadian help, it began working in 1972 and was retired in 2021."
+ },
+ {
+  "question": "Who was the first female Nobel laureate in Literature?",
+  "old": "The Swedish writer won in 1909.",
+  "new": "The Swedish writer Selma Lagerlöf became the first woman to win the Nobel Prize in Literature, in 1909. Her best-known book is The Wonderful Adventures of Nils."
+ },
+ {
+  "question": "What is the capital of France?",
+  "old": "Paris is the capital of France.",
+  "new": "Paris, on the River Seine, is the capital of France. It is known for the Eiffel Tower and the Louvre museum."
+ },
+ {
+  "question": "What is the capital of Niger?",
+  "old": "Niamey is the capital of Niger.",
+  "new": "Niamey, on the Niger River, is the capital of Niger in West Africa. Do not confuse Niger with Nigeria, whose capital is Abuja."
+ },
+ {
+  "question": "What does the name of Surah Al-Kahf mean?",
+  "old": "Surah Al-Kahf means \"The Cave\".",
+  "new": "\"Al-Kahf\" means \"The Cave\". Surah 18 takes its name from the story of the young believers who took refuge in a cave and slept there for many years (the Companions of the Cave)."
+ },
+ {
+  "question": "Which Surah's name means \"The Cave\"?",
+  "old": "Surah Al-Kahf means \"The Cave\".",
+  "new": "Surah Al-Kahf (Chapter 18) means \"The Cave\". Reciting it on Friday is recommended, and its first ten verses are said to protect against the Dajjal."
+ },
+ {
+  "question": "What does the name of Surah An-Nur mean?",
+  "old": "Surah An-Nur means \"The Light\".",
+  "new": "\"An-Nur\" means \"The Light\". Surah 24 contains the famous Verse of Light (24:35), \"Allah is the Light of the heavens and the earth\", along with rules on modesty, hijab and family life."
+ },
+ {
+  "question": "Which Surah's name means \"The Light\"?",
+  "old": "Surah An-Nur means \"The Light\".",
+  "new": "Surah An-Nur (Chapter 24) means \"The Light\", named after the Verse of Light (24:35). It also gives rulings on false accusation and on modesty."
+ },
+ {
+  "question": "What does the name of Surah An-Naml mean?",
+  "old": "Surah An-Naml means \"The Ants\".",
+  "new": "\"An-Naml\" means \"The Ants\". Surah 27 tells how an ant warned the other ants of Hazrat Sulaiman's (AS) army, and he smiled at her words."
+ },
+ {
+  "question": "Which Surah's name means \"The Ants\"?",
+  "old": "Surah An-Naml means \"The Ants\".",
+  "new": "Surah An-Naml (Chapter 27) means \"The Ants\". It also tells the story of Hazrat Sulaiman (AS), the hoopoe and the Queen of Sheba."
+ },
+ {
+  "question": "What does the name of Surah Al-Alaq mean?",
+  "old": "Surah Al-Alaq means \"The Clot\".",
+  "new": "\"Al-Alaq\" means \"The Clot\" (a clinging thing). Surah 96 contains the first verses ever revealed, \"Iqra\" (Read!), given to the Holy Prophet (PBUH) in the Cave of Hira."
+ },
+ {
+  "question": "Which Surah's name means \"The Clot\"?",
+  "old": "Surah Al-Alaq means \"The Clot\".",
+  "new": "Surah Al-Alaq (Chapter 96) means \"The Clot\". Its first five verses, beginning \"Iqra\", were the first revelation, in the Cave of Hira."
+ },
+ {
+  "question": "Which prophet is mentioned most often by name in the Quran?",
+  "old": "He is mentioned over 130 times.",
+  "new": "Hazrat Musa (AS) is the prophet named most often in the Quran, more than 130 times. His story, with Pharaoh and the Children of Israel, is told in many surahs."
+ },
+ {
+  "question": "What is meant by \"Muhaddith\"?",
+  "old": "Muhaddith: A scholar of hadith.",
+  "new": "A Muhaddith is a scholar of hadith: someone who studies, narrates and checks the chains and texts of hadith. Imam Bukhari and Imam Muslim are among the most famous."
+ },
+ {
+  "question": "Which term means: A scholar of hadith?",
+  "old": "Muhaddith: A scholar of hadith.",
+  "new": "Muhaddith is the term for a hadith scholar. The science they practise is called ilm al-hadith."
+ },
+ {
+  "question": "Complete the hadith: \"The best of you are those who ___ the Quran and teach it.\"",
+  "old": "It is reported by Imam Bukhari.",
+  "new": "\"The best of you are those who learn the Quran and teach it\" was narrated by Hazrat Uthman (RA) and is reported in Sahih al-Bukhari."
+ },
+ {
+  "question": "What does the name of Allah \"Ar-Razzaq\" mean?",
+  "old": "Ar-Razzaq means \"The Provider\".",
+  "new": "Ar-Razzaq means \"The Provider\": Allah alone gives every creature its sustenance, both material and spiritual. The Quran says Allah is \"the Provider, the Lord of Power, the Firm\" (Adh-Dhariyat 51:58)."
+ },
+ {
+  "question": "Which of Allah's names means \"The Provider\"?",
+  "old": "Ar-Razzaq means \"The Provider\".",
+  "new": "Ar-Razzaq is the name of Allah meaning \"The Provider\". The related word \"rizq\" means sustenance or provision."
+ },
+ {
+  "question": "The period between death and the Day of Resurrection is called:",
+  "old": "It means a barrier or interval.",
+  "new": "Barzakh means a barrier or interval. It is the stage between death and the Day of Resurrection, during which the soul waits in the grave. The word is used in Surah Al-Mu'minun (23:100)."
+ },
+ {
+  "question": "How many takbirs are said in Salat-ul-Janazah?",
+  "old": "The prayer is offered standing.",
+  "new": "Salat-ul-Janazah has four takbirs and is prayed standing, with no ruku or sujood. After the first takbir comes praise of Allah, after the second the Durood, after the third a dua for the deceased, and after the fourth the salam."
+ },
+ {
+  "question": "Hazrat Husain (RA) was martyred at Karbala on 10 Muharram of which year?",
+  "old": "Karbala is in present-day Iraq.",
+  "new": "Hazrat Husain (RA) was martyred at Karbala, in present-day Iraq, on 10 Muharram 61 AH (680 CE), with members of his family and companions, by the army of Yazid. Muslims remember the day as Ashura."
+ },
+ {
+  "question": "In which month was the Battle of Uhud fought?",
+  "old": "It took place in Shawwal, 3 AH.",
+  "new": "The Battle of Uhud was fought in Shawwal 3 AH, about a year after Badr. The Muslims suffered losses after the archers left their posts on the hill."
+ },
+ {
+  "question": "The Dome of the Rock in Jerusalem was built by the Umayyad caliph:",
+  "old": "It was completed around 691 CE.",
+  "new": "The Dome of the Rock in Jerusalem was built by the Umayyad caliph Abdul Malik bin Marwan and completed around 691–692 CE. It stands over the rock linked with the Holy Prophet's (PBUH) Night Journey (Mi'raj)."
+ },
+ {
+  "question": "What does the term \"Madhhab\" mean?",
+  "old": "Madhhab: School of Islamic law.",
+  "new": "A madhhab is a school of Islamic law (fiqh). The four main Sunni madhhabs are Hanafi, Maliki, Shafi'i and Hanbali, named after their founding imams. Most Muslims in Pakistan follow the Hanafi school."
+ },
+ {
+  "question": "Which term means \"School of Islamic law\"?",
+  "old": "Madhhab: School of Islamic law.",
+  "new": "Madhhab is the term for a school of Islamic law. The Hanafi madhhab, founded by Imam Abu Hanifa, is the largest."
+ },
+ {
+  "question": "In his final illness, the Prophet (PBUH) repeatedly urged his followers to guard the prayer and to treat well:",
+  "old": "This was among his last advice.",
+  "new": "In his final illness the Holy Prophet (PBUH) kept repeating: \"The prayer, the prayer, and those whom your right hands possess\", meaning slaves and others in your care. He urged Muslims to guard their prayers and treat their dependants well."
+ },
+ {
+  "question": "Complete the hadith: \"Allah does not look at your appearance or wealth, but He looks at your hearts and your ___.\"",
+  "old": "It is reported in Sahih Muslim.",
+  "new": "\"Allah does not look at your appearance or your wealth, but He looks at your hearts and your deeds\" was narrated by Hazrat Abu Hurairah (RA) and is reported in Sahih Muslim. What matters to Allah is sincerity and conduct."
+ },
+ {
+  "question": "Complete the hadith: \"The world is a prison for the believer and a ___ for the disbeliever.\"",
+  "old": "It is reported in Sahih Muslim.",
+  "new": "\"The world is a prison for the believer and a paradise for the disbeliever\" is reported in Sahih Muslim, narrated by Abu Hurairah (RA). The believer restrains himself here for the sake of the Hereafter, while the disbeliever has only this world."
+ },
+ {
+  "question": "Which companion narrated the hadith \"Actions are judged by intentions\"?",
+  "old": "He narrated it from the pulpit.",
+  "new": "Hazrat Umar (RA) narrated, from the pulpit, the hadith \"Actions are judged by intentions\". Imam Bukhari placed it first in his Sahih, and scholars count it among the most important hadith in Islam."
+ },
+ {
+  "question": "In Hanafi fiqh, how many Sunnah Mu'akkadah rak'ahs are offered after the fard of Maghrib?",
+  "old": "Maghrib has three fard rak'ahs.",
+  "new": "In Hanafi fiqh, two Sunnah Mu'akkadah rak'ahs are prayed after the three fard rak'ahs of Maghrib. The Holy Prophet (PBUH) regularly prayed them."
+ },
+ {
+  "question": "The special prayer offered to ask Allah for rain is called:",
+  "old": "It is offered in an open place.",
+  "new": "Salat-ul-Istisqa is the prayer for rain, offered in congregation in an open place in times of drought. The imam leads two rak'ahs, gives a sermon and makes dua, and turns his cloak inside out as a sign of hope for a change of conditions."
+ },
+ {
+  "question": "Ending the prayer by turning the face right and left with \"As-salamu alaikum wa rahmatullah\" is called:",
+  "old": "It marks the end of the prayer.",
+  "new": "Taslim is ending the prayer by turning the face to the right and then to the left, saying \"As-salamu alaikum wa rahmatullah\" each time. It closes the prayer, just as the opening takbir begins it."
+ },
+ {
+  "question": "Which wealthy man from the people of Musa (AS) was swallowed by the earth because of his arrogance?",
+  "old": "His story is in Surah Al-Qasas.",
+  "new": "Qarun was a very rich man from the people of Hazrat Musa (AS). Even the keys of his treasures were heavy for a group of strong men. Proud of his wealth, he claimed he had earned it by his own knowledge, so Allah made the earth swallow him and his house (Surah Al-Qasas 28:76–81)."
+ },
+ {
+  "question": "Which plague, during Hazrat Umar's (RA) caliphate, took the lives of Hazrat Abu Ubaidah (RA) and Hazrat Mu'adh (RA)?",
+  "old": "Amwas (Emmaus) is in Palestine.",
+  "new": "The Plague of Amwas (Emmaus), in 18 AH (639 CE), struck Syria and Palestine during Hazrat Umar's (RA) caliphate. Thousands died, including the commanders Hazrat Abu Ubaidah bin al-Jarrah (RA) and Hazrat Mu'adh bin Jabal (RA)."
+ },
+ {
+  "question": "Hazrat Uthman (RA) and his wife Hazrat Ruqayyah (RA) were among the emigrants to:",
+  "old": "They later migrated to Madinah.",
+  "new": "Hazrat Uthman (RA) and his wife Hazrat Ruqayyah (RA), daughter of the Holy Prophet (PBUH), were among the first Muslims to emigrate to Abyssinia, where the Christian king (the Negus) protected them. They later migrated to Madinah."
+ },
+ {
+  "question": "Which famous Arab poetess saw her four sons martyred at Qadisiyyah and thanked Allah for it?",
+  "old": "She was famous for her elegies.",
+  "new": "Hazrat Khansa (RA) was a famous Arab poetess known for her elegies for her brother Sakhr. After accepting Islam she urged her four sons to fight bravely at Qadisiyyah (636 CE); when all four were martyred, she thanked Allah for honouring her."
+ },
+ {
+  "question": "In which month did the Conquest of Makkah take place?",
+  "old": "It took place in Ramadan, 8 AH.",
+  "new": "Makkah was conquered in Ramadan 8 AH, almost without fighting. The Holy Prophet (PBUH) entered with about 10,000 men, cleared the Kaaba of idols and pardoned his former enemies."
+ },
+ {
+  "question": "At the Conquest of Makkah, the Prophet (PBUH) forgave the Quraysh using the words \"No blame on you today\", first spoken by:",
+  "old": "It is from Surah Yusuf (12:92).",
+  "new": "\"No blame on you today\" (la tathriba alaikum al-yawm) were the words of Hazrat Yusuf (AS) when he forgave his brothers (Surah Yusuf 12:92). The Holy Prophet (PBUH) used them at the Conquest of Makkah to pardon the Quraysh."
+ },
+ {
+  "question": "What does the Islamic term \"Bid'ah\" mean?",
+  "old": "Bid'ah: Innovation in religion.",
+  "new": "Bid'ah means innovation in religion: a new practice added to worship or belief without basis in the Quran or Sunnah. The Holy Prophet (PBUH) warned against it."
+ },
+ {
+  "question": "Which Islamic term means \"Innovation in religion\"?",
+  "old": "Bid'ah: Innovation in religion.",
+  "new": "Bid'ah is the term for innovation in religion. Its opposite is the Sunnah, the established practice of the Holy Prophet (PBUH)."
+ },
+ {
+  "question": "The corner of the Kaaba before the Black Stone, which pilgrims touch if they can, is called:",
+  "old": "It faces Yemen, hence the name.",
+  "new": "Rukn-e-Yamani is the corner of the Kaaba facing Yemen, which pilgrims reach just before the Black Stone in each round of tawaf. The Holy Prophet (PBUH) touched it, but it is not kissed and one does not point to it from afar."
+ },
+ {
+  "question": "Liaquat Ali Khan was assassinated in 1951 at Company Bagh, now called:",
+  "old": "He was shot on 16 October 1951.",
+  "new": "Pakistan's first Prime Minister, Liaquat Ali Khan, was shot on 16 October 1951 while addressing a public meeting at Company Bagh, Rawalpindi. The park was renamed Liaquat Bagh in his memory."
+ },
+ {
+  "question": "The Objectives Resolution was moved in the Constituent Assembly by:",
+  "old": "It was passed on 12 March 1949.",
+  "new": "Prime Minister Liaquat Ali Khan moved the Objectives Resolution in the Constituent Assembly, and it was passed on 12 March 1949. It declared that sovereignty belongs to Allah and became the preamble of later constitutions (Article 2-A since 1985)."
+ },
+ {
+  "question": "The peak Broad Peak belongs to which mountain range?",
+  "old": "Broad Peak is in the Karakoram.",
+  "new": "Broad Peak (8,051 m), named for its long, broad summit ridge, stands in the Karakoram near K2 in Gilgit-Baltistan. It is Pakistan's fourth-highest peak."
+ },
+ {
+  "question": "The peak Masherbrum belongs to which mountain range?",
+  "old": "Masherbrum is in the Karakoram.",
+  "new": "Masherbrum (7,821 m) is in the Karakoram, above the Hushe Valley in Ghanche district. It was the first peak surveyors labelled K1."
+ },
+ {
+  "question": "The peak Batura Sar belongs to which mountain range?",
+  "old": "Batura Sar is in the Karakoram.",
+  "new": "Batura Sar (7,795 m) is in the Batura Muztagh, a sub-range of the Karakoram in Hunza. The Batura Glacier below it is one of the longest outside the polar regions."
+ },
+ {
+  "question": "What is the approximate height of Haramosh?",
+  "old": "Haramosh is about 7,409 m high.",
+  "new": "Haramosh is about 7,409 m high. It stands in the Karakoram near where the Indus bends, east of Gilgit."
+ },
+ {
+  "question": "Which peak is approximately 7,409 m high?",
+  "old": "Haramosh is about 7,409 m high.",
+  "new": "Haramosh (about 7,409 m) is a Karakoram peak in Gilgit-Baltistan, rising above the Indus gorge."
+ },
+ {
+  "question": "Where is the Hispar Glacier?",
+  "old": "The Hispar Glacier is in Nagar.",
+  "new": "The Hispar Glacier, about 49 km long, is in Nagar district, Gilgit-Baltistan. It joins the Biafo Glacier at Hispar La, forming one of the longest glacier systems outside the polar regions."
+ },
+ {
+  "question": "Which is the highest peak of the Hindu Kush?",
+  "old": "Tirich Mir rises above Chitral.",
+  "new": "Tirich Mir (7,708 m) in Chitral is the highest peak of the Hindu Kush and the highest mountain in the world outside the Himalaya–Karakoram region. It can be seen from Chitral town."
+ },
+ {
+  "question": "Which range lies along the Chitral border with Afghanistan?",
+  "old": "Tirich Mir is its highest peak.",
+  "new": "The Hindu Kush range runs along Chitral's border with Afghanistan. Its highest peak is Tirich Mir (7,708 m), and passes such as the Broghil Pass cross it into Afghanistan's Wakhan Corridor."
+ },
+ {
+  "question": "Which is the highest peak of the Salt Range?",
+  "old": "Sakesar is in Khushab district.",
+  "new": "Sakesar (about 1,522 m) is the highest peak of the Salt Range, in Khushab district, Punjab. The Salt Range also contains the Khewra salt mine."
+ },
+ {
+  "question": "Which company discovered the Sui gas field?",
+  "old": "PPL made the discovery in 1952.",
+  "new": "Pakistan Petroleum Limited (PPL) discovered the Sui gas field in Dera Bugti, Balochistan, in 1952. It was the country's largest gas field and gave piped gas its common name, \"Sui gas\"."
+ },
+ {
+  "question": "Ajrak is mainly associated with:",
+  "old": "Ajrak is associated with Sindh.",
+  "new": "Ajrak is a block-printed cloth, usually in deep red and indigo blue with geometric patterns, closely associated with Sindh. It is given as a mark of respect to guests and worn with pride as a symbol of Sindhi culture."
+ },
+ {
+  "question": "The wreath around Pakistan's state emblem is made of which flower?",
+  "old": "Jasmine is the national flower.",
+  "new": "Pakistan's state emblem is framed by a wreath of jasmine, the national flower. It also has a crescent and star, a shield showing cotton, wheat, tea and jute, and a scroll bearing the motto \"Iman, Ittehad, Nazm\"."
+ },
+ {
+  "question": "Mehrgarh, one of the earliest farming settlements in South Asia, is in:",
+  "old": "It dates back to about 7000 BC.",
+  "new": "Mehrgarh, near the Bolan Pass in Kachhi district, Balochistan, is one of the earliest farming villages in South Asia, dating from about 7000 BC. French archaeologists found it in 1974; it is older than the Indus Valley cities."
+ },
+ {
+  "question": "The Horse and Cattle Show is a traditional festival held in:",
+  "old": "It is held at Fortress Stadium.",
+  "new": "The National Horse and Cattle Show is a traditional spring festival held at the Fortress Stadium in Lahore. It features livestock displays, horse and camel dances, tent pegging and military tattoos."
+ },
+ {
+  "question": "The Special Service Group is the Pakistan Army's:",
+  "old": "Its members wear maroon berets.",
+  "new": "The Special Service Group (SSG) is the Pakistan Army's special forces commando unit, formed in 1956. Its members wear maroon berets and are trained for counter-terrorism, raids and other special operations."
+ },
+ {
+  "question": "Montgomery (now Sahiwal) was named after:",
+  "old": "It was renamed Sahiwal in 1966.",
+  "new": "The town of Montgomery was named after Sir Robert Montgomery, Lieutenant-Governor of Punjab in the 1860s. It was renamed Sahiwal in 1966."
+ },
+ {
+  "question": "Bahawalpur State was merged into West Pakistan in:",
+  "old": "It became part of the One Unit.",
+  "new": "The princely state of Bahawalpur acceded to Pakistan in 1947 and was merged into the province of West Pakistan in 1955 under the One Unit scheme. When One Unit ended in 1970, it became part of Punjab."
+ },
+ {
+  "question": "Where is Bala Hisar Fort?",
+  "old": "Bala Hisar Fort is in Peshawar.",
+  "new": "Bala Hisar Fort stands on a high mound in Peshawar. It was rebuilt many times over the centuries and today serves as the headquarters of the Frontier Corps."
+ },
+ {
+  "question": "Which river flows through the Peshawar valley?",
+  "old": "It enters Pakistan near Warsak.",
+  "new": "The Kabul River flows from Afghanistan through the Peshawar valley and joins the Indus at Attock. The Warsak Dam on it supplies Peshawar with power and irrigation water."
+ },
+ {
+  "question": "Where is Sadhu Bela temple?",
+  "old": "Sadhu Bela temple is in Sukkur.",
+  "new": "Sadhu Bela is a Hindu temple complex on an island in the Indus at Sukkur, founded in 1823 by Swami Bankhandi. It is reached by boat and is an important pilgrimage site."
+ },
+ {
+  "question": "Where is Gorakh Hill station?",
+  "old": "Gorakh Hill station is in Dadu.",
+  "new": "Gorakh Hill station is in Dadu district, Sindh, in the Kirthar Range at about 1,730 m. Its cool summer climate has earned it the name \"Murree of Sindh\"."
+ },
+ {
+  "question": "Which of these is in Dadu?",
+  "old": "Gorakh Hill station is in Dadu.",
+  "new": "Gorakh Hill station is in Dadu district. Dadu also borders Manchar Lake, Pakistan's largest freshwater lake."
+ },
+ {
+  "question": "K2 lies in which region of Pakistan?",
+  "old": "It is on the border with China.",
+  "new": "K2 (8,611 m), the world's second-highest mountain, lies in Gilgit-Baltistan on the border with China, in the Karakoram. It is known as one of the hardest and most dangerous peaks to climb."
+ },
+ {
+  "question": "Where in Azad Kashmir is Pir Chinasi?",
+  "old": "Pir Chinasi is in Muzaffarabad.",
+  "new": "Pir Chinasi is a hilltop of about 2,900 m near Muzaffarabad, Azad Kashmir, with the shrine of a Sufi saint at the top. It offers wide views of the Jhelum and Neelum valleys."
+ },
+ {
+  "question": "Golra Sharif in Islamabad is the shrine of:",
+  "old": "He was a renowned Sufi scholar.",
+  "new": "Golra Sharif in Islamabad is the shrine of Pir Meher Ali Shah (1859–1937), a Sufi scholar of the Chishti order. He was known for his learning, his Punjabi and Persian poetry and his defence of the finality of prophethood."
+ },
+ {
+  "question": "Where is Aitchison College?",
+  "old": "Aitchison College is in Lahore.",
+  "new": "Aitchison College in Lahore, founded in 1886, was named after Sir Charles Aitchison, Lieutenant-Governor of Punjab. It is one of Pakistan's best-known schools."
+ },
+ {
+  "question": "Where is Islamia College?",
+  "old": "Islamia College is in Peshawar.",
+  "new": "Islamia College, Peshawar, was founded in 1913 by Sahibzada Abdul Qayyum Khan and Sir George Roos-Keppel. Quaid-e-Azam visited it and left part of his property to it in his will."
+ }
+]
