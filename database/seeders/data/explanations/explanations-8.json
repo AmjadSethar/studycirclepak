@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "Who invented the ballpoint pen?",
+  "old": "The ballpoint pen was invented by László Bíró.",
+  "new": "László Bíró, a Hungarian journalist, invented the ballpoint pen in the 1930s. He noticed that newspaper ink dried quickly and used a tiny rolling ball to spread it."
+ },
+ {
+  "question": "Who developed pasteurisation?",
+  "old": "Pasteurisation was developed by Louis Pasteur.",
+  "new": "Louis Pasteur developed pasteurisation in the 1860s: heating liquids such as milk to kill harmful microbes without boiling them."
+ },
+ {
+  "question": "Who invented the gramophone?",
+  "old": "The gramophone was invented by Emile Berliner.",
+  "new": "Emile Berliner invented the gramophone in 1887. It played sound from flat discs, which replaced Edison's cylinders."
+ },
+ {
+  "question": "Which of these is associated with John Dalton?",
+  "old": "John Dalton proposed the modern atomic theory.",
+  "new": "John Dalton proposed the modern atomic theory around 1808: all matter is made of tiny atoms, and each element has its own kind of atom."
+ },
+ {
+  "question": "Who wrote \"Oliver Twist\"?",
+  "old": "\"Oliver Twist\" was written by Charles Dickens.",
+  "new": "Charles Dickens wrote \"Oliver Twist\" (1838), about an orphan boy in London. It exposed the cruelty of workhouses and child labour."
+ },
+ {
+  "question": "Who wrote \"Robinson Crusoe\"?",
+  "old": "\"Robinson Crusoe\" was written by Daniel Defoe.",
+  "new": "Daniel Defoe wrote \"Robinson Crusoe\" (1719), about a man shipwrecked on an island for 28 years. It is often called one of the first English novels."
+ },
+ {
+  "question": "Who wrote \"I Am Malala\"?",
+  "old": "\"I Am Malala\" was written by Malala Yousafzai.",
+  "new": "Malala Yousafzai wrote \"I Am Malala\" (2013) with Christina Lamb, about her fight for girls' education in Swat. She won the Nobel Peace Prize in 2014."
+ },
+ {
+  "question": "The term \"Butterfly stroke\" is associated with which sport?",
+  "old": "\"Butterfly stroke\" is a term used in swimming.",
+  "new": "The butterfly stroke is a swimming stroke in which both arms move together over the water while the legs do a dolphin kick."
+ },
+ {
+  "question": "The first-ever Test match (1877) was played between:",
+  "old": "It was played at the Melbourne Cricket Ground.",
+  "new": "The first-ever Test match was played between Australia and England in March 1877 at the Melbourne Cricket Ground. Australia won by 45 runs."
+ },
+ {
+  "question": "Where was the first men's Hockey World Cup (1971) held?",
+  "old": "Pakistan won the first World Cup in Barcelona.",
+  "new": "The first men's Hockey World Cup was held in Barcelona, Spain, in 1971. Pakistan won it, beating Spain in the final."
+ },
+ {
+  "question": "What is Pakistan's highest military award?",
+  "old": "It is awarded for the highest acts of bravery.",
+  "new": "Nishan-e-Haider is Pakistan's highest military award, given for the highest acts of bravery. Most recipients received it after being martyred."
+ },
+ {
+  "question": "The G7 group includes the USA, UK, France, Germany, Italy, Canada and:",
+  "old": "Russia was suspended from the then G8 in 2014.",
+  "new": "The G7 is made up of the USA, UK, France, Germany, Italy, Canada and Japan. Russia was suspended from the then G8 in 2014."
+ },
+ {
+  "question": "Pakistan joined the United Nations in:",
+  "old": "Pakistan became a member on 30 September 1947.",
+  "new": "Pakistan joined the United Nations on 30 September 1947, about six weeks after independence."
+ },
+ {
+  "question": "What does \"NAB\" stand for?",
+  "old": "NAB stands for National Accountability Bureau.",
+  "new": "NAB stands for National Accountability Bureau, Pakistan's main anti-corruption agency, set up in 1999."
+ },
+ {
+  "question": "What does \"KANUPP\" stand for?",
+  "old": "KANUPP stands for Karachi Nuclear Power Plant.",
+  "new": "KANUPP stands for Karachi Nuclear Power Plant, Pakistan's first nuclear power plant, opened in 1972."
+ },
+ {
+  "question": "What does \"PIN\" stand for?",
+  "old": "PIN stands for Personal Identification Number.",
+  "new": "PIN stands for Personal Identification Number, a secret code used with bank cards and devices."
+ },
+ {
+  "question": "What does \"ECOSOC\" stand for?",
+  "old": "ECOSOC stands for Economic and Social Council.",
+  "new": "ECOSOC stands for Economic and Social Council, one of the six main organs of the United Nations."
+ },
+ {
+  "question": "What does \"ICJ\" stand for?",
+  "old": "ICJ stands for International Court of Justice.",
+  "new": "ICJ stands for International Court of Justice, the main judicial organ of the UN, based in The Hague."
+ },
+ {
+  "question": "Who was the first person to sail alone around the world?",
+  "old": "He completed the voyage between 1895 and 1898.",
+  "new": "Joshua Slocum was the first person to sail alone around the world, between 1895 and 1898 in his boat Spray."
+ },
+ {
+  "question": "Which country was the first to reach Mars orbit on its first attempt?",
+  "old": "India's Mangalyaan entered Mars orbit in 2014.",
+  "new": "India was the first country to reach Mars orbit on its first attempt, when its Mangalyaan probe arrived in 2014."
+ },
+ {
+  "question": "Who was Pakistan's first Test cricket captain?",
+  "old": "Kardar led Pakistan in its first Test in 1952.",
+  "new": "Abdul Hafeez Kardar was Pakistan's first Test captain. He led Pakistan in its first Test, against India in Delhi in 1952."
+ },
+ {
+  "question": "Who was the first Indian to travel into space?",
+  "old": "He flew aboard a Soviet Soyuz mission in 1984.",
+  "new": "Rakesh Sharma became the first Indian in space in 1984, flying aboard a Soviet Soyuz mission."
+ },
+ {
+  "question": "How many member states does the Economic Cooperation Organization (ECO) have?",
+  "old": "It expanded from three to ten members in 1992.",
+  "new": "The Economic Cooperation Organization (ECO) has ten members. It began with Pakistan, Iran and Turkey, and expanded in 1992."
+ },
+ {
+  "question": "On which date is World Tourism Day observed?",
+  "old": "World Tourism Day is observed on 27 September.",
+  "new": "World Tourism Day, 27 September, highlights tourism's social and economic value. It is led by the UN World Tourism Organization."
+ },
+ {
+  "question": "Which day is observed on 27 September?",
+  "old": "World Tourism Day is observed on 27 September.",
+  "new": "27 September is World Tourism Day, which highlights the value of tourism."
+ },
+ {
+  "question": "International Mother Language Day (21 February) was declared by UNESCO in memory of language protesters in:",
+  "old": "It recalls the 1952 Bengali language movement.",
+  "new": "UNESCO declared 21 February International Mother Language Day in memory of students killed in Dhaka in 1952, demanding recognition for Bengali."
+ },
+ {
+  "question": "Where does the Jhelum rise?",
+  "old": "The Jhelum rises in Verinag spring in Kashmir.",
+  "new": "The Jhelum rises at Verinag spring in the Kashmir valley and flows through Srinagar and Muzaffarabad into Pakistan."
+ },
+ {
+  "question": "The Jhelum joins the Chenab at:",
+  "old": "The Jhelum joins the Chenab at Trimmu (Jhang).",
+  "new": "The Jhelum joins the Chenab at Trimmu, near Jhang in Punjab. Trimmu Barrage was built at the meeting point for irrigation."
+ },
+ {
+  "question": "The Durand Line is named after:",
+  "old": "He was the Foreign Secretary of British India.",
+  "new": "The Durand Line, the Pakistan–Afghanistan border, is named after Sir Mortimer Durand, Foreign Secretary of British India, who agreed it in 1893."
+ },
+ {
+  "question": "Khairpur is famous for which fruit?",
+  "old": "The Aseel date of Khairpur is widely exported.",
+  "new": "Khairpur in Sindh is famous for dates. Its Aseel variety is widely exported."
+ },
+ {
+  "question": "The UNESCO World Heritage Site of Takht-i-Bahi is in:",
+  "old": "Takht-i-Bahi is in Mardan, Khyber Pakhtunkhwa.",
+  "new": "Takht-i-Bahi, a Buddhist monastery complex on a hilltop, is in Mardan, Khyber Pakhtunkhwa. It is a UNESCO World Heritage Site."
+ },
+ {
+  "question": "The UNESCO World Heritage Site of Lahore Fort and Shalimar Gardens is in:",
+  "old": "Lahore Fort and Shalimar Gardens is in Lahore.",
+  "new": "Lahore Fort and the Shalimar Gardens, both in Lahore, together form a UNESCO World Heritage Site. They were built mainly by the Mughals."
+ },
+ {
+  "question": "Phulkari embroidery is mainly associated with:",
+  "old": "Phulkari embroidery is associated with Punjab.",
+  "new": "Phulkari, colourful flower-pattern embroidery on shawls, is mainly associated with Punjab."
+ },
+ {
+  "question": "Which description fits the language Shina?",
+  "old": "Shina: The main language of Gilgit and Diamer.",
+  "new": "Shina is the main language of Gilgit and Diamer in Gilgit-Baltistan."
+ },
+ {
+  "question": "Luddi is a folk dance of:",
+  "old": "It is performed at celebrations and victories.",
+  "new": "Luddi is a lively Punjabi folk dance, performed at celebrations and victories."
+ },
+ {
+  "question": "The Karachi Export Processing Zone was established in:",
+  "old": "It offers tax incentives to export industries.",
+  "new": "The Karachi Export Processing Zone was established in 1980. It offers tax incentives to export industries."
+ },
+ {
+  "question": "Bagasse, a by-product of sugar mills, is used to make:",
+  "old": "It is the fibre left after crushing sugarcane.",
+  "new": "Bagasse is the fibre left after crushing sugarcane. Sugar mills burn it as fuel, and it is also used to make paper."
+ },
+ {
+  "question": "Operation Rah-e-Rast (2009) cleared militants from:",
+  "old": "It restored government control in Swat valley.",
+  "new": "Operation Rah-e-Rast (2009) cleared militants from Swat and restored government control in the valley."
+ },
+ {
+  "question": "Which rank in the Pakistan Navy is equal to a General in the Army?",
+  "old": "The Air Force equivalent is Air Chief Marshal.",
+  "new": "An Admiral in the Navy is equal to a General in the Army and an Air Chief Marshal in the Air Force."
+ },
+ {
+  "question": "Where is Fort Munro hill station?",
+  "old": "Fort Munro hill station is in Dera Ghazi Khan.",
+  "new": "Fort Munro is a hill station in Dera Ghazi Khan district, in the Sulaiman Range."
+ },
+ {
+  "question": "Which of these is in Dera Ghazi Khan?",
+  "old": "Fort Munro hill station is in Dera Ghazi Khan.",
+  "new": "Fort Munro hill station, in the Sulaiman Range, is in Dera Ghazi Khan district."
+ },
+ {
+  "question": "Where is Murree hill station?",
+  "old": "Murree hill station is in Rawalpindi district.",
+  "new": "Murree is a hill station in Rawalpindi district, about an hour's drive from Islamabad."
+ },
+ {
+  "question": "Which of these is in Rawalpindi district?",
+  "old": "Murree hill station is in Rawalpindi district.",
+  "new": "Murree hill station, a popular summer resort, is in Rawalpindi district."
+ },
+ {
+  "question": "Where is Peshawar Museum (Gandhara art)?",
+  "old": "Peshawar Museum (Gandhara art) is in Peshawar.",
+  "new": "Peshawar Museum is famous for its collection of Gandhara art, especially Buddhist sculpture."
+ },
+ {
+  "question": "Which of these is in Peshawar?",
+  "old": "Peshawar Museum (Gandhara art) is in Peshawar.",
+  "new": "Peshawar Museum, opened in 1907, is in Peshawar. It has one of the world's finest collections of Gandhara Buddhist art."
+ },
+ {
+  "question": "Where is Torkham border crossing?",
+  "old": "Torkham border crossing is in Khyber district.",
+  "new": "Torkham border crossing, the main crossing to Afghanistan, is in Khyber district."
+ },
+ {
+  "question": "Which of these is in Khyber district?",
+  "old": "Torkham border crossing is in Khyber district.",
+  "new": "Torkham, the main crossing to Afghanistan, is in Khyber district."
+ },
+ {
+  "question": "Where is Utmanzai (home of Bacha Khan)?",
+  "old": "Utmanzai (home of Bacha Khan) is in Charsadda.",
+  "new": "Utmanzai, home of Khan Abdul Ghaffar Khan (Bacha Khan), is in Charsadda district."
+ },
+ {
+  "question": "Which of these is in Charsadda?",
+  "old": "Utmanzai (home of Bacha Khan) is in Charsadda.",
+  "new": "Utmanzai, the home of Khan Abdul Ghaffar Khan (Bacha Khan), founder of the Khudai Khidmatgar movement, is in Charsadda district."
+ },
+ {
+  "question": "Torkham is the main border crossing between Pakistan and:",
+  "old": "It lies at the western end of the Khyber Pass.",
+  "new": "Torkham is the main border crossing between Pakistan and Afghanistan, at the western end of the Khyber Pass."
+ },
+ {
+  "question": "Where is Banbhore (ancient port of Debal)?",
+  "old": "Banbhore (ancient port of Debal) is in Thatta.",
+  "new": "Banbhore, thought to be the ancient port of Debal, is in Thatta district. Muhammad bin Qasim captured Debal in 711–712."
+ },
+ {
+  "question": "Which of these is in Thatta?",
+  "old": "Banbhore (ancient port of Debal) is in Thatta.",
+  "new": "Banbhore, believed to be the ancient port of Debal, is in Thatta district."
+ },
+ {
+  "question": "Who was the first Governor of Sindh after independence?",
+  "old": "He had also been Premier of Sindh before 1947.",
+  "new": "Sir Ghulam Hussain Hidayatullah was the first Governor of Sindh after independence. He had been Premier of Sindh before 1947."
+ },
+ {
+  "question": "Where is Hazarganji-Chiltan National Park?",
+  "old": "Hazarganji-Chiltan National Park is in Quetta.",
+  "new": "Hazarganji-Chiltan National Park is near Quetta. It protects the rare Chiltan wild goat."
+ },
+ {
+  "question": "Which of these is in Quetta?",
+  "old": "Hazarganji-Chiltan National Park is in Quetta.",
+  "new": "Hazarganji-Chiltan National Park, home of the Chiltan wild goat, is near Quetta."
+ },
+ {
+  "question": "The Hazara community in Pakistan lives mainly in:",
+  "old": "They live mostly in Hazara Town and Marriabad.",
+  "new": "The Hazara community in Pakistan lives mainly in Quetta, mostly in Hazara Town and Marriabad."
+ },
+ {
+  "question": "Hunza is famous for which fruit?",
+  "old": "Dried Hunza apricots are sold across Pakistan.",
+  "new": "Hunza is famous for apricots. Dried Hunza apricots are sold across Pakistan."
+ },
+ {
+  "question": "What was the headquarters of the former South Waziristan Agency?",
+  "old": "The South Waziristan Agency was run from Wana.",
+  "new": "Wana was the headquarters of the former South Waziristan Agency, now a district of Khyber Pakhtunkhwa."
+ },
+ {
+  "question": "Which former tribal agency had its headquarters at Wana?",
+  "old": "The South Waziristan Agency was run from Wana.",
+  "new": "The South Waziristan Agency had its headquarters at Wana. Since the 2018 FATA merger it has been part of Khyber Pakhtunkhwa."
+ },
+ {
+  "question": "In which year was Islamia College, Peshawar founded?",
+  "old": "Islamia College, Peshawar was founded in 1913.",
+  "new": "Islamia College, Peshawar, was founded in 1913 by Sahibzada Abdul Qayyum Khan and Sir George Roos-Keppel."
+ },
+ {
+  "question": "In which year was Cadet College Hasan Abdal founded?",
+  "old": "Cadet College Hasan Abdal was founded in 1954.",
+  "new": "Cadet College Hasan Abdal was founded in 1954 as Pakistan's first cadet college."
+ },
+ {
+  "question": "In which year was University of Balochistan founded?",
+  "old": "University of Balochistan was founded in 1970.",
+  "new": "The University of Balochistan in Quetta was founded in 1970. It is the oldest university in the province."
+ },
+ {
+  "question": "Pakistan's banknotes are printed by the:",
+  "old": "Coins are made at the Pakistan Mint in Lahore.",
+  "new": "Pakistan's banknotes are printed by the Pakistan Security Printing Corporation in Karachi. Coins are made at the Pakistan Mint, Lahore."
+ },
+ {
+  "question": "Fatima Jinnah contested the 1965 presidential election against:",
+  "old": "She lost in a controversial indirect election.",
+  "new": "Fatima Jinnah contested the 1965 presidential election against Ayub Khan. She lost in a controversial indirect election."
+ },
+ {
+  "question": "Which Balochistan town is the headquarters of the Bugti tribe?",
+  "old": "The Sui gas field lies in Dera Bugti district.",
+  "new": "Dera Bugti is the headquarters of the Bugti tribe. The Sui gas field lies in Dera Bugti district."
+ },
+ {
+  "question": "Brightly painted trucks decorated with poetry and pictures are a well-known Pakistani folk art called:",
+  "old": "Truck art has been exhibited around the world.",
+  "new": "Truck art is Pakistan's famous folk art of brightly painted trucks decorated with poetry and pictures. It has been exhibited around the world."
+ },
+ {
+  "question": "What does the name of Surah Aal-e-Imran mean?",
+  "old": "Surah Aal-e-Imran means \"The Family of Imran\".",
+  "new": "\"Aal-e-Imran\" means \"The Family of Imran\". Surah 3 tells of the family of Imran, including Hazrat Maryam (AS) and Hazrat Isa (AS)."
+ },
+ {
+  "question": "Which Surah's name means \"The Family of Imran\"?",
+  "old": "Surah Aal-e-Imran means \"The Family of Imran\".",
+  "new": "Surah Aal-e-Imran (Chapter 3) means \"The Family of Imran\", the family of Hazrat Maryam (AS)."
+ },
+ {
+  "question": "What does the name of Surah Al-Waqi'ah mean?",
+  "old": "Surah Al-Waqi'ah means \"The Inevitable Event\".",
+  "new": "\"Al-Waqi'ah\" means \"The Inevitable Event\", the Day of Judgment. Surah 56 describes how people will be divided into three groups."
+ },
+ {
+  "question": "Which Surah's name means \"The Inevitable Event\"?",
+  "old": "Surah Al-Waqi'ah means \"The Inevitable Event\".",
+  "new": "Surah Al-Waqi'ah (Chapter 56) means \"The Inevitable Event\", the Day of Judgment."
+ },
+ {
+  "question": "Who compiled \"Sunan an-Nasa'i\"?",
+  "old": "\"Sunan an-Nasa'i\" was compiled by Imam Nasa'i.",
+  "new": "Imam Nasa'i compiled \"Sunan an-Nasa'i\", one of the six major hadith collections (Sihah Sittah)."
+ },
+ {
+  "question": "Which hadith collection was compiled by Imam Nasa'i?",
+  "old": "\"Sunan an-Nasa'i\" was compiled by Imam Nasa'i.",
+  "new": "\"Sunan an-Nasa'i\", one of the six major hadith collections, was compiled by Imam Nasa'i."
+ },
+ {
+  "question": "Which prayer may be offered at the end of the night and is highly recommended?",
+  "old": "It was regularly prayed by the Prophet (PBUH).",
+  "new": "Tahajjud is the voluntary prayer at the end of the night, after sleeping. The Holy Prophet (PBUH) prayed it regularly."
+ },
+ {
+  "question": "Which prophet was given control over the wind and the jinn?",
+  "old": "This is mentioned in Surah Saba and Surah Sad.",
+  "new": "Hazrat Sulaiman (AS) was given control over the wind and the jinn, as mentioned in Surah Saba and Surah Sad."
+ },
+ {
+  "question": "Which prophet's people were destroyed by a violent wind?",
+  "old": "The wind blew for seven nights and eight days.",
+  "new": "The people of 'Ad, to whom Hazrat Hud (AS) was sent, were destroyed by a violent wind that blew for seven nights and eight days."
+ },
+ {
+  "question": "Hazrat Ammar bin Yasir (RA) is remembered as a companion whose parents were:",
+  "old": "His mother Sumayyah (RA) was the first martyr.",
+  "new": "Hazrat Ammar bin Yasir's (RA) parents were both martyred for Islam. His mother Sumayyah (RA) was the first martyr of Islam."
+ },
+ {
+  "question": "Hazrat Fatimah (RA) is described in hadith as the leader of the women of:",
+  "old": "She is among the most honoured women in Islam.",
+  "new": "A hadith describes Hazrat Fatimah (RA) as the leader of the women of Paradise. She is among the most honoured women in Islam."
+ },
+ {
+  "question": "What is meant by \"Qiblah\"?",
+  "old": "Qiblah: Direction of prayer towards the Kaaba.",
+  "new": "Qiblah is the direction of prayer, towards the Kaaba in Makkah. It was changed from Jerusalem in 2 AH."
+ },
+ {
+  "question": "What is the name for \"Direction of prayer towards the Kaaba\"?",
+  "old": "Qiblah: Direction of prayer towards the Kaaba.",
+  "new": "Qiblah is the direction Muslims face in prayer, towards the Kaaba in Makkah."
+ },
+ {
+  "question": "The Islamic term for an endowment of property for charitable use is:",
+  "old": "Many mosques and schools are run through waqf.",
+  "new": "Waqf is an endowment of property for charitable use. Many mosques, schools and hospitals are run through waqf."
+ },
+ {
+  "question": "During the Night Journey, the Prophet (PBUH) led the other prophets in prayer at:",
+  "old": "This shows his leadership of all the prophets.",
+  "new": "During the Night Journey, the Holy Prophet (PBUH) led the other prophets in prayer at Masjid al-Aqsa, showing his leadership of all the prophets."
+ },
+ {
+  "question": "Which of these was a Jewish tribe of Madinah?",
+  "old": "The others were Banu Qaynuqa and Banu Qurayza.",
+  "new": "Banu Nadir was a Jewish tribe of Madinah. The others were Banu Qaynuqa and Banu Qurayza."
+ },
+ {
+  "question": "The generation that met the Tabi'in but not the companions is called:",
+  "old": "These three generations are praised in hadith.",
+  "new": "The Taba' Tabi'in met the Tabi'in but not the companions. These three generations are praised in hadith as the best."
+ },
+ {
+  "question": "When a man asked the Prophet (PBUH) for advice, he repeated the same words several times. They were:",
+  "old": "It is hadith 16 of Imam Nawawi's Forty Hadith.",
+  "new": "When a man asked for advice, the Holy Prophet (PBUH) repeated: \"Do not become angry.\" It is hadith 16 of Imam Nawawi's Forty Hadith."
+ },
+ {
+  "question": "The name \"Abu Hurairah\" literally means:",
+  "old": "He was known for his fondness for a small cat.",
+  "new": "\"Abu Hurairah\" means \"father of the kitten\". He was known for his fondness for a small cat."
+ },
+ {
+  "question": "The literal meaning of the word \"Sunnah\" is:",
+  "old": "It refers to the Prophet's (PBUH) way of life.",
+  "new": "\"Sunnah\" literally means a way or path. In Islam it refers to the Holy Prophet's (PBUH) way of life."
+ },
+ {
+  "question": "Hazrat Umar (RA) was known for walking the streets of Madinah at night in order to:",
+  "old": "He personally carried food to a hungry family.",
+  "new": "Hazrat Umar (RA) walked the streets of Madinah at night to learn the condition of the people. He once carried food himself to a hungry family."
+ },
+ {
+  "question": "Who was chosen as caliph in Kufa after the martyrdom of Hazrat Ali (RA)?",
+  "old": "He later made peace with Hazrat Mu'awiya (RA).",
+  "new": "Hazrat Hasan (RA) was chosen as caliph in Kufa after Hazrat Ali's (RA) martyrdom. He later made peace with Hazrat Mu'awiya (RA) to end bloodshed."
+ },
+ {
+  "question": "Who was the first child born to the Muhajirin in Madinah?",
+  "old": "His mother was Hazrat Asma bint Abi Bakr (RA).",
+  "new": "Hazrat Abdullah bin Zubair (RA) was the first child born to the Muhajirin in Madinah. His mother was Hazrat Asma bint Abi Bakr (RA)."
+ },
+ {
+  "question": "Hazrat Salman Farsi (RA) was later appointed governor of:",
+  "old": "He lived simply and wove baskets for a living.",
+  "new": "Hazrat Salman Farsi (RA) was later governor of Mada'in. He lived simply and wove baskets for a living."
+ },
+ {
+  "question": "In which year of the Common Era did the Battle of the Trench take place?",
+  "old": "The Battle of the Trench took place in 627 CE.",
+  "new": "The Battle of the Trench took place in 627 CE (5 AH). The Muslims dug a trench around Madinah on Hazrat Salman Farsi's (RA) advice."
+ },
+ {
+  "question": "Which event took place in 627 CE?",
+  "old": "The Battle of the Trench took place in 627 CE.",
+  "new": "The Battle of the Trench (Khandaq) took place in 627 CE (5 AH)."
+ },
+ {
+  "question": "Some literate Quraysh prisoners of Badr could earn their freedom by:",
+  "old": "This shows the value Islam gives to education.",
+  "new": "Literate Quraysh prisoners of Badr could earn their freedom by teaching ten Muslim children to read and write, showing the value Islam gives to education."
+ },
+ {
+  "question": "After the Battle of Talas (751 CE) between the Abbasids and Tang China, which skill spread to the Muslim world?",
+  "old": "Samarkand became a centre of paper production.",
+  "new": "After the Battle of Talas (751 CE), paper-making spread from China to the Muslim world. Samarkand became a centre of paper production."
+ },
+ {
+  "question": "Which Delhi Sultan is known for strict market control and price regulation?",
+  "old": "He also defended India against Mongol attacks.",
+  "new": "Alauddin Khalji is known for strict market control and price regulation. He also defended India against Mongol attacks."
+ },
+ {
+  "question": "The green dome of Masjid an-Nabawi (Gumbad-e-Khazra) is built over:",
+  "old": "It was first painted green in the Ottoman era.",
+  "new": "The green dome (Gumbad-e-Khazra) of Masjid an-Nabawi is built over the grave of the Holy Prophet (PBUH). It was first painted green in the Ottoman era."
+ },
+ {
+  "question": "An object floats on a liquid when its density is:",
+  "old": "Upthrust is then enough to balance its weight.",
+  "new": "An object floats when its density is less than the liquid's, because the upthrust is then enough to balance its weight. Ice floats on water for this reason."
+ },
+ {
+  "question": "How many kingdoms are there in Whittaker's five-kingdom classification?",
+  "old": "Monera, Protista, Fungi, Plantae and Animalia.",
+  "new": "Whittaker's classification (1969) has five kingdoms: Monera, Protista, Fungi, Plantae and Animalia."
+ },
+ {
+  "question": "The average lifespan of a red blood cell is about:",
+  "old": "Old cells are removed by the spleen and liver.",
+  "new": "A red blood cell lives for about 120 days. Old cells are then removed by the spleen and liver."
+ },
+ {
+  "question": "The sex of a baby is determined by the chromosome received from the:",
+  "old": "A sperm carries either an X or a Y chromosome.",
+  "new": "A baby's sex is determined by the father's sperm, which carries either an X or a Y chromosome. The mother's egg always carries an X."
+ },
+ {
+  "question": "What causes Malaria?",
+  "old": "Malaria is caused by Plasmodium (a protozoan).",
+  "new": "Malaria is caused by Plasmodium, a protozoan parasite spread by the bite of the female Anopheles mosquito."
+ },
+ {
+  "question": "Which disease is caused by Plasmodium (a protozoan)?",
+  "old": "Malaria is caused by Plasmodium (a protozoan).",
+  "new": "Plasmodium, a protozoan spread by Anopheles mosquitoes, causes malaria."
+ },
+ {
+  "question": "A deficiency of Vitamin B12 causes:",
+  "old": "Lack of Vitamin B12 causes Pernicious anaemia.",
+  "new": "A lack of vitamin B12 causes pernicious anaemia, in which the body cannot make enough healthy red blood cells."
+ },
+ {
+  "question": "A deficiency of which vitamin causes Pernicious anaemia?",
+  "old": "Lack of Vitamin B12 causes Pernicious anaemia.",
+  "new": "Pernicious anaemia is caused by a lack of vitamin B12, often because the body cannot absorb it."
+ },
+ {
+  "question": "What is the chemical name of Vitamin B2?",
+  "old": "The chemical name of Vitamin B2 is Riboflavin.",
+  "new": "The chemical name of vitamin B2 is riboflavin. It helps release energy from food and is found in milk and eggs."
+ },
+ {
+  "question": "Which vitamin is chemically known as Riboflavin?",
+  "old": "The chemical name of Vitamin B2 is Riboflavin.",
+  "new": "Riboflavin is the chemical name of vitamin B2, found in milk, eggs and green vegetables."
+ },
+ {
+  "question": "What is the chemical name of Vitamin B6?",
+  "old": "The chemical name of Vitamin B6 is Pyridoxine.",
+  "new": "The chemical name of vitamin B6 is pyridoxine. It helps the body use proteins and make red blood cells."
+ },
+ {
+  "question": "Which vitamin is chemically known as Pyridoxine?",
+  "old": "The chemical name of Vitamin B6 is Pyridoxine.",
+  "new": "Pyridoxine is the chemical name of vitamin B6, which helps the body use proteins."
+ },
+ {
+  "question": "What is the chemical name of Vitamin B12?",
+  "old": "The chemical name of Vitamin B12 is Cobalamin.",
+  "new": "The chemical name of vitamin B12 is cobalamin. It contains cobalt, which gives it the name."
+ },
+ {
+  "question": "Which vitamin is chemically known as Cobalamin?",
+  "old": "The chemical name of Vitamin B12 is Cobalamin.",
+  "new": "Cobalamin is the chemical name of vitamin B12; it contains the metal cobalt."
+ },
+ {
+  "question": "What is the chemical name of Vitamin B9?",
+  "old": "The chemical name of Vitamin B9 is Folic acid.",
+  "new": "Vitamin B9 is folic acid (folate). It is especially important in pregnancy to prevent birth defects."
+ },
+ {
+  "question": "Which vitamin is chemically known as Folic acid?",
+  "old": "The chemical name of Vitamin B9 is Folic acid.",
+  "new": "Folic acid is vitamin B9, important in pregnancy to prevent birth defects."
+ },
+ {
+  "question": "Vegetable oils are liquid at room temperature mainly because they contain:",
+  "old": "Animal fats such as ghee are mostly saturated.",
+  "new": "Vegetable oils are liquid at room temperature because they contain mainly unsaturated fats. Animal fats such as ghee are mostly saturated and solid."
+ },
+ {
+  "question": "Who is credited with the Celsius temperature scale?",
+  "old": "the Celsius temperature scale: Anders Celsius.",
+  "new": "Anders Celsius, a Swedish astronomer, proposed the Celsius temperature scale in 1742, based on the freezing and boiling points of water."
+ },
+ {
+  "question": "What is Anders Celsius best known for inventing or developing?",
+  "old": "the Celsius temperature scale: Anders Celsius.",
+  "new": "Anders Celsius is best known for the Celsius temperature scale, in which water freezes at 0 °C and boils at 100 °C."
+ },
+ {
+  "question": "Who is credited with the photocopier (xerography)?",
+  "old": "the photocopier (xerography): Chester Carlson.",
+  "new": "Chester Carlson invented xerography, the dry photocopying process, in 1938. It led to the Xerox photocopier."
+ },
+ {
+  "question": "What is Chester Carlson best known for inventing or developing?",
+  "old": "the photocopier (xerography): Chester Carlson.",
+  "new": "Chester Carlson is best known for inventing xerography, the process behind the photocopier."
+ },
+ {
+  "question": "Dr. Salimuzzaman Siddiqui, the founding chairman of PCSIR, is famous for isolating medicinal compounds from:",
+  "old": "He was a pioneer of natural product chemistry.",
+  "new": "Dr. Salimuzzaman Siddiqui, founding chairman of PCSIR, isolated medicinal compounds from the neem plant and Rauwolfia. He was a pioneer of natural product chemistry."
+ },
+ {
+  "question": "Who is known as the \"Father of Taxonomy\" for introducing binomial nomenclature?",
+  "old": "He classified thousands of plants and animals.",
+  "new": "Carl Linnaeus is the \"Father of Taxonomy\". He introduced binomial nomenclature and classified thousands of plants and animals."
+ },
+ {
+  "question": "What is the SI unit of electric current?",
+  "old": "The SI unit of electric current is the Ampere.",
+  "new": "The ampere (A) is the SI unit of electric current, named after French physicist André-Marie Ampère."
+ },
+ {
+  "question": "Which physical quantity is measured in the SI unit \"Ampere\"?",
+  "old": "The SI unit of electric current is the Ampere.",
+  "new": "The ampere measures electric current, the rate at which electric charge flows."
+ },
+ {
+  "question": "What is the SI unit of electric charge?",
+  "old": "The SI unit of electric charge is the Coulomb.",
+  "new": "The coulomb (C) is the SI unit of electric charge, named after Charles-Augustin de Coulomb."
+ },
+ {
+  "question": "Which physical quantity is measured in the SI unit \"Coulomb\"?",
+  "old": "The SI unit of electric charge is the Coulomb.",
+  "new": "The coulomb measures electric charge. One coulomb is the charge carried by one ampere in one second."
+ },
+ {
+  "question": "At the end of its life, the Sun is expected to become a red giant and then a:",
+  "old": "It is not massive enough to form a black hole.",
+  "new": "At the end of its life the Sun is expected to become a red giant and then a white dwarf. It is not massive enough to form a black hole."
+ },
+ {
+  "question": "Which of these is a greenhouse gas released by cattle and rice paddies?",
+  "old": "It is much stronger than CO₂ at trapping heat.",
+  "new": "Methane is a greenhouse gas released by cattle and rice paddies. It traps heat much more strongly than carbon dioxide."
+ },
+ {
+  "question": "Who gave the three laws of motion?",
+  "old": "They were published in the \"Principia\" (1687).",
+  "new": "Isaac Newton gave the three laws of motion in his \"Principia\" (1687). They explain how forces affect the movement of objects."
+ },
+ {
+  "question": "Islamic months begin with the sighting of the:",
+  "old": "This is why Eid dates depend on moon sighting.",
+  "new": "Islamic months begin with the sighting of the new crescent moon. This is why Eid dates depend on moon sighting."
+ },
+ {
+  "question": "Dates are a quick source of energy mainly because they are rich in:",
+  "old": "That is why fasts are often opened with dates.",
+  "new": "Dates are rich in natural sugars that the body absorbs quickly, giving fast energy. That is why fasts are often opened with dates."
+ },
+ {
+  "question": "What does NTN stand for in taxation?",
+  "old": "The FBR issues an NTN to registered taxpayers.",
+  "new": "NTN stands for National Tax Number, issued by the Federal Board of Revenue (FBR) to registered taxpayers."
+ },
+ {
+  "question": "When the direct speech is a yes/no question, the indirect speech is introduced by:",
+  "old": "Yes/no questions are reported with if/whether.",
+  "new": "When the direct speech is a yes/no question, the indirect speech is introduced by \"if\" or \"whether\": He asked if I was ready."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"No sooner had he arrived when it began to rain.\"",
+  "old": "\"No sooner ... than\" with inverted word order.",
+  "new": "\"No sooner\" pairs with \"than\", not \"when\", with inverted word order: No sooner had he arrived than it began to rain."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"It's colour has faded.\"",
+  "old": "\"Its\" is the possessive; \"it's\" means \"it is\".",
+  "new": "\"Its\" is the possessive form; \"it's\" means \"it is\" or \"it has\": Its colour has faded."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"He feels badly about the mistake.\"",
+  "old": "After a linking verb (feel), use an adjective.",
+  "new": "After a linking verb such as \"feel\", use an adjective, not an adverb: He feels bad about the mistake."
+ },
+ {
+  "question": "Choose the correct version of this sentence: \"He reached at the station on time.\"",
+  "old": "\"Reach\" takes a direct object; no preposition.",
+  "new": "\"Reach\" takes a direct object, so no preposition is needed: He reached the station on time."
+ },
+ {
+  "question": "Fill in the blank: We ___ the Badshahi Mosque last summer.",
+  "old": "\"Last summer\" is a finished time: simple past.",
+  "new": "\"Last summer\" is a finished time in the past, so the simple past is used: We visited the Badshahi Mosque last summer."
+ },
+ {
+  "question": "Fill in the blank: I ___ never ___ snow before I went to Murree.",
+  "old": "Experience before a past moment: past perfect.",
+  "new": "An experience before a past moment uses the past perfect: I had never seen snow before I went to Murree."
+ },
+ {
+  "question": "What does the idiom \"To hit below the belt\" mean?",
+  "old": "\"To hit below the belt\" means to act unfairly.",
+  "new": "\"To hit below the belt\" means to act unfairly, from the boxing rule against hitting below the waist."
+ },
+ {
+  "question": "Choose the one-word substitute: \"A person who cannot read or write\".",
+  "old": "Illiterate: a person who cannot read or write.",
+  "new": "An illiterate person cannot read or write. The opposite is literate."
+ },
+ {
+  "question": "To choose his successor, Hazrat Umar (RA) appointed a council of:",
+  "old": "The six-member Shura chose Hazrat Uthman (RA).",
+  "new": "To choose his successor, Hazrat Umar (RA) appointed a council (Shura) of six companions. They chose Hazrat Uthman (RA)."
+ },
+ {
+  "question": "Shab-e-Bara'at is observed on the night of:",
+  "old": "It is observed on the night before 15 Sha'ban.",
+  "new": "Shab-e-Bara'at is observed on the night before 15 Sha'ban, with prayers and seeking forgiveness."
+ },
+ {
+  "question": "Sheikh Saadi of Shiraz wrote \"Gulistan\" and:",
+  "old": "Both are classics of Persian moral literature.",
+  "new": "Sheikh Saadi of Shiraz wrote \"Gulistan\" (prose and verse) and \"Bustan\" (verse). Both are classics of Persian moral literature."
+ },
+ {
+  "question": "The bitter tree in Hell mentioned in the Quran is called:",
+  "old": "Surah As-Saffat (37:62) and Ad-Dukhan (44:43).",
+  "new": "Zaqqum is the bitter tree in Hell mentioned in the Quran, in Surah As-Saffat (37:62) and Surah Ad-Dukhan (44:43)."
+ },
+ {
+  "question": "Property found lying unclaimed, which the finder must announce, is called:",
+  "old": "The finder must try to return it to its owner.",
+  "new": "Luqatah is property found lying unclaimed. The finder must announce it and try to return it to its owner."
+ },
+ {
+  "question": "The committee formed in 1949 to frame the basic principles of the constitution was the:",
+  "old": "It was set up after the Objectives Resolution.",
+  "new": "The Basic Principles Committee was formed in 1949, after the Objectives Resolution, to frame the basic principles of Pakistan's constitution."
+ },
+ {
+  "question": "Which body publishes the annual Pakistan Economic Survey?",
+  "old": "It is released just before the federal budget.",
+  "new": "The Finance Division publishes the annual Pakistan Economic Survey, released just before the federal budget."
+ },
+ {
+  "question": "The United Front, which defeated the Muslim League in the 1954 East Bengal elections, was led by A. K. Fazlul Haq, Suhrawardy and:",
+  "old": "The Muslim League won only a handful of seats.",
+  "new": "The United Front, led by A. K. Fazlul Haq, Suhrawardy and Maulana Bhashani, defeated the Muslim League in the 1954 East Bengal elections."
+ },
+ {
+  "question": "Pakistan hosted the 48th session of the OIC Council of Foreign Ministers in March 2022 in:",
+  "old": "It coincided with Pakistan Day, 23 March 2022.",
+  "new": "Pakistan hosted the 48th OIC Council of Foreign Ministers in Islamabad in March 2022, coinciding with Pakistan Day, 23 March."
+ },
+ {
+  "question": "Kundhi is a breed of buffalo native to:",
+  "old": "It is raised mainly around the Indus in Sindh.",
+  "new": "Kundhi is a buffalo breed native to Sindh, raised mainly around the Indus and known for good milk yield."
+ },
+ {
+  "question": "Larkana is especially famous for its:",
+  "old": "Larkana guavas are well known across Pakistan.",
+  "new": "Larkana in Sindh is especially famous for its guavas, well known across Pakistan."
+ },
+ {
+  "question": "Kasur is especially known for its:",
+  "old": "Kasur is a major centre of leather processing.",
+  "new": "Kasur is known for its leather tanning industry and is a major centre of leather processing."
+ },
+ {
+  "question": "Besides lungs, frogs can also breathe through their:",
+  "old": "Gas exchange takes place across the thin skin.",
+  "new": "Besides lungs, frogs breathe through their moist, thin skin, which allows gas exchange, especially underwater."
+ },
+ {
+  "question": "A normal adult resting pulse rate is between:",
+  "old": "Athletes often have lower resting pulse rates.",
+  "new": "A normal adult resting pulse is between 60 and 100 beats per minute. Athletes often have lower rates."
+ },
+ {
+  "question": "Oral Rehydration Solution (ORS) contains water, salts and:",
+  "old": "It replaces fluid and salts lost in diarrhoea.",
+  "new": "ORS contains water, salts and glucose (sugar). It replaces the fluid and salts lost in diarrhoea."
+ },
+ {
+  "question": "Gluten, which some people cannot digest, is a protein found in:",
+  "old": "People with coeliac disease must avoid gluten.",
+  "new": "Gluten is a protein found in wheat (also barley and rye). People with coeliac disease must avoid it."
+ },
+ {
+  "question": "In CPR, the standard ratio of chest compressions to rescue breaths is:",
+  "old": "Untrained rescuers can give compressions only.",
+  "new": "In CPR the standard ratio is 30 chest compressions to 2 rescue breaths. Untrained rescuers can give compressions only."
+ },
+ {
+  "question": "What does the idiom \"to burn the midnight oil\" mean?",
+  "old": "It describes staying up late to work or study.",
+  "new": "\"To burn the midnight oil\" means to work or study late into the night, from the days of oil lamps."
+ },
+ {
+  "question": "Fill in the blank: The new policy is conducive ___ economic growth.",
+  "old": "\"Conducive to\" means helping something happen.",
+  "new": "\"Conducive to\" means helping something happen: The new policy is conducive to economic growth."
+ },
+ {
+  "question": "The Sukkur Barrage, one of the largest irrigation systems in the world, was completed in:",
+  "old": "The Sukkur (Lloyd) Barrage was opened in 1932.",
+  "new": "The Sukkur (Lloyd) Barrage on the Indus was completed in 1932. It is one of the largest irrigation systems in the world."
+ },
+ {
+  "question": "A cure for all diseases is called:",
+  "old": "A panacea is a supposed remedy for everything.",
+  "new": "A panacea is a supposed cure for all diseases or problems. The word comes from Panacea, the Greek goddess of universal remedy."
+ },
+ {
+  "question": "Where is the International Court of Justice located?",
+  "old": "The ICJ sits in the Peace Palace in The Hague.",
+  "new": "The International Court of Justice sits in the Peace Palace in The Hague, Netherlands."
+ },
+ {
+  "question": "Fill in the blank: I saw ___ one-eyed crow on the wall.",
+  "old": "\"One\" begins with a \"w\" sound, so \"a\" is used.",
+  "new": "\"One\" begins with a \"w\" sound, so \"a\" is used, not \"an\": I saw a one-eyed crow on the wall."
+ },
+ {
+  "question": "The phrasal verb \"put off\" means:",
+  "old": "Example: The meeting was put off until Monday.",
+  "new": "\"Put off\" means postpone: The meeting was put off until Monday."
+ },
+ {
+  "question": "Fill in the blank: \"The medicine had no ___ on his fever.\"",
+  "old": "A noun is needed here: \"effect\" means a result.",
+  "new": "A noun is needed: \"effect\" means a result. \"Affect\" is usually the verb: The medicine had no effect on his fever."
+ },
+ {
+  "question": "Fill in the blank: \"All the students ___ Ali passed the exam.\"",
+  "old": "\"Except\" means \"other than\" or \"not including\".",
+  "new": "\"Except\" means \"other than\" or \"not including\": All the students except Ali passed the exam."
+ },
+ {
+  "question": "Choose the correct form of the sentence: \"He did not came to school.\"",
+  "old": "\"Did\" is followed by the base form of the verb.",
+  "new": "\"Did\" is followed by the base form of the verb: He did not come to school."
+ },
+ {
+  "question": "Choose the correct preposition: \"The shop stays open ___ 10 p.m.\"",
+  "old": "\"Until\" means continuing up to a point in time.",
+  "new": "\"Until\" means continuing up to a point in time: The shop stays open until 10 p.m."
+ },
+ {
+  "question": "Fill in the blank: \"I have ___ friends here, so I am not lonely.\"",
+  "old": "\"A few\" (countable) has a positive sense: some.",
+  "new": "\"A few\" (with countable nouns) has a positive sense, meaning some: I have a few friends here, so I am not lonely."
+ },
+ {
+  "question": "What is the abstract noun formed from \"brave\"?",
+  "old": "\"Bravery\" is the noun; \"bravely\" is the adverb.",
+  "new": "The abstract noun from \"brave\" is \"bravery\". \"Bravely\" is the adverb."
+ },
+ {
+  "question": "What is the feminine of \"lion\"?",
+  "old": "Many feminine forms add \"-ess\": lion → lioness.",
+  "new": "The feminine of \"lion\" is \"lioness\". Many feminine forms add \"-ess\"."
+ },
+ {
+  "question": "In \"She hurt herself\", what kind of pronoun is \"herself\"?",
+  "old": "A reflexive pronoun refers back to the subject.",
+  "new": "\"Herself\" is a reflexive pronoun: it refers back to the subject, \"she\"."
+ },
+ {
+  "question": "Complete the analogy: Day : Week :: Month : ?",
+  "old": "Days make up a week, and months make up a year.",
+  "new": "Seven days make up a week; in the same way, twelve months make up a year. The relationship is part to whole."
+ },
+ {
+  "question": "Complete the analogy: Fish : Fins :: Bird : ?",
+  "old": "Fish move with fins, and birds move with wings.",
+  "new": "Fish move through water with fins; in the same way, birds move through the air with wings. The relationship is animal to the organ it moves with."
+ },
+ {
+  "question": "Find the next number: 2, 4, 12, 48, 240, ?",
+  "old": "Multiply by 2, 3, 4, 5, then 6: 240 × 6 = 1440.",
+  "new": "Each term is multiplied by 2, 3, 4, 5 and then 6: 240 × 6 = 1440."
+ },
+ {
+  "question": "Find the next letter: A, C, E, G, ?",
+  "old": "Every second letter is skipped (+2): G + 2 = I.",
+  "new": "Every second letter is skipped (+2): A, C, E, G. So the next letter is G + 2 = I."
+ },
+ {
+  "question": "Find the next letter: Z, X, V, T, ?",
+  "old": "Each letter moves 2 places backward: T − 2 = R.",
+  "new": "Each letter moves 2 places backward: Z, X, V, T. So the next letter is T − 2 = R."
+ },
+ {
+  "question": "You are facing south and turn right. Which direction are you facing now?",
+  "old": "When facing south, your right hand points west.",
+  "new": "When you face south, your right hand points west. So turning right makes you face west."
+ },
+ {
+  "question": "What is the angle between the hands of a clock at 6:00?",
+  "old": "The hands point in exactly opposite directions.",
+  "new": "At 6:00 the hour hand points at 6 and the minute hand at 12, exactly opposite, so the angle is 180°."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nA survey of school pupils found that those who read for pleasure for at least twenty minutes a day had larger vocabularies than those who did not, even when family income was taken into account. The researchers cautioned that the survey showed a link, not proof that reading causes the difference; children with good vocabularies may simply enjoy reading more. Still, they argued, encouraging daily reading carries little cost and possibly great benefit.\n\nWhat did the survey find?",
+  "old": "This is the main finding in the first sentence.",
+  "new": "The survey found that pupils who read daily for pleasure had larger vocabularies, as the passage's first sentence states."
+ },
+ {
+  "question": "Which is the largest continent by area?",
+  "old": "Asia covers about 30% of the Earth's land area.",
+  "new": "Asia is the largest continent by area, covering about 30% of the Earth's land. It also has the most people."
+ },
+ {
+  "question": "In which year did Christopher Columbus first reach the Americas?",
+  "old": "Columbus landed in the Bahamas in October 1492.",
+  "new": "Christopher Columbus first reached the Americas in October 1492, landing in the Bahamas."
+ },
+ {
+  "question": "The Mughal Empire was founded after the First Battle of Panipat (1526) by:",
+  "old": "Babur defeated Ibrahim Lodi at Panipat in 1526.",
+  "new": "Babur founded the Mughal Empire after defeating Ibrahim Lodi at the First Battle of Panipat in 1526."
+ },
+ {
+  "question": "The Spanish flu pandemic broke out in:",
+  "old": "It killed tens of millions of people worldwide.",
+  "new": "The Spanish flu pandemic broke out in 1918, near the end of the First World War. It killed tens of millions of people."
+ },
+ {
+  "question": "The attacks of 11 September 2001 targeted the World Trade Center in:",
+  "old": "The Pentagon near Washington was also attacked.",
+  "new": "The 11 September 2001 attacks destroyed the World Trade Center in New York. The Pentagon near Washington was also hit."
+ },
+ {
+  "question": "Which Mauryan emperor embraced Buddhism after the Kalinga War?",
+  "old": "Ashoka spread Buddhism through his rock edicts.",
+  "new": "Mauryan emperor Ashoka embraced Buddhism after the bloody Kalinga War and spread it through his rock edicts."
+ },
+ {
+  "question": "Who was the first Prime Minister of India?",
+  "old": "Nehru served from 1947 until his death in 1964.",
+  "new": "Jawaharlal Nehru was India's first Prime Minister, from 1947 until his death in 1964."
+ },
+ {
+  "question": "Which Muslim philosopher is known in the West as Averroes?",
+  "old": "He wrote influential commentaries on Aristotle.",
+  "new": "Ibn Rushd of Cordoba is known in the West as Averroes. He wrote influential commentaries on Aristotle."
+ },
+ {
+  "question": "Who discovered penicillin?",
+  "old": "Penicillin was discovered by Alexander Fleming.",
+  "new": "Alexander Fleming discovered penicillin in 1928, when mould killed bacteria on a culture plate. It became the first widely used antibiotic."
+ },
+ {
+  "question": "Which of these is associated with Edwin Hubble?",
+  "old": "Edwin Hubble discovered the expanding universe.",
+  "new": "Edwin Hubble showed in 1929 that galaxies are moving away from us, so the universe is expanding. The Hubble telescope is named after him."
+ },
+ {
+  "question": "Who created the Linux kernel?",
+  "old": "The Linux kernel was created by Linus Torvalds.",
+  "new": "Linus Torvalds created the Linux kernel in 1991 as a student in Finland. Linux now runs most servers and Android phones."
+ },
+ {
+  "question": "Which of these books was written by Fyodor Dostoevsky?",
+  "old": "Fyodor Dostoevsky wrote \"Crime and Punishment\".",
+  "new": "Fyodor Dostoevsky, the Russian novelist, wrote \"Crime and Punishment\" (1866), about a poor student who commits murder."
+ },
+ {
+  "question": "Who wrote \"Friends Not Masters\"?",
+  "old": "\"Friends Not Masters\" was written by Ayub Khan.",
+  "new": "Field Marshal Ayub Khan wrote \"Friends Not Masters\" (1967), his political autobiography."
+ },
+ {
+  "question": "Who wrote \"Udas Naslain\"?",
+  "old": "\"Udas Naslain\" was written by Abdullah Hussain.",
+  "new": "Abdullah Hussain wrote \"Udas Naslain\" (1963), a major Urdu novel about India before Partition."
+ },
+ {
+  "question": "Who wrote \"Gitanjali\"?",
+  "old": "\"Gitanjali\" was written by Rabindranath Tagore.",
+  "new": "Rabindranath Tagore wrote \"Gitanjali\", a collection of poems. It won him the Nobel Prize in Literature in 1913."
+ },
+ {
+  "question": "Who wrote \"Brave New World\"?",
+  "old": "\"Brave New World\" was written by Aldous Huxley.",
+  "new": "Aldous Huxley wrote \"Brave New World\" (1932), a novel about a controlled future society."
+ },
+ {
+  "question": "How many players does each team have on the field in rugby union?",
+  "old": "A rugby union team fields 15 players at a time.",
+  "new": "A rugby union team has 15 players on the field at a time. Rugby league has 13."
+ },
+ {
+  "question": "Pakistan won the ICC World Twenty20 in 2009 under the captaincy of:",
+  "old": "Pakistan beat Sri Lanka in the final at Lord's.",
+  "new": "Younis Khan captained Pakistan to win the ICC World Twenty20 in 2009, beating Sri Lanka in the final at Lord's."
+ },
+ {
+  "question": "What is Pakistan's highest civilian award?",
+  "old": "It is the highest civil decoration of Pakistan.",
+  "new": "Nishan-e-Pakistan is Pakistan's highest civilian award. It is often given to foreign heads of state."
+ },
+ {
+  "question": "What does \"PIA\" stand for?",
+  "old": "PIA stands for Pakistan International Airlines.",
+  "new": "PIA stands for Pakistan International Airlines, the national airline, based in Karachi."
+ },
+ {
+  "question": "What does \"RAM (computer)\" stand for?",
+  "old": "RAM (computer) stands for Random Access Memory.",
+  "new": "RAM stands for Random Access Memory, a computer's fast working memory. Its contents are lost when the power is off."
+ },
+ {
+  "question": "What does \"IOC\" stand for?",
+  "old": "IOC stands for International Olympic Committee.",
+  "new": "IOC stands for International Olympic Committee, which organises the Olympic Games. It is based in Lausanne, Switzerland."
+ },
+ {
+  "question": "What does \"ODI (cricket)\" stand for?",
+  "old": "ODI (cricket) stands for One Day International.",
+  "new": "ODI stands for One Day International, a limited-overs match of 50 overs per side."
+ },
+ {
+  "question": "Who was the first person to win two Nobel Prizes?",
+  "old": "She won in Physics (1903) and Chemistry (1911).",
+  "new": "Marie Curie was the first person to win two Nobel Prizes: Physics (1903) and Chemistry (1911)."
+ },
+ {
+  "question": "How many countries founded OPEC in 1960?",
+  "old": "Iran, Iraq, Kuwait, Saudi Arabia and Venezuela.",
+  "new": "Five countries founded OPEC in 1960: Iran, Iraq, Kuwait, Saudi Arabia and Venezuela."
+ },
+ {
+  "question": "The International Atomic Energy Agency was established in:",
+  "old": "It promotes the peaceful use of nuclear energy.",
+  "new": "The International Atomic Energy Agency was established in 1957 to promote the peaceful use of nuclear energy."
+ },
+ {
+  "question": "Gandhi called off the Non-Cooperation Movement after the 1922 incident at:",
+  "old": "A mob burned a police station at Chauri Chaura.",
+  "new": "Gandhi called off the Non-Cooperation Movement after a mob burned a police station at Chauri Chaura in 1922."
+ },
+ {
+  "question": "The Muslim League observed \"Direct Action Day\" on:",
+  "old": "It was called to press the demand for Pakistan.",
+  "new": "The Muslim League observed \"Direct Action Day\" on 16 August 1946 to press the demand for Pakistan."
+ },
+ {
+  "question": "General Zia-ul-Haq imposed martial law on 5 July 1977 in an operation codenamed:",
+  "old": "The PPP government of Z. A. Bhutto was removed.",
+  "new": "General Zia-ul-Haq imposed martial law on 5 July 1977 in \"Operation Fair Play\", removing Z. A. Bhutto's government."
+ },
+ {
+  "question": "Where is the Godwin-Austen Glacier?",
+  "old": "The Godwin-Austen Glacier is in The base of K2.",
+  "new": "The Godwin-Austen Glacier lies at the base of K2. It meets the Baltoro Glacier at Concordia."
+ },
+ {
+  "question": "How many 8,000-metre peaks are in the Karakoram range?",
+  "old": "K2, Gasherbrum I, Broad Peak and Gasherbrum II.",
+  "new": "Four 8,000-metre peaks are in the Karakoram: K2, Gasherbrum I, Broad Peak and Gasherbrum II."
+ },
+ {
+  "question": "Which mountain can be seen directly from the Karakoram Highway in Nagar?",
+  "old": "Rakaposhi rises dramatically above the highway.",
+  "new": "Rakaposhi (7,788 m) can be seen directly from the Karakoram Highway in Nagar, rising dramatically above it."
+ },
+ {
+  "question": "Where does the Indus rise?",
+  "old": "The Indus rises in Tibet, near Lake Mansarovar.",
+  "new": "The Indus rises in Tibet, near Lake Mansarovar, and flows through Ladakh and Gilgit-Baltistan into Pakistan."
+ },
+ {
+  "question": "Which is the smallest province of Pakistan by area?",
+  "old": "Balochistan is the largest and KP the smallest.",
+  "new": "Khyber Pakhtunkhwa is the smallest province of Pakistan by area. Balochistan is the largest."
+ },
+ {
+  "question": "Pakistan lies roughly between which latitudes?",
+  "old": "It lies entirely north of the Tropic of Cancer.",
+  "new": "Pakistan lies roughly between 24° N and 37° N, entirely north of the Tropic of Cancer."
+ },
+ {
+  "question": "Kandhkot gas field is found mainly at/in:",
+  "old": "Kandhkot gas field is found at Kashmore, Sindh.",
+  "new": "The Kandhkot gas field is in Kashmore district, northern Sindh. It is one of Pakistan's major natural gas fields."
+ },
+ {
+  "question": "Which of these is found at Kashmore, Sindh?",
+  "old": "Kandhkot gas field is found at Kashmore, Sindh.",
+  "new": "Kashmore district in northern Sindh is home to the Kandhkot gas field, one of Pakistan's major gas fields."
+ },
+ {
+  "question": "Which crop is called \"white gold\" in Pakistan?",
+  "old": "Cotton is the backbone of the textile industry.",
+  "new": "Cotton is called \"white gold\" in Pakistan because it is the backbone of the textile industry and a major export."
+ },
+ {
+  "question": "Sohan halwa is mainly associated with:",
+  "old": "Sohan halwa is associated with Punjab (Multan).",
+  "new": "Sohan halwa, a dense sweet made with wheat, sugar and ghee, is associated with Multan in Punjab."
+ },
+ {
+  "question": "Which description fits the language Balti?",
+  "old": "Balti: A Tibetan-related language of Baltistan.",
+  "new": "Balti is a Tibetan-related language spoken in Baltistan, around Skardu."
+ },
+ {
+  "question": "Which description fits the language Hindko?",
+  "old": "Hindko: A language of Peshawar city and Hazara.",
+  "new": "Hindko is spoken in Peshawar city and the Hazara region of Khyber Pakhtunkhwa."
+ },
+ {
+  "question": "In the national flag, the white portion represents:",
+  "old": "The green field represents the Muslim majority.",
+  "new": "In the national flag the white portion represents religious minorities; the green field represents the Muslim majority."
+ },
+ {
+  "question": "The CPEC Bostan Special Economic Zone is in:",
+  "old": "Bostan Special Economic Zone is in Balochistan.",
+  "new": "The Bostan Special Economic Zone, a CPEC project, is near Quetta in Balochistan."
+ },
+ {
+  "question": "Which CPEC Special Economic Zone is in Balochistan?",
+  "old": "Bostan Special Economic Zone is in Balochistan.",
+  "new": "Bostan, near Quetta, is the CPEC Special Economic Zone in Balochistan."
+ },
+ {
+  "question": "The \"Green Revolution\" in Pakistan, based on high-yield seeds, took place in the:",
+  "old": "It greatly increased wheat and rice production.",
+  "new": "Pakistan's \"Green Revolution\" in the 1960s used high-yield seeds, fertilisers and tube wells, greatly increasing wheat and rice production."
+ },
+ {
+  "question": "Nishan-e-Haider recipient Captain Karnal Sher Khan was honoured for his role in:",
+  "old": "Captain Karnal Sher Khan: 1999 Kargil conflict.",
+  "new": "Captain Karnal Sher Khan received the Nishan-e-Haider for defending Tiger Hill during the 1999 Kargil conflict."
+ },
+ {
+  "question": "Pakistan's first submarine, lost in 1971, was:",
+  "old": "It was acquired from the United States in 1964.",
+  "new": "PNS Ghazi was Pakistan's first submarine, acquired from the USA in 1964. It was lost near Visakhapatnam in 1971."
+ },
+ {
+  "question": "Pakistan's nuclear tests of 28 May and 30 May 1998 were named:",
+  "old": "Chagai-II was carried out in the Kharan desert.",
+  "new": "Pakistan's nuclear tests of 28 and 30 May 1998 were named Chagai-I and Chagai-II. Chagai-II took place in the Kharan desert."
+ },
+ {
+  "question": "The Mughal emperor Akbar was born in:",
+  "old": "He was born in 1542 while Humayun was in exile.",
+  "new": "Mughal emperor Akbar was born in Umerkot, Sindh, in 1542, while his father Humayun was in exile."
+ },
+ {
+  "question": "Karachi is sometimes called \"Mini Pakistan\" because:",
+  "old": "It is Pakistan's largest and most diverse city.",
+  "new": "Karachi is called \"Mini Pakistan\" because people from every part of the country live there. It is Pakistan's largest and most diverse city."
+ },
+ {
+  "question": "Hingol National Park is notable as:",
+  "old": "It stretches across Lasbela, Gwadar and Awaran.",
+  "new": "Hingol National Park is Pakistan's largest national park, stretching across Lasbela, Gwadar and Awaran in Balochistan."
+ },
+ {
+  "question": "Sibi is known for an annual festival called:",
+  "old": "It features cattle shows and folk performances.",
+  "new": "Sibi is known for the annual Sibi Mela, with cattle shows and folk performances."
+ },
+ {
+  "question": "The Karakoram Highway is also known as:",
+  "old": "It runs from Hasan Abdal to the Khunjerab Pass.",
+  "new": "The Karakoram Highway is also called N-35. It runs from Hasan Abdal to the Khunjerab Pass on the China border."
+ },
+ {
+  "question": "In which year was Government College, Lahore founded?",
+  "old": "Government College, Lahore was founded in 1864.",
+  "new": "Government College, Lahore, was founded in 1864. It is now Government College University."
+ },
+ {
+  "question": "In which year was Edwardes College, Peshawar founded?",
+  "old": "Edwardes College, Peshawar was founded in 1900.",
+  "new": "Edwardes College, Peshawar, was founded in 1900. It is the oldest college in Khyber Pakhtunkhwa."
+ },
+ {
+  "question": "The Virtual University of Pakistan is notable as:",
+  "old": "It teaches through television and the internet.",
+  "new": "The Virtual University of Pakistan was Pakistan's first university based entirely on information technology, teaching through TV and the internet."
+ },
+ {
+  "question": "How many seats in the National Assembly are reserved for women?",
+  "old": "They are filled by proportional representation.",
+  "new": "60 seats in the National Assembly are reserved for women, filled by proportional representation among parties."
+ },
+ {
+  "question": "How many seats in the National Assembly are reserved for non-Muslims?",
+  "old": "They are filled by proportional representation.",
+  "new": "10 seats in the National Assembly are reserved for non-Muslims, filled by proportional representation among parties."
+ },
+ {
+  "question": "Radio Pakistan began broadcasting on:",
+  "old": "It announced the birth of Pakistan at midnight.",
+  "new": "Radio Pakistan began broadcasting on 14 August 1947, announcing the birth of Pakistan at midnight."
+ },
+ {
+  "question": "Who is known by the title \"Sher-e-Bangal\"?",
+  "old": "Sher-e-Bangal is the title of A. K. Fazlul Haq.",
+  "new": "A. K. Fazlul Haq is known as \"Sher-e-Bangal\" (Lion of Bengal). He moved the Lahore Resolution in 1940."
+ },
+ {
+  "question": "Which title is associated with A. K. Fazlul Haq?",
+  "old": "Sher-e-Bangal is the title of A. K. Fazlul Haq.",
+  "new": "\"Sher-e-Bangal\" (Lion of Bengal) is the title of A. K. Fazlul Haq, who moved the Lahore Resolution."
+ },
+ {
+  "question": "Pasni is mainly known as a:",
+  "old": "It lies on the Makran coast in Gwadar district.",
+  "new": "Pasni is a fishing port on the Makran coast in Gwadar district, Balochistan."
+ },
+ {
+  "question": "The Mengal tribe is traditionally centred around:",
+  "old": "Sardar Attaullah Mengal belonged to this tribe.",
+  "new": "The Mengal tribe is centred around Wadh in Khuzdar district. Sardar Attaullah Mengal belonged to it."
+ },
+ {
+  "question": "Which tribes mainly inhabit Waziristan?",
+  "old": "Waziristan takes its name from the Wazir tribe.",
+  "new": "Waziristan is mainly inhabited by the Wazir and Mehsud tribes. It takes its name from the Wazir tribe."
+ },
+ {
+  "question": "Pakistan's sugar industry is concentrated mainly in:",
+  "old": "Most sugarcane is grown in these two provinces.",
+  "new": "Pakistan's sugar industry is concentrated in Punjab and Sindh, where most sugarcane is grown."
+ },
+ {
+  "question": "Who elects the Chief Minister of a province?",
+  "old": "The CM must command a majority in the assembly.",
+  "new": "The provincial assembly elects the Chief Minister, who must command a majority in the assembly."
+ },
+ {
+  "question": "Sohail Abbas is famous in hockey as a:",
+  "old": "He scored a huge number of international goals.",
+  "new": "Sohail Abbas is famous as a penalty-corner specialist in hockey, scoring a huge number of international goals."
+ },
+ {
+  "question": "Which German-born doctor led Pakistan's campaign against leprosy?",
+  "old": "She was called the \"Mother Teresa of Pakistan\".",
+  "new": "Dr. Ruth Pfau, a German-born doctor and nun, led Pakistan's campaign against leprosy. She was called the \"Mother Teresa of Pakistan\"."
+ },
+ {
+  "question": "The longest verse of the Quran (the verse of debt) is in which Surah?",
+  "old": "It is verse 282 and deals with recording loans.",
+  "new": "The longest verse of the Quran, the verse of debt (2:282), is in Surah Al-Baqarah. It deals with recording loans in writing."
+ },
+ {
+  "question": "Which house in Makkah served as an early centre for teaching Islam?",
+  "old": "It belonged to Hazrat Arqam bin Abi Arqam (RA).",
+  "new": "Dar-e-Arqam, the house of Hazrat Arqam bin Abi Arqam (RA), was an early centre for teaching Islam in Makkah."
+ },
+ {
+  "question": "How many daughters did the Holy Prophet (PBUH) have?",
+  "old": "Zainab, Ruqayyah, Umm Kulthum and Fatimah (RA).",
+  "new": "The Holy Prophet (PBUH) had four daughters: Zainab, Ruqayyah, Umm Kulthum and Fatimah (RA)."
+ },
+ {
+  "question": "The first migration of Muslims, to escape persecution, was to:",
+  "old": "It took place in the fifth year of prophethood.",
+  "new": "The first migration of Muslims was to Abyssinia, in the fifth year of prophethood. Its Christian king, the Negus, gave them protection."
+ },
+ {
+  "question": "The Prophet (PBUH) performed his first Umrah after Hudaybiyyah in 7 AH, known as:",
+  "old": "It was performed under the terms of the treaty.",
+  "new": "Umrat-ul-Qada was the Prophet's (PBUH) first Umrah after Hudaybiyyah, performed in 7 AH under the terms of the treaty."
+ },
+ {
+  "question": "Belief in all the prophets without making distinction between them is part of:",
+  "old": "Muslims believe in every prophet sent by Allah.",
+  "new": "Belief in all the prophets without making distinction between them is part of Iman (faith). Muslims believe in every prophet sent by Allah."
+ },
+ {
+  "question": "Which angels are named in the Quran as having been sent to Babylon to test people?",
+  "old": "They are mentioned in Surah Al-Baqarah (2:102).",
+  "new": "Harut and Marut are angels named in Surah Al-Baqarah (2:102) as sent to Babylon to test people."
+ },
+ {
+  "question": "Hazrat Ishaq (AS) was the son of Hazrat Ibrahim (AS) and:",
+  "old": "Hazrat Ismail (AS) was the son of Hazrat Hajar.",
+  "new": "Hazrat Ishaq (AS) was the son of Hazrat Ibrahim (AS) and Hazrat Sarah. Hazrat Ismail (AS) was the son of Hazrat Hajar."
+ },
+ {
+  "question": "Which prophet was the brother of Hazrat Musa (AS) and helped him in his mission?",
+  "old": "Musa (AS) asked Allah to make Harun his helper.",
+  "new": "Hazrat Harun (AS) was Hazrat Musa's (AS) brother. Musa (AS) asked Allah to make Harun his helper."
+ },
+ {
+  "question": "Who was the father of Hazrat Ibrahim (AS), named in the Quran?",
+  "old": "The Quran names him Azar (Surah Al-An'am 6:74).",
+  "new": "The Quran names Hazrat Ibrahim's (AS) father as Azar (Surah Al-An'am 6:74). He made idols."
+ },
+ {
+  "question": "Which calendar was introduced during the caliphate of Hazrat Umar (RA)?",
+  "old": "It dates from the Hijrah of the Prophet (PBUH).",
+  "new": "The Hijri calendar was introduced during Hazrat Umar's (RA) caliphate. It dates from the Hijrah of the Prophet (PBUH)."
+ },
+ {
+  "question": "Hazrat Abu Ayyub Ansari (RA) is buried in:",
+  "old": "He died during an expedition to Constantinople.",
+  "new": "Hazrat Abu Ayyub Ansari (RA) is buried in Istanbul. He died during an expedition to Constantinople."
+ },
+ {
+  "question": "Which companion was known as the best reciter of the Quran among the companions?",
+  "old": "The Prophet (PBUH) called him the best reciter.",
+  "new": "The Holy Prophet (PBUH) called Hazrat Ubayy bin Ka'b (RA) the best reciter of the Quran among the companions."
+ },
+ {
+  "question": "In which year after the Hijrah did the Expulsion of Banu Nadir take place?",
+  "old": "The Expulsion of Banu Nadir took place in 4 AH.",
+  "new": "Banu Nadir were expelled from Madinah in 4 AH after plotting against the Holy Prophet (PBUH)."
+ },
+ {
+  "question": "Which event took place in 4 AH?",
+  "old": "The Expulsion of Banu Nadir took place in 4 AH.",
+  "new": "The Expulsion of Banu Nadir took place in 4 AH, after the tribe plotted against the Holy Prophet (PBUH). Surah Al-Hashr describes it."
+ },
+ {
+  "question": "What was the capital of the Fatimid Caliphate?",
+  "old": "The capital of the Fatimid Caliphate was Cairo.",
+  "new": "Cairo was the capital of the Fatimid Caliphate, which founded the city in 969 CE. The Fatimids also founded Al-Azhar."
+ },
+ {
+  "question": "Which dynasty had its capital at Cairo?",
+  "old": "The capital of the Fatimid Caliphate was Cairo.",
+  "new": "The Fatimid Caliphate had its capital at Cairo, which it founded in 969 CE."
+ },
+ {
+  "question": "What was the capital of the Ghaznavid Empire?",
+  "old": "The capital of the Ghaznavid Empire was Ghazni.",
+  "new": "Ghazni, in modern Afghanistan, was the capital of the Ghaznavid Empire. Mahmud of Ghazni raided India from there."
+ },
+ {
+  "question": "Which dynasty had its capital at Ghazni?",
+  "old": "The capital of the Ghaznavid Empire was Ghazni.",
+  "new": "The Ghaznavid Empire, whose best-known ruler was Mahmud of Ghazni, had its capital at Ghazni."
+ },
+ {
+  "question": "Muhammad bin Qasim was sent to Sindh by the governor:",
+  "old": "Hajjaj was governor of Iraq under the Umayyads.",
+  "new": "Hajjaj bin Yusuf, the Umayyad governor of Iraq, sent Muhammad bin Qasim to Sindh in 711–712 CE."
+ },
+ {
+  "question": "The original name of Madinah was:",
+  "old": "It was called Madinat-un-Nabi after the Hijrah.",
+  "new": "Madinah's original name was Yathrib. After the Hijrah it was called Madinat-un-Nabi, the City of the Prophet."
+ },
+ {
+  "question": "How did the Holy Prophet (PBUH) respond when the people of Ta'if stoned him?",
+  "old": "He hoped their descendants would worship Allah.",
+  "new": "When the people of Ta'if stoned him, the Holy Prophet (PBUH) prayed for their guidance instead of their destruction, hoping their descendants would worship Allah."
+ },
+ {
+  "question": "According to hadith, the best among you are those who have the best:",
+  "old": "Good character is greatly emphasised in hadith.",
+  "new": "A hadith says the best among you are those with the best character. Good character is greatly emphasised in Islam."
+ },
+ {
+  "question": "In Hanafi fiqh, how many Sunnah Mu'akkadah rak'ahs are offered before the fard of Fajr?",
+  "old": "They are the most emphasised Sunnah of the day.",
+  "new": "In Hanafi fiqh, 2 Sunnah Mu'akkadah rak'ahs are offered before the fard of Fajr. They are the most emphasised Sunnah of the day."
+ },
+ {
+  "question": "Zakat may NOT be given to which of these?",
+  "old": "One is already responsible for supporting them.",
+  "new": "Zakat may not be given to one's own parents or children, because one is already responsible for supporting them."
+ },
+ {
+  "question": "Which of these is part of the Jumu'ah prayer but not of Zuhr?",
+  "old": "The khutbah is given before the Jumu'ah prayer.",
+  "new": "The khutbah (sermon) is part of the Jumu'ah prayer but not of Zuhr. It is given before the two rak'ahs of Jumu'ah."
+ },
+ {
+  "question": "Who was the father of Hazrat Yusuf (AS)?",
+  "old": "He wept for Yusuf (AS) until he lost his sight.",
+  "new": "Hazrat Yaqub (AS) was the father of Hazrat Yusuf (AS). He wept for Yusuf (AS) until he lost his sight."
+ },
+ {
+  "question": "To which clan of the Quraysh did Hazrat Umar (RA) belong?",
+  "old": "Hazrat Umar (RA) belonged to the Banu Adi clan.",
+  "new": "Hazrat Umar (RA) belonged to the Banu Adi clan of the Quraysh. Before Islam, his clan served as the Quraysh's envoys and arbiters."
+ },
+ {
+  "question": "Which of the Khulafa-e-Rashideen belonged to the Banu Adi clan?",
+  "old": "Hazrat Umar (RA) belonged to the Banu Adi clan.",
+  "new": "Hazrat Umar (RA), the second caliph, belonged to the Banu Adi clan of the Quraysh."
+ },
+ {
+  "question": "In which year of the Common Era did the Treaty of Hudaybiyyah take place?",
+  "old": "The Treaty of Hudaybiyyah took place in 628 CE.",
+  "new": "The Treaty of Hudaybiyyah was signed in 628 CE (6 AH) between the Muslims and the Quraysh."
+ },
+ {
+  "question": "Which event took place in 628 CE?",
+  "old": "The Treaty of Hudaybiyyah took place in 628 CE.",
+  "new": "The Treaty of Hudaybiyyah took place in 628 CE (6 AH). The Quran calls it \"a clear victory\"."
+ },
+ {
+  "question": "Which hypocrite withdrew about 300 men from the Muslim army before Uhud?",
+  "old": "He was the leader of the hypocrites of Madinah.",
+  "new": "Abdullah bin Ubayy, leader of the hypocrites of Madinah, withdrew about 300 men from the Muslim army before Uhud."
+ },
+ {
+  "question": "Which tribe of Madinah broke its treaty with the Muslims during the Battle of the Trench?",
+  "old": "They were besieged after the confederates left.",
+  "new": "Banu Qurayza broke its treaty with the Muslims during the Battle of the Trench and was besieged after the confederates left."
+ },
+ {
+  "question": "About how many Muslims fought at Hunain?",
+  "old": "It was the largest Muslim army up to that time.",
+  "new": "About 12,000 Muslims fought at Hunain, the largest Muslim army up to then. Some were proud of their numbers, and the army was at first thrown back."
+ },
+ {
+  "question": "Ball bearings are used in machines to:",
+  "old": "Rolling friction is less than sliding friction.",
+  "new": "Ball bearings reduce friction in machines, because rolling friction is much less than sliding friction."
+ },
+ {
+  "question": "During the day, a sea breeze blows:",
+  "old": "Land heats faster, so warm air over land rises.",
+  "new": "During the day the land heats faster than the sea, so warm air over the land rises and cooler air blows in from the sea: a sea breeze."
+ },
+ {
+  "question": "What causes Chickenpox?",
+  "old": "Chickenpox is caused by Varicella-zoster virus.",
+  "new": "Chickenpox is caused by the varicella-zoster virus. It causes an itchy, blistering rash; the virus can later return as shingles."
+ },
+ {
+  "question": "Which disease is caused by Varicella-zoster virus?",
+  "old": "Chickenpox is caused by Varicella-zoster virus.",
+  "new": "The varicella-zoster virus causes chickenpox and, later in life, shingles."
+ },
+ {
+  "question": "Which nutrient is provided in good amounts by: Oranges and lemons?",
+  "old": "Oranges and lemons: a good source of Vitamin C.",
+  "new": "Oranges and lemons are good sources of vitamin C, which helps heal wounds and keep gums healthy."
+ },
+ {
+  "question": "Which food is a rich source of Vitamin C?",
+  "old": "Oranges and lemons: a good source of Vitamin C.",
+  "new": "Citrus fruits such as oranges and lemons are rich sources of vitamin C."
+ },
+ {
+  "question": "Who is credited with the electrocardiograph (ECG)?",
+  "old": "the electrocardiograph (ECG): Willem Einthoven.",
+  "new": "Willem Einthoven, a Dutch doctor, invented the electrocardiograph (ECG) in 1903. He won the 1924 Nobel Prize in Medicine."
+ },
+ {
+  "question": "What is Willem Einthoven best known for inventing or developing?",
+  "old": "the electrocardiograph (ECG): Willem Einthoven.",
+  "new": "Willem Einthoven is best known for the electrocardiograph (ECG), which records the heart's electrical activity."
+ },
+ {
+  "question": "Ibn al-Haytham explained how images form in the:",
+  "old": "He showed that light travels in straight lines.",
+  "new": "Ibn al-Haytham explained how images form in a camera obscura (pinhole camera), showing that light travels in straight lines."
+ },
+ {
+  "question": "The cell theory, stating that all living things are made of cells, was proposed by:",
+  "old": "Plant and animal cells were studied separately.",
+  "new": "Matthias Schleiden (plants, 1838) and Theodor Schwann (animals, 1839) proposed the cell theory: all living things are made of cells."
+ },
+ {
+  "question": "What is the SI unit of amount of substance?",
+  "old": "The SI unit of amount of substance is the Mole.",
+  "new": "The mole (mol) is the SI unit of amount of substance. One mole contains about 6.022 × 10²³ particles."
+ },
+ {
+  "question": "Which physical quantity is measured in the SI unit \"Mole\"?",
+  "old": "The SI unit of amount of substance is the Mole.",
+  "new": "The mole measures amount of substance, used to count atoms and molecules in chemistry."
+ },
+ {
+  "question": "What does the SI prefix \"nano (n)\" stand for?",
+  "old": "The prefix nano (n) means 10⁻⁹ (one billionth).",
+  "new": "The SI prefix nano (n) means 10⁻⁹, one billionth. A nanometre is a billionth of a metre."
+ },
+ {
+  "question": "Which SI prefix stands for 10⁻⁹ (one billionth)?",
+  "old": "The prefix nano (n) means 10⁻⁹ (one billionth).",
+  "new": "Nano (n) stands for 10⁻⁹ (one billionth), as in nanometre or nanosecond."
+ },
+ {
+  "question": "Which harmful effect is mainly caused by Mercury in waste water?",
+  "old": "Mercury in waste water causes Minamata disease.",
+  "new": "Mercury in waste water causes Minamata disease, named after a Japanese town where factory waste poisoned fish and people in the 1950s."
+ },
+ {
+  "question": "Which pollutant is mainly responsible for this problem: Minamata disease?",
+  "old": "Mercury in waste water causes Minamata disease.",
+  "new": "Minamata disease is caused by mercury in waste water, which builds up in fish and poisons people who eat them."
+ },
+ {
+  "question": "Bullet-proof vests are often made of a strong synthetic fibre called:",
+  "old": "It is five times stronger than steel by weight.",
+  "new": "Kevlar is a strong synthetic fibre used in bullet-proof vests. By weight it is about five times stronger than steel."
+ },
+ {
+  "question": "Which organ can regrow a large part of itself after damage?",
+  "old": "This is why partial liver donation is possible.",
+  "new": "The liver can regrow a large part of itself after damage. This is why partial liver donation is possible."
+ },
+ {
+  "question": "XDR typhoid, reported in Sindh since 2016, is dangerous because it:",
+  "old": "A typhoid conjugate vaccine is used against it.",
+  "new": "XDR typhoid, reported in Sindh since 2016, resists most common antibiotics. A typhoid conjugate vaccine is used against it."
+ },
+ {
+  "question": "The phases of the Moon happen because:",
+  "old": "The Earth's shadow causes eclipses, not phases.",
+  "new": "The Moon's phases happen because, as it orbits the Earth, we see different amounts of its sunlit half. The Earth's shadow causes eclipses, not phases."
+ },
+ {
+  "question": "What is the currency of Israel?",
+  "old": "Israel uses the new shekel, introduced in 1985.",
+  "new": "Israel's currency is the new shekel, introduced in 1985 to replace the old shekel after high inflation."
+ },
+ {
+  "question": "Fill in the blank: Either you or he ___ responsible.",
+  "old": "The verb agrees with the nearer subject (\"he\").",
+  "new": "With \"either … or\", the verb agrees with the nearer subject, \"he\": Either you or he is responsible."
+ },
+ {
+  "question": "Fill in the blank: Many a student ___ failed this paper.",
+  "old": "\"Many a\" + singular noun takes a singular verb.",
+  "new": "\"Many a\" + singular noun takes a singular verb: Many a student has failed this paper."
+ },
+ {
+  "question": "Hazrat Suhaib (RA), who gave up all his wealth to emigrate, is known as:",
+  "old": "He had grown up among the Romans, hence \"Rumi\".",
+  "new": "Hazrat Suhaib (RA) is known as Suhaib Rumi because he grew up among the Romans. He gave up all his wealth to emigrate."
+ },
+ {
+  "question": "The Jewish tribe Banu Nadir was expelled from Madinah in:",
+  "old": "Their expulsion is described in Surah Al-Hashr.",
+  "new": "Banu Nadir was expelled from Madinah in 4 AH. Surah Al-Hashr describes their expulsion."
+ },
+ {
+  "question": "Umar Khayyam, famous for his \"Rubaiyat\", was also a great:",
+  "old": "He helped reform the Persian (Jalali) calendar.",
+  "new": "Umar Khayyam, famous for his \"Rubaiyat\", was also a great mathematician and astronomer who helped reform the Persian (Jalali) calendar."
+ },
+ {
+  "question": "Zakat on camels begins when a person owns at least:",
+  "old": "One goat is due for every five camels up to 24.",
+  "new": "Zakat on camels begins at 5 camels. One goat is due for every five camels up to 24."
+ },
+ {
+  "question": "Indian Prime Minister Atal Bihari Vajpayee came to Lahore by bus in February 1999, leading to the:",
+  "old": "It was signed with Prime Minister Nawaz Sharif.",
+  "new": "Atal Bihari Vajpayee came to Lahore by bus in February 1999 and signed the Lahore Declaration with Nawaz Sharif."
+ },
+ {
+  "question": "The Washington Joint Statement of 4 July 1999, which led to the end of the Kargil conflict, was issued by Nawaz Sharif and:",
+  "old": "Pakistan agreed to restore the Line of Control.",
+  "new": "The Washington Joint Statement of 4 July 1999 was issued by Nawaz Sharif and Bill Clinton. Pakistan agreed to restore the Line of Control, ending the Kargil conflict."
+ },
+ {
+  "question": "Old copper and brass objects develop a green coating made mainly of:",
+  "old": "This green layer is called patina or verdigris.",
+  "new": "Old copper and brass objects develop a green coating, mainly copper carbonate, called patina or verdigris."
+ },
+ {
+  "question": "Which gas is most commonly used in fire extinguishers?",
+  "old": "CO₂ is heavier than air and smothers the flame.",
+  "new": "Carbon dioxide is commonly used in fire extinguishers. It is heavier than air and smothers flames by cutting off oxygen."
+ },
+ {
+  "question": "The Shah Jahan Mosque, famous for its tile work and many domes, is in:",
+  "old": "Shah Jahan had it built in Thatta in the 1640s.",
+  "new": "The Shah Jahan Mosque in Thatta, built in the 1640s, is famous for its blue tile work and many domes."
+ },
+ {
+  "question": "Yeast makes bread dough rise by producing:",
+  "old": "Yeast ferments sugars and releases CO₂ bubbles.",
+  "new": "Yeast makes bread dough rise by fermenting sugars and releasing carbon dioxide bubbles."
+ },
+ {
+  "question": "The phrasal verb \"call off\" means:",
+  "old": "Example: The strike was called off after talks.",
+  "new": "\"Call off\" means cancel: The strike was called off after talks."
+ },
+ {
+  "question": "Choose the correct form of the sentence: \"One should do his duty.\"",
+  "old": "In formal English, \"one\" is followed by \"one's\".",
+  "new": "In formal English, \"one\" is followed by \"one's\": One should do one's duty."
+ },
+ {
+  "question": "Choose the correct preposition: \"We walked ___ the river bank for an hour.\"",
+  "old": "\"Along\" means following the length of something.",
+  "new": "\"Along\" means following the length of something: We walked along the river bank for an hour."
+ },
+ {
+  "question": "Complete the analogy: Bank : Money :: Granary : ?",
+  "old": "A bank stores money, and a granary stores grain.",
+  "new": "A bank is where money is stored; in the same way, a granary is where grain is stored."
+ },
+ {
+  "question": "Sara is 7th from the top and 18th from the bottom of her class. How many students are in the class?",
+  "old": "Total = 7 + 18 − 1 = 24 (Sara is counted twice).",
+  "new": "Total = 7 + 18 − 1 = 24, because Sara is counted in both positions."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nMore than four thousand years ago, cities such as Mohenjo-daro and Harappa flourished along the Indus River. Their streets were laid out in neat grids, and many houses had their own wells and covered drains, a level of town planning that was rare in the ancient world. Archaeologists have found seals carved with animals and a script that has not yet been deciphered. Why the cities declined is still debated; changes in river courses, a drying climate and shifting trade are among the explanations offered.\n\nThe word \"flourished\" most nearly means:",
+  "old": "To flourish is to grow and develop successfully.",
+  "new": "\"Flourished\" most nearly means thrived: grew and developed successfully."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nEvery winter, thick smog settles over cities in Punjab. It forms when smoke from vehicles, factories and burning crop stubble is trapped close to the ground by cold, still air. Hospitals report a rise in breathing problems, and schools are sometimes closed. Officials have tried measures such as banning stubble burning and checking vehicle emissions, but enforcement has been uneven. Many experts argue that lasting improvement will require cleaner fuels and better ways for farmers to dispose of crop waste.\n\nWhich effect of smog does the passage mention?",
+  "old": "Hospitals \"report a rise in breathing problems\".",
+  "new": "The passage mentions a rise in breathing problems reported by hospitals as an effect of smog."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nIn many parts of Pakistan, farmers flood their fields with canal water, a method that loses much of the water to evaporation and seepage. Drip irrigation, in which water is delivered slowly through pipes directly to the roots of plants, can use far less water for the same crop. However, the equipment is costly to install, and small farmers often cannot afford it without loans or subsidies.\n\nHow does drip irrigation deliver water?",
+  "old": "This is how the passage defines drip irrigation.",
+  "new": "Drip irrigation delivers water slowly through pipes directly to the plant roots, which saves water."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nOne popular method of managing study time is to work in focused blocks of about twenty-five minutes, each followed by a short break. Supporters say that knowing a break is near makes it easier to start difficult tasks and to resist distractions. Critics reply that some work, such as solving a complex problem, needs longer periods of unbroken concentration. The best approach may be to adjust the length of the blocks to the task.\n\nWhat does the author conclude?",
+  "old": "The last sentence gives the author's conclusion.",
+  "new": "The author concludes that the length of study blocks should be adjusted to the task."
+ },
+ {
+  "question": "The Strait of Dover separates England from:",
+  "old": "It is the narrowest part of the English Channel.",
+  "new": "The Strait of Dover separates England from France. It is the narrowest part of the English Channel, about 33 km."
+ },
+ {
+  "question": "The D-Day landings of June 1944 took place in:",
+  "old": "Allied forces landed in Normandy on 6 June 1944.",
+  "new": "The D-Day landings of 6 June 1944 took place in Normandy, France, when Allied forces invaded German-occupied Europe."
+ },
+ {
+  "question": "Which Egyptian leader nationalised the Suez Canal in 1956?",
+  "old": "Nasser's nationalisation led to the Suez Crisis.",
+  "new": "Gamal Abdel Nasser nationalised the Suez Canal in 1956, leading to the Suez Crisis with Britain, France and Israel."
+ },
+ {
+  "question": "The Rosetta Stone was key to deciphering:",
+  "old": "Jean-François Champollion deciphered it in 1822.",
+  "new": "The Rosetta Stone had the same text in Greek and Egyptian scripts, which let Jean-François Champollion decipher hieroglyphs in 1822."
+ },
+ {
+  "question": "The Treaty of Tordesillas (1494) divided newly discovered lands between:",
+  "old": "A line was drawn west of the Cape Verde islands.",
+  "new": "The Treaty of Tordesillas (1494) divided newly discovered lands between Spain and Portugal along a line west of the Cape Verde islands."
+ },
+ {
+  "question": "Who began China's \"reform and opening up\" in 1978?",
+  "old": "His reforms opened China's economy to the world.",
+  "new": "Deng Xiaoping began China's \"reform and opening up\" in 1978, opening its economy to markets and foreign investment."
+ },
+ {
+  "question": "Which scholar calculated the Earth's radius and wrote a famous study of India?",
+  "old": "Al-Biruni accompanied Mahmud of Ghazni to India.",
+  "new": "Al-Biruni calculated the Earth's radius and wrote \"Kitab al-Hind\", a famous study of India. He accompanied Mahmud of Ghazni there."
+ },
+ {
+  "question": "Who invented the diesel engine?",
+  "old": "The diesel engine was invented by Rudolf Diesel.",
+  "new": "Rudolf Diesel, a German engineer, invented the diesel engine in the 1890s. It ignites fuel by compression, not a spark."
+ },
+ {
+  "question": "Who invented the safety elevator?",
+  "old": "The safety elevator was invented by Elisha Otis.",
+  "new": "Elisha Otis invented the safety elevator in 1853. Its brake stopped the car falling if the cable broke."
+ },
+ {
+  "question": "Who discovered radioactivity?",
+  "old": "Radioactivity was discovered by Henri Becquerel.",
+  "new": "Henri Becquerel discovered radioactivity in 1896 when uranium salts darkened a photographic plate. He shared the 1903 Nobel Prize with the Curies."
+ },
+ {
+  "question": "Who discovered chlorine?",
+  "old": "Chlorine was discovered by Carl Wilhelm Scheele.",
+  "new": "Carl Wilhelm Scheele, a Swedish chemist, discovered chlorine in 1774. It is now used to disinfect water."
+ },
+ {
+  "question": "Who wrote \"The Prince\"?",
+  "old": "\"The Prince\" was written by Niccolò Machiavelli.",
+  "new": "Niccolò Machiavelli wrote \"The Prince\" (1532), advice to rulers on gaining and keeping power."
+ },
+ {
+  "question": "Which of these books was written by Jawaharlal Nehru?",
+  "old": "Jawaharlal Nehru wrote \"The Discovery of India\".",
+  "new": "Jawaharlal Nehru wrote \"The Discovery of India\" while in prison in 1942–46."
+ },
+ {
+  "question": "Who wrote \"Tuzk-e-Babri (Baburnama)\"?",
+  "old": "\"Tuzk-e-Babri (Baburnama)\" was written by Babur.",
+  "new": "Babur, founder of the Mughal Empire, wrote his memoirs, \"Tuzk-e-Babri\" (Baburnama), in Chagatai Turkish."
+ },
+ {
+  "question": "Who wrote \"Shahab Nama\"?",
+  "old": "\"Shahab Nama\" was written by Qudratullah Shahab.",
+  "new": "Qudratullah Shahab wrote \"Shahab Nama\", his autobiography as a senior civil servant."
+ },
+ {
+  "question": "Who wrote \"Aag Ka Darya\"?",
+  "old": "\"Aag Ka Darya\" was written by Qurratulain Hyder.",
+  "new": "Qurratulain Hyder wrote \"Aag Ka Darya\" (River of Fire, 1959), a major Urdu novel spanning centuries of Indian history."
+ },
+ {
+  "question": "Who wrote \"Jannat Kay Pattay\"?",
+  "old": "\"Jannat Kay Pattay\" was written by Nemrah Ahmed.",
+  "new": "Nemrah Ahmed wrote \"Jannat Kay Pattay\", a popular Urdu novel about faith."
+ },
+ {
+  "question": "Who wrote \"Wuthering Heights\"?",
+  "old": "\"Wuthering Heights\" was written by Emily Brontë.",
+  "new": "Emily Brontë wrote \"Wuthering Heights\" (1847), a story of love and revenge on the Yorkshire moors."
+ },
+ {
+  "question": "How many players does each team have on the field in field hockey?",
+  "old": "A field hockey team fields 11 players at a time.",
+  "new": "A field hockey team has 11 players on the field at a time, including the goalkeeper."
+ },
+ {
+  "question": "The term \"Duck (out for zero)\" is associated with which sport?",
+  "old": "\"Duck (out for zero)\" is a term used in cricket.",
+  "new": "In cricket a \"duck\" means a batsman is out without scoring. Being out first ball is a \"golden duck\"."
+ },
+ {
+  "question": "Who captained Pakistan to victory in the 1992 Cricket World Cup?",
+  "old": "Pakistan beat England in the final at Melbourne.",
+  "new": "Imran Khan captained Pakistan to victory in the 1992 World Cup. They beat England in the final at Melbourne."
+ },
+ {
+  "question": "Which team won the 2022 FIFA World Cup in Qatar?",
+  "old": "Argentina beat France on penalties in the final.",
+  "new": "Argentina, led by Lionel Messi, won the 2022 FIFA World Cup in Qatar, beating France on penalties."
+ },
+ {
+  "question": "Where is the headquarters of Human Rights Watch?",
+  "old": "Human Rights Watch is headquartered in New York.",
+  "new": "Human Rights Watch, which investigates abuses worldwide, has its headquarters in New York."
+ },
+ {
+  "question": "How many member countries does SAARC have?",
+  "old": "Afghanistan joined as the eighth member in 2007.",
+  "new": "SAARC has eight members: Pakistan, India, Bangladesh, Sri Lanka, Nepal, Bhutan, the Maldives and Afghanistan, which joined in 2007."
+ },
+ {
+  "question": "What does \"ISPR\" stand for?",
+  "old": "ISPR stands for Inter-Services Public Relations.",
+  "new": "ISPR stands for Inter-Services Public Relations, the media wing of Pakistan's armed forces."
+ },
+ {
+  "question": "What does \"BBC\" stand for?",
+  "old": "BBC stands for British Broadcasting Corporation.",
+  "new": "BBC stands for British Broadcasting Corporation, the UK's public broadcaster, founded in 1922."
+ },
+ {
+  "question": "What does \"UNSC\" stand for?",
+  "old": "UNSC stands for United Nations Security Council.",
+  "new": "UNSC stands for United Nations Security Council: 15 members, five of them permanent with veto power."
+ },
+ {
+  "question": "What does \"CSS (exam)\" stand for?",
+  "old": "CSS (exam) stands for Central Superior Services.",
+  "new": "CSS stands for Central Superior Services, the competitive exam for Pakistan's federal civil service, held by the FPSC."
+ },
+ {
+  "question": "Who was the first woman to climb Mount Everest?",
+  "old": "The Japanese climber reached the summit in 1975.",
+  "new": "Junko Tabei of Japan became the first woman to climb Mount Everest in 1975."
+ },
+ {
+  "question": "What was the first Arab mission to Mars?",
+  "old": "The UAE's Hope probe reached Mars orbit in 2021.",
+  "new": "The UAE's Hope probe was the first Arab mission to Mars. It reached Mars orbit in 2021."
+ },
+ {
+  "question": "Who was the first person to reach the summit of K2?",
+  "old": "The Italian climbers reached the summit in 1954.",
+  "new": "Italians Lino Lacedelli and Achille Compagnoni first reached the summit of K2 in 1954."
+ },
+ {
+  "question": "The IMF and the World Bank were created at the 1944 conference held at:",
+  "old": "The conference took place in New Hampshire, USA.",
+  "new": "The IMF and World Bank were created at the 1944 Bretton Woods conference in New Hampshire, USA."
+ },
+ {
+  "question": "The Quit India Movement was launched by Congress in:",
+  "old": "Gandhi demanded an immediate British withdrawal.",
+  "new": "Congress launched the Quit India Movement in 1942, with Gandhi demanding an immediate British withdrawal."
+ },
+ {
+  "question": "The Gandhi–Jinnah talks of 1944 were held in:",
+  "old": "They failed to resolve the question of Pakistan.",
+  "new": "The Gandhi–Jinnah talks of 1944 were held in Bombay. They failed to resolve the question of Pakistan."
+ },
+ {
+  "question": "Who was Pakistan's first Law Minister?",
+  "old": "He was a Bengali leader of the Scheduled Castes.",
+  "new": "Jogendra Nath Mandal, a Bengali leader of the Scheduled Castes, was Pakistan's first Law Minister."
+ },
+ {
+  "question": "Who was the first President of Pakistan?",
+  "old": "He became President under the 1956 Constitution.",
+  "new": "Iskander Mirza became Pakistan's first President under the 1956 Constitution."
+ },
+ {
+  "question": "Which provincial assembly was the first to pass a resolution in favour of Pakistan, in 1943?",
+  "old": "G. M. Syed moved the resolution on 3 March 1943.",
+  "new": "The Sindh Assembly was the first to pass a resolution in favour of Pakistan, moved by G. M. Syed on 3 March 1943."
+ },
+ {
+  "question": "On which date is Fatima Jinnah's birthday observed?",
+  "old": "Fatima Jinnah's birthday is observed on 30 July.",
+  "new": "Fatima Jinnah's birthday, 30 July, is observed in Pakistan. She was the Quaid's sister, called Madar-e-Millat."
+ },
+ {
+  "question": "Which day is observed on 30 July?",
+  "old": "Fatima Jinnah's birthday is observed on 30 July.",
+  "new": "30 July is the birthday of Fatima Jinnah, Madar-e-Millat (Mother of the Nation)."
+ },
+ {
+  "question": "On which date is World Children's Day observed?",
+  "old": "World Children's Day is observed on 20 November.",
+  "new": "World Children's Day, 20 November, marks the UN's adoption of the Convention on the Rights of the Child in 1989."
+ },
+ {
+  "question": "Which day is observed on 20 November?",
+  "old": "World Children's Day is observed on 20 November.",
+  "new": "20 November is World Children's Day, marking the 1989 Convention on the Rights of the Child."
+ },
+ {
+  "question": "The Babusar Pass links:",
+  "old": "The Babusar Pass links Kaghan Valley and Chilas.",
+  "new": "The Babusar Pass links the Kaghan Valley with Chilas on the Karakoram Highway."
+ },
+ {
+  "question": "Where does the Sutlej rise?",
+  "old": "The Sutlej rises in Tibet, near Lake Rakshastal.",
+  "new": "The Sutlej rises in Tibet, near Lake Rakshastal, and enters Pakistan in Punjab."
+ },
+ {
+  "question": "Which lake is the source of the Kunhar River?",
+  "old": "It lies near Babusar in the upper Kaghan Valley.",
+  "new": "Lulusar Lake, near Babusar in the upper Kaghan Valley, is the source of the Kunhar River."
+ },
+ {
+  "question": "The famous basmati rice belt (Kalar tract) lies around:",
+  "old": "Its soil and climate suit aromatic basmati rice.",
+  "new": "The basmati rice belt (Kalar tract) lies around Gujranwala and Sialkot, whose soil and climate suit aromatic basmati."
+ },
+ {
+  "question": "Sahiwal, Red Sindhi and Cholistani are famous breeds of:",
+  "old": "Sahiwal cows are prized dairy animals worldwide.",
+  "new": "Sahiwal, Red Sindhi and Cholistani are famous cattle breeds. Sahiwal cows are prized dairy animals worldwide."
+ },
+ {
+  "question": "Saindak is a copper-gold project developed with the help of:",
+  "old": "It is operated by a Chinese company under lease.",
+  "new": "Saindak in Chagai is a copper-gold project developed with China and operated by a Chinese company."
+ },
+ {
+  "question": "What is the national dress of Pakistan?",
+  "old": "Pakistan's national dress is the Shalwar kameez.",
+  "new": "Shalwar kameez is Pakistan's national dress, worn by men and women across the country."
+ },
+ {
+  "question": "The Shalwar kameez is Pakistan's:",
+  "old": "Pakistan's national dress is the Shalwar kameez.",
+  "new": "The shalwar kameez is Pakistan's national dress, worn across the country."
+ },
+ {
+  "question": "Blue pottery is mainly associated with:",
+  "old": "Blue pottery is associated with Punjab (Multan).",
+  "new": "Blue pottery, with blue patterns on white, is associated with Multan in Punjab."
+ },
+ {
+  "question": "Textiles (\"Manchester of Pakistan\") is a famous industry/landmark of which place?",
+  "old": "Textiles (\"Manchester of Pakistan\"): Faisalabad.",
+  "new": "Faisalabad is famous for textiles and is called the \"Manchester of Pakistan\"."
+ },
+ {
+  "question": "Which industry is Faisalabad famous for?",
+  "old": "Textiles (\"Manchester of Pakistan\"): Faisalabad.",
+  "new": "Faisalabad is famous for its textile industry: the \"Manchester of Pakistan\"."
+ },
+ {
+  "question": "Karachi Shipyard and Engineering Works is a famous industry/landmark of which place?",
+  "old": "Karachi Shipyard and Engineering Works: Karachi.",
+  "new": "Karachi Shipyard and Engineering Works, Pakistan's main shipbuilding yard, is in Karachi."
+ },
+ {
+  "question": "Which industry is Karachi famous for?",
+  "old": "Karachi Shipyard and Engineering Works: Karachi.",
+  "new": "Karachi is home to Karachi Shipyard and Engineering Works, Pakistan's main shipbuilder."
+ },
+ {
+  "question": "Pakistan's first industrial estate, SITE, was established in:",
+  "old": "SITE stands for Sindh Industrial Trading Estate.",
+  "new": "Pakistan's first industrial estate, SITE (Sindh Industrial Trading Estate), was established in Karachi."
+ },
+ {
+  "question": "Nishan-e-Haider recipient Major Raja Aziz Bhatti was honoured for his role in:",
+  "old": "Major Raja Aziz Bhatti: 1965 war (Lahore front).",
+  "new": "Major Raja Aziz Bhatti received the Nishan-e-Haider for defending the Lahore front at the BRB canal during the 1965 war."
+ },
+ {
+  "question": "Which Pakistani missile is a Air-launched cruise missile?",
+  "old": "Ra'ad is Pakistan's air-launched cruise missile.",
+  "new": "Ra'ad is Pakistan's air-launched cruise missile, fired from aircraft."
+ },
+ {
+  "question": "Where is the General Headquarters (GHQ)?",
+  "old": "The General Headquarters (GHQ) is at Rawalpindi.",
+  "new": "The General Headquarters (GHQ) of the Pakistan Army is in Rawalpindi."
+ },
+ {
+  "question": "Which defence institution is located at Rawalpindi?",
+  "old": "The General Headquarters (GHQ) is at Rawalpindi.",
+  "new": "Rawalpindi is home to the General Headquarters (GHQ) of the Pakistan Army."
+ },
+ {
+  "question": "Where is the National Defence University?",
+  "old": "The National Defence University is at Islamabad.",
+  "new": "The National Defence University, which trains senior officers and officials, is in Islamabad."
+ },
+ {
+  "question": "Which defence institution is located at Islamabad?",
+  "old": "The National Defence University is at Islamabad.",
+  "new": "Islamabad is home to the National Defence University, which trains senior officers."
+ },
+ {
+  "question": "Lyallpur was named after:",
+  "old": "Faisalabad was founded as Lyallpur in the 1890s.",
+  "new": "Lyallpur (now Faisalabad) was named after Sir James Lyall, Lieutenant-Governor of Punjab, when it was founded in the 1890s."
+ },
+ {
+  "question": "The Rohtas Fort was built to check the Gakhars and block the return of:",
+  "old": "Sher Shah Suri built it after defeating Humayun.",
+  "new": "Sher Shah Suri built Rohtas Fort to check the Gakhars and block Humayun's return after defeating him."
+ },
+ {
+  "question": "Swat Valley is often called the:",
+  "old": "It is known for its green valleys and mountains.",
+  "new": "Swat Valley is called the \"Switzerland of the East\" for its green valleys, rivers and snowy mountains."
+ },
+ {
+  "question": "Where is Karoonjhar Hills?",
+  "old": "Karoonjhar Hills is in Tharparkar (Nagarparkar).",
+  "new": "The Karoonjhar Hills are in Nagarparkar, Tharparkar district, Sindh. They are granite hills rich in history."
+ },
+ {
+  "question": "Which of these is in Tharparkar (Nagarparkar)?",
+  "old": "Karoonjhar Hills is in Tharparkar (Nagarparkar).",
+  "new": "The Karoonjhar Hills are in Nagarparkar, Tharparkar district, Sindh."
+ },
+ {
+  "question": "Neroon Kot is the ancient name of:",
+  "old": "Ghulam Shah Kalhoro built Hyderabad on the site.",
+  "new": "Neroon Kot is the ancient name of Hyderabad, Sindh. Ghulam Shah Kalhoro built Hyderabad on the site in 1768."
+ },
+ {
+  "question": "Moenjodaro was discovered in the 1920s by:",
+  "old": "R. D. Banerji first identified the site in 1922.",
+  "new": "R. D. Banerji first identified Moenjodaro in 1922. It is a major city of the Indus Valley Civilisation."
+ },
+ {
+  "question": "Where is Khojak Tunnel?",
+  "old": "Khojak Tunnel is in Killa Abdullah (Shela Bagh).",
+  "new": "The Khojak Tunnel, built in 1891 on the railway to Chaman, is at Shela Bagh in Killa Abdullah district, Balochistan. It is about 4 km long."
+ },
+ {
+  "question": "Which of these is in Killa Abdullah (Shela Bagh)?",
+  "old": "Khojak Tunnel is in Killa Abdullah (Shela Bagh).",
+  "new": "The Khojak Tunnel, a 19th-century railway tunnel about 4 km long, is at Shela Bagh in Killa Abdullah district."
+ },
+ {
+  "question": "Quetta was devastated by a great earthquake in:",
+  "old": "Tens of thousands of people died on 31 May 1935.",
+  "new": "A great earthquake devastated Quetta on 31 May 1935, killing tens of thousands of people and destroying most of the city."
+ },
+ {
+  "question": "Which border crossing links Balochistan with Afghanistan near Kandahar?",
+  "old": "It is the main crossing to southern Afghanistan.",
+  "new": "Chaman is the border crossing between Balochistan and Afghanistan near Kandahar, the main route to southern Afghanistan."
+ },
+ {
+  "question": "Where is Dow University of Health Sciences?",
+  "old": "Dow University of Health Sciences is in Karachi.",
+  "new": "Dow University of Health Sciences is in Karachi. It grew from Dow Medical College, founded in 1945."
+ },
+ {
+  "question": "Where is Fatima Jinnah Women University?",
+  "old": "Fatima Jinnah Women University is in Rawalpindi.",
+  "new": "Fatima Jinnah Women University, Pakistan's first women's university, is in Rawalpindi. It was founded in 1998."
+ },
+ {
+  "question": "Which of these institutions is in Rawalpindi?",
+  "old": "Fatima Jinnah Women University is in Rawalpindi.",
+  "new": "Fatima Jinnah Women University, Pakistan's first women's university, is in Rawalpindi."
+ },
+ {
+  "question": "Where is Karakoram International University?",
+  "old": "Karakoram International University is in Gilgit.",
+  "new": "Karakoram International University, founded in 2002, is in Gilgit. It is the main university of Gilgit-Baltistan."
+ },
+ {
+  "question": "Which of these institutions is in Gilgit?",
+  "old": "Karakoram International University is in Gilgit.",
+  "new": "Karakoram International University, the main university of Gilgit-Baltistan, is in Gilgit."
+ },
+ {
+  "question": "In which year was King Edward Medical College founded?",
+  "old": "King Edward Medical College was founded in 1860.",
+  "new": "King Edward Medical College in Lahore was founded in 1860. It is now King Edward Medical University."
+ },
+ {
+  "question": "Which body conducts elections in Pakistan?",
+  "old": "It is headed by the Chief Election Commissioner.",
+  "new": "The Election Commission of Pakistan conducts elections. It is headed by the Chief Election Commissioner."
+ },
+ {
+  "question": "Who is known by the title \"Shair-e-Inqilab\"?",
+  "old": "Shair-e-Inqilab is the title of Josh Malihabadi.",
+  "new": "Josh Malihabadi is known as \"Shair-e-Inqilab\" (Poet of the Revolution) for his fiery poems against British rule."
+ },
+ {
+  "question": "Which title is associated with Josh Malihabadi?",
+  "old": "Shair-e-Inqilab is the title of Josh Malihabadi.",
+  "new": "\"Shair-e-Inqilab\" (Poet of the Revolution) is the title of Urdu poet Josh Malihabadi."
+ },
+ {
+  "question": "What was the name of Quaid-e-Azam's only daughter?",
+  "old": "She lived most of her life in India and the USA.",
+  "new": "Dina Wadia was Quaid-e-Azam's only daughter. She lived most of her life in India and the USA."
+ },
+ {
+  "question": "The Pakistan Super League (PSL) began in:",
+  "old": "The first seasons were played mainly in the UAE.",
+  "new": "The Pakistan Super League (PSL) began in 2016. The first seasons were played mainly in the UAE."
+ },
+ {
+  "question": "The town of Shahdadpur is in which district of Sindh?",
+  "old": "Shahdadpur is a town in Sanghar district, Sindh.",
+  "new": "Shahdadpur is a town in Sanghar district, Sindh, in the agricultural area east of the Indus."
+ },
+ {
+  "question": "Balochistan shares borders with how many other provinces of Pakistan?",
+  "old": "It borders Punjab, Sindh and Khyber Pakhtunkhwa.",
+  "new": "Balochistan borders three other provinces: Punjab, Sindh and Khyber Pakhtunkhwa. It also borders Iran and Afghanistan."
+ },
+ {
+  "question": "Chakothi in Azad Kashmir is known as a:",
+  "old": "It is on the road from Muzaffarabad to Srinagar.",
+  "new": "Chakothi in Azad Kashmir is a crossing point on the Line of Control, on the road from Muzaffarabad to Srinagar."
+ },
+ {
+  "question": "Which organisation promotes Pakistan's exports and organises trade fairs?",
+  "old": "It replaced the Export Promotion Bureau in 2006.",
+  "new": "The Trade Development Authority of Pakistan (TDAP) promotes exports and organises trade fairs. It replaced the Export Promotion Bureau in 2006."
+ },
+ {
+  "question": "Which type of industry is carpet weaving at home?",
+  "old": "It needs little capital and is done by families.",
+  "new": "Carpet weaving at home is a cottage industry: done by families with simple tools and little capital."
+ },
+ {
+  "question": "Which raw material is used to make paper in Pakistan's paper mills?",
+  "old": "Pakistan has few forests, so farm waste is used.",
+  "new": "Pakistan's paper mills use wheat straw and bagasse as raw materials, because the country has few forests."
+ },
+ {
+  "question": "Who elects the Speaker of the National Assembly?",
+  "old": "The Speaker presides over the National Assembly.",
+  "new": "The members of the National Assembly elect the Speaker, who presides over the Assembly's sessions."
+ },
+ {
+  "question": "Pakistani-born physicist Nergis Mavalvala is famous for her work on:",
+  "old": "LIGO first detected gravitational waves in 2015.",
+  "new": "Pakistani-born physicist Nergis Mavalvala is famous for her work on LIGO, which first detected gravitational waves in 2015."
+ },
+ {
+  "question": "The Pakistan Cricket Board is headquartered at:",
+  "old": "It is the governing body of cricket in Pakistan.",
+  "new": "The Pakistan Cricket Board, the governing body of cricket in Pakistan, is headquartered at Gaddafi Stadium, Lahore."
+ },
+ {
+  "question": "World Tuberculosis Day is observed on:",
+  "old": "It marks the 1882 discovery of the TB bacterium.",
+  "new": "World Tuberculosis Day, 24 March, marks Robert Koch's discovery of the TB bacterium in 1882."
+ },
+ {
+  "question": "Gandhara art is a blend of Buddhist themes with which artistic style?",
+  "old": "It flourished in the Peshawar valley and Taxila.",
+  "new": "Gandhara art blended Buddhist themes with Greek (Hellenistic) style. It flourished in the Peshawar valley and Taxila."
+ },
+ {
+  "question": "Which Surah is called \"the heart of the Quran\"?",
+  "old": "It is described this way in a well-known hadith.",
+  "new": "A well-known hadith calls Surah Ya-Sin \"the heart of the Quran\". It is often recited for the dying."
+ },
+ {
+  "question": "Which title did the people of Makkah give the Prophet (PBUH) for his honesty?",
+  "old": "They meant \"the trustworthy\" and \"the truthful\".",
+  "new": "The people of Makkah called the Holy Prophet (PBUH) Al-Amin (the trustworthy) and As-Sadiq (the truthful) for his honesty."
+ },
+ {
+  "question": "On his first trade journey to Syria with Abu Talib, the Prophet (PBUH) met which Christian monk?",
+  "old": "The monk recognised signs of prophethood in him.",
+  "new": "On his first trade journey to Syria with Abu Talib, the young Prophet (PBUH) met Bahira, a Christian monk who recognised signs of prophethood in him."
+ },
+ {
+  "question": "Who compiled \"Riyad-us-Saliheen\"?",
+  "old": "\"Riyad-us-Saliheen\" was compiled by Imam Nawawi.",
+  "new": "Imam Nawawi compiled \"Riyad-us-Saliheen\" (Gardens of the Righteous), a popular collection of hadith on character and worship."
+ },
+ {
+  "question": "Which hadith collection was compiled by Imam Nawawi?",
+  "old": "\"Riyad-us-Saliheen\" was compiled by Imam Nawawi.",
+  "new": "\"Riyad-us-Saliheen\", a popular hadith collection on character and worship, was compiled by Imam Nawawi."
+ },
+ {
+  "question": "Which six books are together called \"Sihah Sittah\"?",
+  "old": "They are the six major Sunni hadith collections.",
+  "new": "The Sihah Sittah are the six major Sunni hadith collections: Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah."
+ },
+ {
+  "question": "The \"Forty Hadith\" (Al-Arba'in an-Nawawiyyah) was compiled by:",
+  "old": "It collects 42 core hadith on Islamic teachings.",
+  "new": "Imam Nawawi compiled the \"Forty Hadith\" (Al-Arba'in an-Nawawiyyah), which actually has 42 core hadith on Islamic teachings."
+ },
+ {
+  "question": "Dry purification with clean earth when water is not available is called:",
+  "old": "It is allowed in the Quran (Surah An-Nisa 4:43).",
+  "new": "Tayammum is dry purification with clean earth when water is not available. It is allowed in the Quran (Surah An-Nisa 4:43)."
+ },
+ {
+  "question": "Hazrat Ali (RA) was the cousin of the Holy Prophet (PBUH) and the son of:",
+  "old": "He was raised in the Prophet's (PBUH) household.",
+  "new": "Hazrat Ali (RA) was the son of Abu Talib, the Holy Prophet's (PBUH) uncle. He was raised in the Prophet's (PBUH) household."
+ },
+ {
+  "question": "Hazrat Umar (RA) was the father of which wife of the Prophet (PBUH)?",
+  "old": "The written copy of the Quran was kept with her.",
+  "new": "Hazrat Umar (RA) was the father of Hazrat Hafsa (RA), a wife of the Prophet (PBUH). The written copy of the Quran was kept with her."
+ },
+ {
+  "question": "Which companion was a wealthy merchant famous for generosity and one of the Ashara Mubashara?",
+  "old": "He gave much of his wealth in the path of Allah.",
+  "new": "Hazrat Abdur Rahman bin Auf (RA), one of the Ashara Mubashara, was a wealthy merchant famous for his generosity in the path of Allah."
+ },
+ {
+  "question": "About how many Quraysh soldiers came to fight at Badr?",
+  "old": "The Muslims were outnumbered about three to one.",
+  "new": "About 1,000 Quraysh soldiers came to Badr, against 313 Muslims, so the Muslims were outnumbered about three to one."
+ },
+ {
+  "question": "The Battle of Hunain was fought against the tribe of:",
+  "old": "It took place soon after the Conquest of Makkah.",
+  "new": "The Battle of Hunain was fought against the Hawazin and Thaqif tribes, soon after the Conquest of Makkah in 8 AH."
+ },
+ {
+  "question": "Who founded the Ghaznavid dynasty?",
+  "old": "The Ghaznavid dynasty was founded by Sabuktigin.",
+  "new": "Sabuktigin, a Turkish slave-commander, founded the Ghaznavid dynasty in 977. His son was Mahmud of Ghazni."
+ },
+ {
+  "question": "Which dynasty or state was founded by Sabuktigin?",
+  "old": "The Ghaznavid dynasty was founded by Sabuktigin.",
+  "new": "Sabuktigin founded the Ghaznavid dynasty; his son was Mahmud of Ghazni."
+ },
+ {
+  "question": "What is the position of Safar in the Islamic (Hijri) calendar?",
+  "old": "Safar is the Second month of the Hijri calendar.",
+  "new": "Safar is the second month of the Islamic (Hijri) calendar, after Muharram."
+ },
+ {
+  "question": "Which is the Second month of the Islamic calendar?",
+  "old": "Safar is the Second month of the Hijri calendar.",
+  "new": "Safar is the second month of the Hijri calendar, coming after Muharram."
+ },
+ {
+  "question": "Udhiyah (Qurbani) is performed on:",
+  "old": "It recalls the sacrifice of Hazrat Ibrahim (AS).",
+  "new": "Udhiyah (Qurbani) is performed on Eid-ul-Adha and the days after it. It recalls the sacrifice of Hazrat Ibrahim (AS)."
+ },
+ {
+  "question": "A \"Sunan\" collection of hadith is mainly made up of:",
+  "old": "Abu Dawud, Nasa'i and Ibn Majah are Sunan works.",
+  "new": "A Sunan collection is made up mainly of legal hadith arranged by fiqh chapters. Abu Dawud, Nasa'i and Ibn Majah are Sunan works."
+ },
+ {
+  "question": "Which of these is one of the major signs before the Day of Judgment?",
+  "old": "After it, repentance will no longer be accepted.",
+  "new": "The sun rising from the west is one of the major signs before the Day of Judgment. After it, repentance will no longer be accepted."
+ },
+ {
+  "question": "What happened when Hazrat Musa (AS) struck the sea with his staff?",
+  "old": "Pharaoh and his army drowned when they followed.",
+  "new": "When Hazrat Musa (AS) struck the sea with his staff, it parted and made a dry path. Pharaoh and his army drowned when they followed."
+ },
+ {
+  "question": "In which year did the caliphate of Hazrat Ali (RA) end?",
+  "old": "The caliphate of Hazrat Ali (RA) ended in 40 AH.",
+  "new": "Hazrat Ali's (RA) caliphate ended in 40 AH, when he was martyred in Kufa."
+ },
+ {
+  "question": "Whose caliphate ended in 40 AH?",
+  "old": "The caliphate of Hazrat Ali (RA) ended in 40 AH.",
+  "new": "Hazrat Ali's (RA) caliphate ended in 40 AH with his martyrdom in Kufa."
+ },
+ {
+  "question": "In which year of prophethood did Hazrat Umar (RA) accept Islam?",
+  "old": "His acceptance greatly strengthened the Muslims.",
+  "new": "Hazrat Umar (RA) accepted Islam in the 6th year of prophethood. His acceptance greatly strengthened the Muslims."
+ },
+ {
+  "question": "Masjid an-Nabawi was first expanded after the Prophet's (PBUH) time by:",
+  "old": "Hazrat Uthman (RA) expanded it again with stone.",
+  "new": "Hazrat Umar (RA) first expanded Masjid an-Nabawi after the Prophet's (PBUH) time. Hazrat Uthman (RA) expanded it again with stone."
+ },
+ {
+  "question": "Who carried the Muslim flag at Uhud and was martyred there?",
+  "old": "He had been the first envoy of Islam to Madinah.",
+  "new": "Hazrat Mus'ab bin Umair (RA) carried the Muslim flag at Uhud and was martyred there. He had been the first envoy of Islam to Madinah."
+ },
+ {
+  "question": "How many Ghazwat (expeditions led by the Prophet (PBUH) himself) are commonly counted?",
+  "old": "Actual fighting took place in only some of them.",
+  "new": "About 27 Ghazwat (expeditions led by the Holy Prophet (PBUH) himself) are commonly counted; actual fighting took place in only some."
+ },
+ {
+  "question": "Which companion was captured after the incident of Raji' and martyred in Makkah, praying two rak'ahs before his death?",
+  "old": "He began the Sunnah of praying before execution.",
+  "new": "Hazrat Khubaib bin Adi (RA) was captured after the incident of Raji' and martyred in Makkah. He began the Sunnah of praying two rak'ahs before execution."
+ },
+ {
+  "question": "The Seljuk Turks entered Baghdad and took control from the Buyids in 1055 under:",
+  "old": "The Abbasid caliph gave him the title of Sultan.",
+  "new": "Tughril Beg led the Seljuk Turks into Baghdad in 1055, taking control from the Buyids. The Abbasid caliph gave him the title of Sultan."
+ },
+ {
+  "question": "Which city became the first capital of the Ottomans after its capture in 1326?",
+  "old": "Edirne later became the capital before Istanbul.",
+  "new": "Bursa became the first Ottoman capital after its capture in 1326. Edirne later became the capital before Istanbul."
+ },
+ {
+  "question": "The Umayyad dynasty takes its name from:",
+  "old": "The Abbasids were named after Hazrat Abbas (RA).",
+  "new": "The Umayyad dynasty is named after Umayyah bin Abd Shams, an ancestor of the family. The Abbasids were named after Hazrat Abbas (RA)."
+ },
+ {
+  "question": "Sound waves in air are:",
+  "old": "Particles vibrate along the direction of travel.",
+  "new": "Sound waves in air are longitudinal: the particles vibrate back and forth along the direction the wave travels."
+ },
+ {
+  "question": "The earth wire in a plug is used for:",
+  "old": "It carries leakage current safely to the ground.",
+  "new": "The earth wire in a plug is a safety feature: it carries leakage current safely to the ground, protecting against electric shock."
+ },
+ {
+  "question": "The core of an electromagnet is usually made of:",
+  "old": "Soft iron is easily magnetised and demagnetised.",
+  "new": "The core of an electromagnet is usually soft iron, because it is easily magnetised and loses its magnetism when the current stops."
+ },
+ {
+  "question": "What is the chemical name of \"Washing soda\"?",
+  "old": "Washing soda is Sodium carbonate (Na₂CO₃·10H₂O).",
+  "new": "Washing soda is sodium carbonate (Na₂CO₃·10H₂O). It is used for cleaning and softening hard water."
+ },
+ {
+  "question": "Which substance is commonly known by the chemical name Sodium carbonate (Na₂CO₃·10H₂O)?",
+  "old": "Washing soda is Sodium carbonate (Na₂CO₃·10H₂O).",
+  "new": "Sodium carbonate (Na₂CO₃·10H₂O) is commonly called washing soda, used to soften water and clean."
+ },
+ {
+  "question": "What is the scientific name of the Lion?",
+  "old": "The scientific name of the Lion is Panthera leo.",
+  "new": "The scientific name of the lion is Panthera leo. The genus Panthera also includes tigers and leopards."
+ },
+ {
+  "question": "Which organism has the scientific name \"Panthera leo\"?",
+  "old": "The scientific name of the Lion is Panthera leo.",
+  "new": "Panthera leo is the scientific name of the lion; Panthera is the genus of big cats."
+ },
+ {
+  "question": "What is the scientific name of the Rice?",
+  "old": "The scientific name of the Rice is Oryza sativa.",
+  "new": "The scientific name of rice is Oryza sativa. Rice is a major Kharif crop in Pakistan."
+ },
+ {
+  "question": "Which organism has the scientific name \"Oryza sativa\"?",
+  "old": "The scientific name of the Rice is Oryza sativa.",
+  "new": "Oryza sativa is the scientific name of rice, a major crop in Pakistan."
+ },
+ {
+  "question": "What is the scientific name of the Onion?",
+  "old": "The scientific name of the Onion is Allium cepa.",
+  "new": "The scientific name of the onion is Allium cepa. Garlic belongs to the same genus, Allium."
+ },
+ {
+  "question": "Which organism has the scientific name \"Allium cepa\"?",
+  "old": "The scientific name of the Onion is Allium cepa.",
+  "new": "Allium cepa is the scientific name of the onion; garlic is in the same genus."
+ },
+ {
+  "question": "What is the scientific name of the Pea?",
+  "old": "The scientific name of the Pea is Pisum sativum.",
+  "new": "The scientific name of the pea is Pisum sativum. Mendel used peas in his experiments on inheritance."
+ },
+ {
+  "question": "Which organism has the scientific name \"Pisum sativum\"?",
+  "old": "The scientific name of the Pea is Pisum sativum.",
+  "new": "Pisum sativum is the scientific name of the pea, the plant Mendel used to study inheritance."
+ },
+ {
+  "question": "Root hairs absorb water from the soil by:",
+  "old": "Water moves into the more concentrated cell sap.",
+  "new": "Root hairs absorb water by osmosis: water moves from the soil into the more concentrated cell sap."
+ },
+ {
+  "question": "What is the main function of the lungs?",
+  "old": "The lungs: exchanging oxygen and carbon dioxide.",
+  "new": "The lungs exchange gases: oxygen passes into the blood and carbon dioxide passes out, through millions of tiny air sacs (alveoli)."
+ },
+ {
+  "question": "Which organ is mainly responsible for exchanging oxygen and carbon dioxide?",
+  "old": "The lungs: exchanging oxygen and carbon dioxide.",
+  "new": "The lungs exchange oxygen and carbon dioxide through tiny air sacs called alveoli."
+ },
+ {
+  "question": "What is the chemical name of Vitamin C?",
+  "old": "The chemical name of Vitamin C is Ascorbic acid.",
+  "new": "The chemical name of vitamin C is ascorbic acid. Its lack causes scurvy."
+ },
+ {
+  "question": "Which vitamin is chemically known as Ascorbic acid?",
+  "old": "The chemical name of Vitamin C is Ascorbic acid.",
+  "new": "Ascorbic acid is the chemical name of vitamin C; its lack causes scurvy."
+ },
+ {
+  "question": "What is the chemical name of Vitamin K?",
+  "old": "The chemical name of Vitamin K is Phylloquinone.",
+  "new": "The chemical name of vitamin K is phylloquinone. It is needed for blood clotting."
+ },
+ {
+  "question": "Which vitamin is chemically known as Phylloquinone?",
+  "old": "The chemical name of Vitamin K is Phylloquinone.",
+  "new": "Phylloquinone is the chemical name of vitamin K, needed for blood clotting."
+ },
+ {
+  "question": "Who discovered oxygen, publishing it in 1774?",
+  "old": "oxygen, publishing it in 1774: Joseph Priestley.",
+  "new": "Joseph Priestley discovered oxygen and published it in 1774. Scheele had found it independently, and Lavoisier named it."
+ },
+ {
+  "question": "What is Joseph Priestley best known for discovering?",
+  "old": "oxygen, publishing it in 1774: Joseph Priestley.",
+  "new": "Joseph Priestley is best known for discovering oxygen, which he published in 1774."
+ },
+ {
+  "question": "What is measured with the instrument called a/an \"Lactometer\"?",
+  "old": "Lactometer — measures: Purity (density) of milk.",
+  "new": "A lactometer measures the purity (density) of milk. Adding water lowers the density, so it shows if milk has been diluted."
+ },
+ {
+  "question": "Which instrument is used to measure this: Purity (density) of milk?",
+  "old": "Lactometer — measures: Purity (density) of milk.",
+  "new": "A lactometer tests the purity of milk by measuring its density. Watered-down milk is less dense, so the lactometer sinks further."
+ },
+ {
+  "question": "What does the SI prefix \"micro (µ)\" stand for?",
+  "old": "The prefix micro (µ) means 10⁻⁶ (one millionth).",
+  "new": "The SI prefix micro (µ) means 10⁻⁶, one millionth. A micrometre is a millionth of a metre."
+ },
+ {
+  "question": "Which SI prefix stands for 10⁻⁶ (one millionth)?",
+  "old": "The prefix micro (µ) means 10⁻⁶ (one millionth).",
+  "new": "Micro (µ) stands for 10⁻⁶ (one millionth), as in microgram or micrometre."
+ },
+ {
+  "question": "A piece of rock from space that reaches the Earth's surface is called a:",
+  "old": "Most meteors burn up before reaching the ground.",
+  "new": "A meteorite is a piece of rock from space that reaches the Earth's surface. Most meteors burn up before reaching the ground."
+ },
+ {
+  "question": "Which description fits the Troposphere?",
+  "old": "Troposphere: Lowest layer, where weather occurs.",
+  "new": "The troposphere is the lowest layer of the atmosphere, where weather occurs. It extends to about 8–15 km."
+ },
+ {
+  "question": "Which layer of the atmosphere is described as: Lowest layer, where weather occurs?",
+  "old": "Troposphere: Lowest layer, where weather occurs.",
+  "new": "The troposphere is the lowest layer, where clouds, rain and weather occur."
+ },
+ {
+  "question": "Which harmful effect is mainly caused by Cadmium in waste water?",
+  "old": "Cadmium in waste water causes Itai-itai disease.",
+  "new": "Cadmium in waste water causes itai-itai disease, first seen in Japan, which makes bones soft and painful."
+ },
+ {
+  "question": "Which pollutant is mainly responsible for this problem: Itai-itai disease?",
+  "old": "Cadmium in waste water causes Itai-itai disease.",
+  "new": "Itai-itai disease is caused by cadmium in waste water; it weakens bones."
+ },
+ {
+  "question": "At COP27 in 2022, countries agreed to set up a fund for:",
+  "old": "Pakistan, hit by the 2022 floods, pushed for it.",
+  "new": "At COP27 in 2022, countries agreed to set up a fund for loss and damage suffered by climate-vulnerable countries. Pakistan, hit by the 2022 floods, pushed for it."
+ },
+ {
+  "question": "Why should water not be used on an electrical fire?",
+  "old": "Switch off the power and use a CO₂ extinguisher.",
+  "new": "Water must not be used on an electrical fire because it conducts electricity and can cause a shock. Switch off the power and use a CO₂ extinguisher."
+ },
+ {
+  "question": "Who showed with a prism that white light is a mixture of colours?",
+  "old": "He also recombined the colours into white light.",
+  "new": "Isaac Newton used a prism to show that white light is a mixture of colours, and then recombined them into white light."
+ },
+ {
+  "question": "A neutron star is:",
+  "old": "A teaspoon of it would weigh millions of tonnes.",
+  "new": "A neutron star is the very dense collapsed core of a massive star after a supernova. A teaspoon of it would weigh millions of tonnes."
+ },
+ {
+  "question": "What is the capital of Serbia?",
+  "old": "Belgrade stands where the Sava meets the Danube.",
+  "new": "Belgrade is the capital of Serbia. It stands where the Sava River meets the Danube."
+ },
+ {
+  "question": "Who is known as \"Mohsin-e-Pakistan\" for his work on the nuclear programme?",
+  "old": "Dr. A. Q. Khan led uranium enrichment at Kahuta.",
+  "new": "Dr. Abdul Qadeer Khan is called \"Mohsin-e-Pakistan\" for leading uranium enrichment at Kahuta in Pakistan's nuclear programme."
+ },
+ {
+  "question": "Who wrote \"The Metamorphosis\", in which a man wakes up as an insect?",
+  "old": "Franz Kafka published The Metamorphosis in 1915.",
+  "new": "Franz Kafka wrote \"The Metamorphosis\" (1915), in which Gregor Samsa wakes up transformed into a giant insect."
+ },
+ {
+  "question": "What is the capital of Papua New Guinea?",
+  "old": "Port Moresby is the capital of Papua New Guinea.",
+  "new": "Port Moresby is the capital of Papua New Guinea, on the south-east coast of the island of New Guinea."
+ },
+ {
+  "question": "Choose the correct indirect speech: The teacher said to the boy, \"Sit down.\"",
+  "old": "Commands: ordered/told + object + to-infinitive.",
+  "new": "Commands become ordered/told + object + to-infinitive in indirect speech: The teacher ordered the boy to sit down."
+ },
+ {
+  "question": "Fill in the blank: Ali and his brother ___ in the same school.",
+  "old": "Two subjects joined by \"and\" take a plural verb.",
+  "new": "Two subjects joined by \"and\" take a plural verb: Ali and his brother study in the same school."
+ },
+ {
+  "question": "On which night were the five daily prayers made obligatory?",
+  "old": "The five prayers were ordained during the Miraj.",
+  "new": "The five daily prayers were made obligatory on the night of Isra and Miraj, about a year before the Hijrah."
+ },
+ {
+  "question": "Hazrat Umar (RA) was caliph from:",
+  "old": "His caliphate lasted about ten and a half years.",
+  "new": "Hazrat Umar (RA) was caliph from 634 to 644 CE, about ten and a half years."
+ },
+ {
+  "question": "Hazrat Khadijah (RA) is buried in which graveyard of Makkah?",
+  "old": "Jannat-ul-Mu'alla is the old cemetery of Makkah.",
+  "new": "Hazrat Khadijah (RA) is buried in Jannat-ul-Mu'alla, the old graveyard of Makkah."
+ },
+ {
+  "question": "The University of Al-Qarawiyyin in Fez, Morocco, often called the world's oldest existing university, was founded by:",
+  "old": "She founded it as a mosque and school in 859 CE.",
+  "new": "Fatimah al-Fihri founded the University of Al-Qarawiyyin in Fez as a mosque and school in 859 CE."
+ },
+ {
+  "question": "The founder of the Hanbali school, Imam Ahmad bin Hanbal, lived in:",
+  "old": "He was imprisoned in the Mihnah for his beliefs.",
+  "new": "Imam Ahmad bin Hanbal, founder of the Hanbali school, lived in Baghdad. He was imprisoned in the Mihnah for his beliefs."
+ },
+ {
+  "question": "Which Schedule of the Constitution contains the Federal Legislative List?",
+  "old": "The Third Schedule contains the oaths of office.",
+  "new": "The Fourth Schedule of the Constitution contains the Federal Legislative List. The Third Schedule contains the oaths of office."
+ },
+ {
+  "question": "Pakistan's first motorway, the M-2 between Lahore and Islamabad, opened in:",
+  "old": "It was built by the South Korean company Daewoo.",
+  "new": "Pakistan's first motorway, the M-2 between Lahore and Islamabad, opened in 1997. It was built by the South Korean company Daewoo."
+ },
+ {
+  "question": "In July 1947, the people of NWFP chose to join Pakistan through a:",
+  "old": "The Khudai Khidmatgars boycotted the referendum.",
+  "new": "In July 1947 the people of NWFP chose to join Pakistan through a referendum. The Khudai Khidmatgars boycotted it."
+ },
+ {
+  "question": "Silver jewellery turns black over time because of a coating of:",
+  "old": "Silver reacts with sulphur compounds in the air.",
+  "new": "Silver turns black because it reacts with sulphur compounds in the air, forming a coating of silver sulphide (tarnish)."
+ },
+ {
+  "question": "Goosebumps appear when we are cold because tiny muscles:",
+  "old": "In furry animals this traps a layer of warm air.",
+  "new": "When we are cold, tiny muscles pull our body hairs upright, causing goosebumps. In furry animals this traps a layer of warm air."
+ },
+ {
+  "question": "Tetanus enters the body mainly through:",
+  "old": "A tetanus injection is given after dirty wounds.",
+  "new": "Tetanus bacteria enter the body mainly through deep cuts or wounds contaminated with soil. A tetanus injection is given after dirty wounds."
+ },
+ {
+  "question": "Popcorn pops because:",
+  "old": "The pressure of the steam breaks the hard shell.",
+  "new": "Popcorn pops because water inside the kernel turns to steam when heated, and the pressure bursts the hard shell."
+ },
+ {
+  "question": "For an adult who is choking and cannot breathe, first aiders give back blows and then:",
+  "old": "The thrusts push air up to force out the object.",
+  "new": "For a choking adult, first aiders give back blows and then abdominal thrusts (the Heimlich manoeuvre), which push air up to force out the object."
+ },
+ {
+  "question": "Fill in the blank: Each of the students ___ given a new book.",
+  "old": "\"Each\" is singular, so it takes a singular verb.",
+  "new": "\"Each\" is singular, so it takes a singular verb: Each of the students was given a new book."
+ },
+ {
+  "question": "In which year of the Hijri calendar was Makkah conquered?",
+  "old": "Makkah was conquered peacefully in Ramadan, 8 AH.",
+  "new": "Makkah was conquered in Ramadan, 8 AH (630 CE), almost without fighting. The Holy Prophet (PBUH) forgave his former enemies."
+ },
+ {
+  "question": "Choose the correct preposition: \"I prefer tea ___ coffee.\"",
+  "old": "\"Prefer\" takes \"to\", not \"than\": \"prefer A to B\".",
+  "new": "\"Prefer\" takes \"to\", not \"than\": I prefer tea to coffee. The pattern is \"prefer A to B\"."
+ },
+ {
+  "question": "Choose the correct form of the sentence: \"She is more cleverer than her sister.\"",
+  "old": "Do not use a double comparative (\"more\" + \"-er\").",
+  "new": "Do not use a double comparative (\"more\" + \"-er\"): She is cleverer than her sister."
+ },
+ {
+  "question": "Fill in the blank: \"You can have ___ tea or coffee.\"",
+  "old": "\"Either … or\" offers a choice between two things.",
+  "new": "\"Either … or\" offers a choice between two things: You can have either tea or coffee."
+ },
+ {
+  "question": "Fill in the blank: \"She is the girl ___ won the prize.\"",
+  "old": "\"Who\" is the subject relative pronoun for people.",
+  "new": "\"Who\" is the subject relative pronoun for people: She is the girl who won the prize."
+ },
+ {
+  "question": "\"Childhood\" is an example of which kind of noun?",
+  "old": "It names a state or period, not a physical thing.",
+  "new": "\"Childhood\" is an abstract noun: it names a state or period, not a physical thing."
+ },
+ {
+  "question": "What is the masculine of \"duck\"?",
+  "old": "A male duck is a drake. A gander is a male goose.",
+  "new": "The masculine of \"duck\" is \"drake\". Similarly, a male goose is a gander and a male hen is a cock."
+ },
+ {
+  "question": "What is the comparative of \"beautiful\"?",
+  "old": "Long adjectives form the comparative with \"more\".",
+  "new": "Long adjectives form the comparative with \"more\": beautiful → more beautiful."
+ },
+ {
+  "question": "Complete the analogy: Hexagon : Six :: Pentagon : ?",
+  "old": "A hexagon has six sides, and a pentagon has five.",
+  "new": "A hexagon has six sides; in the same way, a pentagon has five. The relationship is shape to number of sides."
+ },
+ {
+  "question": "Complete the analogy: Snake : Reptile :: Frog : ?",
+  "old": "A snake is a reptile, and a frog is an amphibian.",
+  "new": "A snake belongs to the reptile class; in the same way, a frog belongs to the amphibian class."
+ },
+ {
+  "question": "A cube painted on all faces is cut into 27 equal smaller cubes. How many small cubes have three painted faces?",
+  "old": "Only the 8 corner cubes have three painted faces.",
+  "new": "Only the 8 corner cubes have three painted faces, because a cube has 8 corners."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nA survey of school pupils found that those who read for pleasure for at least twenty minutes a day had larger vocabularies than those who did not, even when family income was taken into account. The researchers cautioned that the survey showed a link, not proof that reading causes the difference; children with good vocabularies may simply enjoy reading more. Still, they argued, encouraging daily reading carries little cost and possibly great benefit.\n\nThe phrase \"taken into account\" most nearly means:",
+  "old": "To take something into account is to consider it.",
+  "new": "\"Taken into account\" most nearly means considered: the researchers had to consider other factors before drawing conclusions."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nA farmer once found that his donkey had fallen into a dry well. Deciding the animal was too old to be worth rescuing, he began to fill the well with earth. At first the donkey cried, but soon it fell silent. Each time a load of earth landed on its back, the donkey shook it off and stepped up onto it. Before long, it had climbed out of the well and trotted away.\n\nThe word \"trotted\" means:",
+  "old": "To trot is to move at a pace faster than walking.",
+  "new": "\"Trotted\" means moved at a brisk pace, faster than walking but slower than running, as horses and donkeys do."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nScientists have found that sleep plays an important role in memory. During deep sleep, the brain appears to replay and strengthen the information learned during the day. Students who stay up all night before an exam may therefore be undermining the very learning they are trying to secure. A regular study schedule, combined with enough sleep, tends to produce better results than last-minute cramming.\n\nWhat is the main point of the passage?",
+  "old": "The passage explains how sleep supports learning.",
+  "new": "The main point of the passage is that sleep helps to strengthen memory and supports learning."
+ },
+ {
+  "question": "Read the passage and answer the question.\n\nScientists have found that sleep plays an important role in memory. During deep sleep, the brain appears to replay and strengthen the information learned during the day. Students who stay up all night before an exam may therefore be undermining the very learning they are trying to secure. A regular study schedule, combined with enough sleep, tends to produce better results than last-minute cramming.\n\nThe word \"undermining\" most nearly means:",
+  "old": "To undermine something is to weaken it gradually.",
+  "new": "\"Undermining\" most nearly means weakening something gradually, often without it being noticed at first."
+ },
+ {
+  "question": "Which country is the world's largest archipelago (a nation made of islands)?",
+  "old": "Indonesia is made up of more than 17,000 islands.",
+  "new": "Indonesia is the world's largest archipelago nation, made up of more than 17,000 islands."
+ },
+ {
+  "question": "The Battle of Hastings, which began the Norman conquest of England, was fought in:",
+  "old": "William of Normandy defeated King Harold in 1066.",
+  "new": "The Battle of Hastings was fought in 1066. William of Normandy defeated King Harold and began the Norman conquest of England."
+ },
+ {
+  "question": "In which year did Constantinople fall to the Ottomans?",
+  "old": "Sultan Mehmed II captured Constantinople in 1453.",
+  "new": "Constantinople fell to the Ottomans in 1453, when Sultan Mehmed II captured it, ending the Byzantine Empire."
+ }
+]
