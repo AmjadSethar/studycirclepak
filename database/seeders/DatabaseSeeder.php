@@ -222,5 +222,6 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_11_001500_expand_short_explanations_batch_6.php'))->up();
         (require database_path('migrations/2026_12_11_001600_expand_short_explanations_batch_7.php'))->up();
         (require database_path('migrations/2026_12_11_001700_expand_short_explanations_batch_8.php'))->up();
+        (require database_path('migrations/2026_12_11_001800_expand_short_explanations_batch_9.php'))->up();
     }
 }

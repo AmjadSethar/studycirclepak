@@ -207,6 +207,18 @@ class CommissionExamsTest extends TestCase
         }
     }
 
+    public function test_the_ninth_batch_of_explanations_was_expanded(): void
+    {
+        $question = Question::approved()->where('text', 'Who wrote "Things Fall Apart"?')->firstOrFail();
+        $this->assertStringContainsString('Igbo society', $question->explanation);
+
+        $items = json_decode(file_get_contents(database_path('seeders/data/explanations/explanations-9.json')), true);
+        $this->assertCount(520, $items);
+        foreach ($items as $item) {
+            $this->assertGreaterThan(mb_strlen($item['old']), mb_strlen($item['new']), $item['question']);
+        }
+    }
+
     public function test_voltmeter_explanations_show_the_real_meter_current(): void
     {
         $this->assertFalse(Question::where('explanation', 'like', '%÷ 0 −%')->exists());
