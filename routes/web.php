@@ -38,6 +38,7 @@ Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::post('/contact', [PageController::class, 'sendContact'])->middleware('throttle:5,10')->name('contact.send');
 Route::get('/faq', [PageController::class, 'faq'])->name('faq');
 Route::get('/law-preparation', [PageController::class, 'law'])->name('law');
+Route::get('/hat-preparation', [PageController::class, 'hat'])->name('hat');
 Route::get('/privacy', [PageController::class, 'privacy'])->name('privacy');
 Route::get('/terms', [PageController::class, 'terms'])->name('terms');
 

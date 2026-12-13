@@ -63,6 +63,20 @@ class PageController extends Controller
         ]);
     }
 
+    /** HAT (HEC Aptitude Test) preparation hub, for MS/MPhil and PhD admission. */
+    public function hat()
+    {
+        $exam = \App\Models\Exam::where('slug', 'hat')->first();
+
+        return view('public.hat', [
+            'exam' => $exam,
+            'tests' => $exam
+                ? \App\Models\PracticeTest::with('category')->where('exam_id', $exam->id)
+                    ->orderByRaw("kind = 'Mock' desc")->orderBy('slug')->get()
+                : collect(),
+        ]);
+    }
+
     public function faq()
     {
         return view('public.faq');

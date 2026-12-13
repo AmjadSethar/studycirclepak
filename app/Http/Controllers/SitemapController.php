@@ -73,7 +73,7 @@ class SitemapController extends Controller
     private function pageUrls(): array
     {
         $urls = [[route('home'), null, '1.0']];
-        foreach (['mcqs', 'categories', 'quizzes', 'practice-tests', 'mock-tests', 'assessments', 'jobs', 'leaderboard', 'law', 'practice', 'about', 'contact', 'faq', 'privacy', 'terms'] as $name) {
+        foreach (['mcqs', 'categories', 'quizzes', 'practice-tests', 'mock-tests', 'assessments', 'jobs', 'leaderboard', 'law', 'hat', 'practice', 'about', 'contact', 'faq', 'privacy', 'terms'] as $name) {
             $urls[] = [route($name), null, in_array($name, ['mcqs', 'categories', 'quizzes', 'practice-tests', 'mock-tests'], true) ? '0.9' : '0.5'];
         }
         foreach (Category::orderBy('name')->get() as $category) {
