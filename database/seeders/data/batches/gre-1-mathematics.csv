@@ -1,0 +1,122 @@
+question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,subject,topic,difficulty,source,year,tags,status
+"Compare Quantity A and Quantity B.
+Given: x > 0
+Quantity A: x ÷ (x + 1)
+Quantity B: 1",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"For any positive x the denominator x + 1 is larger than the numerator x, so the fraction is always less than 1.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 3⁴
+Quantity B: 4³",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"3⁴ = 81 and 4³ = 64, so Quantity A is greater.",mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: x² = 16
+Quantity A: x
+Quantity B: 4",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,D,x could be 4 (equal) or −4 (Quantity B greater). Remember that a square has two roots.,mathematics,Quadratic Equations,Quadratic Equations,Medium,StudyCirclePak Team,2026,quadratic-equations|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 0.3 × 0.3
+Quantity B: 0.3",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"0.3 × 0.3 = 0.09, which is less than 0.3. Multiplying by a number between 0 and 1 makes a positive number smaller.",mathematics,Simplification and Approximation,Simplification and Approximation,Easy,StudyCirclePak Team,2026,simplification-and-approximation|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: n is an integer greater than 1
+Quantity A: n²
+Quantity B: 2n",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,D,"If n = 2, both are 4 (equal). If n = 3, n² = 9 and 2n = 6 (A greater). Different values give different answers.",mathematics,Problems on Numbers,Problems on Numbers,Hard,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The average of 13, 17 and 21
+Quantity B: 17",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,(13 + 17 + 21) ÷ 3 = 51 ÷ 3 = 17. Evenly spaced numbers average to the middle one.,mathematics,Average,Average,Easy,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 25% of 80
+Quantity B: 80% of 25",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"Both equal 20, because x% of y always equals y% of x.",mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: x < 0
+Quantity A: x³
+Quantity B: x²",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"A negative number cubed is negative, while its square is positive, so Quantity B is always greater.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: A circle has radius 3
+Quantity A: The circumference of the circle
+Quantity B: 18",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"Circumference = 2πr = 6π ≈ 18.85, which is greater than 18.",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: √50
+Quantity B: 7",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"7² = 49 is less than 50, so √50 is slightly more than 7 (about 7.07).",mathematics,Simplification and Approximation,Simplification and Approximation,Medium,StudyCirclePak Team,2026,simplification-and-approximation|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: 0 < x < 1
+Quantity A: x
+Quantity B: √x",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"For numbers between 0 and 1, the square root is larger than the number: for example √0.25 = 0.5.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The number of prime numbers between 10 and 20
+Quantity B: 4",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"The primes between 10 and 20 are 11, 13, 17 and 19, which makes four.",mathematics,Problems on Numbers,Problems on Numbers,Easy,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: Two angles of a triangle measure 50° and 60°
+Quantity A: The third angle
+Quantity B: 70°",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"The angles of a triangle add up to 180°, so the third is 180° − 50° − 60° = 70°.",mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: a + b = 10 and a − b = 4
+Quantity A: a
+Quantity B: 7",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"Adding the equations gives 2a = 14, so a = 7 (and b = 3).",mathematics,Simple Equations,Simple Equations,Medium,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: (−1)¹⁰¹
+Quantity B: (−1)¹⁰⁰",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"−1 raised to an odd power is −1 and to an even power is 1, so Quantity B is greater.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: A price rises by 10% and then by another 10%
+Quantity A: The total percentage increase
+Quantity B: 20%",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"1.1 × 1.1 = 1.21, a 21% rise: the second 10% is taken on the already-raised price.",mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: x > y > 0
+Quantity A: 1 ÷ x
+Quantity B: 1 ÷ y",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"For positive numbers, the larger the denominator the smaller the fraction, so 1/x < 1/y.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 1/3 + 1/4
+Quantity B: 2/7",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"1/3 + 1/4 = 7/12 ≈ 0.58, much more than 2/7 ≈ 0.29. Fractions are not added by adding tops and bottoms.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: A rectangle has an area of 24
+Quantity A: The perimeter of the rectangle
+Quantity B: 20",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,D,"A 4 × 6 rectangle has perimeter 20 (equal), but a 2 × 12 rectangle has perimeter 28 (A greater). The area alone does not fix the perimeter.",mathematics,Areas,Areas,Hard,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: A fair coin is tossed twice
+Quantity A: The probability of getting two heads
+Quantity B: 1/3",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"P(two heads) = 1/2 × 1/2 = 1/4, which is less than 1/3.",mathematics,Probability,Probability,Medium,StudyCirclePak Team,2026,probability|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 2¹⁰
+Quantity B: 1,000",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"2¹⁰ = 1,024, which is greater than 1,000.",mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The remainder when 47 is divided by 5
+Quantity B: The remainder when 52 is divided by 7",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,"47 = 9 × 5 + 2, remainder 2. 52 = 7 × 7 + 3, remainder 3.",mathematics,Problems on Numbers,Problems on Numbers,Medium,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Given: xy = 0
+Quantity A: x
+Quantity B: y",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,D,"xy = 0 only tells us that x or y (or both) is zero. The other could be any number, positive or negative.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 40% of 30
+Quantity B: 30% of 50",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,B,40% of 30 = 12 and 30% of 50 = 15.,mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The time, in hours, to travel 150 km at 60 km/h
+Quantity B: 2.5",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,Time = distance ÷ speed = 150 ÷ 60 = 2.5 hours.,mathematics,Time and Distance,Time and Distance,Easy,StudyCirclePak Team,2026,time-and-distance|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"If 5x + 3 = 2x + 18, what is the value of x²?",36,25,15,5,B,"5x − 2x = 18 − 3, so 3x = 15 and x = 5. The question asks for x², which is 25.",mathematics,Simple Equations,Simple Equations,Easy,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"After a 25% discount, a jacket costs $120. What was its original price?",$160,$145,$96,$150,A,$120 is 75% of the original price: 120 ÷ 0.75 = $160. Adding 25% of 120 ($150) is the classic mistake.,mathematics,Discount,Discount,Medium,StudyCirclePak Team,2026,discount|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+The ratio of boys to girls in a class of 40 is 3 : 5. How many more girls than boys are there?,10,15,8,25,A,"Each of the 8 parts is 40 ÷ 8 = 5 students, so there are 15 boys and 25 girls: 10 more girls.",mathematics,Ratio and Proportion,Ratio and Proportion,Easy,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+What is the sum of all the integers from 1 to 50?,"2,550","1,275","1,225","1,250",B,"Sum = n(n + 1) ÷ 2 = 50 × 51 ÷ 2 = 1,275.",mathematics,Problems on Numbers,Problems on Numbers,Medium,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"A car travels 180 miles on 6 gallons of fuel. At the same rate, how many gallons does it need for 300 miles?",10,8,12,9,A,"The car does 180 ÷ 6 = 30 miles per gallon, so 300 miles needs 300 ÷ 30 = 10 gallons.",mathematics,Ratio and Proportion,Ratio and Proportion,Easy,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"If the average of 4, 8, x and 12 is 9, what is x?",11,14,10,12,D,"The four numbers must total 4 × 9 = 36. 4 + 8 + 12 = 24, so x = 12.",mathematics,Average,Average,Easy,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+How many positive divisors does 36 have?,8,6,12,9,D,"The divisors are 1, 2, 3, 4, 6, 9, 12, 18 and 36. (36 = 2² × 3², so (2 + 1)(2 + 1) = 9.)",mathematics,Problems on Numbers,Problems on Numbers,Medium,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"If 2^(x + 1) = 32, what is x?",3,4,16,5,B,"32 = 2⁵, so x + 1 = 5 and x = 4.",mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"One printer prints 40 pages a minute and another prints 60 pages a minute. Working together, how long do they take to print 1,000 pages?",8 minutes,12.5 minutes,25 minutes,10 minutes,D,"Together they print 100 pages a minute, so 1,000 pages take 10 minutes.",mathematics,Time and Work,Time and Work,Easy,StudyCirclePak Team,2026,time-and-work|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"What is the slope of the line passing through (2, 3) and (6, 11)?",1/2,4,2,−2,C,Slope = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2.,mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"The length of a rectangle is twice its width, and its perimeter is 36. What is its area?",81,72,36,64,B,"With width w, the perimeter is 2(w + 2w) = 6w = 36, so w = 6 and the length is 12. Area = 72.",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"When a number is increased by 20%, the result is 90. What is the number?",75,70,108,72,A,The result is 120% of the number: 90 ÷ 1.2 = 75. Subtracting 20% of 90 (giving 72) is a common error.,mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+In how many different orders can 5 people stand in a line for a photograph?,60,25,120,20,C,5! = 5 × 4 × 3 × 2 × 1 = 120.,mathematics,Permutations and Combinations,Permutations and Combinations,Easy,StudyCirclePak Team,2026,permutations-and-combinations|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"If x/y = 3/4 and y = 20, what is x + y?",40,35,15,23,B,"x = 3/4 × 20 = 15, so x + y = 35.",mathematics,Ratio and Proportion,Ratio and Proportion,Easy,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+A circle has an area of 49π. What is its circumference?,28π,7π,14π,49π,C,"πr² = 49π gives r = 7, so the circumference is 2πr = 14π.",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+What is 0.125 written as a fraction in lowest terms?,5/8,1/6,1/12,1/8,D,0.125 = 125/1000 = 1/8.,mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+The average of three consecutive even integers is 24. What is the largest of them?,28,26,24,30,B,"Three consecutive even integers average to the middle one, so they are 22, 24 and 26.",mathematics,Problems on Numbers,Problems on Numbers,Easy,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"Three pens cost as much as two notebooks, and a notebook costs $4.50. What does one pen cost?",$6.75,$1.50,$2.25,$3.00,D,"Two notebooks cost $9.00, which is the price of three pens, so one pen costs $3.00.",mathematics,Ratio and Proportion,Ratio and Proportion,Easy,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"What is the median of 7, 3, 9, 1, 5 and 11?",7,6,5,9,B,"In order: 1, 3, 5, 7, 9, 11. With six numbers the median is the average of the middle two: (5 + 7) ÷ 2 = 6.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"If |x − 3| = 5, what is the product of all possible values of x?",−16,16,−6,6,A,"x − 3 = 5 gives x = 8, and x − 3 = −5 gives x = −2. Their product is −16.",mathematics,Simple Equations,Simple Equations,Hard,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+A right-angled triangle has shorter sides of 5 and 12. What is its perimeter?,17,30,60,29,B,"The hypotenuse is √(25 + 144) = 13, so the perimeter is 5 + 12 + 13 = 30.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"An investment of $500 grows by 10% a year, compounded annually. What is it worth after 3 years?",$660.00,$650.00,$605.00,$665.50,D,500 × 1.1³ = 500 × 1.331 = $665.50. Simple interest would give only $650.,mathematics,Compound Interest,Compound Interest,Medium,StudyCirclePak Team,2026,compound-interest|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"In a school of 600 students, 30% study French, and one-third of those also study Spanish. How many study both languages?",180,200,60,90,C,"30% of 600 is 180 French students, and one-third of 180 is 60.",mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"What is the least common multiple of 8, 12 and 15?",240,360,60,120,D,"8 = 2³, 12 = 2² × 3 and 15 = 3 × 5, so the LCM is 2³ × 3 × 5 = 120.",mathematics,LCM and HCF,LCM and HCF,Medium,StudyCirclePak Team,2026,lcm-and-hcf|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"A company's annual sales (in thousands of dollars) were: 2022: 400; 2023: 500; 2024: 450.
+
+By what percentage did sales increase from 2022 to 2023?",25%,100%,10%,20%,A,The increase is 100 on a base of 400: 100 ÷ 400 = 25%. Dividing by the new value (500) gives the wrong answer of 20%.,mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"A company's annual sales (in thousands of dollars) were: 2022: 400; 2023: 500; 2024: 450.
+
+By what percentage did sales change from 2023 to 2024?",A 5% decrease,A 10% decrease,An 11.1% decrease,A 50% decrease,B,Sales fell by 50 from 500: 50 ÷ 500 = 10%. Percentage change is always measured from the earlier value.,mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre1,Approved
+"A company's annual sales (in thousands of dollars) were: 2022: 400; 2023: 500; 2024: 450.
+
+What were the average annual sales over the three years?",$450 thousand,$425 thousand,$475 thousand,$500 thousand,A,"(400 + 500 + 450) ÷ 3 = 1,350 ÷ 3 = 450 thousand dollars.",mathematics,Average,Average,Easy,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre1,Approved

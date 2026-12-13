@@ -6,8 +6,14 @@
         ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests'), 'xxl'],
         ['Mock Tests', route('mock-tests'), request()->routeIs('mock-tests'), 'xl'],
         ['Jobs & Exams', route('jobs'), request()->routeIs('jobs', 'jobs.show')],
-        ['HAT Prep', route('hat'), request()->routeIs('hat')],
     ];
+    // "Test Prep" menu: the exam preparation guides.
+    $prepLinks = [
+        ['HAT Prep (HEC)', route('hat'), request()->routeIs('hat'), 'mortarboard'],
+        ['GRE Prep', route('gre'), request()->routeIs('gre'), 'globe-americas'],
+        ['LAT & Law-GAT Prep', route('law'), request()->routeIs('law'), 'hammer'],
+    ];
+    $prepActive = collect($prepLinks)->contains(fn ($link) => $link[2]);
     $quickPracticeUrl = route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]);
     $user = auth()->user();
     $caSections = \App\Models\Category::CURRENT_AFFAIRS_SECTIONS;
@@ -35,6 +41,14 @@
                     </div>
                 @endif
             @endforeach
+            <div class="dropdown nav-dropdown">
+                <button type="button" class="nav-pill border-0 bg-transparent dropdown-toggle {{ $prepActive ? 'active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false">Test Prep</button>
+                <div class="dropdown-menu">
+                    @foreach ($prepLinks as [$label, $url, $active, $icon])
+                        <a class="dropdown-item {{ $active ? 'active' : '' }}" href="{{ $url }}"><i class="bi bi-{{ $icon }}"></i> {{ $label }}</a>
+                    @endforeach
+                </div>
+            </div>
         </nav>
 
         <div class="d-flex align-items-center gap-2">
@@ -104,6 +118,9 @@
                         <a href="{{ route('current-affairs', $key) }}" class="menu-link {{ request()->route('section') === $key ? 'active' : '' }}">{{ $sec['name'] }}</a>
                     @endforeach
                 @endif
+            @endforeach
+            @foreach ($prepLinks as [$label, $url, $active])
+                <a href="{{ $url }}" class="menu-link {{ $active ? 'active' : '' }}">{{ $label }}</a>
             @endforeach
             <a href="{{ route('search') }}" class="menu-link {{ request()->routeIs('search') ? 'active' : '' }}">Search</a>
             <a href="{{ route('leaderboard') }}" class="menu-link {{ request()->routeIs('leaderboard') ? 'active' : '' }}">Leaderboard</a>

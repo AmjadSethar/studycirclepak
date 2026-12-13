@@ -39,6 +39,7 @@ Route::post('/contact', [PageController::class, 'sendContact'])->middleware('thr
 Route::get('/faq', [PageController::class, 'faq'])->name('faq');
 Route::get('/law-preparation', [PageController::class, 'law'])->name('law');
 Route::get('/hat-preparation', [PageController::class, 'hat'])->name('hat');
+Route::get('/gre-preparation', [PageController::class, 'gre'])->name('gre');
 Route::get('/privacy', [PageController::class, 'privacy'])->name('privacy');
 Route::get('/terms', [PageController::class, 'terms'])->name('terms');
 

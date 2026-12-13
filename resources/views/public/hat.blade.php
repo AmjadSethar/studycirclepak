@@ -70,7 +70,7 @@
                         </div>
                     </div>
                     <p class="mb-0 small text-slate-600">Speed matters as much as knowledge. Our full-length mocks use the same 100 questions in 120 minutes, so you learn to pace yourself before test day.</p>
-                    <p class="mb-0 small text-slate-600">The HAT is similar in style to the NTS GAT-General. If you are also preparing for GAT, see our <a href="{{ route('jobs.show', 'nts') }}" class="link-brand small">NTS GAT mocks</a>.</p>
+                    <p class="mb-0 small text-slate-600">The HAT is similar in style to the NTS GAT-General. If you are also preparing for GAT, see our <a href="{{ route('jobs.show', 'nts') }}" class="link-brand small">NTS GAT mocks</a>. Applying abroad? See <a href="{{ route('gre') }}" class="link-brand small">GRE preparation</a>.</p>
                 </div>
             </div>
         </div>

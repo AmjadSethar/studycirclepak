@@ -23,6 +23,7 @@
         $guide = match ($exam->slug) {
             'hat' => [route('hat'), 'bi-mortarboard', 'HAT preparation guide', 'HAT categories and section weights, syllabus, practice MCQs and tips for MS/MPhil and PhD admission.'],
             'nts' => [route('hat'), 'bi-mortarboard', 'Applying for MS/MPhil or PhD? Prepare for the HEC HAT', 'The HEC Aptitude Test follows the same verbal, analytical and quantitative format as the NTS GAT. See the HAT categories, mocks and practice MCQs.'],
+            'gre' => [route('gre'), 'bi-globe-americas', 'GRE preparation guide', 'Test format, question types, scoring, timed Verbal and Quantitative mocks and GRE practice MCQs.'],
             'law-tests' => [route('law'), 'bi-hammer', 'LAT & Law-GAT preparation guide', 'Test patterns, law MCQs by subject, key statutes, legal maxims and landmark cases.'],
             default => null,
         };

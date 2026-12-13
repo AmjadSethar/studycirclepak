@@ -66,25 +66,41 @@ class PageController extends Controller
     /** HAT (HEC Aptitude Test) preparation hub, for MS/MPhil and PhD admission. */
     public function hat()
     {
-        $exam = \App\Models\Exam::where('slug', 'hat')->first();
-        $sections = ['english' => 'English', 'verbal-reasoning' => 'Verbal Reasoning', 'analytical-reasoning' => 'Analytical Reasoning', 'mathematics' => 'Quantitative'];
-        $categoryIds = \App\Models\Category::whereIn('slug', array_keys($sections))->pluck('slug', 'id');
-        $hatQuestions = fn () => \App\Models\Question::approved()->whereJsonContains('tags', 'exam-hat')->whereIn('category_id', $categoryIds->keys());
+        return view('public.hat', $this->examGuide('hat', 'batch-2026-12-hat1',
+            ['english' => 'English', 'verbal-reasoning' => 'Verbal Reasoning', 'analytical-reasoning' => 'Analytical Reasoning', 'mathematics' => 'Quantitative']));
+    }
 
-        return view('public.hat', [
+    /** GRE (ETS General Test) preparation hub, for master's and PhD admission abroad. */
+    public function gre()
+    {
+        return view('public.gre', $this->examGuide('gre', 'batch-2026-12-gre1', ['english' => 'Verbal Reasoning', 'mathematics' => 'Quantitative Reasoning']));
+    }
+
+    /**
+     * Data for an exam preparation guide: the exam's tests (mocks first), how many questions in each section's bank are
+     * tagged for the exam, and a few sample questions from the exam's own batch, each linking to its answer page.
+     *
+     * @param  array<string, string>  $sections  category slug => section label
+     */
+    private function examGuide(string $examSlug, string $batchTag, array $sections): array
+    {
+        $exam = \App\Models\Exam::where('slug', $examSlug)->first();
+        $categoryIds = \App\Models\Category::whereIn('slug', array_keys($sections))->pluck('slug', 'id');
+        $tagged = fn () => \App\Models\Question::approved()->whereJsonContains('tags', "exam-{$examSlug}")->whereIn('category_id', $categoryIds->keys());
+
+        return [
             'exam' => $exam,
-            'questionCounts' => $hatQuestions()->selectRaw('category_id, count(*) as n')->groupBy('category_id')->pluck('n', 'category_id')
+            'questionCounts' => $tagged()->selectRaw('category_id, count(*) as n')->groupBy('category_id')->pluck('n', 'category_id')
                 ->mapWithKeys(fn ($n, $id) => [$categoryIds[$id] => (int) $n]),
-            // A few sample HAT MCQs per section, each linking to its own page with the answer and explanation.
-            'samples' => collect($sections)->map(fn ($label, $slug) => $hatQuestions()
-                ->where('category_id', $categoryIds->search($slug))->whereJsonContains('tags', 'batch-2026-12-hat1')
+            'samples' => collect($sections)->map(fn ($label, $slug) => $tagged()
+                ->where('category_id', $categoryIds->search($slug))->whereJsonContains('tags', $batchTag)
                 ->orderBy('id')->take(5)->get(['id', 'text'])),
             'sectionLabels' => $sections,
             'tests' => $exam
                 ? \App\Models\PracticeTest::with('category')->where('exam_id', $exam->id)
-                    ->orderByRaw("kind = 'Mock' desc")->orderBy('slug')->get()
+                    ->orderByRaw("kind = 'Mock' desc")->orderBy('id')->get()
                 : collect(),
-        ]);
+        ];
     }
 
     public function faq()
