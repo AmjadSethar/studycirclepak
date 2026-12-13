@@ -33,7 +33,7 @@ class HomeController extends Controller
             'exams' => Exam::withOpenJobs()->whereNotIn('slug', self::FEATURED_EXAMS)->orderBy('name')->get(),
             // "Featured Practice Tests": one card per featured exam, listing its tests (mocks first).
             'featuredExams' => Exam::whereIn('slug', self::FEATURED_EXAMS)
-                ->with(['tests' => fn ($q) => $q->orderByRaw("CASE WHEN kind = 'Mock' THEN 0 ELSE 1 END")->orderByDesc('question_count')])
+                ->with(['tests' => fn ($q) => $q->orderByRaw("CASE WHEN kind = 'Mock' THEN 0 ELSE 1 END")->orderByDesc('question_count')->orderBy('id')])
                 ->get()->sortBy(fn ($exam) => array_search($exam->slug, self::FEATURED_EXAMS, true))->values(),
             'preview' => $preview,
             'latestResult' => $user ? TestResult::where('user_id', $user->id)->latest('taken_at')->first() : null,
