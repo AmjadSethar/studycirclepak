@@ -127,6 +127,8 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
     Route::patch('/jobs/{posting}/toggle', [Admin\JobPostingController::class, 'toggle'])->name('jobs.toggle');
     Route::patch('/exam-groups/{exam}/toggle', [Admin\ExamController::class, 'toggleStatus'])->name('exams.toggle');
 
+    Route::get('/mcq-images', [Admin\McqImageController::class, 'index'])->name('mcq-images');
+
     Route::get('/messages', [Admin\ContactMessageController::class, 'index'])->name('messages');
     Route::patch('/messages/{message}', [Admin\ContactMessageController::class, 'update'])->name('messages.update');
     Route::delete('/messages/{message}', [Admin\ContactMessageController::class, 'destroy'])->name('messages.destroy');

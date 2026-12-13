@@ -7,6 +7,7 @@
         ['Subjects', 'admin.subjects.index', 'book', false],
         ['Exams', 'admin.exams.index', 'bank', false],
         ['Jobs', 'admin.jobs', 'briefcase', false],
+        ['MCQ Images', 'admin.mcq-images', 'image', false],
         ['Assessments', 'admin.assessments.index', 'clipboard-check', false],
         ['Users', 'admin.users', 'people', false],
         ['Member Submissions', 'admin.submissions', 'inbox', true],
