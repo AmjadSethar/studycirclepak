@@ -10,7 +10,7 @@
         <select name="exam" class="form-select" data-autosubmit aria-label="Exam" style="max-width: 220px">
             <option value="">All Exams</option>
             @foreach ($exams as $e)
-                <option value="{{ $e->slug }}" @selected(request('exam') === $e->slug)>{{ Str::before($e->name, ' (') }}</option>
+                <option value="{{ $e->slug }}" @selected(request('exam') === $e->slug)>{{ $e->shortName() }}</option>
             @endforeach
         </select>
     @endisset

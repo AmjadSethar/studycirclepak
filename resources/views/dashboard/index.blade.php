@@ -44,8 +44,8 @@
                     <a href="{{ $href }}" class="sc-card sc-card-link p-md d-flex flex-row align-items-center gap-3 h-100" title="{{ $exam->name }}">
                         <span class="icon-tile sm tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
                         <span class="min-w-0">
-                            {{-- "CSS (Central Superior Services)" shows as "CSS"; the full name is the tooltip. --}}
-                            <span class="d-block small fw-bold text-slate-900 hover-brand text-truncate">{{ Str::before($exam->name, ' (') }}</span>
+                            {{-- Short name ("CSS", "Law"); the full name is the tooltip. --}}
+                            <span class="d-block small fw-bold text-slate-900 hover-brand text-truncate">{{ $exam->shortName() }}</span>
                             <span class="d-block small-xs text-slate-500">{{ $exam->tests_count }} tests</span>
                         </span>
                     </a>

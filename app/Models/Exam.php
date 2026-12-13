@@ -31,6 +31,12 @@ class Exam extends Model
     }
 
     /** Number of job postings currently open in this exam group. */
+    /** "CSS (Central Superior Services)" -> "CSS", "FPSC Recruitment Tests" -> "FPSC", "Law Tests (LAT & Law-GAT)" -> "Law". */
+    public function shortName(): string
+    {
+        return trim(preg_replace('/\s*(\(.*\)|Recruitment Tests|Tests)\s*$/', '', preg_replace('/\s*\(.*\)$/', '', $this->name))) ?: $this->name;
+    }
+
     public function openJobsCount(): int
     {
         return (int) ($this->open_jobs_count ?? $this->jobPostings()->open()->count());
