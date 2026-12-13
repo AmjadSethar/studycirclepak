@@ -79,6 +79,7 @@ Route::middleware('auth')->group(function () {
         Route::get('/continue', 'continue')->name('.continue');
         Route::get('/saved', 'saved')->name('.saved');
         Route::get('/mock-tests', 'mockTests')->name('.mock-tests');
+        Route::get('/practice-tests', 'practiceTests')->name('.practice-tests');
         Route::get('/history', 'history')->name('.history');
         Route::get('/performance', 'performance')->name('.performance');
         Route::get('/weak-areas', 'weakAreas')->name('.weak-areas');

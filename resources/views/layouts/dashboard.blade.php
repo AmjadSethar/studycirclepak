@@ -7,6 +7,7 @@
         ['My Practice', 'dashboard.practice', 'lightning'],
         ['Continue Learning', 'dashboard.continue', 'play-circle'],
         ['Saved Questions', 'dashboard.saved', 'bookmark'],
+        ['Practice Tests', 'dashboard.practice-tests', 'journal-check'],
         ['Mock Tests', 'dashboard.mock-tests', 'file-earmark-text'],
         ['Test History', 'dashboard.history', 'clock-history'],
         ['Performance Analytics', 'dashboard.performance', 'bar-chart'],

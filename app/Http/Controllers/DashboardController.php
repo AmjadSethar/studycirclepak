@@ -52,12 +52,29 @@ class DashboardController extends Controller
 
     public function mockTests(Request $request)
     {
-        return view('dashboard.mock-tests', [
-            'tests' => CatalogController::filteredTests($request, 'Mock'),
+        return $this->testsPage($request, 'Mock', 'dashboard.mock-tests', 'Exam simulation', 'Mock Tests',
+            'Realistic, timed tests modeled closely on real recruitment exam papers.');
+    }
+
+    public function practiceTests(Request $request)
+    {
+        return $this->testsPage($request, 'Practice', 'dashboard.practice-tests', 'Section practice', 'Practice Tests',
+            'Shorter tests on one section or topic: HAT, GRE, CSS, NTS and more.');
+    }
+
+    private function testsPage(Request $request, string $kind, string $route, string $eyebrow, string $title, string $description)
+    {
+        return view('dashboard.tests', [
+            'tests' => CatalogController::filteredTests($request, $kind),
             'categories' => Category::orderBy('name')->get(),
-            // Exam sets with their own mocks (CSS ... HAT, GRE, Law), as quick filters above the grid.
-            'exams' => Exam::whereIn('slug', self::EXAM_GROUPS)->get()
+            // Exam sets with their own tests (CSS ... HAT, GRE, Law), as quick filters above the grid.
+            'exams' => Exam::whereIn('slug', self::EXAM_GROUPS)->whereHas('tests', fn ($q) => $q->where('kind', $kind))->get()
                 ->sortBy(fn ($exam) => array_search($exam->slug, self::EXAM_GROUPS, true))->values(),
+            'route' => $route,
+            'eyebrow' => $eyebrow,
+            'title' => $title,
+            'description' => $description,
+            'noun' => $kind === 'Mock' ? 'mocks' : 'practice',
         ]);
     }
 

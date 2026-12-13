@@ -60,4 +60,19 @@ class DashboardHomeTest extends TestCase
             }
         }
     }
+
+    public function test_dashboard_practice_tests_page_lists_exam_practice_sets(): void
+    {
+        $user = User::create(['name' => 'Practice Tests User', 'email' => 'ptests-'.uniqid().'@example.test', 'password' => 'secret-pass-1'])->fresh();
+
+        $all = $this->actingAs($user)->get('/dashboard/practice-tests')->assertOk()->getContent();
+        $this->assertStringContainsString(route('dashboard.practice-tests'), $all); // sidebar link
+        $this->assertStringNotContainsString('Mock Test</span>', $all);
+
+        foreach (['hat' => 3, 'gre' => 2] as $slug => $count) {
+            $this->assertStringContainsString(route('dashboard.practice-tests', ['exam' => $slug]), $all);
+            $html = $this->actingAs($user)->get('/dashboard/practice-tests?exam='.$slug)->assertOk()->getContent();
+            $this->assertSame($count, substr_count($html, 'Start Test'), "$slug practice tests");
+        }
+    }
 }
