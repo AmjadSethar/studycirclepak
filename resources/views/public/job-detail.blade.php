@@ -19,6 +19,24 @@
         <span class="sc-badge {{ $exam->status === 'Open' ? 'success' : 'neutral' }}">{{ $exam->status }}</span>
     </div>
 
+    @php
+        $guide = match ($exam->slug) {
+            'hat' => [route('hat'), 'bi-mortarboard', 'HAT preparation guide', 'HAT categories and section weights, syllabus, practice MCQs and tips for MS/MPhil and PhD admission.'],
+            'nts' => [route('hat'), 'bi-mortarboard', 'Applying for MS/MPhil or PhD? Prepare for the HEC HAT', 'The HEC Aptitude Test follows the same verbal, analytical and quantitative format as the NTS GAT. See the HAT categories, mocks and practice MCQs.'],
+            'law-tests' => [route('law'), 'bi-hammer', 'LAT & Law-GAT preparation guide', 'Test patterns, law MCQs by subject, key statutes, legal maxims and landmark cases.'],
+            default => null,
+        };
+    @endphp
+    @if ($guide)
+        <a href="{{ $guide[0] }}" class="sc-card p-md mt-4 d-flex align-items-center gap-3 text-decoration-none">
+            <span class="icon-tile tone-brand flex-shrink-0"><i class="bi {{ $guide[1] }}"></i></span>
+            <span class="min-w-0">
+                <span class="d-block fw-bold text-slate-900">{{ $guide[2] }} →</span>
+                <span class="d-block small text-slate-600">{{ $guide[3] }}</span>
+            </span>
+        </a>
+    @endif
+
     <div class="sc-card p-lg mt-4">
         <div class="row g-4">
             <div class="col-6">

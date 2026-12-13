@@ -6,10 +6,14 @@
             <h3 class="mb-0 fs-5 fw-bold text-slate-900 lh-sm">{{ $exam->name }}</h3>
             <p class="mt-1 mb-0 small text-slate-500">{{ $exam->organization }} · {{ $exam->tests->count() }} tests</p>
         </div>
-        <a href="{{ route('jobs.show', $exam->slug) }}" class="link-brand small fw-semibold text-nowrap">View all tests &amp; jobs →</a>
+        @if ($exam->slug === 'hat')
+            <a href="{{ route('hat') }}" class="link-brand small fw-semibold text-nowrap">HAT preparation guide →</a>
+        @else
+            <a href="{{ route('jobs.show', $exam->slug) }}" class="link-brand small fw-semibold text-nowrap">View all tests &amp; jobs →</a>
+        @endif
     </div>
     <div class="row g-3 p-3 p-md-4 pt-md-3 featured-tests-row">
-        @foreach ($exam->tests as $test)
+        @foreach ($exam->tests->take(5) as $test)
             <div class="col-12 col-sm-6 col-lg-4 col-xl">
                 {{-- Two actions per test: an untimed warm-up, or the test page (rules, then the timed start). --}}
                 <div class="featured-test d-flex flex-column h-100">

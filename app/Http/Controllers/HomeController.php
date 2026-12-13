@@ -11,7 +11,7 @@ use App\Services\StudyStats;
 class HomeController extends Controller
 {
     /** Exam groups shown under "Featured Practice Tests" on the home page, in this order. */
-    public const FEATURED_EXAMS = ['css', 'fpsc', 'pms', 'nts', 'spsc'];
+    public const FEATURED_EXAMS = ['css', 'fpsc', 'pms', 'nts', 'spsc', 'hat'];
 
     public function __invoke()
     {

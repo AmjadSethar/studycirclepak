@@ -12,13 +12,13 @@ class CommissionExamsTest extends TestCase
 {
     use DatabaseTransactions;
 
-    public function test_each_commission_exam_has_three_to_five_tests_that_draw_full_papers(): void
+    public function test_each_commission_exam_has_three_to_seven_tests_that_draw_full_papers(): void
     {
         foreach (HomeController::FEATURED_EXAMS as $slug) {
             $exam = Exam::where('slug', $slug)->firstOrFail();
             $tests = $exam->tests()->get();
             $this->assertGreaterThanOrEqual(3, $tests->count(), $slug);
-            $this->assertLessThanOrEqual(5, $tests->count(), $slug);
+            $this->assertLessThanOrEqual(7, $tests->count(), $slug); // the home card shows the first five
             $this->assertTrue($tests->contains('kind', 'Mock'), "{$slug} has no mock test");
 
             foreach ($tests as $test) {

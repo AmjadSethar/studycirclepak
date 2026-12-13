@@ -69,4 +69,12 @@ class HatPreparationTest extends TestCase
         $sample = Question::whereJsonContains('tags', 'batch-2026-12-hat1')->orderBy('id')->firstOrFail();
         $this->get('/hat-preparation')->assertOk()->assertSee('HAT practice MCQs')->assertSee($sample->url(), false);
     }
+
+    public function test_home_and_exam_pages_link_to_the_hat_guide(): void
+    {
+        $this->get('/')->assertOk()->assertSee('HAT preparation guide')->assertSee('href="' . route('hat') . '"', false);
+        $this->get('/jobs/nts')->assertOk()->assertSee('Prepare for the HEC HAT')->assertSee('href="' . route('hat') . '"', false);
+        $this->get('/jobs/hat')->assertOk()->assertSee('HAT preparation guide');
+        $this->get('/jobs/law-tests')->assertOk()->assertSee('href="' . route('law') . '"', false);
+    }
 }
