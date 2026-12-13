@@ -6,7 +6,7 @@ Run these in the project folder (VS Code terminal):
 
 | Command | What it makes |
 |---|---|
-| `php artisan social:brand` | `social-posts/brand/`: `profile-picture.png` (all three platforms) and `facebook-cover.png` |
+| `php artisan social:brand` | `social-posts/brand/`: `profile-picture.png` (all platforms), `facebook-cover.png` and `youtube-banner.png` (2560×1440; text inside the 1546×423 phone-safe centre) |
 | `php artisan social:posts` | `social-posts/<today>/`: 3 new MCQs, each from a different subject |
 | `php artisan social:posts --count=2` | 2 instead of 3 |
 | `php artisan social:posts --category=mathematics` | only from one subject (use the slug from the website URL) |

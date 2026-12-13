@@ -239,6 +239,35 @@ class SocialCard
         return $this->finish();
     }
 
+    /**
+     * YouTube channel banner, 2560x1440. Phones show only the centre 1546x423, so the logo,
+     * name, tagline and address all sit inside that strip; the rest is background.
+     */
+    public function youtubeBanner(string $tagline, string $statsLine, string $siteHost): GdImage
+    {
+        $this->canvas(2560, 1440);
+        $this->horizontalGradient(0, 0, $this->W, $this->H, self::C['accent600'], self::C['brand600']);
+        $this->circle(420, 300, 900, [255, 255, 255, 116]);
+        $this->circle(2200, 1180, 1100, [255, 255, 255, 118]);
+
+        $top = (1440 - 423) / 2; // 508.5: top of the safe area
+        $title = 'StudyCirclePak';
+        $tw = $this->measure($title, 'bold', 100);
+        $tile = 116;
+        $x = (int) (($this->W - ($tile + 32 + $tw)) / 2);
+        $this->roundRect($x, $top + 20, $tile, $tile, 28, 'white');
+        $this->cap($x + $tile * .14, $top + 20 + $tile * .16, $tile * .72, 'brand600');
+        $this->text($title, $x + $tile + 32, $top + 20 + $tile / 2, 100, 'bold', 'white', 'middle');
+
+        $this->text($tagline, $this->W / 2, $top + 205, 46, 'semibold', 'white', 'middle', 'center');
+        $this->text($statsLine, $this->W / 2, $top + 275, 34, 'regular', [224, 231, 255], 'middle', 'center');
+        $pw = $this->measure($siteHost, 'bold', 34) + 72;
+        $this->roundRect((int) (($this->W - $pw) / 2), $top + 318, $pw, 72, 36, 'white');
+        $this->text($siteHost, $this->W / 2, $top + 354, 34, 'bold', 'brand700', 'middle', 'center');
+
+        return $this->finish();
+    }
+
     // ------------------------------------------------------------------ Drawing helpers (all in final pixels)
 
     private function canvas(int $w, int $h): void

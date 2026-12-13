@@ -6,12 +6,12 @@ use App\Models\Question;
 use App\Support\SocialCard;
 use Illuminate\Console\Command;
 
-/** php artisan social:brand  ->  social-posts/brand/ profile picture (1080x1080) and Facebook cover (1640x624). */
+/** php artisan social:brand  ->  social-posts/brand/ profile picture (1080x1080), Facebook cover (1640x624) and YouTube banner (2560x1440). */
 class SocialBrand extends Command
 {
     protected $signature = 'social:brand';
 
-    protected $description = 'Make the profile picture and Facebook cover for the social media pages';
+    protected $description = 'Make the profile picture, Facebook cover and YouTube banner for the social media pages';
 
     public function handle(): int
     {
@@ -28,6 +28,11 @@ class SocialBrand extends Command
             "{$total}+ MCQs with answers and explanations · Mock tests · Daily quizzes",
             $host,
         ), "$dir/facebook-cover.png", 6);
+        imagepng((new SocialCard())->youtubeBanner(
+            'Daily MCQs for CSS, PMS, FPSC, PPSC, NTS, HAT & GRE',
+            "{$total}+ MCQs with answers and explanations · Mock tests · Quiz Shorts",
+            $host,
+        ), "$dir/youtube-banner.png", 6);
 
         $this->info('Saved to ' . str_replace('/', DIRECTORY_SEPARATOR, $dir));
 
