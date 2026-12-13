@@ -33,12 +33,16 @@ class StudyStats
     public static function dashboard(User $user): array
     {
         $recent = TestResult::with('subjectBreakdown')->where('user_id', $user->id)->orderByDesc('taken_at')->take(4)->get();
-        $recommended = PracticeTest::with('category')->where('kind', 'Practice')->orderBy('id')->take(3)->get();
+        // Newest tests first, one per exam set (HAT, GRE, ...), so new sets show up here without one filling the list.
+        $recommended = PracticeTest::with('category')->orderByDesc('id')->take(40)->get()
+            ->unique(fn ($t) => $t->exam_id ? "exam-{$t->exam_id}" : "test-{$t->id}")->take(4)->values();
 
         return [
             'stats' => self::userStats($user),
             'recentTests' => $recent,
             'recommendedTests' => $recommended,
+            // The insight card's suggestion for a newcomer: the first general practice test.
+            'starterTest' => PracticeTest::where('kind', 'Practice')->whereNull('exam_id')->orderBy('id')->first(),
             'weakSubjects' => $recent->flatMap(fn ($r) => $r->weakAreas())->unique()->take(4)->values()->all(),
             'strongSubjects' => $recent->flatMap(fn ($r) => $r->strongAreas())->unique()->take(4)->values()->all(),
             'hasActivity' => $recent->isNotEmpty(),

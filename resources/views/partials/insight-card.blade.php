@@ -2,7 +2,7 @@
 @php
     $strong = $strongSubjects[0] ?? null;
     $weak = $weakSubjects[0] ?? null;
-    $recommended = $recommendedTests->first();
+    $recommended = $starterTest ?? $recommendedTests->first();
     $insight = ! $hasActivity
         ? 'Take your first test to unlock personalized AI insights about your strengths and weak areas.'
         : ($weak

@@ -11,6 +11,18 @@
         <p class="page-sub">Here's how your preparation is going.</p>
     </div>
 
+    <section>
+        <div class="d-flex align-items-center justify-content-between">
+            <h2 class="card-title-sm">Practice by Subject</h2>
+            <a href="{{ route('categories') }}" class="small-xs fw-semibold text-brand">All categories →</a>
+        </div>
+        <div class="row g-3 mt-1 row-cols-2 row-cols-sm-3 row-cols-lg-5">
+            @foreach ($topCategories as $category)
+                <div class="col">@include('partials.category-card')</div>
+            @endforeach
+        </div>
+    </section>
+
     <div class="row g-3 row-cols-2 row-cols-sm-3 row-cols-lg-5">
         @foreach ([
             ['list-check', 'tone-brand', 'Questions Attempted', Ui::number($stats['questionsAttempted'])],
@@ -24,6 +36,35 @@
     </div>
 
     @include('partials.insight-card')
+
+    <section>
+        <div class="d-flex align-items-center justify-content-between">
+            <h2 class="card-title-sm">Prepare by Exam</h2>
+            <a href="{{ route('dashboard.mock-tests') }}" class="small-xs fw-semibold text-brand">All mock tests →</a>
+        </div>
+        <div class="row g-3 mt-1 row-cols-2 row-cols-md-4">
+            @foreach ($examGroups as $exam)
+                @php
+                    $href = match ($exam->slug) {
+                        'hat' => route('hat'),
+                        'gre' => route('gre'),
+                        'law-tests' => route('law'),
+                        default => route('jobs.show', $exam->slug),
+                    };
+                @endphp
+                <div class="col">
+                    <a href="{{ $href }}" class="sc-card sc-card-link p-md d-flex flex-row align-items-center gap-3 h-100" title="{{ $exam->name }}">
+                        <span class="icon-tile sm tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
+                        <span class="min-w-0">
+                            {{-- "CSS (Central Superior Services)" shows as "CSS"; the full name is the tooltip. --}}
+                            <span class="d-block small fw-bold text-slate-900 hover-brand text-truncate">{{ Str::before($exam->name, ' (') }}</span>
+                            <span class="d-block small-xs text-slate-500">{{ $exam->tests_count }} tests</span>
+                        </span>
+                    </a>
+                </div>
+            @endforeach
+        </div>
+    </section>
 
     <div class="row g-4">
         <div class="col-lg-8">
@@ -43,7 +84,7 @@
         </div>
         <div class="col-lg-4">
             <div class="sc-card p-lg h-100">
-                <h2 class="card-title-sm">Continue Practicing</h2>
+                <h2 class="card-title-sm">New Tests</h2>
                 <div class="mt-3 d-flex flex-column gap-2">
                     @foreach ($recommendedTests as $test)
                         <a href="{{ route('tests.show', $test->slug) }}" class="test-link">

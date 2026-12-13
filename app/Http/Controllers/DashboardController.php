@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Category;
+use App\Models\Exam;
 use App\Models\TestResult;
 use App\Models\User;
 use App\Services\StudyStats;
@@ -14,12 +15,19 @@ use Illuminate\Validation\Rule;
 
 class DashboardController extends Controller
 {
+    /** Exam groups with their own test sets, shown under "Prepare by Exam" on the dashboard. */
+    public const EXAM_GROUPS = ['css', 'fpsc', 'pms', 'nts', 'spsc', 'hat', 'gre', 'law-tests'];
+
     public function index(Request $request)
     {
         $user = $request->user();
 
         return view('dashboard.index', StudyStats::dashboard($user) + [
             'badges' => StudyStats::badges($user)->take(4),
+            // Same order as the home page's Popular Categories: the core exam subjects first.
+            'topCategories' => Category::coreFirst(Category::withStats())->take(5),
+            'examGroups' => Exam::whereIn('slug', self::EXAM_GROUPS)->withCount('tests')->get()
+                ->sortBy(fn ($exam) => array_search($exam->slug, self::EXAM_GROUPS, true))->values(),
         ]);
     }
 
