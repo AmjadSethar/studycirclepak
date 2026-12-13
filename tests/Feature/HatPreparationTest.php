@@ -59,4 +59,14 @@ class HatPreparationTest extends TestCase
         ksort($counts);
         $this->assertSame(['analytical-reasoning' => 40, 'english' => 15, 'mathematics' => 30, 'verbal-reasoning' => 15], $counts);
     }
+
+    public function test_hat_practice_mcqs_are_tagged_and_listed(): void
+    {
+        $this->assertSame(113, Question::approved()->whereJsonContains('tags', 'batch-2026-12-hat1')->whereJsonContains('tags', 'exam-hat')->count());
+        // New questions, re-tagged duplicates and the NTS GAT-pattern questions in the four HAT banks.
+        $this->assertGreaterThan(500, Question::approved()->whereJsonContains('tags', 'exam-hat')->count());
+
+        $sample = Question::whereJsonContains('tags', 'batch-2026-12-hat1')->orderBy('id')->firstOrFail();
+        $this->get('/hat-preparation')->assertOk()->assertSee('HAT practice MCQs')->assertSee($sample->url(), false);
+    }
 }

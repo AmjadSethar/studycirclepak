@@ -37,7 +37,7 @@
             </p>
             <div class="mt-4 d-flex flex-wrap gap-2">
                 <a href="#hat-categories" class="btn btn-primary btn-lg"><i class="bi bi-stopwatch"></i> Pick your HAT mock</a>
-                <a href="{{ route('mcqs', 'analytical-reasoning') }}" class="btn btn-outline btn-lg"><i class="bi bi-list-check"></i> Reasoning MCQs</a>
+                <a href="#hat-mcqs" class="btn btn-outline btn-lg"><i class="bi bi-list-check"></i> HAT practice MCQs</a>
             </div>
         </div>
     </div>
@@ -131,6 +131,32 @@
             @endforeach
         </div>
     </section>
+
+    {{-- Practice MCQs --}}
+    @if ($questionCounts->sum() > 0)
+        <section id="hat-mcqs">
+            @include('partials.section-heading', ['eyebrow' => 'Practice MCQs', 'title' => 'HAT practice MCQs', 'description' => Ui::number($questionCounts->sum()) . ' HAT-style questions with answers and explanations. The HAT mocks and practice tests include them in every section.'])
+            <div class="row g-4 mt-1">
+                @foreach ($sectionLabels as $slug => $label)
+                    @continue(($samples[$slug] ?? collect())->isEmpty())
+                    <div class="col-md-6">
+                        <div class="sc-card p-lg h-100 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between gap-2">
+                                <h3 class="fs-6 fw-bold text-slate-900 mb-0">{{ $label }}</h3>
+                                <span class="sc-badge neutral">{{ Ui::number($questionCounts[$slug] ?? 0) }} MCQs</span>
+                            </div>
+                            <ol class="small text-slate-600 mb-0 d-flex flex-column gap-2 ps-3 flex-grow-1">
+                                @foreach ($samples[$slug] as $question)
+                                    <li><a href="{{ $question->url() }}" class="link-brand small">{{ Str::limit(Str::afterLast($question->text, "\n"), 110) }}</a></li>
+                                @endforeach
+                            </ol>
+                            <a href="{{ route('mcqs', $slug) }}" class="btn btn-outline btn-sm align-self-start">More {{ strtolower($label) }} MCQs</a>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </section>
+    @endif
 
     {{-- Tests --}}
     @if ($tests->isNotEmpty())

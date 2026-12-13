@@ -67,9 +67,19 @@ class PageController extends Controller
     public function hat()
     {
         $exam = \App\Models\Exam::where('slug', 'hat')->first();
+        $sections = ['english' => 'English', 'verbal-reasoning' => 'Verbal Reasoning', 'analytical-reasoning' => 'Analytical Reasoning', 'mathematics' => 'Quantitative'];
+        $categoryIds = \App\Models\Category::whereIn('slug', array_keys($sections))->pluck('slug', 'id');
+        $hatQuestions = fn () => \App\Models\Question::approved()->whereJsonContains('tags', 'exam-hat')->whereIn('category_id', $categoryIds->keys());
 
         return view('public.hat', [
             'exam' => $exam,
+            'questionCounts' => $hatQuestions()->selectRaw('category_id, count(*) as n')->groupBy('category_id')->pluck('n', 'category_id')
+                ->mapWithKeys(fn ($n, $id) => [$categoryIds[$id] => (int) $n]),
+            // A few sample HAT MCQs per section, each linking to its own page with the answer and explanation.
+            'samples' => collect($sections)->map(fn ($label, $slug) => $hatQuestions()
+                ->where('category_id', $categoryIds->search($slug))->whereJsonContains('tags', 'batch-2026-12-hat1')
+                ->orderBy('id')->take(5)->get(['id', 'text'])),
+            'sectionLabels' => $sections,
             'tests' => $exam
                 ? \App\Models\PracticeTest::with('category')->where('exam_id', $exam->id)
                     ->orderByRaw("kind = 'Mock' desc")->orderBy('slug')->get()
