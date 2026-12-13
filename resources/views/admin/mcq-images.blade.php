@@ -11,8 +11,18 @@
 
     <form method="GET" action="{{ route('admin.mcq-images') }}" class="sc-card p-md d-flex flex-wrap align-items-end gap-3" data-no-loading>
         <div>
+            <label class="form-label small fw-semibold" for="mi-exam">Exam</label>
+            <select id="mi-exam" name="exam" class="form-select" style="min-width: 170px">
+                <option value="">Any exam</option>
+                @foreach ($exams as $e)
+                    <option value="{{ $e->slug }}" @selected($exam?->slug === $e->slug)>{{ $e->shortName() }} ({{ number_format($e->tagged_count) }})</option>
+                @endforeach
+            </select>
+        </div>
+        <div>
             <label class="form-label small fw-semibold" for="mi-category">Subject</label>
             <select id="mi-category" name="category" class="form-select" style="min-width: 220px">
+                <option value="">All subjects (with an exam)</option>
                 @foreach ($categories as $c)
                     <option value="{{ $c->slug }}" @selected($category?->slug === $c->slug)>{{ $c->name }} ({{ number_format($c->question_count) }})</option>
                 @endforeach
@@ -69,7 +79,7 @@
 (() => {
     const questions = @json($questions);
     if (!questions.length) return;
-    const subject = @json($category->name);
+    const subject = @json($label);
     const layout = @json($layout);
     const site = 'StudyCirclePak.com';
     const W = 1080;

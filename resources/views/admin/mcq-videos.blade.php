@@ -11,8 +11,18 @@
 
     <form method="GET" action="{{ route('admin.mcq-videos') }}" class="sc-card p-md d-flex flex-wrap align-items-end gap-3" data-no-loading>
         <div>
+            <label class="form-label small fw-semibold" for="mv-exam">Exam</label>
+            <select id="mv-exam" name="exam" class="form-select" style="min-width: 170px">
+                <option value="">Any exam</option>
+                @foreach ($exams as $e)
+                    <option value="{{ $e->slug }}" @selected($exam?->slug === $e->slug)>{{ $e->shortName() }} ({{ number_format($e->tagged_count) }})</option>
+                @endforeach
+            </select>
+        </div>
+        <div>
             <label class="form-label small fw-semibold" for="mv-category">Subject</label>
             <select id="mv-category" name="category" class="form-select" style="min-width: 220px">
+                <option value="">All subjects (with an exam)</option>
                 @foreach ($categories as $c)
                     <option value="{{ $c->slug }}" @selected($category?->slug === $c->slug)>{{ $c->name }} ({{ number_format($c->question_count) }})</option>
                 @endforeach
@@ -77,7 +87,7 @@
 (() => {
     const questions = @json($questions);
     if (!questions.length) return;
-    const subject = @json($category->name);
+    const subject = @json($label);
     const W = 1080, H = 1920, FPS = 30;
     const C = { brand: '#2563eb', accent: '#7c3aed', ink: '#0f172a', body: '#334155', muted: '#64748b', line: '#e2e8f0', good: '#10b981', goodDark: '#047857', warn: '#f43f5e' };
     const FONT = 'Inter, "Segoe UI", Arial, sans-serif';

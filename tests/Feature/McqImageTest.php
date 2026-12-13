@@ -77,4 +77,28 @@ class McqImageTest extends TestCase
     {
         $this->actingAs($this->user('Member'))->get('/admin/mcq-videos')->assertForbidden();
     }
+
+    public function test_exam_picks_that_exams_tagged_questions_across_subjects(): void
+    {
+        $admin = $this->user('Admin');
+        foreach (['hat' => 'HAT', 'gre' => 'GRE'] as $slug => $label) {
+            $response = $this->actingAs($admin)->get("/admin/mcq-images?exam=$slug&count=5")->assertOk();
+            $this->assertSame($label, $response->viewData('label'));
+            $this->assertNull($response->viewData('category'));
+            $questions = $response->viewData('questions');
+            $this->assertCount(5, $questions);
+            foreach ($questions as $q) {
+                $this->assertContains("exam-$slug", Question::where('text', $q['text'])->firstOrFail()->tags ?? []);
+            }
+        }
+
+        // Exam plus subject narrows to both, and the videos page offers the same exams.
+        $response = $this->actingAs($admin)->get('/admin/mcq-videos?exam=gre&category=mathematics&count=2')->assertOk()->assertSee('GRE (');
+        $this->assertSame('GRE Mathematics', $response->viewData('label'));
+        foreach ($response->viewData('questions') as $q) {
+            $row = Question::where('text', $q['text'])->firstOrFail();
+            $this->assertSame('mathematics', $row->category->slug);
+            $this->assertContains('exam-gre', $row->tags ?? []);
+        }
+    }
 }
