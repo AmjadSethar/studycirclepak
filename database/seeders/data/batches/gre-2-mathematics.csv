@@ -1,0 +1,166 @@
+question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,subject,topic,difficulty,source,year,tags,status
+"Compare Quantity A and Quantity B.
+Given: x > 1
+Quantity A: x³
+Quantity B: x²",The relationship cannot be determined from the information given,The two quantities are equal,Quantity A is greater,Quantity B is greater,C,"x³ = x² × x, and multiplying the positive number x² by something greater than 1 makes it larger.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: n is an odd integer
+Quantity A: The remainder when n² is divided by 2
+Quantity B: 1",The relationship cannot be determined from the information given,Quantity A is greater,Quantity B is greater,The two quantities are equal,D,"The square of an odd number is odd (odd × odd = odd), so dividing it by 2 always leaves a remainder of 1.",mathematics,Problems on Numbers,Problems on Numbers,Medium,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: √(16 + 9)
+Quantity B: √16 + √9",The two quantities are equal,Quantity B is greater,The relationship cannot be determined from the information given,Quantity A is greater,B,"√(16 + 9) = √25 = 5, while √16 + √9 = 4 + 3 = 7. The square root of a sum is not the sum of the square roots.",mathematics,Simplification and Approximation,Simplification and Approximation,Medium,StudyCirclePak Team,2026,simplification-and-approximation|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A square and a circle have the same perimeter
+Quantity A: The area of the square
+Quantity B: The area of the circle",The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,Quantity A is greater,B,"For perimeter P the square has area P²/16 ≈ 0.0625P², while the circle has area P²/(4π) ≈ 0.0796P². For a fixed perimeter, a circle encloses the most area.",mathematics,Areas,Areas,Hard,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: In triangle ABC, AB = AC and angle A = 40°
+Quantity A: Angle B
+Quantity B: 70°",Quantity A is greater,The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,D,"AB = AC makes the triangle isosceles, so angles B and C are equal: (180° − 40°) ÷ 2 = 70°.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: Line k passes through the points (0, 2) and (4, 0)
+Quantity A: The slope of line k
+Quantity B: −0.4",Quantity A is greater,Quantity B is greater,The relationship cannot be determined from the information given,The two quantities are equal,B,"Slope = (0 − 2) ÷ (4 − 0) = −0.5, which is less than −0.4.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: Two fair six-sided dice are rolled
+Quantity A: The probability that the sum is 7
+Quantity B: The probability that the sum is 8",The relationship cannot be determined from the information given,Quantity B is greater,Quantity A is greater,The two quantities are equal,C,"A sum of 7 can happen 6 ways out of 36, but a sum of 8 only 5 ways (2+6, 3+5, 4+4, 5+3, 6+2). 7 is the most likely total.",mathematics,Probability,Probability,Medium,StudyCirclePak Team,2026,probability|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: The average of five numbers is 20. One of the numbers, 40, is removed
+Quantity A: The average of the remaining four numbers
+Quantity B: 15",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"The five numbers total 5 × 20 = 100. Removing 40 leaves 60, and 60 ÷ 4 = 15.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A shirt's price is cut by 20% and the new price is then raised by 20%
+Quantity A: The final price
+Quantity B: The original price",Quantity B is greater,Quantity A is greater,The two quantities are equal,The relationship cannot be determined from the information given,A,"The final price is 0.8 × 1.2 = 0.96 of the original, a 4% net fall. A percentage rise is taken on the smaller, reduced price.",mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: x and y are positive numbers and x + y = 10
+Quantity A: xy
+Quantity B: 25",The relationship cannot be determined from the information given,The two quantities are equal,Quantity B is greater,Quantity A is greater,A,"If x = y = 5, xy = 25 (equal). If x = 2 and y = 8, xy = 16 (B greater). The product can never exceed 25, but it can equal it.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The number of multiples of 3 from 1 to 100
+Quantity B: The number of multiples of 4 from 1 to 133",The two quantities are equal,Quantity A is greater,The relationship cannot be determined from the information given,Quantity B is greater,A,"100 ÷ 3 = 33.3, so there are 33 multiples of 3. 133 ÷ 4 = 33.25, so there are also 33 multiples of 4.",mathematics,Problems on Numbers,Problems on Numbers,Hard,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: x ≠ 0
+Quantity A: x² + 1/x²
+Quantity B: 2",Quantity A is greater,The relationship cannot be determined from the information given,The two quantities are equal,Quantity B is greater,B,"x² + 1/x² − 2 = (x − 1/x)², which is never negative. It equals 2 when x = 1 or −1 and is greater for every other value, so the relationship depends on x.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: 2³⁰
+Quantity B: 3²⁰",Quantity A is greater,The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,C,"2³⁰ = (2³)¹⁰ = 8¹⁰ and 3²⁰ = (3²)¹⁰ = 9¹⁰. With the same exponent, the larger base wins.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: a : b = 2 : 3 and b : c = 4 : 5
+Quantity A: a/c
+Quantity B: 1/2",Quantity B is greater,The two quantities are equal,Quantity A is greater,The relationship cannot be determined from the information given,C,"a/c = (a/b) × (b/c) = 2/3 × 4/5 = 8/15 ≈ 0.53, which is greater than 0.5.",mathematics,Ratio and Proportion,Ratio and Proportion,Hard,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A cube has a volume of 64
+Quantity A: The total surface area of the cube
+Quantity B: 96",Quantity A is greater,The two quantities are equal,Quantity B is greater,The relationship cannot be determined from the information given,B,"The side is ∛64 = 4, so the surface area is 6 × 4² = 96.",mathematics,Volume and Surface Area,Volume and Surface Area,Medium,StudyCirclePak Team,2026,volume-and-surface-area|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: $1,000 is invested for 2 years at 10% a year
+Quantity A: The interest earned with annual compounding
+Quantity B: The interest earned with simple interest",Quantity A is greater,Quantity B is greater,The relationship cannot be determined from the information given,The two quantities are equal,A,"Simple interest gives 2 × $100 = $200. Compounding gives $1,000 × 1.1² − $1,000 = $210, because the second year also earns interest on the first year's interest.",mathematics,Compound Interest,Compound Interest,Medium,StudyCirclePak Team,2026,compound-interest|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: −1 < x < 0
+Quantity A: 1/x
+Quantity B: x",Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,Quantity A is greater,A,"For x between −1 and 0, 1/x is less than −1 (for example, x = −0.5 gives 1/x = −2), so 1/x is always smaller than x.",mathematics,Basic Maths,Basic Maths,Hard,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: S = {2, 4, 6, 8, 10}
+Quantity A: The mean of S
+Quantity B: The median of S",Quantity B is greater,The two quantities are equal,Quantity A is greater,The relationship cannot be determined from the information given,B,The mean is 30 ÷ 5 = 6 and the median (middle value) is also 6. For evenly spaced numbers the mean and median are always equal.,mathematics,Average,Average,Easy,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: P = {10, 20, 30} and Q = {19, 20, 21}
+Quantity A: The standard deviation of P
+Quantity B: The standard deviation of Q",The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,Quantity A is greater,D,"Both sets have mean 20, but the values in P are spread much further from the mean than those in Q, so P has the larger standard deviation.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A car travels 60 km at 30 km/h and then another 60 km at 60 km/h
+Quantity A: The average speed for the whole trip, in km/h
+Quantity B: 45",Quantity A is greater,Quantity B is greater,The relationship cannot be determined from the information given,The two quantities are equal,B,"The trip takes 2 + 1 = 3 hours for 120 km, so the average speed is 40 km/h. Averaging the two speeds (45) is wrong because more time is spent at the slower speed.",mathematics,Time and Distance,Time and Distance,Hard,StudyCirclePak Team,2026,time-and-distance|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A right-angled triangle has legs of length 6 and 8
+Quantity A: The area of the triangle
+Quantity B: 2.4 × the length of the hypotenuse",The two quantities are equal,Quantity A is greater,The relationship cannot be determined from the information given,Quantity B is greater,A,"The area is ½ × 6 × 8 = 24. The hypotenuse is 10, and 2.4 × 10 = 24.",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: p and q are different prime numbers
+Quantity A: pq
+Quantity B: p + q",Quantity B is greater,The relationship cannot be determined from the information given,Quantity A is greater,The two quantities are equal,C,"pq − p − q = (p − 1)(q − 1) − 1. The smallest case is 2 and 3, giving 1 × 2 − 1 = 1 > 0, and larger primes make it bigger, so pq is always greater.",mathematics,Problems on Numbers,Problems on Numbers,Hard,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The number of ways to choose 3 people from 7
+Quantity B: The number of ways to choose 4 people from 7",Quantity B is greater,The relationship cannot be determined from the information given,The two quantities are equal,Quantity A is greater,C,Both equal 35. Choosing 3 people to include is the same as choosing 4 people to leave out.,mathematics,Permutations and Combinations,Permutations and Combinations,Medium,StudyCirclePak Team,2026,permutations-and-combinations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: x is 25% greater than y, and y > 0
+Quantity A: y
+Quantity B: 80% of x",Quantity A is greater,Quantity B is greater,The two quantities are equal,The relationship cannot be determined from the information given,C,"x = 1.25y, so 80% of x = 0.8 × 1.25y = y.",mathematics,Percentage,Percentage,Hard,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: x > 0
+Quantity A: (x²)³
+Quantity B: x⁵ × x",The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,Quantity A is greater,C,(x²)³ = x⁶ and x⁵ × x = x⁶. Powers multiply when raised to a power and add when multiplied.,mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: 3x − 7 > 2x + 1
+Quantity A: x
+Quantity B: 8",The two quantities are equal,Quantity B is greater,Quantity A is greater,The relationship cannot be determined from the information given,C,Subtracting 2x from both sides and adding 7 gives x > 8.,mathematics,Simple Equations,Simple Equations,Medium,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: x² − 5x + 6 = 0
+Quantity A: x
+Quantity B: 2.5",Quantity B is greater,Quantity A is greater,The two quantities are equal,The relationship cannot be determined from the information given,D,"The equation factors as (x − 2)(x − 3) = 0, so x is 2 (B greater) or 3 (A greater).",mathematics,Quadratic Equations,Quadratic Equations,Medium,StudyCirclePak Team,2026,quadratic-equations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: A circle has a diameter of 10 and a square has a side of 9
+Quantity A: The area of the circle
+Quantity B: The area of the square",Quantity B is greater,The two quantities are equal,Quantity A is greater,The relationship cannot be determined from the information given,A,"The circle's area is π × 5² = 25π ≈ 78.5, while the square's area is 9² = 81.",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Quantity A: The highest common factor of 84 and 126
+Quantity B: The least common multiple of 6 and 7",The relationship cannot be determined from the information given,Quantity B is greater,The two quantities are equal,Quantity A is greater,C,"84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, so the HCF is 2 × 3 × 7 = 42. The LCM of 6 and 7 is also 42.",mathematics,LCM and HCF,LCM and HCF,Hard,StudyCirclePak Team,2026,lcm-and-hcf|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Compare Quantity A and Quantity B.
+Given: An item bought for $80 is sold at a 25% profit
+Quantity A: The selling price
+Quantity B: $100",The two quantities are equal,Quantity A is greater,Quantity B is greater,The relationship cannot be determined from the information given,A,"A 25% profit on $80 is $20, so the selling price is $100.",mathematics,Profit and Loss,Profit and Loss,Easy,StudyCirclePak Team,2026,profit-and-loss|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If 3^(2x) = 81, what is the value of x?",1,4,2,3,C,"81 = 3⁴, so 2x = 4 and x = 2.",mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If 2x + 3y = 12 and x − y = 1, what is the value of x?",3,4,2,5,A,"From x − y = 1, x = y + 1. Then 2(y + 1) + 3y = 12, so 5y = 10, y = 2 and x = 3.",mathematics,Simple Equations,Simple Equations,Medium,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"A town's population grew from 8,000 to 10,000. By what percentage did it increase?",20%,80%,25%,2%,C,"The increase is 2,000 on an original 8,000: 2,000 ÷ 8,000 = 25%. Dividing by the new figure would wrongly give 20%.",mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+Two numbers are in the ratio 5 : 7 and their sum is 96. What is the larger number?,40,56,60,48,B,"The ratio has 5 + 7 = 12 parts, so one part is 96 ÷ 12 = 8 and the larger number is 7 × 8 = 56.",mathematics,Ratio and Proportion,Ratio and Proportion,Medium,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"The average of six numbers is 15. When a seventh number is added, the average becomes 16. What is the seventh number?",16,31,21,22,D,"The six numbers total 90 and the seven total 7 × 16 = 112, so the new number is 112 − 90 = 22.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+A bag holds 4 red and 6 blue marbles. Two marbles are drawn without replacement. What is the probability that both are red?,4/25,2/15,2/5,1/5,B,"P(first red) = 4/10 and P(second red) = 3/9, so P(both) = 4/10 × 3/9 = 12/90 = 2/15. 4/25 would be the answer only with replacement.",mathematics,Probability,Probability,Hard,StudyCirclePak Team,2026,probability|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+How many different 3-letter arrangements can be made from the letters of the word PRIME if no letter is used more than once?,125,10,120,60,D,"There are 5 choices for the first letter, 4 for the second and 3 for the third: 5 × 4 × 3 = 60.",mathematics,Permutations and Combinations,Permutations and Combinations,Medium,StudyCirclePak Team,2026,permutations-and-combinations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+The angles of a quadrilateral are in the ratio 2 : 3 : 4 : 6. What is the largest angle?,120°,96°,150°,144°,D,"The angles of a quadrilateral add up to 360°. There are 15 parts, so one part is 24° and the largest angle is 6 × 24° = 144°.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+A circle is drawn inside a square of side 10 so that it touches all four sides. What is the area inside the square but outside the circle?,25π,100π − 25,100 − 10π,100 − 25π,D,"The circle's diameter equals the side, so its radius is 5 and its area is 25π. The square's area is 100, leaving 100 − 25π (about 21.5).",mathematics,Areas,Areas,Medium,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+A cylinder has a radius of 3 and a height of 10. What is its volume?,30π,300π,60π,90π,D,Volume = πr²h = π × 9 × 10 = 90π.,mathematics,Volume and Surface Area,Volume and Surface Area,Medium,StudyCirclePak Team,2026,volume-and-surface-area|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"What is the distance between the points (−2, 1) and (4, 9)?",8,10,14,12,B,"The horizontal gap is 6 and the vertical gap is 8, so the distance is √(6² + 8²) = √100 = 10.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+Two trains start 300 km apart and travel towards each other at 70 km/h and 80 km/h. After how many hours do they meet?,2,1.5,2.5,3,A,"Moving towards each other, they close the gap at 70 + 80 = 150 km/h, so they meet after 300 ÷ 150 = 2 hours.",mathematics,Time and Distance,Time and Distance,Easy,StudyCirclePak Team,2026,time-and-distance|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+A sum of money doubles in 5 years at a fixed rate of compound interest. In how many years will it become 8 times as large?,40,25,20,15,D,"8 = 2³, so the money must double three times: 3 × 5 = 15 years.",mathematics,Compound Interest,Compound Interest,Hard,StudyCirclePak Team,2026,compound-interest|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+How many litres of water must be added to 12 litres of a 30% salt solution to turn it into a 20% salt solution?,3,8,6,4,C,"The solution contains 0.3 × 12 = 3.6 litres of salt. For this to be 20%, the total must be 3.6 ÷ 0.2 = 18 litres, so 6 litres of water are added.",mathematics,Mixtures and Alligation,Mixtures and Alligation,Hard,StudyCirclePak Team,2026,mixtures-and-alligation|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+What is the units digit of 7⁴²?,9,1,7,3,A,"Units digits of powers of 7 repeat in the cycle 7, 9, 3, 1. Since 42 leaves a remainder of 2 when divided by 4, the units digit is the second in the cycle: 9.",mathematics,Problems on Numbers,Problems on Numbers,Hard,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"How many integers from 1 to 100, inclusive, are divisible by neither 2 nor 5?",50,40,30,60,B,"50 are divisible by 2 and 20 by 5, but the 10 multiples of 10 are counted twice, so 50 + 20 − 10 = 60 are divisible by 2 or 5. That leaves 100 − 60 = 40.",mathematics,Problems on Numbers,Problems on Numbers,Hard,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"The scores 70, 75, 80, 85 and x have a mean of 80. What is x?",80,95,85,90,D,"Five scores with a mean of 80 total 400. The four known scores add up to 310, so x = 90.",mathematics,Average,Average,Easy,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"For the list 3, 9, 4, 12, 7, 9, 1, what is the median minus the mode?",2,−5,−2,0,C,"In order the list is 1, 3, 4, 7, 9, 9, 12. The median (middle value) is 7 and the mode (most frequent value) is 9, so 7 − 9 = −2.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If x² − 9 = 0 and x < 0, what is the value of x³?",27,−27,9,−9,B,"x² = 9 gives x = 3 or −3. Since x < 0, x = −3 and x³ = −27.",mathematics,Quadratic Equations,Quadratic Equations,Medium,StudyCirclePak Team,2026,quadratic-equations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If f(x) = 2x² − 3, what is f(−2)?",5,11,1,−11,A,f(−2) = 2 × (−2)² − 3 = 2 × 4 − 3 = 5. Squaring a negative number gives a positive result.,mathematics,Basic Maths,Basic Maths,Easy,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If |2x − 4| ≤ 6, what is the largest possible integer value of x?",6,5,4,3,B,"|2x − 4| ≤ 6 means −6 ≤ 2x − 4 ≤ 6, so −2 ≤ 2x ≤ 10 and −1 ≤ x ≤ 5. The largest integer is 5.",mathematics,Simple Equations,Simple Equations,Medium,StudyCirclePak Team,2026,simple-equations|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If 30% of a number is 27, what is 70% of the same number?",72,49,54,63,D,"The number is 27 ÷ 0.3 = 90, and 70% of 90 is 63.",mathematics,Percentage,Percentage,Easy,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+A sequence is defined by a₁ = 3 and aₙ = 2aₙ₋₁ − 1 for n > 1. What is a₅?,31,65,17,33,D,"a₂ = 2(3) − 1 = 5, a₃ = 9, a₄ = 17 and a₅ = 2(17) − 1 = 33.",mathematics,Problems on Numbers,Problems on Numbers,Medium,StudyCirclePak Team,2026,problems-on-numbers|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"In a class, 40% of the students are boys and there are 12 more girls than boys. How many students are in the class?",72,60,48,30,B,"Girls make up 60% and boys 40%, so the difference of 12 students is 20% of the class: 12 ÷ 0.2 = 60.",mathematics,Ratio and Proportion,Ratio and Proportion,Medium,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+The radius of a circle is increased by 50%. By what percentage does its area increase?,150%,50%,125%,100%,C,"Area depends on the square of the radius: 1.5² = 2.25, so the new area is 225% of the old one, an increase of 125%.",mathematics,Areas,Areas,Hard,StudyCirclePak Team,2026,areas|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"If x = 2⁵ and y = 4³, what is xy written as a power of 2?",2⁸,2³⁰,2¹⁵,2¹¹,D,"4³ = (2²)³ = 2⁶, so xy = 2⁵ × 2⁶ = 2¹¹. Exponents add when powers of the same base are multiplied.",mathematics,Basic Maths,Basic Maths,Medium,StudyCirclePak Team,2026,basic-maths|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"A store's sales in 2025, by category (in thousands of dollars): Books 120; Electronics 300; Clothing 180; Toys 60.
+
+To the nearest whole percent, what percentage of total sales came from Electronics?",45%,30%,55%,50%,A,"Total sales are 120 + 300 + 180 + 60 = 660, and 300 ÷ 660 ≈ 0.4545, or about 45%.",mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"A store's sales in 2025, by category (in thousands of dollars): Books 120; Electronics 300; Clothing 180; Toys 60.
+
+Electronics sales were how many times Toys sales?",4,6,5,3,C,300 ÷ 60 = 5.,mathematics,Ratio and Proportion,Ratio and Proportion,Easy,StudyCirclePak Team,2026,ratio-and-proportion|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"A store's sales in 2025, by category (in thousands of dollars): Books 120; Electronics 300; Clothing 180; Toys 60.
+
+If Clothing sales rise by 20% next year and every other category stays the same, what will total sales be, in thousands of dollars?",696,692,720,792,A,"Clothing rises by 20% of 180 = 36, so the total rises from 660 to 696. Raising the whole total by 20% (792) is the trap.",mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"A store's sales in 2025, by category (in thousands of dollars): Books 120; Electronics 300; Clothing 180; Toys 60.
+
+In a pie chart of these sales, roughly what angle would the Books sector have?",About 65°,About 72°,About 120°,About 54°,A,"Books are 120 of 660, or 2/11 of the total, and 2/11 × 360° ≈ 65.5°.",mathematics,Percentage,Percentage,Hard,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Students enrolled in a course each year: 2021: 250; 2022: 300; 2023: 270; 2024: 351.
+
+In which year did enrolment change by the largest percentage compared with the year before?",2021,2024,2022,2023,B,"2022: +50 on 250 = +20%. 2023: −30 on 300 = −10%. 2024: +81 on 270 = +30%, the largest change.",mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Students enrolled in a course each year: 2021: 250; 2022: 300; 2023: 270; 2024: 351.
+
+What was the average yearly enrolment over the four years?",300,285,292.75,310.5,C,"(250 + 300 + 270 + 351) ÷ 4 = 1,171 ÷ 4 = 292.75.",mathematics,Average,Average,Medium,StudyCirclePak Team,2026,average|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Students enrolled in a course each year: 2021: 250; 2022: 300; 2023: 270; 2024: 351.
+
+By what percentage did enrolment fall from 2022 to 2023?",10%,9%,11.1%,30%,A,The fall is 30 on a base of 300 (the earlier year): 30 ÷ 300 = 10%. Dividing by 270 gives the wrong answer of 11.1%.,mathematics,Percentage,Percentage,Medium,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
+"Students enrolled in a course each year: 2021: 250; 2022: 300; 2023: 270; 2024: 351.
+
+Enrolment in 2024 was what percentage of enrolment in 2021?",140.4%,40.4%,71.2%,135%,A,"351 ÷ 250 = 1.404, or 140.4%. (40.4% is the percentage increase, not the percentage of.)",mathematics,Percentage,Percentage,Hard,StudyCirclePak Team,2026,percentage|exam-gre|exam-pattern|batch-2026-12-gre2,Approved
