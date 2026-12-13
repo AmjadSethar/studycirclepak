@@ -16,9 +16,9 @@ class DashboardHomeTest extends TestCase
         $user = User::create(['name' => 'Dash User', 'email' => 'dash-'.uniqid().'@example.test', 'password' => 'secret-pass-1'])->fresh();
         $html = $this->actingAs($user)->get('/dashboard')->assertOk()->getContent();
 
-        // One row of subjects, core subjects first like the home page.
+        // Two rows of subjects, core subjects first like the home page.
         $this->assertStringContainsString('Practice by Subject', $html);
-        $this->assertLessThan(strpos($html, '>Mathematics<'), strpos($html, '>General Knowledge<'));
+        $this->assertLessThan(strpos($html, '>Islamiat<'), strpos($html, '>General Knowledge<'));
         $this->assertLessThan(strpos($html, 'Questions Attempted'), strpos($html, 'Practice by Subject'));
 
         // Exam groups, including the newer HAT, GRE and law sets.

@@ -25,7 +25,7 @@ class DashboardController extends Controller
         return view('dashboard.index', StudyStats::dashboard($user) + [
             'badges' => StudyStats::badges($user)->take(4),
             // Same order as the home page's Popular Categories: the core exam subjects first.
-            'topCategories' => Category::coreFirst(Category::withStats())->take(5),
+            'topCategories' => Category::coreFirst(Category::withStats())->take(10),
             'examGroups' => Exam::whereIn('slug', self::EXAM_GROUPS)->withCount('tests')->get()
                 ->sortBy(fn ($exam) => array_search($exam->slug, self::EXAM_GROUPS, true))->values(),
         ]);
