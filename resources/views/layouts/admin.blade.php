@@ -8,6 +8,7 @@
         ['Exams', 'admin.exams.index', 'bank', false],
         ['Jobs', 'admin.jobs', 'briefcase', false],
         ['MCQ Images', 'admin.mcq-images', 'image', false],
+        ['MCQ Videos', 'admin.mcq-videos', 'camera-reels', false],
         ['Assessments', 'admin.assessments.index', 'clipboard-check', false],
         ['Users', 'admin.users', 'people', false],
         ['Member Submissions', 'admin.submissions', 'inbox', true],

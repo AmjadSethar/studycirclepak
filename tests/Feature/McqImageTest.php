@@ -57,4 +57,24 @@ class McqImageTest extends TestCase
         $this->assertNull($response->viewData('difficulty'));
         $this->assertSame('general-knowledge', $response->viewData('category')->slug);
     }
+
+    public function test_video_maker_picks_up_to_three_short_questions(): void
+    {
+        $response = $this->actingAs($this->user('Admin'))->get('/admin/mcq-videos?category=general-knowledge&count=9')->assertOk()->assertSee('MCQ Videos');
+
+        $this->assertSame(3, $response->viewData('count'));
+        $questions = $response->viewData('questions');
+        $this->assertCount(3, $questions);
+        foreach ($questions as $q) {
+            $this->assertLessThanOrEqual(150, mb_strlen($q['text']));
+            foreach ($q['options'] as $option) {
+                $this->assertLessThanOrEqual(45, mb_strlen((string) $option));
+            }
+        }
+    }
+
+    public function test_members_cannot_open_the_video_maker(): void
+    {
+        $this->actingAs($this->user('Member'))->get('/admin/mcq-videos')->assertForbidden();
+    }
 }
