@@ -143,7 +143,7 @@ textarea.form-control { min-height: auto; }
 .sc-navbar .inner { height: 4rem; }
 .sc-navbar .nav-container { max-width: 1440px; }
 .nav-label-wide { display: none; }
-@media (min-width: 1500px) { .nav-label-wide { display: inline; } }
+/* Quick Practice / Submit MCQs stay icon-only (with tooltips): the menu has no room for their labels. */
 .brand-logo { display: flex; align-items: center; gap: .5rem; color: var(--slate-900); font-weight: 800; font-size: 1.125rem; letter-spacing: -.025em; }
 .brand-logo:hover { color: var(--slate-900); }
 .brand-logo .mark { width: 2.25rem; height: 2.25rem; border-radius: .5rem; background: var(--brand-600); color: #fff; display: inline-flex; align-items: center; justify-content: center; box-shadow: var(--shadow-soft); font-size: 1.15rem; }

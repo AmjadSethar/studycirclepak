@@ -3,9 +3,10 @@
         ['Home', route('home'), request()->routeIs('home')],
         ['MCQs', route('mcqs'), request()->routeIs('mcqs')],
         ['Quizzes', route('quizzes'), request()->routeIs('quizzes'), 'xxl'],
-        ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests'), 'xl'],
+        ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests'), 'xxl'],
         ['Mock Tests', route('mock-tests'), request()->routeIs('mock-tests'), 'xl'],
         ['Jobs & Exams', route('jobs'), request()->routeIs('jobs', 'jobs.show')],
+        ['HAT Prep', route('hat'), request()->routeIs('hat')],
     ];
     $quickPracticeUrl = route('practice.session', ['difficulty' => 'Mixed', 'count' => 10]);
     $user = auth()->user();
@@ -37,10 +38,10 @@
         </nav>
 
         <div class="d-flex align-items-center gap-2">
-            <a href="{{ $quickPracticeUrl }}" rel="nofollow" class="nav-action brand d-none d-lg-inline-flex" title="Start a 10-question warm-up">
+            <a href="{{ $quickPracticeUrl }}" rel="nofollow" class="nav-action brand d-none d-xl-inline-flex" title="Start a 10-question warm-up">
                 <i class="bi bi-lightning-charge"></i> <span class="nav-label-wide">Quick Practice</span>
             </a>
-            <a href="{{ route('submit-question') }}" class="nav-action accent d-none d-lg-inline-flex" title="Submit MCQs — requires login">
+            <a href="{{ route('submit-question') }}" class="nav-action accent d-none d-xl-inline-flex" title="Submit MCQs — requires login">
                 <i class="bi bi-plus-circle"></i> <span class="nav-label-wide">Submit MCQs</span>
             </a>
             <a href="{{ route('search') }}" class="nav-icon-btn d-none d-sm-inline-flex" title="Search"><i class="bi bi-search" aria-hidden="true"></i><span class="visually-hidden">Search MCQs</span></a>
