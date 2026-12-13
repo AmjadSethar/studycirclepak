@@ -90,7 +90,11 @@ class DashboardController extends Controller
         $emailChanged = $request->input('email') !== $user->email;
         $data = $request->validate([
             'name' => ['required', 'string', 'max:100'],
-            'email' => ['required', 'email', 'max:255', Rule::unique('users', 'email')->ignore($user->id)],
+            'email' => ['required', 'email', 'max:255', function ($attr, $value, $fail) use ($user) {
+                if (User::emailTaken($value, $user->id)) {
+                    $fail('That email is already in use.');
+                }
+            }],
             // The email is the account-recovery address, so changing it needs the password.
             'current_password' => [Rule::requiredIf($emailChanged), 'nullable', 'string'],
         ], ['email.unique' => 'That email is already in use.', 'current_password.required' => 'Enter your current password to change your email.']);

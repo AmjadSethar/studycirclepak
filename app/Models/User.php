@@ -26,6 +26,48 @@ class User extends Authenticatable
         ];
     }
 
+    /**
+     * The inbox an address delivers to. Gmail ignores dots and anything after
+     * "+" in the local part, so name.surname+x@gmail.com is namesurname@gmail.com.
+     */
+    public static function canonicalEmail(string $email): string
+    {
+        $email = strtolower(trim($email));
+        $at = strrpos($email, '@');
+        if ($at === false) {
+            return $email;
+        }
+        $local = substr($email, 0, $at);
+        $domain = substr($email, $at + 1);
+        if ($domain === 'gmail.com' || $domain === 'googlemail.com') {
+            $plus = strpos($local, '+');
+            $local = str_replace('.', '', $plus === false ? $local : substr($local, 0, $plus));
+            $domain = 'gmail.com';
+        }
+
+        return $local.'@'.$domain;
+    }
+
+    /** Whether another account already uses this address or a Gmail alias of it. */
+    public static function emailTaken(string $email, ?int $ignoreId = null): bool
+    {
+        $canonical = self::canonicalEmail($email);
+        $others = self::query()->when($ignoreId, fn ($q) => $q->whereKeyNot($ignoreId));
+        if ((clone $others)->where('email', strtolower(trim($email)))->exists()) {
+            return true;
+        }
+        if (! str_ends_with($canonical, '@gmail.com') || $canonical === '@gmail.com') {
+            return false;
+        }
+
+        // A Gmail local part can't start with a dot or "+", so its first character narrows the scan.
+        $first = $canonical[0];
+
+        return $others->where(fn ($q) => $q->where('email', 'like', $first.'%@gmail.com')->orWhere('email', 'like', $first.'%@googlemail.com'))
+            ->pluck('email')
+            ->contains(fn ($e) => self::canonicalEmail($e) === $canonical);
+    }
+
     public function isAdmin(): bool
     {
         return $this->role === 'Admin';

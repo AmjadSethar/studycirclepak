@@ -67,7 +67,11 @@ class AuthController extends Controller
         $request->merge(['email' => Str::lower(trim((string) $request->input('email')))]);
         $data = $request->validate([
             'name' => ['required', 'string', 'max:100'],
-            'email' => ['required', 'email', 'max:255', Rule::unique('users', 'email')],
+            'email' => ['required', 'email', 'max:255', function ($attr, $value, $fail) {
+                if (User::emailTaken($value)) {
+                    $fail('An account with that email already exists.');
+                }
+            }],
             'password' => ['required', 'string', self::passwordRule()],
         ], ['email.unique' => 'An account with that email already exists.']);
 
