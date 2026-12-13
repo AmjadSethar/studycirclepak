@@ -72,7 +72,11 @@ class HatPreparationTest extends TestCase
 
     public function test_home_and_exam_pages_link_to_the_hat_guide(): void
     {
-        $this->get('/')->assertOk()->assertSee('HAT preparation guide')->assertSee('href="' . route('hat') . '"', false);
+        $this->get('/')->assertOk()->assertSee('HAT preparation guide')->assertSee('href="' . route('hat') . '"', false)
+            // Home cards show four tests each; the fifth and later stay on the exam's own page.
+            ->assertSee('HAT-IV / HAT-General Full-Length Mock')->assertDontSee('HAT English &amp; Verbal Reasoning Practice', false)
+            ->assertDontSee('CSS General Ability Practice')->assertDontSee('NTS Analytical Reasoning Practice');
+        $this->get('/jobs/css')->assertOk()->assertSee('CSS General Ability Practice');
         $this->get('/jobs/nts')->assertOk()->assertSee('Prepare for the HEC HAT')->assertSee('href="' . route('hat') . '"', false);
         $this->get('/jobs/hat')->assertOk()->assertSee('HAT preparation guide');
         $this->get('/jobs/law-tests')->assertOk()->assertSee('href="' . route('law') . '"', false);

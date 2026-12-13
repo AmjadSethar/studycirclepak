@@ -1,4 +1,4 @@
-{{-- A featured exam (CSS, FPSC, ...) as one card, with each of its tests as a small card inside. Expects $exam with tests loaded. --}}
+{{-- A featured exam (CSS, FPSC, ...) as one card, with its first four tests (mocks first) as small cards inside; the rest are on the exam's own page. Expects $exam with tests loaded. --}}
 <div class="sc-card featured-exam overflow-hidden">
     <div class="featured-exam-head d-flex flex-wrap align-items-center gap-3">
         <span class="icon-tile tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
@@ -13,7 +13,7 @@
         @endif
     </div>
     <div class="row g-3 p-3 p-md-4 pt-md-3 featured-tests-row">
-        @foreach ($exam->tests->take(5) as $test)
+        @foreach ($exam->tests->take(4) as $test)
             <div class="col-12 col-sm-6 col-lg-4 col-xl">
                 {{-- Two actions per test: an untimed warm-up, or the test page (rules, then the timed start). --}}
                 <div class="featured-test d-flex flex-column h-100">

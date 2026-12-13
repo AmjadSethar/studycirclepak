@@ -18,7 +18,7 @@ class CommissionExamsTest extends TestCase
             $exam = Exam::where('slug', $slug)->firstOrFail();
             $tests = $exam->tests()->get();
             $this->assertGreaterThanOrEqual(3, $tests->count(), $slug);
-            $this->assertLessThanOrEqual(7, $tests->count(), $slug); // the home card shows the first five
+            $this->assertLessThanOrEqual(7, $tests->count(), $slug); // the home card shows the first four
             $this->assertTrue($tests->contains('kind', 'Mock'), "{$slug} has no mock test");
 
             foreach ($tests as $test) {
