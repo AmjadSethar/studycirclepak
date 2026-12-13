@@ -26,4 +26,20 @@ class DashboardHomeTest extends TestCase
         $newest = PracticeTest::orderByDesc('id')->first();
         $this->assertStringContainsString(route('tests.show', $newest->slug), $html);
     }
+
+    public function test_my_practice_lists_core_subjects_first(): void
+    {
+        $user = User::create(['name' => 'Practice User', 'email' => 'prac-'.uniqid().'@example.test', 'password' => 'secret-pass-1'])->fresh();
+        $html = $this->actingAs($user)->get('/dashboard/practice')->assertOk()->getContent();
+
+        $core = strpos($html, 'Core Subjects');
+        $more = strpos($html, 'More Subjects');
+        $this->assertNotFalse($core);
+        $this->assertNotFalse($more);
+        // Core subjects sit in the first group, in home-page order; others follow under More Subjects.
+        $this->assertLessThan(strpos($html, '>English<'), strpos($html, '>General Knowledge<'));
+        $this->assertGreaterThan($core, strpos($html, '>General Knowledge<'));
+        $this->assertLessThan($more, strpos($html, '>Law<'));
+        $this->assertGreaterThan($more, strpos($html, '>Accounting<'));
+    }
 }

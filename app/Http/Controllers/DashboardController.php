@@ -31,7 +31,11 @@ class DashboardController extends Controller
 
     public function practice()
     {
-        return view('dashboard.practice', ['categories' => Category::orderBy('name')->get()]);
+        // Core exam subjects first (home-page order), then the rest alphabetically.
+        [$core, $more] = Category::coreFirst(Category::orderBy('name')->get())
+            ->partition(fn ($c) => in_array($c->slug, Category::CORE, true));
+
+        return view('dashboard.practice', ['coreCategories' => $core->values(), 'moreCategories' => $more->values()]);
     }
 
     public function continue(Request $request)
