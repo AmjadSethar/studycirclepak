@@ -1,4 +1,4 @@
-{{-- Filter bar + grid of test cards. Needs $tests, $categories, $allowKindFilter. --}}
+{{-- Filter bar + grid of test cards. Needs $tests, $categories, $allowKindFilter; optional $exams adds an exam filter. --}}
 <form method="GET" class="filter-bar mt-4">
     <select name="category" class="form-select" data-autosubmit aria-label="Category">
         <option value="">All Categories</option>
@@ -6,6 +6,14 @@
             <option value="{{ $c->slug }}" @selected(request('category') === $c->slug)>{{ $c->name }}</option>
         @endforeach
     </select>
+    @isset($exams)
+        <select name="exam" class="form-select" data-autosubmit aria-label="Exam" style="max-width: 220px">
+            <option value="">All Exams</option>
+            @foreach ($exams as $e)
+                <option value="{{ $e->slug }}" @selected(request('exam') === $e->slug)>{{ Str::before($e->name, ' (') }}</option>
+            @endforeach
+        </select>
+    @endisset
     <select name="difficulty" class="form-select" data-autosubmit aria-label="Difficulty" style="max-width: 180px">
         @foreach (['All', 'Easy', 'Medium', 'Hard', 'Mixed'] as $d)
             <option value="{{ $d === 'All' ? '' : $d }}" @selected(request('difficulty', '') === ($d === 'All' ? '' : $d))>{{ $d }}</option>

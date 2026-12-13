@@ -55,6 +55,9 @@ class DashboardController extends Controller
         return view('dashboard.mock-tests', [
             'tests' => CatalogController::filteredTests($request, 'Mock'),
             'categories' => Category::orderBy('name')->get(),
+            // Exam sets with their own mocks (CSS ... HAT, GRE, Law), as quick filters above the grid.
+            'exams' => Exam::whereIn('slug', self::EXAM_GROUPS)->get()
+                ->sortBy(fn ($exam) => array_search($exam->slug, self::EXAM_GROUPS, true))->values(),
         ]);
     }
 

@@ -210,6 +210,7 @@ textarea.form-control { min-height: auto; }
 @media (min-width: 576px) { .hero h1 { font-size: 3rem; } } @media (min-width: 992px) { .hero h1 { font-size: 3.25rem; } }
 .chip { display: inline-block; border-radius: 999px; border: 1px solid var(--slate-200); background: #fff; padding: .375rem .875rem; font-size: .75rem; font-weight: 600; color: var(--slate-600); transition: .15s; }
 .chip:hover { border-color: var(--brand-300); background: var(--brand-50); color: var(--brand-700); }
+.chip.active { border-color: var(--brand-500); background: var(--brand-50); color: var(--brand-700); }
 .section-dark { background: var(--slate-900); }
 .section-dark .section-title { color: #fff; } .section-dark .eyebrow { color: var(--brand-300); }
 .step-card { border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.05); border-radius: 1rem; padding: 1.5rem; height: 100%; }

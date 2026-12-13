@@ -42,4 +42,22 @@ class DashboardHomeTest extends TestCase
         $this->assertLessThan($more, strpos($html, '>Law<'));
         $this->assertGreaterThan($more, strpos($html, '>Accounting<'));
     }
+
+    public function test_dashboard_mock_tests_can_be_filtered_by_exam(): void
+    {
+        $user = User::create(['name' => 'Mock User', 'email' => 'mock-'.uniqid().'@example.test', 'password' => 'secret-pass-1'])->fresh();
+
+        $all = $this->actingAs($user)->get('/dashboard/mock-tests')->assertOk()->getContent();
+        foreach (['hat', 'gre'] as $slug) {
+            $this->assertStringContainsString(route('dashboard.mock-tests', ['exam' => $slug]), $all);
+        }
+
+        foreach (['hat' => 4, 'gre' => 3] as $slug => $mocks) {
+            $html = $this->actingAs($user)->get('/dashboard/mock-tests?exam='.$slug)->assertOk()->getContent();
+            $this->assertSame($mocks, substr_count($html, 'Start Test'), "$slug mocks");
+            foreach (PracticeTest::where('kind', 'Mock')->whereHas('exam', fn ($q) => $q->where('slug', $slug))->pluck('slug') as $test) {
+                $this->assertStringContainsString(route('tests.show', $test), $html);
+            }
+        }
+    }
 }

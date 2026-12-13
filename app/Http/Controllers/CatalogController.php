@@ -47,6 +47,7 @@ class CatalogController extends Controller
         return PracticeTest::with('category')
             ->when($kind, fn ($q) => $q->where('kind', $kind))
             ->when($request->query('category'), fn ($q, $slug) => $q->whereHas('category', fn ($c) => $c->where('slug', $slug)))
+            ->when(is_string($request->query('exam')) ? $request->query('exam') : null, fn ($q, $slug) => $q->whereHas('exam', fn ($e) => $e->where('slug', $slug)))
             ->when(in_array($request->query('difficulty'), ['Easy', 'Medium', 'Hard', 'Mixed'], true), fn ($q) => $q->where('difficulty', $request->query('difficulty')))
             ->orderBy('title')
             ->get();
