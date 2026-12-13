@@ -11,18 +11,6 @@
         <p class="page-sub">Here's how your preparation is going.</p>
     </div>
 
-    <section>
-        <div class="d-flex align-items-center justify-content-between">
-            <h2 class="card-title-sm">Practice by Subject</h2>
-            <a href="{{ route('categories') }}" class="small-xs fw-semibold text-brand">All categories →</a>
-        </div>
-        <div class="row g-3 mt-1 row-cols-2 row-cols-sm-3 row-cols-lg-5">
-            @foreach ($topCategories as $category)
-                <div class="col">@include('partials.category-card')</div>
-            @endforeach
-        </div>
-    </section>
-
     <div class="row g-3 row-cols-2 row-cols-sm-3 row-cols-lg-5">
         @foreach ([
             ['list-check', 'tone-brand', 'Questions Attempted', Ui::number($stats['questionsAttempted'])],
