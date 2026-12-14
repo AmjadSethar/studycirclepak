@@ -218,6 +218,7 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_13_000300_add_hat_practice_questions.php'))->up();
         (require database_path('migrations/2026_12_13_000400_add_gre_exam_tests_and_questions.php'))->up();
         (require database_path('migrations/2026_12_14_000100_add_gre_practice_questions_batch_2.php'))->up();
+        (require database_path('migrations/2026_12_14_000200_add_hat_practice_questions_batch_2.php'))->up();
         (require database_path('migrations/2026_12_11_001000_expand_short_explanations_batch_1.php'))->up();
         (require database_path('migrations/2026_12_11_001100_expand_short_explanations_batch_2.php'))->up();
         (require database_path('migrations/2026_12_11_001200_expand_short_explanations_batch_3.php'))->up();
