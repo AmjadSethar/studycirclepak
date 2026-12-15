@@ -13,13 +13,16 @@ class HomeController extends Controller
     /** Exam groups shown under "Featured Practice Tests" on the home page, in this order. */
     public const FEATURED_EXAMS = ['css', 'fpsc', 'pms', 'nts', 'spsc', 'hat'];
 
+    /** How many categories the homepage shows before the "View more" button. */
+    public const HOME_CATEGORIES = 8;
+
     public function __invoke()
     {
         $categories = Category::withStats();
         $user = auth()->user();
 
-        // Popular Categories: the core exam subjects first, then everything else alphabetically.
-        $popularCategories = Category::coreFirst($categories);
+        // Popular Categories: the first 8, core exam subjects first; "View more" links to the full list.
+        $popularCategories = Category::coreFirst($categories)->take(self::HOME_CATEGORIES);
 
         // Guests see an example dashboard card (same sample numbers as the original React app).
         $preview = $user

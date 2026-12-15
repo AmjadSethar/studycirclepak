@@ -137,13 +137,19 @@
         @include('partials.section-heading', [
             'eyebrow' => 'Browse by subject', 'title' => 'Popular Categories',
             'description' => 'Jump straight into the subjects that matter most for your target exam.',
-            'action' => '<a href="' . route('categories') . '" class="link-brand">View all categories →</a>',
         ])
-        <div class="row g-3 mt-3 row-cols-2 row-cols-sm-3 row-cols-lg-5">
+        <div class="row g-3 mt-3 row-cols-2 row-cols-md-4">
             @foreach ($popularCategories as $category)
                 <div class="col">@include('partials.category-card')</div>
             @endforeach
         </div>
+        @if ($categories->count() > $popularCategories->count())
+            <div class="text-center mt-4">
+                <a href="{{ route('categories') }}" class="btn btn-outline btn-md">
+                    View more categories ({{ $categories->count() - $popularCategories->count() }} more) <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        @endif
     </section>
 
     {{-- Popular exams --}}

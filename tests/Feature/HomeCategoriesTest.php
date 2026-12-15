@@ -1,0 +1,27 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Http\Controllers\HomeController;
+use App\Models\Category;
+use Tests\TestCase;
+
+/** The homepage shows the first 8 categories (core subjects first) and a "View more" button for the rest. */
+class HomeCategoriesTest extends TestCase
+{
+    public function test_homepage_shows_eight_categories_and_a_view_more_button(): void
+    {
+        $all = Category::coreFirst(Category::withStats());
+        $shown = $all->take(HomeController::HOME_CATEGORIES);
+        $hidden = $all->slice(HomeController::HOME_CATEGORIES);
+        $this->assertNotEmpty($hidden, 'Needs more than 8 categories to test the button');
+
+        $response = $this->get('/')->assertOk();
+        foreach ($shown as $category) {
+            $response->assertSee('href="' . route('mcqs', $category->slug) . '" class="sc-card', false);
+        }
+        $response->assertDontSee('href="' . route('mcqs', $hidden->first()->slug) . '" class="sc-card', false)
+            ->assertSee('View more categories (' . $hidden->count() . ' more)', false)
+            ->assertSee('href="' . route('categories') . '"', false);
+    }
+}
