@@ -402,14 +402,6 @@ a.list-row:hover { background: var(--slate-50); color: inherit; }
 [data-bs-theme="dark"] :is(.mini-badge, .notice-amber) { background: rgba(245,158,11,.1); border-color: rgba(245,158,11,.35) !important; }
 [data-bs-theme="dark"] .badge-medal { background: rgba(245,158,11,.15); color: #fbbf24; }
 [data-bs-theme="dark"] .q-action.marked { color: #fbbf24; }
-/* Home: "Featured Practice Tests" - a grid of compact exam cards, each listing its tests as rows */
-.featured-exam { overflow: hidden; }
-.featured-exam-head { padding: 1rem 1.25rem; background: var(--slate-50); border-bottom: 1px solid var(--slate-200); }
-.featured-test-row { padding: .75rem 1.25rem; border-bottom: 1px solid var(--slate-100); }
-.featured-test-row:last-child { border-bottom: 0; }
-.featured-test-title { font-size: .875rem; }
-.featured-test-title:hover { color: var(--brand-600) !important; }
-.featured-exam-foot { display: block; padding: .75rem 1.25rem; border-top: 1px solid var(--slate-200); text-decoration: none; }
 /* Test page: "Practice MCQs first" or "Take the timed test" */
 .test-choice { padding: 1.125rem; border: 1px solid var(--slate-200); border-radius: .75rem; background: var(--slate-50); }
 .test-choice.is-test { border-color: var(--brand-300); background: var(--surface, #fff); }

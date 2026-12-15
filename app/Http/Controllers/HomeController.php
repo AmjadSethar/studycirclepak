@@ -34,9 +34,9 @@ class HomeController extends Controller
             'popularCategories' => $popularCategories,
             // The featured commission exams have their own section, so they are not repeated here.
             'exams' => Exam::withOpenJobs()->whereNotIn('slug', self::FEATURED_EXAMS)->orderBy('name')->get(),
-            // "Featured Practice Tests": one card per featured exam, listing its tests (mocks first).
+            // "Featured Practice Tests": one simple card per featured exam; its tests are on the exam's own page.
             'featuredExams' => Exam::whereIn('slug', self::FEATURED_EXAMS)
-                ->with(['tests' => fn ($q) => $q->orderByRaw("CASE WHEN kind = 'Mock' THEN 0 ELSE 1 END")->orderByDesc('question_count')->orderBy('id')])
+                ->withCount(['tests', 'tests as mock_tests_count' => fn ($q) => $q->where('kind', 'Mock')])
                 ->get()->sortBy(fn ($exam) => array_search($exam->slug, self::FEATURED_EXAMS, true))->values(),
             'preview' => $preview,
             'latestResult' => $user ? TestResult::where('user_id', $user->id)->latest('taken_at')->first() : null,
