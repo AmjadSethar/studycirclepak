@@ -229,5 +229,7 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_11_001700_expand_short_explanations_batch_8.php'))->up();
         (require database_path('migrations/2026_12_11_001800_expand_short_explanations_batch_9.php'))->up();
         (require database_path('migrations/2026_12_11_001900_expand_short_explanations_batch_10.php'))->up();
+        // After the explanation batches, which match questions by their original text.
+        (require database_path('migrations/2026_12_16_000100_add_islamiat_cave_of_thawr_and_reword_caliphs.php'))->up();
     }
 }
