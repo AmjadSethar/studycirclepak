@@ -71,10 +71,23 @@
                 </div>
                 <div class="sc-card p-md">
                     <div class="d-flex align-items-center justify-content-between">
-                        <h2 class="card-title-sm mb-0">Caption</h2>
-                        <button type="button" class="btn btn-outline btn-sm" id="mv-copy"><i class="bi bi-clipboard"></i> Copy</button>
+                        <h2 class="card-title-sm mb-0">Caption <span class="small fw-normal text-slate-500">TikTok, Instagram, Facebook</span></h2>
+                        <button type="button" class="btn btn-outline btn-sm" data-copy="mv-caption"><i class="bi bi-clipboard"></i> Copy</button>
                     </div>
                     <textarea id="mv-caption" class="form-control mt-3" rows="7"></textarea>
+                </div>
+                <div class="sc-card p-md mt-4">
+                    <h2 class="card-title-sm mb-0">YouTube</h2>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <label class="small fw-semibold" for="mv-yt-title">Title</label>
+                        <button type="button" class="btn btn-outline btn-sm" data-copy="mv-yt-title"><i class="bi bi-clipboard"></i> Copy</button>
+                    </div>
+                    <input id="mv-yt-title" class="form-control mt-2" maxlength="100">
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <label class="small fw-semibold" for="mv-yt-desc">Description</label>
+                        <button type="button" class="btn btn-outline btn-sm" data-copy="mv-yt-desc"><i class="bi bi-clipboard"></i> Copy</button>
+                    </div>
+                    <textarea id="mv-yt-desc" class="form-control mt-2" rows="12"></textarea>
                 </div>
             </div>
         </div>
@@ -88,6 +101,7 @@
     const questions = @json($questions);
     if (!questions.length) return;
     const subject = @json($label);
+    const socials = @json(collect(config('app.social', []))->map(fn ($s) => ['label' => $s[1], 'url' => $s[2]])->values());
     const W = 1080, H = 1920, FPS = 30;
     const C = { brand: '#2563eb', accent: '#7c3aed', ink: '#0f172a', body: '#334155', muted: '#64748b', line: '#e2e8f0', good: '#10b981', goodDark: '#047857', warn: '#f43f5e' };
     const FONT = 'Inter, "Segoe UI", Arial, sans-serif';
@@ -381,10 +395,35 @@
         '',
         `#MCQs ${tag} #CSS #PPSC #FPSC #NTS #Pakistan #ExamPreparation #StudyCirclePak #Quiz`,
     ].join('\n');
-    document.getElementById('mv-copy').addEventListener('click', async (e) => {
-        try { await navigator.clipboard.writeText(caption.value); } catch { caption.select(); document.execCommand('copy'); }
-        e.currentTarget.innerHTML = '<i class="bi bi-check2"></i> Copied';
-    });
+
+    // YouTube title and description: same wording every time, filled in for this exam and subject.
+    const youtube = socials.find((s) => s.label === 'YouTube');
+    const others = socials.filter((s) => s.label !== 'YouTube');
+    const count = questions.length > 1 ? `${questions.length} MCQs` : 'MCQ';
+    document.getElementById('mv-yt-title').value = `${subject} ${count} | Can you answer before the timer ends?`.slice(0, 100);
+    document.getElementById('mv-yt-desc').value = [
+        `${subject} ${count}: can you answer before the timer ends? 🧠`,
+        '',
+        'Comment your answer (A, B, C or D) before the reveal, then check the explanation in the video.',
+        '',
+        `📚 Practise more ${subject} MCQs with explanations, free:`,
+        'https://studycirclepak.com',
+        '',
+        'On StudyCirclePak you get:',
+        '✅ Thousands of MCQs with answers and explanations',
+        '✅ Timed mock tests for CSS, PMS, FPSC, PPSC, SPSC, NTS, HAT and GRE',
+        '✅ Progress tracking to find your weak areas',
+        ...(youtube ? ['', '🔔 Subscribe for new MCQs every week:', youtube.url] : []),
+        ...(others.length ? ['', 'Follow StudyCirclePak:', ...others.map((s) => `${s.label}: ${s.url}`)] : []),
+        '',
+        `${tag}MCQs #StudyCirclePak #MCQs #Pakistan #JobTest #Shorts`,
+    ].join('\n');
+
+    document.querySelectorAll('[data-copy]').forEach((btn) => btn.addEventListener('click', async () => {
+        const field = document.getElementById(btn.dataset.copy);
+        try { await navigator.clipboard.writeText(field.value); } catch { field.select(); document.execCommand('copy'); }
+        btn.innerHTML = '<i class="bi bi-check2"></i> Copied';
+    }));
 
     // Draw the first question frame once the web font is ready, so the still preview looks right.
     const still = () => { const s = segments[1]; draw(s.start + s.read + 1); };
