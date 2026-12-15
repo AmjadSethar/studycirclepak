@@ -402,19 +402,14 @@ a.list-row:hover { background: var(--slate-50); color: inherit; }
 [data-bs-theme="dark"] :is(.mini-badge, .notice-amber) { background: rgba(245,158,11,.1); border-color: rgba(245,158,11,.35) !important; }
 [data-bs-theme="dark"] .badge-medal { background: rgba(245,158,11,.15); color: #fbbf24; }
 [data-bs-theme="dark"] .q-action.marked { color: #fbbf24; }
-/* Home: "Featured Practice Tests" - one card per exam, each test a small card inside it */
-.featured-exam-head { padding: 1.25rem 1.5rem; background: var(--slate-50); border-bottom: 1px solid var(--slate-200); }
-.featured-test { padding: 1rem; border: 1px solid var(--slate-200); border-radius: .75rem; background: var(--surface, #fff);
-  text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
-.featured-test:hover { border-color: var(--brand-300); box-shadow: var(--shadow-soft); transform: translateY(-2px); }
-.featured-test-title { font-size: .9375rem; }
+/* Home: "Featured Practice Tests" - a grid of compact exam cards, each listing its tests as rows */
+.featured-exam { overflow: hidden; }
+.featured-exam-head { padding: 1rem 1.25rem; background: var(--slate-50); border-bottom: 1px solid var(--slate-200); }
+.featured-test-row { padding: .75rem 1.25rem; border-bottom: 1px solid var(--slate-100); }
+.featured-test-row:last-child { border-bottom: 0; }
+.featured-test-title { font-size: .875rem; }
 .featured-test-title:hover { color: var(--brand-600) !important; }
+.featured-exam-foot { display: block; padding: .75rem 1.25rem; border-top: 1px solid var(--slate-200); text-decoration: none; }
 /* Test page: "Practice MCQs first" or "Take the timed test" */
 .test-choice { padding: 1.125rem; border: 1px solid var(--slate-200); border-radius: .75rem; background: var(--slate-50); }
 .test-choice.is-test { border-color: var(--brand-300); background: var(--surface, #fff); }
-/* Phones: an exam's tests scroll sideways instead of stacking into one long column */
-@media (max-width: 575.98px) {
-  .featured-exam-head { padding: 1rem; }
-  .featured-tests-row { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
-  .featured-tests-row > * { width: 78%; scroll-snap-align: start; }
-}

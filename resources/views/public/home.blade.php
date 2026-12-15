@@ -175,9 +175,9 @@
             'description' => 'Mock tests and practice papers built on the CSS, FPSC, PMS, NTS, SPSC and HEC HAT patterns.',
             'action' => '<a href="' . route('practice-tests') . '" class="link-brand">View all tests →</a>',
         ])
-        <div class="row g-4 mt-1">
+        <div class="row g-4 mt-1 row-cols-1 row-cols-md-2 row-cols-xl-3">
             @foreach ($featuredExams as $exam)
-                <div class="col-12">@include('partials.featured-exam-card')</div>
+                <div class="col">@include('partials.featured-exam-card')</div>
             @endforeach
         </div>
     </section>
