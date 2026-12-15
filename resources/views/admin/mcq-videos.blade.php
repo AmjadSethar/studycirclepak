@@ -343,7 +343,8 @@
     });
 
     function pickMime() {
-        const types = ['video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+        // H.264 High profile, level 4.0 (fits 1080x1920 at 30 fps) first: sharper text than Baseline.
+        const types = ['video/mp4;codecs=avc1.640028,mp4a.40.2', 'video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
         return types.find((t) => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
     }
 
@@ -359,7 +360,7 @@
             stream.addTrack(dest.stream.getAudioTracks()[0]);
             audio._dest = dest;
         }
-        const rec = new MediaRecorder(stream, { mimeType: mime || undefined, videoBitsPerSecond: 8_000_000 });
+        const rec = new MediaRecorder(stream, { mimeType: mime || undefined, videoBitsPerSecond: 16_000_000 });
         const chunks = [];
         rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
         rec.onstop = () => {
