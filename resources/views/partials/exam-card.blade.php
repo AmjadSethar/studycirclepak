@@ -1,4 +1,4 @@
-<a href="{{ route('jobs.show', $exam->slug) }}" class="sc-card sc-card-link p-md">
+<a href="{{ $exam->url() }}" class="sc-card sc-card-link p-md">
     <div class="d-flex align-items-start justify-content-between">
         <span class="icon-tile tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
         <i class="bi bi-arrow-up-right text-slate-400 small"></i>

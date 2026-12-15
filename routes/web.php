@@ -30,6 +30,7 @@ Route::get('/mock-tests', [CatalogController::class, 'mockTests'])->name('mock-t
 Route::get('/assessments', [CatalogController::class, 'assessments'])->name('assessments');
 Route::get('/jobs', [CatalogController::class, 'jobs'])->name('jobs');
 Route::get('/jobs/{slug}', [CatalogController::class, 'jobDetail'])->name('jobs.show');
+Route::get('/admission-tests/{slug}', [CatalogController::class, 'admissionTest'])->name('admissions.show');
 Route::get('/job/{posting:slug}', [CatalogController::class, 'jobPosting'])->name('jobs.posting');
 Route::get('/leaderboard', [CatalogController::class, 'leaderboard'])->name('leaderboard');
 

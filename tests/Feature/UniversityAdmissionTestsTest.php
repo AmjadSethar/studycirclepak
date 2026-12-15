@@ -21,7 +21,7 @@ class UniversityAdmissionTestsTest extends TestCase
             $this->assertGreaterThanOrEqual(5, $tests->count(), $slug);
             $this->assertTrue($tests->contains(fn ($t) => str_contains($t->slug, '-ms-')), "$slug has an MS test");
 
-            $this->get("/jobs/{$slug}")->assertOk()
+            $this->get("/admission-tests/{$slug}")->assertOk()
                 ->assertSee($name)
                 ->assertSee('BS / Undergraduate Admission Tests')
                 ->assertSee('MS Admission Tests')
@@ -29,9 +29,9 @@ class UniversityAdmissionTestsTest extends TestCase
                 ->assertDontSee('Open Jobs');
         }
 
-        $this->get('/jobs/giki')->assertSee('GIKI BS Engineering &amp; Computing Full Mock', false)
+        $this->get('/admission-tests/giki')->assertSee('GIKI BS Engineering &amp; Computing Full Mock', false)
             ->assertSee('GIKI MS General Admission Test Mock')
-            ->assertSee(route('jobs.show', 'nust-net'));
+            ->assertSee(url('/admission-tests/nust-net'));
     }
 
     public function test_mocks_follow_the_published_patterns(): void
@@ -65,9 +65,20 @@ class UniversityAdmissionTestsTest extends TestCase
 
     public function test_combined_university_page_links_to_each_university(): void
     {
-        $response = $this->get('/jobs/university-entry-tests')->assertOk()->assertSee('NTS NAT');
+        $response = $this->get('/admission-tests/university-entry-tests')->assertOk()->assertSee('NTS NAT');
         foreach (['giki', 'nust-net', 'fast-nu', 'uet-ecat'] as $slug) {
-            $response->assertSee(route('jobs.show', $slug));
+            $response->assertSee(url("/admission-tests/{$slug}"));
         }
+    }
+
+    public function test_old_jobs_urls_redirect_to_admission_test_pages(): void
+    {
+        $this->get('/jobs/giki')->assertStatus(301)->assertRedirect(url('/admission-tests/giki'));
+        $this->get('/jobs/university-entry-tests')->assertStatus(301)->assertRedirect(url('/admission-tests/university-entry-tests'));
+        $this->get('/admission-tests/css')->assertStatus(301)->assertRedirect(url('/jobs/css'));
+        $this->get('/jobs/css')->assertOk();
+
+        $this->get('/jobs')->assertOk()->assertSee(url('/admission-tests/giki'))->assertDontSee(url('/jobs/giki').'"', false);
+        $this->get('/sitemap.xml')->assertOk();
     }
 }

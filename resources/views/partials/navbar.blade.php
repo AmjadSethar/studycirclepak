@@ -5,7 +5,7 @@
         ['Quizzes', route('quizzes'), request()->routeIs('quizzes'), 'xxl'],
         ['Practice Tests', route('practice-tests'), request()->routeIs('practice-tests'), 'xxl'],
         ['Mock Tests', route('mock-tests'), request()->routeIs('mock-tests'), 'xl'],
-        ['Jobs & Exams', route('jobs'), request()->routeIs('jobs', 'jobs.show')],
+        ['Jobs & Exams', route('jobs'), request()->routeIs('jobs', 'jobs.show', 'admissions.show')],
     ];
     // "Test Prep" menu: the exam preparation guides.
     $prepLinks = [

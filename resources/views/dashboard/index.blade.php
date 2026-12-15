@@ -37,7 +37,7 @@
                         'hat' => route('hat'),
                         'gre' => route('gre'),
                         'law-tests' => route('law'),
-                        default => route('jobs.show', $exam->slug),
+                        default => $exam->url(),
                     };
                 @endphp
                 <div class="col">

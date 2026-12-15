@@ -40,6 +40,12 @@ class Exam extends Model
         return in_array($this->slug, self::UNIVERSITY_SLUGS, true);
     }
 
+    /** Public page: /admission-tests/{slug} for university admission tests, /jobs/{slug} for recruitment exams. */
+    public function url(): string
+    {
+        return route($this->isUniversity() ? 'admissions.show' : 'jobs.show', $this->slug);
+    }
+
     public function shortName(): string
     {
         return trim(preg_replace('/\s*(\(.*\)|Recruitment Tests|Tests)\s*$/', '', preg_replace('/\s*\(.*\)$/', '', $this->name))) ?: $this->name;

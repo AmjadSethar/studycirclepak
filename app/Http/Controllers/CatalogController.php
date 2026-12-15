@@ -85,7 +85,25 @@ class CatalogController extends Controller
     public function jobDetail(string $slug)
     {
         $exam = Exam::where('slug', $slug)->firstOrFail();
+        if ($exam->isUniversity()) {
+            return redirect($exam->url(), 301); // university admission tests live under /admission-tests
+        }
 
+        return $this->examPage($exam);
+    }
+
+    public function admissionTest(string $slug)
+    {
+        $exam = Exam::where('slug', $slug)->firstOrFail();
+        if (! $exam->isUniversity()) {
+            return redirect($exam->url(), 301);
+        }
+
+        return $this->examPage($exam);
+    }
+
+    private function examPage(Exam $exam)
+    {
         return view('public.job-detail', [
             'exam' => $exam,
             'tests' => PracticeTest::with('category')->where('exam_id', $exam->id)->orderBy('title')->get(),

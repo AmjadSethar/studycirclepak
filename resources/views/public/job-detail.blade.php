@@ -60,7 +60,7 @@
                 <div class="row g-3 mt-1">
                     @foreach ($universities as $university)
                         <div class="col-12 col-sm-6">
-                            <a href="{{ route('jobs.show', $university->slug) }}" class="sc-card sc-card-link p-md h-100 d-flex align-items-center gap-3 text-decoration-none">
+                            <a href="{{ $university->url() }}" class="sc-card sc-card-link p-md h-100 d-flex align-items-center gap-3 text-decoration-none">
                                 <span class="icon-tile tone-accent flex-shrink-0"><i class="bi {{ Ui::icon($university->icon) }}"></i></span>
                                 <span class="min-w-0">
                                     <span class="d-block fw-bold text-slate-900">{{ $university->name }}</span>

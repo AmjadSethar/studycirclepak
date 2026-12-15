@@ -46,7 +46,7 @@
     @include('partials.breadcrumbs', ['crumbs' => array_values(array_filter([
         ['Home', route('home')],
         ['Jobs', route('jobs')],
-        $posting->exam ? [$posting->exam->name, route('jobs.show', $posting->exam->slug)] : null,
+        $posting->exam ? [$posting->exam->name, $posting->exam->url()] : null,
         [$posting->title, null],
     ]))])
 
@@ -57,7 +57,7 @@
             <h1 class="page-title fs-2">{{ $posting->title }}</h1>
             <div class="mt-2 d-flex flex-wrap gap-2">
                 <span class="sc-badge {{ $open ? 'success' : 'neutral' }}">{{ $posting->deadlineLabel() }}</span>
-                @if ($posting->exam)<a href="{{ route('jobs.show', $posting->exam->slug) }}" class="sc-badge brand text-decoration-none">{{ $posting->exam->name }}</a>@endif
+                @if ($posting->exam)<a href="{{ $posting->exam->url() }}" class="sc-badge brand text-decoration-none">{{ $posting->exam->name }}</a>@endif
             </div>
         </div>
     </div>
@@ -104,7 +104,7 @@
         <h2 class="fs-6 fw-bold text-slate-900 mb-1">Prepare for this test</h2>
         <p class="mb-3 small text-slate-600">Practise past-paper style MCQs and timed mock tests before your test date.</p>
         <div class="d-flex flex-wrap gap-2">
-            @if ($posting->exam)<a href="{{ route('jobs.show', $posting->exam->slug) }}" class="btn btn-primary btn-sm">{{ $posting->exam->name }} preparation</a>@endif
+            @if ($posting->exam)<a href="{{ $posting->exam->url() }}" class="btn btn-primary btn-sm">{{ $posting->exam->name }} preparation</a>@endif
             <a href="{{ route('mock-tests') }}" class="btn btn-outline btn-sm">Mock tests</a>
             <a href="{{ route('mcqs') }}" class="btn btn-outline btn-sm">Practice MCQs</a>
         </div>

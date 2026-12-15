@@ -86,7 +86,7 @@ class SitemapController extends Controller
             $urls[] = [route('tests.show', $test->slug), $test->updated_at?->toDateString(), '0.7'];
         }
         foreach (Exam::orderBy('id')->get(['slug', 'updated_at']) as $exam) {
-            $urls[] = [route('jobs.show', $exam->slug), $exam->updated_at?->toDateString(), '0.6'];
+            $urls[] = [$exam->url(), $exam->updated_at?->toDateString(), '0.6'];
         }
         // Open job postings, plus closed ones from the last 90 days (still useful while results are pending).
         foreach (JobPosting::where(fn ($q) => $q->open())->orWhereDate('posted_on', '>=', today()->subDays(90))

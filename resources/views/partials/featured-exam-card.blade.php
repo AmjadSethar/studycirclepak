@@ -1,6 +1,6 @@
 {{-- A featured exam (CSS, FPSC, ...) as a simple clickable card, styled like the Popular Exams cards. Its tests are listed on the exam's own page.
      Expects $exam with tests_count and mock_tests_count (see HomeController). --}}
-<a href="{{ $exam->slug === 'hat' ? route('hat') : route('jobs.show', $exam->slug) }}" class="sc-card sc-card-link p-md h-100">
+<a href="{{ $exam->slug === 'hat' ? route('hat') : $exam->url() }}" class="sc-card sc-card-link p-md h-100">
     <div class="d-flex align-items-start justify-content-between">
         <span class="icon-tile tone-accent"><i class="bi {{ Ui::icon($exam->icon) }}"></i></span>
         <i class="bi bi-arrow-up-right text-slate-400 small"></i>
