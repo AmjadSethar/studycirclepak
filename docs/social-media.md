@@ -39,7 +39,7 @@ Reply to comments with "Correct!" or the right answer, it helps the post reach m
 
 ## Page setup text
 
-Use **StudyCirclePak** as the name and **@studycirclepak** as the username everywhere (if it is taken, try @studycirclepak.official).
+Use **StudyCirclePak** as the name and **@studycirclepak** as the username everywhere (if it is taken, try @studycirclepak.official). YouTube is https://www.youtube.com/@studycirclepakofficial.
 Website field: `https://studycirclepak.com`. Profile picture: `profile-picture.png`. Facebook cover: `facebook-cover.png`.
 
 **Facebook category:** Education website

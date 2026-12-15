@@ -22,14 +22,30 @@
 @endphp
 
 @push('head')
-<script type="application/ld+json">{!! json_encode(array_filter([
-    '@context' => 'https://schema.org',
-    '@type' => 'Organization',
-    'name' => 'StudyCirclePak',
-    'url' => url('/'),
-    'logo' => asset('apple-touch-icon.png'),
-    'sameAs' => array_column(config('app.social', []), 2) ?: null,
-]), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+{{-- Organization + WebSite: tells search engines (and AI overviews) what this site is, so it is not confused with
+     other "Study Circle" channels or academies. --}}
+<script type="application/ld+json">{!! json_encode(['@context' => 'https://schema.org', '@graph' => [
+    array_filter([
+        '@type' => 'Organization',
+        '@id' => url('/') . '#organization',
+        'name' => 'StudyCirclePak',
+        'alternateName' => ['Study Circle Pak', 'studycirclepak.com'],
+        'url' => url('/'),
+        'logo' => asset('apple-touch-icon.png'),
+        'description' => 'StudyCirclePak (studycirclepak.com) is a free online MCQ and mock test website for Pakistani competitive exams and job tests, including CSS, PMS, FPSC, PPSC, SPSC, NTS, HEC HAT and GRE, with explanations and progress tracking.',
+        'areaServed' => ['@type' => 'Country', 'name' => 'Pakistan'],
+        'sameAs' => array_column(config('app.social', []), 2) ?: null,
+    ]),
+    [
+        '@type' => 'WebSite',
+        '@id' => url('/') . '#website',
+        'name' => 'StudyCirclePak',
+        'alternateName' => 'Study Circle Pak',
+        'url' => url('/'),
+        'inLanguage' => 'en',
+        'publisher' => ['@id' => url('/') . '#organization'],
+    ],
+]], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
 @endpush
 
 @section('content')

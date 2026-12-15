@@ -77,13 +77,14 @@ return [
 
     /*
     | Official social media pages: shown as icons in the footer and listed as "sameAs" for search engines.
-    | Add Instagram / TikTok here once they exist: [icon (Bootstrap Icons name), label, url].
+    | Add new profiles here once they exist: [icon (Bootstrap Icons name), label, url].
     */
 
     'social' => [
         ['facebook', 'Facebook', 'https://www.facebook.com/studycirclepak'],
         ['instagram', 'Instagram', 'https://www.instagram.com/studycirclepak/'],
         ['tiktok', 'TikTok', 'https://www.tiktok.com/@studycirclepak'],
+        ['youtube', 'YouTube', 'https://www.youtube.com/@studycirclepakofficial'],
     ],
 
     'timezone' => env('APP_TIMEZONE', 'UTC'),
