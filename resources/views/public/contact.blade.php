@@ -1,11 +1,11 @@
 @extends('layouts.public')
 
 @section('title', 'Contact Us')
-@section('description', "Questions, feedback or partnership ideas — we'd love to hear from you.")
+@section('description', "Questions, feedback or partnership ideas? We'd love to hear from you.")
 
 @section('content')
 <div class="container-md mx-auto px-3 px-sm-4 py-5">
-    @include('partials.section-heading', ['h1' => true, 'eyebrow' => 'Get in touch', 'title' => 'Contact Us', 'description' => "Questions, feedback or partnership ideas — we'd love to hear from you."])
+    @include('partials.section-heading', ['h1' => true, 'eyebrow' => 'Get in touch', 'title' => 'Contact Us', 'description' => "Questions, feedback or partnership ideas? We'd love to hear from you."])
 
     <div class="row g-4 mt-3">
         <div class="col-lg-5 d-flex flex-column gap-3">
@@ -21,7 +21,7 @@
             <div class="sc-card p-md bg-brand-50 d-flex align-items-start gap-3">
                 <i class="bi bi-chat-dots text-brand fs-5"></i>
                 <p class="mb-0 small lh-relaxed" style="color: var(--brand-800)">
-                    For fastest support, check our <a href="{{ route('faq') }}" class="fw-semibold text-decoration-underline" style="color: inherit">FAQ</a> first — most common questions are answered there.
+                    For fastest support, check our <a href="{{ route('faq') }}" class="fw-semibold text-decoration-underline" style="color: inherit">FAQ</a> first, as most common questions are answered there.
                 </p>
             </div>
         </div>
