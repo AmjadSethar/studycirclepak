@@ -62,6 +62,17 @@ class SeoPagesTest extends TestCase
         $this->get($pending->url())->assertNotFound();
     }
 
+    public function test_retired_duplicate_redirects_to_the_kept_question(): void
+    {
+        $kept = Question::approved()->with('category')->orderBy('id')->firstOrFail();
+        $retired = $kept->replicate();
+        $retired->status = 'Rejected';
+        $retired->save();
+
+        $this->get('/mcq/' . $retired->id . '/' . $kept->slug())->assertStatus(301)->assertRedirect($kept->url());
+        $this->get('/mcq/999999999/no-such-question')->assertNotFound();
+    }
+
     public function test_sitemaps_cover_pages_topics_and_every_approved_question(): void
     {
         Cache::flush();

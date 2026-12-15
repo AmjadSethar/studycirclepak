@@ -82,7 +82,15 @@ class McqController extends Controller
     /** Single-question page: /mcq/{id}/{slug}. A wrong or missing slug redirects to the canonical URL. */
     public function show(int $id, ?string $slug = null)
     {
-        $question = Question::approved()->with('category')->findOrFail($id);
+        $question = Question::approved()->with('category')->find($id);
+        if (! $question) {
+            // A retired duplicate keeps its row (status Rejected): send its old URL to the copy that was kept.
+            $retired = Question::find($id);
+            $kept = $retired ? Question::approved()->where('text', $retired->text)->orderBy('id')->first() : null;
+            abort_unless($kept, 404);
+
+            return redirect()->to($kept->url(), 301);
+        }
         if ($slug !== $question->slug()) {
             return redirect()->to($question->url(), 301);
         }

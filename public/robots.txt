@@ -9,5 +9,6 @@ Disallow: /search
 Disallow: /practice/session
 Disallow: /results/
 Disallow: /tests/*/take
+Disallow: /tests/*/practice?
 
 Sitemap: https://studycirclepak.com/sitemap.xml
