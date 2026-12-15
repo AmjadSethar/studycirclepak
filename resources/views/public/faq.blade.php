@@ -1,16 +1,16 @@
 @extends('layouts.public')
 
 @section('title', 'Frequently Asked Questions')
-@section('description', 'Everything you need to know about using StudyCirclePak — practice, mock tests, submissions and more.')
+@section('description', 'Everything you need to know about using StudyCirclePak: practice, mock tests, submissions and more.')
 
 @php
     $faqs = [
         ['Is StudyCirclePak free to use?', 'Yes. All MCQs, explanations, quizzes and practice tests are free. You can start practicing without an account; a free account lets you save questions and track your progress.'],
         ['Where do the MCQs come from?', 'Our question bank is written by the StudyCirclePak team to cover the syllabus and topics of common Pakistani recruitment and entry tests, together with questions submitted by members. Every member-submitted question is reviewed before it becomes publicly visible.'],
-        ['Can I contribute my own questions?', 'Absolutely — use the "Submit a Question" page to share a question from a real exam you\'ve taken. Approved submissions help other test-takers and count toward community achievement badges.'],
-        ['How are mock tests different from practice tests?', 'Practice tests let you learn at your own pace with instant feedback after every question. Mock tests simulate the real exam — a fixed timer, no answer reveal until you submit, and a full question navigator, just like exam day.'],
+        ['Can I contribute my own questions?', 'Absolutely. Use the "Submit a Question" page to share a question from a real exam you\'ve taken. Approved submissions help other test-takers and count toward community achievement badges.'],
+        ['How are mock tests different from practice tests?', 'Practice tests let you learn at your own pace with instant feedback after every question. Mock tests simulate the real exam: a fixed timer, no answer reveal until you submit, and a full question navigator, just like exam day.'],
         ['How is my performance tracked?', 'Every test you complete updates your subject-wise accuracy, overall score trend, and weak-area detection, all visible from your Dashboard and Performance Analytics page.'],
-        ['Can I use StudyCirclePak on my phone?', 'Yes — StudyCirclePak is fully responsive and optimized for one-handed use during practice sessions and mock tests on mobile devices.'],
+        ['Can I use StudyCirclePak on my phone?', 'Yes. StudyCirclePak is fully responsive and optimized for one-handed use during practice sessions and mock tests on mobile devices.'],
     ];
 @endphp
 
