@@ -331,7 +331,7 @@ a.list-row:hover { background: var(--slate-50); color: inherit; }
 [data-bs-theme="dark"] .theme-toggle .bi-moon-stars { display: none; }
 
 /* ==========================================================================
-   Dark theme. <html data-bs-theme="dark"> (set by the toggle, or by the device setting until the visitor chooses).
+   Dark theme. <html data-bs-theme="dark"> (set only by the toggle; light is the default).
    The grey scale is flipped (slate-50 = page background ... slate-900 = brightest text), pale tints become
    translucent so they sit on dark surfaces, and white surfaces use --surface.
    ========================================================================== */
