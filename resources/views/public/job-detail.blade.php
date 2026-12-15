@@ -38,6 +38,41 @@
         </a>
     @endif
 
+    @if ($exam->isUniversity())
+        @php
+            [$msTests, $bsTests] = $tests->partition(fn ($t) => str_contains($t->slug, '-ms-'));
+            $bsTests = $bsTests->sortBy(fn ($t) => [$t->kind === 'Mock' ? 0 : 1, $t->title])->values();
+        @endphp
+        @foreach ([['BS / Undergraduate Admission Tests', $bsTests], ['MS Admission Tests', $msTests]] as [$heading, $group])
+            @if ($group->isNotEmpty())
+                <div class="mt-5">
+                    <h2 class="fs-5 fw-bold text-slate-900">{{ $heading }}</h2>
+                    <div class="row g-4 mt-1">
+                        @foreach ($group as $test)<div class="col-12 col-sm-6">@include('partials.test-card')</div>@endforeach
+                    </div>
+                </div>
+            @endif
+        @endforeach
+
+        @if ($universities->isNotEmpty())
+            <div class="mt-5">
+                <h2 class="fs-5 fw-bold text-slate-900">Other University Admission Tests</h2>
+                <div class="row g-3 mt-1">
+                    @foreach ($universities as $university)
+                        <div class="col-12 col-sm-6">
+                            <a href="{{ route('jobs.show', $university->slug) }}" class="sc-card sc-card-link p-md h-100 d-flex align-items-center gap-3 text-decoration-none">
+                                <span class="icon-tile tone-accent flex-shrink-0"><i class="bi {{ Ui::icon($university->icon) }}"></i></span>
+                                <span class="min-w-0">
+                                    <span class="d-block fw-bold text-slate-900">{{ $university->name }}</span>
+                                    <span class="d-block small text-slate-500">{{ $university->tests_count }} {{ $university->tests_count === 1 ? 'test' : 'tests' }}</span>
+                                </span>
+                            </a>
+                        </div>
+                    @endforeach
+                </div>
+            </div>
+        @endif
+    @else
     <div class="sc-card p-lg mt-4">
         <div class="row g-4">
             <div class="col-6">
@@ -74,6 +109,7 @@
                 @foreach ($tests as $test)<div class="col-12 col-sm-6">@include('partials.test-card')</div>@endforeach
             </div>
         </div>
+    @endif
     @endif
 </div>
 @endsection

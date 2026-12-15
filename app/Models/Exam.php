@@ -7,6 +7,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Exam extends Model
 {
+    /** University admission test groups; their pages link to each other instead of listing jobs. */
+    public const UNIVERSITY_SLUGS = ['giki', 'nust-net', 'fast-nu', 'uet-ecat', 'university-entry-tests'];
+
     protected $fillable = ['slug', 'name', 'organization', 'description', 'icon', 'category_tags', 'job_count', 'applicants', 'status'];
 
     protected function casts(): array
@@ -32,6 +35,11 @@ class Exam extends Model
 
     /** Number of job postings currently open in this exam group. */
     /** "CSS (Central Superior Services)" -> "CSS", "FPSC Recruitment Tests" -> "FPSC", "Law Tests (LAT & Law-GAT)" -> "Law". */
+    public function isUniversity(): bool
+    {
+        return in_array($this->slug, self::UNIVERSITY_SLUGS, true);
+    }
+
     public function shortName(): string
     {
         return trim(preg_replace('/\s*(\(.*\)|Recruitment Tests|Tests)\s*$/', '', preg_replace('/\s*\(.*\)$/', '', $this->name))) ?: $this->name;

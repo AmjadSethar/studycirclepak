@@ -90,6 +90,10 @@ class CatalogController extends Controller
             'exam' => $exam,
             'tests' => PracticeTest::with('category')->where('exam_id', $exam->id)->orderBy('title')->get(),
             'postings' => JobPosting::open()->where('exam_id', $exam->id)->orderByDesc('posted_on')->orderByDesc('id')->take(20)->get(),
+            'universities' => $exam->isUniversity()
+                ? Exam::whereIn('slug', Exam::UNIVERSITY_SLUGS)->where('id', '!=', $exam->id)->withCount('tests')->get()
+                    ->sortBy(fn ($e) => array_search($e->slug, Exam::UNIVERSITY_SLUGS))->values()
+                : collect(),
         ]);
     }
 
