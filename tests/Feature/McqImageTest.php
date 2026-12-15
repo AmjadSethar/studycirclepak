@@ -39,6 +39,8 @@ class McqImageTest extends TestCase
         $this->assertCount(4, $questions);
         $this->assertSame('mathematics', $response->viewData('category')->slug);
         $this->assertSame('single', $response->viewData('layout'));
+        // The image prints the subject, never a layout name, and the site address in lower case.
+        $response->assertSee('const subject = "Mathematics";', false)->assertSee("const site = 'studycirclepak.com';", false);
         foreach ($questions as $q) {
             $this->assertLessThanOrEqual(180, mb_strlen($q['text']));
             $this->assertContains($q['answer'], ['A', 'B', 'C', 'D']);

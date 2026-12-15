@@ -283,12 +283,12 @@
         centerText('How many did you get right?', y + 150, `800 64px ${FONT}`, C.ink);
         centerText('Follow for a new MCQ every day', y + 240, `600 46px ${FONT}`, C.muted);
         ctx.font = `800 58px ${FONT}`;
-        const tw = ctx.measureText('StudyCirclePak.com').width + 100;
+        const tw = ctx.measureText('studycirclepak.com').width + 100;
         const g = ctx.createLinearGradient(W / 2 - tw / 2, 0, W / 2 + tw / 2, 0);
         g.addColorStop(0, C.brand); g.addColorStop(1, C.accent);
         rr(W / 2 - tw / 2, y + 320, tw, 116, 58, g);
         ctx.textBaseline = 'middle';
-        centerTextAt('StudyCirclePak.com', W / 2, y + 380, `800 58px ${FONT}`, '#fff');
+        centerTextAt('studycirclepak.com', W / 2, y + 380, `800 58px ${FONT}`, '#fff');
         ctx.textBaseline = 'alphabetic';
         centerText('Free MCQs & mock tests: CSS · PPSC · FPSC · NTS · HAT', y + 520, `600 36px ${FONT}`, C.muted);
         ctx.globalAlpha = 1;
@@ -392,7 +392,7 @@
         `${questions.length > 1 ? `Can you answer all ${questions.length}?` : 'Can you answer this?'} 🤔 You have 5 seconds ⏱️`,
         'Comment your answer before the reveal! 👇',
         '',
-        'Free MCQs & mock tests for CSS, PPSC, FPSC, NTS & HAT: StudyCirclePak.com',
+        'Free MCQs & mock tests for CSS, PPSC, FPSC, NTS & HAT: studycirclepak.com',
         '',
         `#MCQs ${tag} #CSS #PPSC #FPSC #NTS #Pakistan #ExamPreparation #StudyCirclePak #Quiz`,
     ].join('\n');

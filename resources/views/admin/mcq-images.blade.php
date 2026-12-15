@@ -44,7 +44,7 @@
         <div>
             <label class="form-label small fw-semibold" for="mi-layout">Layout</label>
             <select id="mi-layout" name="layout" class="form-select">
-                @foreach (\App\Http\Controllers\Admin\McqImageController::LAYOUTS as $value => $label)<option value="{{ $value }}" @selected($layout === $value)>{{ $label }}</option>@endforeach
+                @foreach (\App\Http\Controllers\Admin\McqImageController::LAYOUTS as $value => $layoutName)<option value="{{ $value }}" @selected($layout === $value)>{{ $layoutName }}</option>@endforeach
             </select>
         </div>
         <button class="btn btn-primary btn-md"><i class="bi bi-shuffle"></i> Generate new set</button>
@@ -81,7 +81,7 @@
     if (!questions.length) return;
     const subject = @json($label);
     const layout = @json($layout);
-    const site = 'StudyCirclePak.com';
+    const site = 'studycirclepak.com';
     const W = 1080;
     const C = { brand: '#2563eb', accent: '#7c3aed', ink: '#0f172a', body: '#334155', muted: '#64748b', line: '#e2e8f0', soft: '#f1f5f9', good: '#059669', goodSoft: '#ecfdf5' };
     const FONT = 'Inter, "Segoe UI", Arial, sans-serif';
