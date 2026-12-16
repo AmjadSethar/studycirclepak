@@ -18,7 +18,8 @@ jobs:
     timeout-minutes: 30
     services:
       mysql:
-        image: mysql:8.0
+        # Official image via the AWS public mirror: Docker Hub pulls from shared runners were failing (rate limits).
+        image: public.ecr.aws/docker/library/mysql:8.0
         env:
           MYSQL_ROOT_PASSWORD: root
           MYSQL_DATABASE: studycircle_ci
