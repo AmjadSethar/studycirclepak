@@ -81,4 +81,14 @@ class UniversityAdmissionTestsTest extends TestCase
         $this->get('/jobs')->assertOk()->assertSee(url('/admission-tests/giki'))->assertDontSee(url('/jobs/giki').'"', false);
         $this->get('/sitemap.xml')->assertOk();
     }
+
+    public function test_giki_and_nust_mocks_draw_half_of_each_section_from_their_own_questions(): void
+    {
+        foreach (['giki-bs-engineering-computing-mock' => ['exam-giki', 80], 'nust-net-engineering-full-mock' => ['exam-nust-net', 200]] as $slug => [$tag, $total]) {
+            $ids = collect($this->get("/tests/{$slug}/take")->assertOk()->viewData('questions'))->pluck('id');
+            $this->assertCount($total, $ids->unique(), $slug);
+            $tagged = Question::whereIn('id', $ids)->where('tags', 'like', '%"' . $tag . '"%')->count();
+            $this->assertGreaterThanOrEqual(intdiv($total, 2) - 10, $tagged, $slug);
+        }
+    }
 }
