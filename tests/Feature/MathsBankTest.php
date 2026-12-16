@@ -20,6 +20,9 @@ class MathsBankTest extends TestCase
         'Time and Work', 'Volume and Surface Area', 'Percentage',
     ];
 
+    /** FSc topics added for the GIKI and NUST entry tests; they start smaller and grow with later batches. */
+    private const GROWING_TOPICS = ['Algebra & Trigonometry', 'Calculus & Analytic Geometry'];
+
     public function test_maths_csv_is_valid_and_already_imported(): void
     {
         $report = (new QuestionImporter(dryRun: true))->import(database_path('seeders/data/mathematics-topics-mcqs.csv'));
@@ -36,8 +39,12 @@ class MathsBankTest extends TestCase
         foreach (self::TOPICS as $topic) {
             $this->assertGreaterThanOrEqual(100, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 100 questions");
         }
-        $this->assertEqualsCanonicalizing(self::TOPICS, $counts->keys()->all());
-        $this->assertEqualsCanonicalizing(self::TOPICS, $maths->subjects()->pluck('name')->all());
+        foreach (self::GROWING_TOPICS as $topic) {
+            $this->assertGreaterThanOrEqual(10, (int) ($counts[$topic] ?? 0), "Topic \"{$topic}\" has fewer than 10 questions");
+        }
+        $all = [...self::TOPICS, ...self::GROWING_TOPICS];
+        $this->assertEqualsCanonicalizing($all, $counts->keys()->all());
+        $this->assertEqualsCanonicalizing($all, $maths->subjects()->pluck('name')->all());
     }
 
     public function test_correct_answers_are_one_of_the_options_and_topics_render(): void
