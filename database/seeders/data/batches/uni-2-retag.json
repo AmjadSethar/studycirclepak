@@ -1,0 +1,405 @@
+[
+ {
+  "text": "If 1 March 2027 is a Monday, what day of the week is 1 April 2027?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "If each letter is given its position in the alphabet and CAT = 24 (3 + 1 + 20), what is DOG?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What comes next in the series: 2, 6, 12, 20, 30, ?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What comes next in the series: AZ, BY, CX, ?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the angle between the hour and minute hands of a clock at 3:30?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "According to Graham's law, how many times faster does hydrogen (M = 2) diffuse than oxygen (M = 32)?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "How many structural isomers does butane (C₄H₁₀) have?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The functional group of Aldehydes is:",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The maximum number of electrons in the M shell (n = 3) is:",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the IUPAC name of CH₃CH₂CH(CH₃)CH₃?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the hybridization of each carbon atom in ethyne (C₂H₂)?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the shape of the boron trifluoride (BF₃) molecule?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "In OOP, one function or method behaving differently for different objects is called:",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Which SQL keyword or function is described as: Filters groups created by GROUP BY?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the correct passive form: \"They are building a new bridge.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the correct verb: \"The number of students ___ increasing every year.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the one-word substitute: \"A person who can speak two languages fluently.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the one-word substitute: \"A speech delivered without any preparation\".",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the word closest in meaning to \"Eloquent\".",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the word closest in meaning to \"Pragmatic\".",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Choose the word most nearly OPPOSITE in meaning to FRUGAL.",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Complete the analogy: Pen : Write :: Knife : ?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"If I ___ you, I would apologise.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"Neither the teacher nor the students ___ present.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Fill in the blank: \"One of my friends ___ a doctor.\"",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Fill in the blank: She is ___ honest woman.",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Fill in the blank: The jury ___ divided in their opinions.",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "In the sentence \"He drives too FAST.\", the word in capitals is a/an:",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What does the idiom \"To bite the bullet\" mean?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What does the idiom \"a blessing in disguise\" mean?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "Which of the following words is spelled correctly?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "A can finish a job in 12 days and B in 6 days. How long will they take working together?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "A card is drawn from a well-shuffled deck of 52. What is the probability that it is a king or a heart?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "A shopkeeper marks his goods 25% above the cost price and allows a discount of 10%. What is his profit or loss percentage?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "At what rate of simple interest does a sum double itself in 8 years?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "For what positive value of k does x² + kx + 9 = 0 have equal roots?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "If 3x − 7 = 2x + 5, what is x?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "If 4x + 2y = −2 and 5x − y = −55, what is the value of y?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "If f(x) = x² and g(x) = x + 1, what is (f∘g)(2)?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The average of five numbers is 20. When one number is removed, the average of the rest is 18. What number was removed?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The product of two numbers is 2,160 and their HCF is 12. What is their LCM?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The sum of two numbers is 50 and their difference is 14. What is the larger number?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is (1 + i)² equal to?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is 0.25 × 0.04?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the area under the curve y = x² between x = 0 and x = 3?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the determinant of the matrix [[2, 3], [1, 4]]?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the geometric mean of 4 and 9?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the inverse of the matrix [[2, 1], [5, 3]]?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the value of the integral of (2x + 1) from x = 0 to x = 1?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the value of the integral of 1/x from x = 1 to x = e?",
+  "exams": [
+   "fast-nu",
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "A 2 kg trolley moving at 3 m/s collides with a 1 kg trolley at rest, and they stick together. What is their common velocity?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "How many significant figures are there in 0.00450?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "If the length of a simple pendulum is made four times, its time period becomes:",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "In the photoelectric effect, what does increasing the intensity of light (above the threshold frequency) increase?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What are the dimensions of Planck's constant h?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the power of a convex lens of focal length 0.25 m?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What magnetic force acts on a charge moving parallel to a uniform magnetic field?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "In a normal distribution, about what percentage of values lie within one standard deviation of the mean?",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "The value of Pearson's correlation coefficient r always lies between:",
+  "exams": [
+   "uet-ecat"
+  ]
+ },
+ {
+  "text": "What is the median of 7, 3, 9, 1, 5 and 11?",
+  "exams": [
+   "uet-ecat"
+  ]
+ }
+]
