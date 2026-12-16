@@ -1,0 +1,2 @@
+question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,subject,topic,difficulty,source,year,tags,status
+Pipe A fills a tank in 4 hours and pipe B fills it in 6 hours. How long will both pipes together take to fill the tank?,10 hours,2 hours 24 minutes,5 hours,2 hours,B,"In one hour A fills 1/4 and B fills 1/6 of the tank, together 3/12 + 2/12 = 5/12. Time = 12/5 hours = 2.4 hours = 2 hours 24 minutes.",mathematics,Pipes and Cisterns,Pipes and Cisterns,Easy,StudyCirclePak Team,2026,pipes-and-cisterns|fpsc|ppsc|nts|batch-2026-12-search2,Approved
