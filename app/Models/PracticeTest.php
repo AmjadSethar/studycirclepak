@@ -11,6 +11,12 @@ class PracticeTest extends Model
 {
     protected $fillable = ['slug', 'title', 'description', 'category_id', 'category_mix', 'question_count', 'duration_minutes', 'difficulty', 'attempts', 'rating', 'kind', 'exam_id'];
 
+    /** Tests whose exam-tagged half comes from a narrower tag than "exam-<exam slug>". */
+    public const TEST_TAGS = [
+        // The GIKI Management Sciences test is business maths, not the FSc calculus of the engineering test.
+        'giki-bs-management-sciences-mock' => 'exam-giki-management',
+    ];
+
     protected function casts(): array
     {
         return [
@@ -69,7 +75,7 @@ class PracticeTest extends Model
      */
     public function drawQuestions(): Collection
     {
-        $examTag = $this->exam ? 'exam-' . $this->exam->slug : null;
+        $examTag = self::TEST_TAGS[$this->slug] ?? ($this->exam ? 'exam-' . $this->exam->slug : null);
 
         if (! $this->isMixed() && $examTag === null) {
             return StudyStats::pickQuestions($this->category->slug, null, $this->difficulty, min(200, $this->question_count));

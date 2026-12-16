@@ -85,7 +85,8 @@ class UniversityAdmissionTestsTest extends TestCase
     public function test_university_mocks_draw_half_of_each_section_from_their_own_questions(): void
     {
         foreach (['giki-bs-engineering-computing-mock' => ['exam-giki', 80], 'nust-net-engineering-full-mock' => ['exam-nust-net', 200],
-            'fast-bs-computing-engineering-mock' => ['exam-fast-nu', 100], 'uet-ecat-pre-engineering-mock' => ['exam-uet-ecat', 100]] as $slug => [$tag, $total]) {
+            'fast-bs-computing-engineering-mock' => ['exam-fast-nu', 100], 'uet-ecat-pre-engineering-mock' => ['exam-uet-ecat', 100],
+            'giki-bs-management-sciences-mock' => ['exam-giki-management', 80]] as $slug => [$tag, $total]) {
             $ids = collect($this->get("/tests/{$slug}/take")->assertOk()->viewData('questions'))->pluck('id');
             $this->assertCount($total, $ids->unique(), $slug);
             $tagged = Question::whereIn('id', $ids)->where('tags', 'like', '%"' . $tag . '"%')->count();
