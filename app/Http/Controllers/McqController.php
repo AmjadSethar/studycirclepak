@@ -127,12 +127,29 @@ class McqController extends Controller
                     ->where(fn ($q) => $q->where('name', 'like', $like)->orWhere('description', 'like', $like))->orderBy('name')->get(),
                 'exams' => Exam::where(fn ($q) => $q->where('name', 'like', $like)->orWhere('organization', 'like', $like))->orderBy('name')->get(),
                 'tests' => PracticeTest::with('category')->where('title', 'like', $like)->orderBy('title')->take(8)->get(),
-                'questions' => Question::approved()->with('category')->search($query)->take(8)->get(),
+                'questions' => $this->rankedQuestions($query, $like),
             ];
         }
 
         $total = collect($results)->sum(fn ($items) => $items->count());
 
         return view('public.search', compact('query', 'results', 'total'));
+    }
+
+    /**
+     * Questions containing the exact phrase come first, then those whose text contains the most of the typed words
+     * (filler words like "who" included, so "who accept islam" prefers "Who was ... to accept Islam?"), shortest first.
+     */
+    private function rankedQuestions(string $query, string $like)
+    {
+        $words = array_slice(array_values(array_unique(preg_split('/[^\p{L}\p{N}\']+/u', strtolower($query), -1, PREG_SPLIT_NO_EMPTY))), 0, 8);
+        $score = implode(' + ', array_fill(0, count($words), '(text LIKE ?)')) ?: '0';
+        $bindings = array_map(fn ($word) => '%' . addcslashes($word, '\\%_') . '%', $words);
+
+        return Question::approved()->with('category')->search($query)
+            ->orderByRaw('CASE WHEN text LIKE ? THEN 0 ELSE 1 END', [$like])
+            ->orderByRaw("({$score}) DESC", $bindings)
+            ->orderByRaw('CHAR_LENGTH(text)')
+            ->take(20)->get();
     }
 }

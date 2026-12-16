@@ -72,12 +72,33 @@ class Question extends Model
         if ($term === '') {
             return $query;
         }
-        $like = '%' . addcslashes($term, '\\%_') . '%';
+        // Every meaningful word must appear somewhere (in any order), so "who accept islam" finds
+        // "Who was the first man to accept Islam?". Filler words are ignored; if nothing else is left,
+        // the whole term is matched as before.
+        $words = collect(preg_split('/[^\p{L}\p{N}\']+/u', mb_strtolower($term), -1, PREG_SPLIT_NO_EMPTY))
+            ->map(fn ($word) => trim($word, "'"))
+            ->filter(fn ($word) => mb_strlen($word) > 1 && ! in_array($word, self::SEARCH_STOPWORDS, true))
+            ->unique()->take(8)->values();
+        if ($words->isEmpty()) {
+            $words = collect([$term]);
+        }
 
-        return $query->where(function (Builder $q) use ($like) {
-            $q->where('text', 'like', $like)->orWhere('topic', 'like', $like)->orWhere('tags', 'like', $like);
-        });
+        foreach ($words as $word) {
+            $like = '%' . addcslashes($word, '\\%_') . '%';
+            $query->where(function (Builder $q) use ($like) {
+                $q->where('text', 'like', $like)->orWhere('topic', 'like', $like)->orWhere('tags', 'like', $like);
+            });
+        }
+
+        return $query;
     }
+
+    /** Words too common to narrow a search. */
+    private const SEARCH_STOPWORDS = [
+        'a', 'an', 'the', 'of', 'to', 'in', 'on', 'at', 'for', 'by', 'and', 'or', 'is', 'are', 'was', 'were', 'be', 'been',
+        'who', 'whom', 'what', 'which', 'when', 'where', 'why', 'how', 'did', 'does', 'do', 'with', 'from', 'his', 'her',
+        'its', 'this', 'that', 'mcq', 'mcqs', 'question', 'questions', 'answer',
+    ];
 
     /** Data shipped to the browser for practice/test sessions. Answers are only included when $withAnswers. */
     public function toClientArray(bool $withAnswers = true): array
