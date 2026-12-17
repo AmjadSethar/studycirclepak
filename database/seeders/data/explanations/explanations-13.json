@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "What is the average of the first five natural numbers?",
+  "old": "(1 + 2 + 3 + 4 + 5) ÷ 5 = 15 ÷ 5 = 3.",
+  "new": "The first five natural numbers are 1, 2, 3, 4 and 5. Their sum is 15, so the average is 15 ÷ 5 = 3. For evenly spaced numbers the average is just the middle one."
+ },
+ {
+  "question": "584 is what percent of 1,460?",
+  "old": "Percentage = 584 ÷ 1,460 × 100 = 40%.",
+  "new": "Percentage = part ÷ whole × 100 = 584 ÷ 1,460 × 100 = 40%. Check: 40% of 1,460 is 584."
+ },
+ {
+  "question": "480 is what percent of 1,200?",
+  "old": "Percentage = 480 ÷ 1,200 × 100 = 40%.",
+  "new": "Percentage = part ÷ whole × 100 = 480 ÷ 1,200 × 100 = 40%. Check: 40% of 1,200 is 480."
+ },
+ {
+  "question": "710 is what percent of 1,420?",
+  "old": "Percentage = 710 ÷ 1,420 × 100 = 50%.",
+  "new": "Percentage = part ÷ whole × 100 = 710 ÷ 1,420 × 100 = 50%. Check: 50% of 1,420 is 710."
+ },
+ {
+  "question": "390 is what percent of 1,560?",
+  "old": "Percentage = 390 ÷ 1,560 × 100 = 25%.",
+  "new": "Percentage = part ÷ whole × 100 = 390 ÷ 1,560 × 100 = 25%. Check: 25% of 1,560 is 390."
+ },
+ {
+  "question": "162 is what percent of 1,080?",
+  "old": "Percentage = 162 ÷ 1,080 × 100 = 15%.",
+  "new": "Percentage = part ÷ whole × 100 = 162 ÷ 1,080 × 100 = 15%. Check: 15% of 1,080 is 162."
+ },
+ {
+  "question": "248 is what percent of 1,240?",
+  "old": "Percentage = 248 ÷ 1,240 × 100 = 20%.",
+  "new": "Percentage = part ÷ whole × 100 = 248 ÷ 1,240 × 100 = 20%. Check: 20% of 1,240 is 248."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 200 and sells it for Rs. 400. What is his profit?",
+  "old": "Profit = Rs. 400 − Rs. 200 = Rs. 200.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 400 − Rs. 200 = Rs. 200. As a percentage of cost that is 100%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 255 and sells it for Rs. 365. What is his profit?",
+  "old": "Profit = Rs. 365 − Rs. 255 = Rs. 110.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 365 − Rs. 255 = Rs. 110. As a percentage of cost that is 43.1%."
+ },
+ {
+  "question": "Convert 54 km/h into metres per second.",
+  "old": "Multiply by 5/18: 54 × 5/18 = 15 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 54 km/h = 54 × 5/18 = 15 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "Convert 72 km/h into metres per second.",
+  "old": "Multiply by 5/18: 72 × 5/18 = 20 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 72 km/h = 72 × 5/18 = 20 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "A boat whose speed in still water is 6 km/h goes 16 km downstream and comes back. If the stream flows at 2 km/h, how long does the round trip take?",
+  "old": "Time = 16/8 + 16/4 = 2 + 4 = 6 hours.",
+  "new": "Downstream speed = 6 + 2 = 8 km/h, upstream = 6 − 2 = 4 km/h. Time = 16/8 + 16/4 = 2 + 4 = 6 hours."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 19,040 if the market price is Rs. 80 per share?",
+  "old": "Number of shares = 19,040 ÷ 80 = 238.",
+  "new": "Shares are bought at the market price (Rs. 80), not the face value (Rs. 100). Number of shares = 19,040 ÷ 80 = 238. Check: 238 × 80 = 19,040."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 29,250 if the market price is Rs. 90 per share?",
+  "old": "Number of shares = 29,250 ÷ 90 = 325.",
+  "new": "Shares are bought at the market price (Rs. 90), not the face value (Rs. 100). Number of shares = 29,250 ÷ 90 = 325. Check: 325 × 90 = 29,250."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 20,520 if the market price is Rs. 95 per share?",
+  "old": "Number of shares = 20,520 ÷ 95 = 216.",
+  "new": "Shares are bought at the market price (Rs. 95), not the face value (Rs. 100). Number of shares = 20,520 ÷ 95 = 216. Check: 216 × 95 = 20,520."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 21,945 if the market price is Rs. 95 per share?",
+  "old": "Number of shares = 21,945 ÷ 95 = 231.",
+  "new": "Shares are bought at the market price (Rs. 95), not the face value (Rs. 100). Number of shares = 21,945 ÷ 95 = 231. Check: 231 × 95 = 21,945."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 21,510 if the market price is Rs. 90 per share?",
+  "old": "Number of shares = 21,510 ÷ 90 = 239.",
+  "new": "Shares are bought at the market price (Rs. 90), not the face value (Rs. 100). Number of shares = 21,510 ÷ 90 = 239. Check: 239 × 90 = 21,510."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 22,610 if the market price is Rs. 95 per share?",
+  "old": "Number of shares = 22,610 ÷ 95 = 238.",
+  "new": "Shares are bought at the market price (Rs. 95), not the face value (Rs. 100). Number of shares = 22,610 ÷ 95 = 238. Check: 238 × 95 = 22,610."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 30,400 if the market price is Rs. 80 per share?",
+  "old": "Number of shares = 30,400 ÷ 80 = 380.",
+  "new": "Shares are bought at the market price (Rs. 80), not the face value (Rs. 100). Number of shares = 30,400 ÷ 80 = 380. Check: 380 × 80 = 30,400."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 11,280 if the market price is Rs. 120 per share?",
+  "old": "Number of shares = 11,280 ÷ 120 = 94.",
+  "new": "Shares are bought at the market price (Rs. 120), not the face value (Rs. 100). Number of shares = 11,280 ÷ 120 = 94. Check: 94 × 120 = 11,280."
+ },
+ {
+  "question": "A bag contains 6 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(6, 2) ÷ C(9, 2) = 15/36 = 5/12.",
+  "new": "Ways to draw 2 red balls: C(6, 2) = 15. Ways to draw any 2 of the 9 balls: C(9, 2) = 36. P = 15/36 = 5/12. Step by step: 6/9 × 5/8 = 5/12."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 27. What is the probability that it is a multiple of 5?",
+  "old": "Multiples of 5 up to 27: 5. P = 5/27.",
+  "new": "Multiples of 5 from 1 to 27: 5, 10, 15, 20, 25, which is 27 ÷ 5 = 5 numbers (ignoring the remainder). P = favourable ÷ total = 5/27."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 11. What is the probability that it is a multiple of 4?",
+  "old": "Multiples of 4 up to 11: 2. P = 2/11.",
+  "new": "Multiples of 4 from 1 to 11: 4, 8, which is 11 ÷ 4 = 2 numbers (ignoring the remainder). P = favourable ÷ total = 2/11."
+ },
+ {
+  "question": "A bag contains 3 red and 7 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(3, 2) ÷ C(10, 2) = 3/45 = 1/15.",
+  "new": "Ways to draw 2 red balls: C(3, 2) = 3. Ways to draw any 2 of the 10 balls: C(10, 2) = 45. P = 3/45 = 1/15. Step by step: 3/10 × 2/9 = 1/15."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 28. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 28: 9. P = 9/28.",
+  "new": "Multiples of 3 from 1 to 28: 3, 6, ..., 27, which is 28 ÷ 3 = 9 numbers (ignoring the remainder). P = favourable ÷ total = 9/28."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 47. What is the probability that it is a multiple of 5?",
+  "old": "Multiples of 5 up to 47: 9. P = 9/47.",
+  "new": "Multiples of 5 from 1 to 47: 5, 10, ..., 45, which is 47 ÷ 5 = 9 numbers (ignoring the remainder). P = favourable ÷ total = 9/47."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 29. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 29: 9. P = 9/29.",
+  "new": "Multiples of 3 from 1 to 29: 3, 6, ..., 27, which is 29 ÷ 3 = 9 numbers (ignoring the remainder). P = favourable ÷ total = 9/29."
+ },
+ {
+  "question": "A bag contains 5 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(5, 2) ÷ C(8, 2) = 10/28 = 5/14.",
+  "new": "Ways to draw 2 red balls: C(5, 2) = 10. Ways to draw any 2 of the 8 balls: C(8, 2) = 28. P = 10/28 = 5/14. Step by step: 5/8 × 4/7 = 5/14."
+ },
+ {
+  "question": "A bag contains 5 red and 4 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(5, 2) ÷ C(9, 2) = 10/36 = 5/18.",
+  "new": "Ways to draw 2 red balls: C(5, 2) = 10. Ways to draw any 2 of the 9 balls: C(9, 2) = 36. P = 10/36 = 5/18. Step by step: 5/9 × 4/8 = 5/18."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 13. What is the probability that it is a multiple of 6?",
+  "old": "Multiples of 6 up to 13: 2. P = 2/13.",
+  "new": "Multiples of 6 from 1 to 13: 6, 12, which is 13 ÷ 6 = 2 numbers (ignoring the remainder). P = favourable ÷ total = 2/13."
+ },
+ {
+  "question": "A bag contains 6 red and 4 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(6, 2) ÷ C(10, 2) = 15/45 = 1/3.",
+  "new": "Ways to draw 2 red balls: C(6, 2) = 15. Ways to draw any 2 of the 10 balls: C(10, 2) = 45. P = 15/45 = 1/3. Step by step: 6/10 × 5/9 = 1/3."
+ },
+ {
+  "question": "Find the LCM of 7, 9 and 4.",
+  "old": "LCM(7, 9) = 63, and LCM with 4 = 252.",
+  "new": "LCM(7, 9) = 63, and LCM(63, 4) = 252. So 252 is the smallest number that 7, 9 and 4 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 29 and 7?",
+  "old": "LCM = (29 × 7) ÷ HCF = 203 ÷ 1 = 203.",
+  "new": "29 and 7 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 29 × 7 = 203."
+ },
+ {
+  "question": "What is the LCM of 4 and 29?",
+  "old": "LCM = (4 × 29) ÷ HCF = 116 ÷ 1 = 116.",
+  "new": "4 and 29 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 4 × 29 = 116."
+ },
+ {
+  "question": "Find the LCM of 7, 5 and 3.",
+  "old": "LCM(7, 5) = 35, and LCM with 3 = 105.",
+  "new": "LCM(7, 5) = 35, and LCM(35, 3) = 105. So 105 is the smallest number that 7, 5 and 3 all divide exactly."
+ },
+ {
+  "question": "Find the LCM of 6, 3 and 19.",
+  "old": "LCM(6, 3) = 6, and LCM with 19 = 114.",
+  "new": "LCM(6, 3) = 6, and LCM(6, 19) = 114. So 114 is the smallest number that 6, 3 and 19 all divide exactly."
+ },
+ {
+  "question": "Find the LCM of 4, 11 and 2.",
+  "old": "LCM(4, 11) = 44, and LCM with 2 = 44.",
+  "new": "LCM(4, 11) = 44, and LCM(44, 2) = 44. So 44 is the smallest number that 4, 11 and 2 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 5 and 39?",
+  "old": "LCM = (5 × 39) ÷ HCF = 195 ÷ 1 = 195.",
+  "new": "5 and 39 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 5 × 39 = 195."
+ },
+ {
+  "question": "What is the LCM of 9 and 35?",
+  "old": "LCM = (9 × 35) ÷ HCF = 315 ÷ 1 = 315.",
+  "new": "9 and 35 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 9 × 35 = 315."
+ },
+ {
+  "question": "One number is 2 times another, and their sum is 204. What is the smaller number?",
+  "old": "x + 2x = 204, so 3x = 204 and x = 68.",
+  "new": "Let the smaller number be x, so the larger is 2x. Then x + 2x = 3x = 204, giving x = 204 ÷ 3 = 68. The larger number is 136."
+ },
+ {
+  "question": "One number is 6 times another, and their sum is 105. What is the smaller number?",
+  "old": "x + 6x = 105, so 7x = 105 and x = 15.",
+  "new": "Let the smaller number be x, so the larger is 6x. Then x + 6x = 7x = 105, giving x = 105 ÷ 7 = 15. The larger number is 90."
+ },
+ {
+  "question": "One number is 2 times another, and their sum is 183. What is the smaller number?",
+  "old": "x + 2x = 183, so 3x = 183 and x = 61.",
+  "new": "Let the smaller number be x, so the larger is 2x. Then x + 2x = 3x = 183, giving x = 183 ÷ 3 = 61. The larger number is 122."
+ },
+ {
+  "question": "One number is 6 times another, and their sum is 322. What is the smaller number?",
+  "old": "x + 6x = 322, so 7x = 322 and x = 46.",
+  "new": "Let the smaller number be x, so the larger is 6x. Then x + 6x = 7x = 322, giving x = 322 ÷ 7 = 46. The larger number is 276."
+ },
+ {
+  "question": "One number is 5 times another, and their sum is 390. What is the smaller number?",
+  "old": "x + 5x = 390, so 6x = 390 and x = 65.",
+  "new": "Let the smaller number be x, so the larger is 5x. Then x + 5x = 6x = 390, giving x = 390 ÷ 6 = 65. The larger number is 325."
+ },
+ {
+  "question": "One number is 5 times another, and their sum is 456. What is the smaller number?",
+  "old": "x + 5x = 456, so 6x = 456 and x = 76.",
+  "new": "Let the smaller number be x, so the larger is 5x. Then x + 5x = 6x = 456, giving x = 456 ÷ 6 = 76. The larger number is 380."
+ },
+ {
+  "question": "If 1 is a root of x² + kx + 7 = 0, what is the value of k?",
+  "old": "Put x = 1: 1 + 1k + 7 = 0, so k = −8.",
+  "new": "A root makes the equation true, so put x = 1: 1² + k + 7 = 0, i.e. 1 + 7 + k = 0, so k = −8."
+ },
+ {
+  "question": "What is the discriminant of x² − 8x − 12 = 0?",
+  "old": "D = b² − 4ac = −8² − 4(1)(−12) = 112.",
+  "new": "D = b² − 4ac with a = 1, b = −8, c = −12: D = (−8)² − 4(1)(−12) = 64 − (−48) = 112. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is 20% of 10% of 4,800?",
+  "old": "10% of 4,800 = 480; 20% of that = 96.",
+  "new": "Work from the inside: 10% of 4,800 = 480, then 20% of 480 = 96. Or multiply directly: 0.2 × 0.1 × 4,800 = 96."
+ },
+ {
+  "question": "Express 0.4 as a fraction in its lowest terms.",
+  "old": "0.4 = 400/1000 = 2/5 in lowest terms.",
+  "new": "0.4 has 1 decimal place, so write it over 10: 0.4 = 4/10. Divide top and bottom by their HCF, 2: 2/5."
+ },
+ {
+  "question": "What is the sum of the first 27 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 27 × 28 ÷ 2 = 378.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 27 × 28 ÷ 2 = 756 ÷ 2 = 378. The trick: pair the first and last numbers, each pair adds to 28."
+ },
+ {
+  "question": "What is the sum of the first 43 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 43 × 44 ÷ 2 = 946.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 43 × 44 ÷ 2 = 1,892 ÷ 2 = 946. The trick: pair the first and last numbers, each pair adds to 44."
+ },
+ {
+  "question": "What is the sum of the first 14 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 14 × 15 ÷ 2 = 105.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 14 × 15 ÷ 2 = 210 ÷ 2 = 105. The trick: pair the first and last numbers, each pair adds to 15."
+ },
+ {
+  "question": "What is the sum of the first 25 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 25 × 26 ÷ 2 = 325.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 25 × 26 ÷ 2 = 650 ÷ 2 = 325. The trick: pair the first and last numbers, each pair adds to 26."
+ },
+ {
+  "question": "Which of these is NOT a characteristic of a computer?",
+  "old": "A computer only follows instructions.",
+  "new": "A computer cannot think or feel on its own; it only follows the instructions in its programs. Its real characteristics are speed, accuracy, storage and diligence (it never tires)."
+ },
+ {
+  "question": "Which unit is commonly used to measure the speed of supercomputers?",
+  "old": "Modern supercomputers reach exaFLOPS.",
+  "new": "Supercomputer speed is measured in FLOPS (floating-point operations per second). The fastest machines now reach exaFLOPS, more than a billion billion calculations a second."
+ },
+ {
+  "question": "Pakistan's \"Digital Pakistan\" and e-governance services, such as online ID card renewal, are examples of:",
+  "old": "NADRA offers several services online.",
+  "new": "Online ID card renewal and other e-governance services are examples of using ICT (information and communication technology) for public services, so citizens can apply without visiting an office."
+ },
+ {
+  "question": "Devices attached to a computer from outside, such as printers and scanners, are called:",
+  "old": "They extend what the computer can do.",
+  "new": "Peripherals are devices connected to the computer from outside, such as printers, scanners, keyboards and speakers. They add input, output or storage."
+ },
+ {
+  "question": "The tiny, very fast storage locations inside the CPU are called:",
+  "old": "They hold data the CPU is working on.",
+  "new": "Registers are tiny, very fast storage locations inside the CPU that hold the data and instructions it is working on right now. Examples are the accumulator and the program counter."
+ },
+ {
+  "question": "A trackball is like an upside-down:",
+  "old": "The user rolls the ball with fingers.",
+  "new": "A trackball is like an upside-down mouse: the ball is on top and the user rolls it with the fingers or thumb while the device stays still, which saves desk space."
+ },
+ {
+  "question": "Which of these is the slowest to access?",
+  "old": "Tape must be wound to the right spot.",
+  "new": "Magnetic tape is the slowest to access because it is sequential: the tape must be wound to the right spot. It is still used for cheap long-term backups."
+ },
+ {
+  "question": "Compression that loses some data to make files smaller, as in many photos and songs, is called:",
+  "old": "Lossless compression keeps every bit.",
+  "new": "Lossy compression permanently removes some detail to make files much smaller, as in JPEG photos and MP3 songs. Lossless compression, as in ZIP and PNG, keeps every bit."
+ },
+ {
+  "question": "Internet speeds are measured in bits per second, so a 100 Mbps connection can download about how many megabytes per second?",
+  "old": "Divide by 8 to convert bits to bytes.",
+  "new": "Speeds are given in bits, but file sizes in bytes, and 1 byte = 8 bits. So 100 Mbps ÷ 8 = 12.5 MB per second at best."
+ },
+ {
+  "question": "Which company or organisation developed Unix?",
+  "old": "Unix was developed by AT&T Bell Labs.",
+  "new": "Unix was developed at AT&T's Bell Labs around 1969 by Ken Thompson and Dennis Ritchie. Linux and macOS are Unix-like systems."
+ },
+ {
+  "question": "Which operating system was developed by AT&T Bell Labs?",
+  "old": "Unix was developed by AT&T Bell Labs.",
+  "new": "Unix was developed at AT&T Bell Labs in 1969. It was later rewritten in the C language, which made it easy to move to other computers."
+ },
+ {
+  "question": "A program that is currently being executed is called a:",
+  "old": "Task Manager lists running processes.",
+  "new": "A process is a program that is currently running, with its own memory. Task Manager in Windows lists running processes."
+ },
+ {
+  "question": "The programming language SQL is mainly used for:",
+  "old": "SQL: Querying and managing databases.",
+  "new": "SQL (Structured Query Language) is used to query and manage relational databases: SELECT reads data, INSERT adds it, UPDATE changes it and DELETE removes it."
+ },
+ {
+  "question": "Which language is mainly used for: Querying and managing databases?",
+  "old": "SQL: Querying and managing databases.",
+  "new": "SQL is the language for querying and managing databases, used with MySQL, Oracle, SQL Server and others."
+ },
+ {
+  "question": "Which of these is an example of a Spreadsheet program?",
+  "old": "Spreadsheet program: Microsoft Excel.",
+  "new": "Microsoft Excel is a spreadsheet program, used for tables of numbers, formulas and charts. Google Sheets and LibreOffice Calc are others."
+ },
+ {
+  "question": "What type of software is Microsoft Excel?",
+  "old": "Spreadsheet program: Microsoft Excel.",
+  "new": "Microsoft Excel is spreadsheet software: data sits in a grid of cells, and formulas calculate results automatically."
+ },
+ {
+  "question": "Software that manages and runs the computer itself, such as an operating system, is called:",
+  "old": "Application software does user tasks.",
+  "new": "System software manages and runs the computer itself: the operating system, device drivers and utilities. Application software, such as Word, does tasks for the user."
+ },
+ {
+  "question": "Software that is free to use but whose source code is not shared is called:",
+  "old": "Open-source software shares its code.",
+  "new": "Freeware is free to use, but its source code is not shared and it cannot be changed. Open-source software shares its code."
+ },
+ {
+  "question": "Which was the first widely used high-level programming language?",
+  "old": "It was developed at IBM in the 1950s.",
+  "new": "FORTRAN (Formula Translation), developed at IBM in the 1950s by John Backus's team, was the first widely used high-level language. It was built for scientific calculations."
+ },
+ {
+  "question": "A structure that repeats a set of instructions is called a:",
+  "old": "Examples are \"for\" and \"while\" loops.",
+  "new": "A loop repeats a set of instructions while a condition is true or a set number of times. The 'for' and 'while' loops are the most common."
+ },
+ {
+  "question": "Git is a popular tool for:",
+  "old": "GitHub hosts Git repositories online.",
+  "new": "Git is a version control tool that records every change to source code, so programmers can track history, undo mistakes and work together. GitHub hosts Git repositories online."
+ },
+ {
+  "question": "In the OSI model, what is layer 7 called?",
+  "old": "OSI layer 7 is the Application layer.",
+  "new": "OSI layer 7 is the Application layer, the top layer, closest to the user. Protocols such as HTTP, FTP, SMTP and DNS work here."
+ },
+ {
+  "question": "In the OSI model, which number is the Application layer?",
+  "old": "OSI layer 7 is the Application layer.",
+  "new": "The Application layer is layer 7 of the OSI model, the top layer, where network services meet user programs."
+ },
+ {
+  "question": "In a SQL LIKE pattern, the \"%\" wildcard stands for:",
+  "old": "\"_\" stands for exactly one character.",
+  "new": "In a LIKE pattern, % matches any number of characters (even none), so name LIKE 'A%' finds names starting with A. The _ wildcard matches exactly one character."
+ },
+ {
+  "question": "A Word template file has the extension:",
+  "old": "Templates provide ready-made layouts.",
+  "new": "Word template files use the .dotx extension (.dotm if they contain macros). New documents based on a template copy its layout and styles."
+ },
+ {
+  "question": "Track Changes in MS Word is used to:",
+  "old": "It is useful for reviewing documents.",
+  "new": "Track Changes records every edit, insertion and deletion so that others can see them and accept or reject each one. It is on the Review tab."
+ },
+ {
+  "question": "A table of contents in Word is usually built automatically from:",
+  "old": "Apply Heading 1, Heading 2 and so on.",
+  "new": "Word builds a table of contents automatically from heading styles (Heading 1, Heading 2, ...). Use References > Table of Contents, and update it when headings change."
+ },
+ {
+  "question": "Which Word feature can record and replay a series of commands?",
+  "old": "Macros can automate repetitive tasks.",
+  "new": "A macro records a series of commands and replays them with one click or shortcut, which automates repetitive tasks. Macros are written in VBA."
+ },
+ {
+  "question": "What does the Excel function TRIM do?",
+  "old": "TRIM: Removes extra spaces from text.",
+  "new": "TRIM removes extra spaces from text, leaving single spaces between words and none at the start or end. =TRIM(\"  Ali   Khan \") gives 'Ali Khan'."
+ },
+ {
+  "question": "Which Excel function is described as: Removes extra spaces from text?",
+  "old": "TRIM: Removes extra spaces from text.",
+  "new": "TRIM is the Excel function that removes extra spaces from text, useful for cleaning data pasted from other places."
+ },
+ {
+  "question": "In Excel, the error #DIV/0! usually means:",
+  "old": "#DIV/0!: A number is divided by zero.",
+  "new": "#DIV/0! appears when a formula divides by zero or by an empty cell. Wrapping it in IFERROR can show a friendlier result."
+ },
+ {
+  "question": "Which Excel error usually means: A number is divided by zero?",
+  "old": "#DIV/0!: A number is divided by zero.",
+  "new": "#DIV/0! is Excel's divide-by-zero error, for example =A1/B1 when B1 is 0 or empty."
+ },
+ {
+  "question": "In Excel formulas, \"not equal to\" is written as:",
+  "old": "For example, =IF(A1<>0, \"Yes\", \"No\").",
+  "new": "In Excel, <> means 'not equal to'. For example, =IF(A1<>0, \"Yes\", \"No\") returns Yes when A1 is anything other than 0."
+ },
+ {
+  "question": "Which transition smoothly animates objects from one slide to the next?",
+  "old": "It works best with duplicated slides.",
+  "new": "Morph smoothly animates objects from one slide to the next, moving and resizing them. It works best when the next slide is a duplicate with objects moved."
+ },
+ {
+  "question": "Clicking the right mouse button usually opens a:",
+  "old": "The options depend on what you click.",
+  "new": "Right-clicking usually opens a context (shortcut) menu with options for whatever was clicked, such as Copy, Paste, Rename or Properties."
+ },
+ {
+  "question": "A storage device connected directly to a network so many users can share files is called:",
+  "old": "Homes and offices use it for backups.",
+  "new": "NAS (network-attached storage) is a storage device connected directly to the network so many users can share files. Homes and offices use it for backups."
+ },
+ {
+  "question": "In memory, a \"word\" is:",
+  "old": "Common word sizes are 32 and 64 bits.",
+  "new": "A word is the number of bits the CPU handles as one unit. Modern computers use 64-bit words, and older ones used 32 or 16 bits."
+ },
+ {
+  "question": "A free, open-source office suite similar to Microsoft Office is:",
+  "old": "It includes Writer, Calc and Impress.",
+  "new": "LibreOffice is a free, open-source office suite similar to Microsoft Office. It includes Writer (word processor), Calc (spreadsheet) and Impress (presentations)."
+ },
+ {
+  "question": "The name of a Wi-Fi network that appears in the list of available networks is its:",
+  "old": "You can rename it in router settings.",
+  "new": "The SSID (Service Set Identifier) is the Wi-Fi network's name in the list of available networks. You can rename it and set its password in the router settings."
+ },
+ {
+  "question": "SQL stands for:",
+  "old": "It is used with relational databases.",
+  "new": "SQL stands for Structured Query Language, the standard language for working with relational databases."
+ },
+ {
+  "question": "Which shortcut creates a new folder in Windows File Explorer?",
+  "old": "Ctrl + N opens a new Explorer window.",
+  "new": "Ctrl + Shift + N creates a new folder in File Explorer. Ctrl + N alone opens a new Explorer window."
+ },
+ {
+  "question": "A can finish a job in 10 days and B in 15 days. How long will they take working together?",
+  "old": "1/10 + 1/15 = 1/6 of the job per day.",
+  "new": "A does 1/10 of the job per day and B does 1/15. Together: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 of the job per day, so they need 6 days."
+ },
+ {
+  "question": "What is (0.2 × 0.5) ÷ 0.01?",
+  "old": "0.2 × 0.5 = 0.1, and 0.1 ÷ 0.01 = 10.",
+  "new": "0.2 × 0.5 = 0.1, and 0.1 ÷ 0.01 = 10. Dividing by 0.01 is the same as multiplying by 100."
+ },
+ {
+  "question": "What is the value of 0.25 × 0.4 ÷ 0.02?",
+  "old": "0.25 × 0.4 = 0.1, and 0.1 ÷ 0.02 = 5.",
+  "new": "0.25 × 0.4 = 0.1, and 0.1 ÷ 0.02 = 10 ÷ 2 = 5. Multiply top and bottom by 100 to remove the decimals."
+ },
+ {
+  "question": "A television is marked at Rs. 7,900. How much is saved with a discount of 15%?",
+  "old": "Saving = 15% of Rs. 7,900 = Rs. 1,185.",
+  "new": "Saving = 15% of Rs. 7,900 = 15/100 × 7,900 = Rs. 1,185. The customer pays Rs. 7,900 − 1,185 = Rs. 6,715."
+ },
+ {
+  "question": "A television is marked at Rs. 9,075. How much is saved with a discount of 12%?",
+  "old": "Saving = 12% of Rs. 9,075 = Rs. 1,089.",
+  "new": "Saving = 12% of Rs. 9,075 = 12/100 × 9,075 = Rs. 1,089. The customer pays Rs. 9,075 − 1,089 = Rs. 7,986."
+ },
+ {
+  "question": "Find the compound interest on Rs. 6,400 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 7,744. CI = A − P = Rs. 1,344.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 6,400 × 1.1 × 1.1 = Rs. 7,744. Compound interest = A − P = 7,744 − 6,400 = Rs. 1,344. Simple interest would be only Rs. 1,280."
+ },
+ {
+  "question": "Find the mean proportional between 1 and 4.",
+  "old": "Mean proportional = √(1 × 4) = √4 = 2.",
+  "new": "The mean proportional x satisfies 1 : x = x : 4, so x² = 1 × 4 = 4 and x = √4 = 2."
+ },
+ {
+  "question": "Convert 10 m/s into kilometres per hour.",
+  "old": "Multiply by 18/5: 10 × 18/5 = 36 km/h.",
+  "new": "1 m/s = 3,600 m per hour = 3.6 km/h, which is 18/5. So 10 m/s = 10 × 18/5 = 36 km/h."
+ },
+ {
+  "question": "Convert 15 m/s into kilometres per hour.",
+  "old": "Multiply by 18/5: 15 × 18/5 = 54 km/h.",
+  "new": "1 m/s = 3,600 m per hour = 3.6 km/h, which is 18/5. So 15 m/s = 15 × 18/5 = 54 km/h."
+ },
+ {
+  "question": "Convert 216 km/h into metres per second.",
+  "old": "Multiply by 5/18: 216 × 5/18 = 60 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 216 km/h = 216 × 5/18 = 60 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "Convert 180 km/h into metres per second.",
+  "old": "Multiply by 5/18: 180 × 5/18 = 50 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 180 km/h = 180 × 5/18 = 50 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "Convert 108 km/h into metres per second.",
+  "old": "Multiply by 5/18: 108 × 5/18 = 30 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 108 km/h = 108 × 5/18 = 30 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "Convert 198 km/h into metres per second.",
+  "old": "Multiply by 5/18: 198 × 5/18 = 55 m/s.",
+  "new": "1 km/h = 1,000 m ÷ 3,600 s = 5/18 m/s. So 198 km/h = 198 × 5/18 = 55 m/s. To go back, multiply by 18/5."
+ },
+ {
+  "question": "A boat whose speed in still water is 6 km/h goes 35 km downstream and comes back. If the stream flows at 1 km/h, how long does the round trip take?",
+  "old": "Time = 35/7 + 35/5 = 5 + 7 = 12 hours.",
+  "new": "Downstream speed = 6 + 1 = 7 km/h, upstream = 6 − 1 = 5 km/h. Time = 35/7 + 35/5 = 5 + 7 = 12 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 7 km/h goes 48 km downstream and comes back. If the stream flows at 1 km/h, how long does the round trip take?",
+  "old": "Time = 48/8 + 48/6 = 6 + 8 = 14 hours.",
+  "new": "Downstream speed = 7 + 1 = 8 km/h, upstream = 7 − 1 = 6 km/h. Time = 48/8 + 48/6 = 6 + 8 = 14 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 7 km/h goes 45 km downstream and comes back. If the stream flows at 2 km/h, how long does the round trip take?",
+  "old": "Time = 45/9 + 45/5 = 5 + 9 = 14 hours.",
+  "new": "Downstream speed = 7 + 2 = 9 km/h, upstream = 7 − 2 = 5 km/h. Time = 45/9 + 45/5 = 5 + 9 = 14 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 9 km/h goes 40 km downstream and comes back. If the stream flows at 1 km/h, how long does the round trip take?",
+  "old": "Time = 40/10 + 40/8 = 4 + 5 = 9 hours.",
+  "new": "Downstream speed = 9 + 1 = 10 km/h, upstream = 9 − 1 = 8 km/h. Time = 40/10 + 40/8 = 4 + 5 = 9 hours."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 39,930 if the market price is Rs. 110 per share?",
+  "old": "Number of shares = 39,930 ÷ 110 = 363.",
+  "new": "Shares are bought at the market price (Rs. 110), not the face value (Rs. 100). Number of shares = 39,930 ÷ 110 = 363. Check: 363 × 110 = 39,930."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 18,165 if the market price is Rs. 105 per share?",
+  "old": "Number of shares = 18,165 ÷ 105 = 173.",
+  "new": "Shares are bought at the market price (Rs. 105), not the face value (Rs. 100). Number of shares = 18,165 ÷ 105 = 173. Check: 173 × 105 = 18,165."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 30,975 if the market price is Rs. 105 per share?",
+  "old": "Number of shares = 30,975 ÷ 105 = 295.",
+  "new": "Shares are bought at the market price (Rs. 105), not the face value (Rs. 100). Number of shares = 30,975 ÷ 105 = 295. Check: 295 × 105 = 30,975."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 41,640 if the market price is Rs. 120 per share?",
+  "old": "Number of shares = 41,640 ÷ 120 = 347.",
+  "new": "Shares are bought at the market price (Rs. 120), not the face value (Rs. 100). Number of shares = 41,640 ÷ 120 = 347. Check: 347 × 120 = 41,640."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 38,610 if the market price is Rs. 110 per share?",
+  "old": "Number of shares = 38,610 ÷ 110 = 351.",
+  "new": "Shares are bought at the market price (Rs. 110), not the face value (Rs. 100). Number of shares = 38,610 ÷ 110 = 351. Check: 351 × 110 = 38,610."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 19,910 if the market price is Rs. 110 per share?",
+  "old": "Number of shares = 19,910 ÷ 110 = 181.",
+  "new": "Shares are bought at the market price (Rs. 110), not the face value (Rs. 100). Number of shares = 19,910 ÷ 110 = 181. Check: 181 × 110 = 19,910."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 33,500 if the market price is Rs. 125 per share?",
+  "old": "Number of shares = 33,500 ÷ 125 = 268.",
+  "new": "Shares are bought at the market price (Rs. 125), not the face value (Rs. 100). Number of shares = 33,500 ÷ 125 = 268. Check: 268 × 125 = 33,500."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 6 cm and corresponding height 7 cm.",
+  "old": "Area = base × height = 6 × 7 = 42 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 6 × 7 = 42 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 9 cm and corresponding height 3 cm.",
+  "old": "Area = base × height = 9 × 3 = 27 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 9 × 3 = 27 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a circle of radius 14 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 14 × 14 = 616 cm².",
+  "new": "Area of a circle = πr² = 22/7 × 14 × 14 = 22/7 × 196 = 616 cm²."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 14 cm and height 9 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 14² × 9 = 5,544 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 14 × 14 × 9 = 22/7 × 196 × 9 = 5,544 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 28 cm and height 4 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 28² × 4 = 9,856 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 28 × 28 × 4 = 22/7 × 784 × 4 = 9,856 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 21 cm and height 7 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 21² × 7 = 9,702 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 21 × 21 × 7 = 22/7 × 441 × 7 = 9,702 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 7 cm and height 26 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 7² × 26 = 4,004 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 7 × 7 × 26 = 22/7 × 49 × 26 = 4,004 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 28 cm and height 2 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 28² × 2 = 4,928 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 28 × 28 × 2 = 22/7 × 784 × 2 = 4,928 cm³."
+ },
+ {
+  "question": "At a meeting, each of 7 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(7, 2) = 7 × 6 ÷ 2 = 21.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(7, 2) = 7 × 6 ÷ 2 = 21. Each person shakes 6 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "Find the value of P(9, 4), the number of permutations of 9 things taken 4 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 9!/5! = 3,024.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 4 numbers counting down from 9: P(9, 4) = 9 × 8 × 7 × 6 = 3,024. Order matters in permutations; for combinations divide by 4!."
+ },
+ {
+  "question": "At a meeting, each of 6 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(6, 2) = 6 × 5 ÷ 2 = 15.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(6, 2) = 6 × 5 ÷ 2 = 15. Each person shakes 5 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "A bag contains 9 red and 4 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(9, 2) ÷ C(13, 2) = 36/78 = 6/13.",
+  "new": "Ways to draw 2 red balls: C(9, 2) = 36. Ways to draw any 2 of the 13 balls: C(13, 2) = 78. P = 36/78 = 6/13. Step by step: 9/13 × 8/12 = 6/13."
+ },
+ {
+  "question": "A bag contains 6 red and 7 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(6, 2) ÷ C(13, 2) = 15/78 = 5/26.",
+  "new": "Ways to draw 2 red balls: C(6, 2) = 15. Ways to draw any 2 of the 13 balls: C(13, 2) = 78. P = 15/78 = 5/26. Step by step: 6/13 × 5/12 = 5/26."
+ },
+ {
+  "question": "A bag contains 6 red and 9 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(6, 2) ÷ C(15, 2) = 15/105 = 1/7.",
+  "new": "Ways to draw 2 red balls: C(6, 2) = 15. Ways to draw any 2 of the 15 balls: C(15, 2) = 105. P = 15/105 = 1/7. Step by step: 6/15 × 5/14 = 1/7."
+ },
+ {
+  "question": "A bag contains 5 red and 8 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(5, 2) ÷ C(13, 2) = 10/78 = 5/39.",
+  "new": "Ways to draw 2 red balls: C(5, 2) = 10. Ways to draw any 2 of the 13 balls: C(13, 2) = 78. P = 10/78 = 5/39. Step by step: 5/13 × 4/12 = 5/39."
+ },
+ {
+  "question": "What is the LCM of 26 and 11?",
+  "old": "LCM = (26 × 11) ÷ HCF = 286 ÷ 1 = 286.",
+  "new": "26 and 11 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 26 × 11 = 286."
+ },
+ {
+  "question": "What is the LCM of 34 and 26?",
+  "old": "LCM = (34 × 26) ÷ HCF = 884 ÷ 2 = 442.",
+  "new": "LCM = product ÷ HCF. The HCF of 34 and 26 is 2, so LCM = 34 × 26 ÷ 2 = 884 ÷ 2 = 442."
+ },
+ {
+  "question": "What is the LCM of 35 and 12?",
+  "old": "LCM = (35 × 12) ÷ HCF = 420 ÷ 1 = 420.",
+  "new": "35 and 12 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 35 × 12 = 420."
+ },
+ {
+  "question": "What is the LCM of 37 and 14?",
+  "old": "LCM = (37 × 14) ÷ HCF = 518 ÷ 1 = 518.",
+  "new": "37 and 14 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 37 × 14 = 518."
+ },
+ {
+  "question": "What is the LCM of 31 and 17?",
+  "old": "LCM = (31 × 17) ÷ HCF = 527 ÷ 1 = 527.",
+  "new": "31 and 17 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 31 × 17 = 527."
+ },
+ {
+  "question": "What is the LCM of 36 and 12?",
+  "old": "LCM = (36 × 12) ÷ HCF = 432 ÷ 12 = 36.",
+  "new": "LCM = product ÷ HCF. The HCF of 36 and 12 is 12, so LCM = 36 × 12 ÷ 12 = 432 ÷ 12 = 36."
+ },
+ {
+  "question": "Find the LCM of 20, 15 and 5.",
+  "old": "LCM(20, 15) = 60, and LCM with 5 = 60.",
+  "new": "LCM(20, 15) = 60, and LCM(60, 5) = 60. So 60 is the smallest number that 20, 15 and 5 all divide exactly."
+ },
+ {
+  "question": "Find the LCM of 2, 13 and 7.",
+  "old": "LCM(2, 13) = 26, and LCM with 7 = 182.",
+  "new": "LCM(2, 13) = 26, and LCM(26, 7) = 182. So 182 is the smallest number that 2, 13 and 7 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 28 and 16?",
+  "old": "LCM = (28 × 16) ÷ HCF = 448 ÷ 4 = 112.",
+  "new": "LCM = product ÷ HCF. The HCF of 28 and 16 is 4, so LCM = 28 × 16 ÷ 4 = 448 ÷ 4 = 112."
+ },
+ {
+  "question": "Find the LCM of 9, 4 and 15.",
+  "old": "LCM(9, 4) = 36, and LCM with 15 = 180.",
+  "new": "LCM(9, 4) = 36, and LCM(36, 15) = 180. So 180 is the smallest number that 9, 4 and 15 all divide exactly."
+ },
+ {
+  "question": "If 2 is a root of x² + kx + 12 = 0, what is the value of k?",
+  "old": "Put x = 2: 4 + 2k + 12 = 0, so k = −8.",
+  "new": "A root makes the equation true, so put x = 2: 2² + 2k + 12 = 0, i.e. 4 + 12 + 2k = 0, so 2k = −16 and k = −8."
+ },
+ {
+  "question": "If 4 is a root of x² + kx − 20 = 0, what is the value of k?",
+  "old": "Put x = 4: 16 + 4k − 20 = 0, so k = 1.",
+  "new": "A root makes the equation true, so put x = 4: 4² + 4k − 20 = 0, i.e. 16 − 20 + 4k = 0, so 4k = 4 and k = 1."
+ },
+ {
+  "question": "If −3 is a root of x² + kx + 15 = 0, what is the value of k?",
+  "old": "Put x = −3: 9 − 3k + 15 = 0, so k = 8.",
+  "new": "A root makes the equation true, so put x = −3: (−3)² − 3k + 15 = 0, i.e. 9 + 15 − 3k = 0, so −3k = −24 and k = 8."
+ },
+ {
+  "question": "If 7 is a root of x² + kx − 7 = 0, what is the value of k?",
+  "old": "Put x = 7: 49 + 7k − 7 = 0, so k = −6.",
+  "new": "A root makes the equation true, so put x = 7: 7² + 7k − 7 = 0, i.e. 49 − 7 + 7k = 0, so 7k = −42 and k = −6."
+ },
+ {
+  "question": "What is 60% of 25% of 1,600?",
+  "old": "25% of 1,600 = 400; 60% of that = 240.",
+  "new": "Work from the inside: 25% of 1,600 = 400, then 60% of 400 = 240. Or multiply directly: 0.6 × 0.25 × 1,600 = 240."
+ },
+ {
+  "question": "What is 25% of 10% of 4,200?",
+  "old": "10% of 4,200 = 420; 25% of that = 105.",
+  "new": "Work from the inside: 10% of 4,200 = 420, then 25% of 420 = 105. Or multiply directly: 0.25 × 0.1 × 4,200 = 105."
+ },
+ {
+  "question": "What is the cube of 15?",
+  "old": "15³ = 15 × 15 × 15 = 225 × 15 = 3,375.",
+  "new": "The cube of a number is the number multiplied by itself three times: 15³ = 15 × 15 × 15 = 225 × 15 = 3,375. So the cube root of 3,375 is 15."
+ },
+ {
+  "question": "Express 0.08 as a fraction in its lowest terms.",
+  "old": "0.08 = 80/1000 = 2/25 in lowest terms.",
+  "new": "0.08 has 2 decimal places, so write it over 100: 0.08 = 8/100. Divide top and bottom by their HCF, 4: 2/25."
+ },
+ {
+  "question": "Express 0.05 as a fraction in its lowest terms.",
+  "old": "0.05 = 50/1000 = 1/20 in lowest terms.",
+  "new": "0.05 has 2 decimal places, so write it over 100: 0.05 = 5/100. Divide top and bottom by their HCF, 5: 1/20."
+ },
+ {
+  "question": "Express 0.25 as a fraction in its lowest terms.",
+  "old": "0.25 = 250/1000 = 1/4 in lowest terms.",
+  "new": "0.25 has 2 decimal places, so write it over 100: 0.25 = 25/100. Divide top and bottom by their HCF, 25: 1/4."
+ },
+ {
+  "question": "What is the cube of 12?",
+  "old": "12³ = 12 × 12 × 12 = 144 × 12 = 1,728.",
+  "new": "The cube of a number is the number multiplied by itself three times: 12³ = 12 × 12 × 12 = 144 × 12 = 1,728. So the cube root of 1,728 is 12."
+ },
+ {
+  "question": "What is the cube of 14?",
+  "old": "14³ = 14 × 14 × 14 = 196 × 14 = 2,744.",
+  "new": "The cube of a number is the number multiplied by itself three times: 14³ = 14 × 14 × 14 = 196 × 14 = 2,744. So the cube root of 2,744 is 14."
+ },
+ {
+  "question": "Express 0.75 as a fraction in its lowest terms.",
+  "old": "0.75 = 750/1000 = 3/4 in lowest terms.",
+  "new": "0.75 has 2 decimal places, so write it over 100: 0.75 = 75/100. Divide top and bottom by their HCF, 25: 3/4."
+ },
+ {
+  "question": "What is the cube of 13?",
+  "old": "13³ = 13 × 13 × 13 = 169 × 13 = 2,197.",
+  "new": "The cube of a number is the number multiplied by itself three times: 13³ = 13 × 13 × 13 = 169 × 13 = 2,197. So the cube root of 2,197 is 13."
+ },
+ {
+  "question": "Software permanently stored in hardware chips, such as the BIOS, is called:",
+  "old": "It sits between hardware and software.",
+  "new": "Firmware is software stored permanently in hardware chips, such as the BIOS or UEFI on the motherboard. It sits between the hardware and the other software."
+ },
+ {
+  "question": "Which of these is an output device?",
+  "old": "It displays the results of processing.",
+  "new": "A monitor is an output device: it displays the results of processing. Keyboards and mice are input devices."
+ },
+ {
+  "question": "A \"quad-core\" processor has:",
+  "old": "More cores can run more tasks at once.",
+  "new": "A quad-core processor has four processing cores on one chip. Each core can run its own task, so more work can happen at the same time."
+ },
+ {
+  "question": "The speed of a hard disk is commonly measured in:",
+  "old": "Common speeds are 5,400 and 7,200 RPM.",
+  "new": "Hard disk speed is measured in RPM (revolutions per minute) of its platters. Common speeds are 5,400 and 7,200 RPM; faster disks read data sooner."
+ },
+ {
+  "question": "An extra bit added to data to help detect errors is called a:",
+  "old": "It makes the number of 1s even or odd.",
+  "new": "A parity bit is an extra bit added so the number of 1s is always even (even parity) or odd (odd parity). If a single bit flips during transfer, the check fails."
+ },
+ {
+  "question": "In the OSI model, what is layer 6 called?",
+  "old": "OSI layer 6 is the Presentation layer.",
+  "new": "OSI layer 6 is the Presentation layer. It translates data formats, and handles encryption and compression, so both sides understand the data."
+ },
+ {
+  "question": "In the OSI model, which number is the Presentation layer?",
+  "old": "OSI layer 6 is the Presentation layer.",
+  "new": "The Presentation layer is layer 6 of the OSI model, between the Session layer (5) and the Application layer (7)."
+ },
+ {
+  "question": "NAT allows many devices in a home to share:",
+  "old": "NAT means network address translation.",
+  "new": "NAT (network address translation) lets many devices in a home share one public IP address. The router swaps private addresses for its public one."
+ },
+ {
+  "question": "The \".edu\" domain is mainly used by:",
+  "old": "In Pakistan, universities use .edu.pk.",
+  "new": "The .edu domain is mainly used by educational institutions. In Pakistan, universities use .edu.pk."
+ },
+ {
+  "question": "WhatsApp and Instagram are owned by:",
+  "old": "Meta was formerly called Facebook Inc.",
+  "new": "WhatsApp and Instagram are owned by Meta, the company formerly called Facebook Inc. It renamed itself Meta in 2021."
+ },
+ {
+  "question": "What does the SQL command CREATE do?",
+  "old": "CREATE: Makes a new table or database.",
+  "new": "CREATE makes a new database object, for example CREATE TABLE students (id INT, name VARCHAR(50)). It is a DDL (Data Definition Language) command."
+ },
+ {
+  "question": "Which SQL command is described as: Makes a new table or database?",
+  "old": "CREATE: Makes a new table or database.",
+  "new": "CREATE is the SQL command that makes a new table, database, view or index. DROP removes them."
+ },
+ {
+  "question": "The number of columns in a table is called its:",
+  "old": "The number of rows is its cardinality.",
+  "new": "A table's degree is its number of columns (attributes). Its cardinality is the number of rows (tuples)."
+ },
+ {
+  "question": "MongoDB is an example of a:",
+  "old": "It stores data as JSON-like documents.",
+  "new": "MongoDB is a NoSQL document database: it stores data as flexible JSON-like documents instead of fixed tables and rows."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + K do?",
+  "old": "In Word, Ctrl + K: Insert a hyperlink.",
+  "new": "In Word, Ctrl + K opens Insert Hyperlink to link the selected text to a web page, file or place in the document."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Insert a hyperlink?",
+  "old": "In Word, Ctrl + K: Insert a hyperlink.",
+  "new": "Ctrl + K inserts a hyperlink in Word and other Office programs."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Page Orientation\" command is found on which tab?",
+  "old": "Page Orientation is on the Layout tab.",
+  "new": "Orientation (portrait or landscape) is on the Layout tab in Word 2016 and later, with Margins and Size."
+ },
+ {
+  "question": "A single line of a paragraph left alone at the top of a page is called a:",
+  "old": "An orphan is left alone at the bottom.",
+  "new": "A widow is a paragraph's last line left alone at the top of a page. An orphan is its first line left alone at the bottom. Word's Widow/Orphan control prevents both."
+ },
+ {
+  "question": "A break that lets one part of a document have different margins or orientation is a:",
+  "old": "It divides the document into sections.",
+  "new": "A section break divides a document into sections, so one part can have different margins, orientation, columns or headers. It is under Layout > Breaks."
+ },
+ {
+  "question": "To insert special characters such as © or ₨, you use:",
+  "old": "Some symbols also have shortcut codes.",
+  "new": "Insert > Symbol adds special characters such as © or ₨ that are not on the keyboard. Some symbols also have shortcuts, such as Ctrl + Alt + C for ©."
+ },
+ {
+  "question": "Ctrl + Home in Excel takes you to:",
+  "old": "Ctrl + End goes to the last used cell.",
+  "new": "Ctrl + Home jumps to cell A1, the top-left of the sheet. Ctrl + End jumps to the last cell that contains data."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + Y do?",
+  "old": "Ctrl + Y: Redo the last undone action.",
+  "new": "Ctrl + Y redoes the action that was just undone, or repeats the last action. Ctrl + Z is Undo."
+ },
+ {
+  "question": "Which shortcut is used to: Redo the last undone action?",
+  "old": "Ctrl + Y: Redo the last undone action.",
+  "new": "Ctrl + Y is the Redo shortcut in most Windows programs."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + N do?",
+  "old": "Ctrl + N: Create a new file or window.",
+  "new": "Ctrl + N creates a new file in most programs, such as a blank Word document, or a new window in a browser."
+ },
+ {
+  "question": "Which shortcut is used to: Create a new file or window?",
+  "old": "Ctrl + N: Create a new file or window.",
+  "new": "Ctrl + N is the shortcut for a new file or window. Ctrl + O opens an existing file."
+ },
+ {
+  "question": "The view that shows the speaker their notes and the next slide while the audience sees only the current slide is:",
+  "old": "It needs a second screen or projector.",
+  "new": "Presenter View shows the speaker their notes, the next slide and a timer, while the audience sees only the current slide. It needs a second screen or projector."
+ },
+ {
+  "question": "Who coined the term \"artificial intelligence\" in 1956 and is called the father of AI?",
+  "old": "He organised the Dartmouth conference.",
+  "new": "John McCarthy coined the term 'artificial intelligence' for the 1956 Dartmouth conference he organised, and is called the father of AI. He also created the LISP language."
+ },
+ {
+  "question": "The IBM Personal Computer, which set the standard for PCs, was launched in:",
+  "old": "It used an Intel processor and MS-DOS.",
+  "new": "The IBM Personal Computer was launched in 1981. It used an Intel 8088 processor and MS-DOS, and its design became the standard for PCs."
+ },
+ {
+  "question": "A terminal that only sends input to and displays output from a central computer, with no processing of its own, is a:",
+  "old": "Smart terminals can process some data.",
+  "new": "A dumb terminal only sends input to and shows output from a central computer; it does no processing itself. Smart terminals can process some data."
+ },
+ {
+  "question": "Which level of cache is the smallest and fastest, built into each CPU core?",
+  "old": "L3 is larger and shared between cores.",
+  "new": "L1 cache is the smallest and fastest cache, built into each CPU core. L2 is larger, and L3 is the largest and is shared between cores."
+ },
+ {
+  "question": "Which unit comes after the petabyte?",
+  "old": "After the exabyte comes the zettabyte.",
+  "new": "After the petabyte comes the exabyte (1 EB = 1,024 PB), then the zettabyte and the yottabyte."
+ },
+ {
+  "question": "A program that keeps using more memory because it never releases it has a:",
+  "old": "It can slow the system down over time.",
+  "new": "A memory leak is when a program keeps taking memory and never releases it, so free memory shrinks and the system slows down until the program is restarted."
+ },
+ {
+  "question": "Binary search works only when the data is:",
+  "old": "It repeatedly halves the search range.",
+  "new": "Binary search works only on sorted data. It checks the middle item and discards the half that cannot contain the target, halving the search each step."
+ },
+ {
+  "question": "Most home Wi-Fi routers work on which frequency bands?",
+  "old": "5 GHz is faster but has shorter range.",
+  "new": "Most home Wi-Fi routers use the 2.4 GHz and 5 GHz bands. 2.4 GHz reaches further, and 5 GHz is faster but has shorter range. Newer routers also add 6 GHz."
+ },
+ {
+  "question": "Which protocol finds the MAC address that matches an IP address on a local network?",
+  "old": "ARP means Address Resolution Protocol.",
+  "new": "ARP (Address Resolution Protocol) finds the MAC address that matches an IP address on the local network, so data can be delivered to the right device."
+ },
+ {
+  "question": "In most web browsers, Ctrl + D:",
+  "old": "Bookmarks can be organised in folders.",
+  "new": "Ctrl + D bookmarks the current page in most browsers. Bookmarks can be organised into folders."
+ },
+ {
+  "question": "In PowerPoint, Ctrl + K is used to:",
+  "old": "It works in other Office programs too.",
+  "new": "Ctrl + K inserts a hyperlink in PowerPoint, linking text or an object to a web page, file or another slide. It works in other Office programs too."
+ },
+ {
+  "question": "Sana has 20 sweets and Hina has 50. How many sweets must Hina give Sana so that they have equal numbers?",
+  "old": "Each should have 35, so Hina gives 15.",
+  "new": "Together they have 20 + 50 = 70, so each should have 70 ÷ 2 = 35. Hina gives 50 − 35 = 15 sweets, half the difference of 30."
+ },
+ {
+  "question": "Pipe A fills a tank in 4 hours and pipe B empties it in 6 hours. If both are open, how long will the empty tank take to fill?",
+  "old": "1/4 − 1/6 = 1/12 of the tank per hour.",
+  "new": "Pipe A fills 1/4 of the tank per hour and pipe B empties 1/6. Together: 1/4 − 1/6 = 3/12 − 2/12 = 1/12 per hour, so the tank fills in 12 hours."
+ },
+ {
+  "question": "Which fraction is the largest: 3/5, 5/8, 7/12, 2/3?",
+  "old": "As decimals: 0.6, 0.625, 0.583, 0.667.",
+  "new": "As decimals: 3/5 = 0.6, 5/8 = 0.625, 7/12 ≈ 0.583 and 2/3 ≈ 0.667. The largest is 2/3."
+ },
+ {
+  "question": "Two successive discounts of 10% and 20% are equal to a single discount of:",
+  "old": "0.9 × 0.8 = 0.72, i.e. a 28% discount.",
+  "new": "After 10% off you pay 0.9 of the price, and after a further 20% off 0.9 × 0.8 = 0.72. Paying 72% means a single discount of 28%, not 30%."
+ },
+ {
+  "question": "What is 1/4 of 2/5 of 600?",
+  "old": "2/5 of 600 = 240, and 1/4 of 240 = 60.",
+  "new": "Work from the inside: 2/5 of 600 = 240, then 1/4 of 240 = 60. Or multiply: 1/4 × 2/5 = 1/10, and 1/10 of 600 = 60."
+ },
+ {
+  "question": "What is 0.25 written as a fraction in its simplest form?",
+  "old": "0.25 = 25/100, which simplifies to 1/4.",
+  "new": "0.25 has 2 decimal places, so write it over 100: 25/100. Divide top and bottom by 25 to get 1/4. It is also 25%, a quarter."
+ },
+ {
+  "question": "1,280 is what percent of 1,600?",
+  "old": "Percentage = 1,280 ÷ 1,600 × 100 = 80%.",
+  "new": "Percentage = part ÷ whole × 100 = 1,280 ÷ 1,600 × 100 = 80%. Check: 80% of 1,600 is 1,280."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 3,245 and sells it for Rs. 3,250. What is his profit?",
+  "old": "Profit = Rs. 3,250 − Rs. 3,245 = Rs. 5.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 3,250 − Rs. 3,245 = Rs. 5. As a percentage of cost that is 0.2%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 3,135 and sells it for Rs. 3,010. What is his loss?",
+  "old": "Loss = Rs. 3,135 − Rs. 3,010 = Rs. 125.",
+  "new": "Selling price is less than cost price, so there is a loss. Loss = CP − SP = Rs. 3,135 − Rs. 3,010 = Rs. 125. As a percentage of cost that is 4%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 3,535 and sells it for Rs. 3,370. What is his loss?",
+  "old": "Loss = Rs. 3,535 − Rs. 3,370 = Rs. 165.",
+  "new": "Selling price is less than cost price, so there is a loss. Loss = CP − SP = Rs. 3,535 − Rs. 3,370 = Rs. 165. As a percentage of cost that is 4.7%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 790 and sells it for Rs. 1,095. What is his profit?",
+  "old": "Profit = Rs. 1,095 − Rs. 790 = Rs. 305.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 1,095 − Rs. 790 = Rs. 305. As a percentage of cost that is 38.6%."
+ },
+ {
+  "question": "Find the compound interest on Rs. 11,600 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 14,036. CI = A − P = Rs. 2,436.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 11,600 × 1.1 × 1.1 = Rs. 14,036. Compound interest = A − P = 14,036 − 11,600 = Rs. 2,436. Simple interest would be only Rs. 2,320."
+ },
+ {
+  "question": "Find the compound interest on Rs. 37,200 for 2 years at 5% per annum, compounded annually.",
+  "old": "A = Rs. 41,013. CI = A − P = Rs. 3,813.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 37,200 × 1.05 × 1.05 = Rs. 41,013. Compound interest = A − P = 41,013 − 37,200 = Rs. 3,813. Simple interest would be only Rs. 3,720."
+ },
+ {
+  "question": "Find the compound interest on Rs. 15,600 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 18,876. CI = A − P = Rs. 3,276.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 15,600 × 1.1 × 1.1 = Rs. 18,876. Compound interest = A − P = 18,876 − 15,600 = Rs. 3,276. Simple interest would be only Rs. 3,120."
+ },
+ {
+  "question": "Find the compound interest on Rs. 32,800 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 39,688. CI = A − P = Rs. 6,888.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 32,800 × 1.1 × 1.1 = Rs. 39,688. Compound interest = A − P = 39,688 − 32,800 = Rs. 6,888. Simple interest would be only Rs. 6,560."
+ },
+ {
+  "question": "Find the compound interest on Rs. 26,000 for 2 years at 5% per annum, compounded annually.",
+  "old": "A = Rs. 28,665. CI = A − P = Rs. 2,665.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 26,000 × 1.05 × 1.05 = Rs. 28,665. Compound interest = A − P = 28,665 − 26,000 = Rs. 2,665. Simple interest would be only Rs. 2,600."
+ },
+ {
+  "question": "Find the compound interest on Rs. 12,400 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 15,004. CI = A − P = Rs. 2,604.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 12,400 × 1.1 × 1.1 = Rs. 15,004. Compound interest = A − P = 15,004 − 12,400 = Rs. 2,604. Simple interest would be only Rs. 2,480."
+ },
+ {
+  "question": "Find the compound interest on Rs. 20,800 for 2 years at 10% per annum, compounded annually.",
+  "old": "A = Rs. 25,168. CI = A − P = Rs. 4,368.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 20,800 × 1.1 × 1.1 = Rs. 25,168. Compound interest = A − P = 25,168 − 20,800 = Rs. 4,368. Simple interest would be only Rs. 4,160."
+ },
+ {
+  "question": "Find the third proportional to 3 and 9.",
+  "old": "If 3 : 9 = 9 : x, then x = 9² ÷ 3 = 27.",
+  "new": "The third proportional x satisfies 3 : 9 = 9 : x, so 3x = 9² = 81 and x = 81 ÷ 3 = 27."
+ },
+ {
+  "question": "Find the third proportional to 3 and 6.",
+  "old": "If 3 : 6 = 6 : x, then x = 6² ÷ 3 = 12.",
+  "new": "The third proportional x satisfies 3 : 6 = 6 : x, so 3x = 6² = 36 and x = 36 ÷ 3 = 12."
+ },
+ {
+  "question": "Find the third proportional to 2 and 8.",
+  "old": "If 2 : 8 = 8 : x, then x = 8² ÷ 2 = 32.",
+  "new": "The third proportional x satisfies 2 : 8 = 8 : x, so 2x = 8² = 64 and x = 64 ÷ 2 = 32."
+ },
+ {
+  "question": "Convert 50 m/s into kilometres per hour.",
+  "old": "Multiply by 18/5: 50 × 18/5 = 180 km/h.",
+  "new": "1 m/s = 3,600 m per hour = 3.6 km/h, which is 18/5. So 50 m/s = 50 × 18/5 = 180 km/h."
+ },
+ {
+  "question": "Convert 40 m/s into kilometres per hour.",
+  "old": "Multiply by 18/5: 40 × 18/5 = 144 km/h.",
+  "new": "1 m/s = 3,600 m per hour = 3.6 km/h, which is 18/5. So 40 m/s = 40 × 18/5 = 144 km/h."
+ },
+ {
+  "question": "Convert 35 m/s into kilometres per hour.",
+  "old": "Multiply by 18/5: 35 × 18/5 = 126 km/h.",
+  "new": "1 m/s = 3,600 m per hour = 3.6 km/h, which is 18/5. So 35 m/s = 35 × 18/5 = 126 km/h."
+ },
+ {
+  "question": "A boat whose speed in still water is 18 km/h goes 48 km downstream and comes back. If the stream flows at 6 km/h, how long does the round trip take?",
+  "old": "Time = 48/24 + 48/12 = 2 + 4 = 6 hours.",
+  "new": "Downstream speed = 18 + 6 = 24 km/h, upstream = 18 − 6 = 12 km/h. Time = 48/24 + 48/12 = 2 + 4 = 6 hours."
+ },
+ {
+  "question": "The circumference of a circle is 264 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 264, so r = 264 × 7 ÷ 44 = 42 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 264, giving r = 264 × 7 ÷ 44 = 42 cm."
+ },
+ {
+  "question": "The circumference of a circle is 176 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 176, so r = 176 × 7 ÷ 44 = 28 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 176, giving r = 176 × 7 ÷ 44 = 28 cm."
+ },
+ {
+  "question": "The circumference of a circle is 440 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 440, so r = 440 × 7 ÷ 44 = 70 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 440, giving r = 440 × 7 ÷ 44 = 70 cm."
+ },
+ {
+  "question": "The circumference of a circle is 528 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 528, so r = 528 × 7 ÷ 44 = 84 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 528, giving r = 528 × 7 ÷ 44 = 84 cm."
+ },
+ {
+  "question": "The circumference of a circle is 132 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 132, so r = 132 × 7 ÷ 44 = 21 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 132, giving r = 132 × 7 ÷ 44 = 21 cm."
+ },
+ {
+  "question": "The circumference of a circle is 616 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 616, so r = 616 × 7 ÷ 44 = 98 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 616, giving r = 616 × 7 ÷ 44 = 98 cm."
+ },
+ {
+  "question": "The circumference of a circle is 308 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 308, so r = 308 × 7 ÷ 44 = 49 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 308, giving r = 308 × 7 ÷ 44 = 49 cm."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 28 cm and height 6 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 28² × 6 = 14,784 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 28 × 28 × 6 = 22/7 × 784 × 6 = 14,784 cm³."
+ },
+ {
+  "question": "Find the value of P(10, 4), the number of permutations of 10 things taken 4 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 10!/6! = 5,040.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 4 numbers counting down from 10: P(10, 4) = 10 × 9 × 8 × 7 = 5,040. Order matters in permutations; for combinations divide by 4!."
+ },
+ {
+  "question": "A bag contains 8 red and 7 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(8, 2) ÷ C(15, 2) = 28/105 = 4/15.",
+  "new": "Ways to draw 2 red balls: C(8, 2) = 28. Ways to draw any 2 of the 15 balls: C(15, 2) = 105. P = 28/105 = 4/15. Step by step: 8/15 × 7/14 = 4/15."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 45. What is the probability that it is a multiple of 2?",
+  "old": "Multiples of 2 up to 45: 22. P = 22/45.",
+  "new": "Multiples of 2 from 1 to 45: 2, 4, ..., 44, which is 45 ÷ 2 = 22 numbers (ignoring the remainder). P = favourable ÷ total = 22/45."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 41. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 41: 13. P = 13/41.",
+  "new": "Multiples of 3 from 1 to 41: 3, 6, ..., 39, which is 41 ÷ 3 = 13 numbers (ignoring the remainder). P = favourable ÷ total = 13/41."
+ },
+ {
+  "question": "A bag contains 8 red and 5 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(8, 2) ÷ C(13, 2) = 28/78 = 14/39.",
+  "new": "Ways to draw 2 red balls: C(8, 2) = 28. Ways to draw any 2 of the 13 balls: C(13, 2) = 78. P = 28/78 = 14/39. Step by step: 8/13 × 7/12 = 14/39."
+ },
+ {
+  "question": "A bag contains 7 red and 9 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(7, 2) ÷ C(16, 2) = 21/120 = 7/40.",
+  "new": "Ways to draw 2 red balls: C(7, 2) = 21. Ways to draw any 2 of the 16 balls: C(16, 2) = 120. P = 21/120 = 7/40. Step by step: 7/16 × 6/15 = 7/40."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 31. What is the probability that it is a multiple of 2?",
+  "old": "Multiples of 2 up to 31: 15. P = 15/31.",
+  "new": "Multiples of 2 from 1 to 31: 2, 4, ..., 30, which is 31 ÷ 2 = 15 numbers (ignoring the remainder). P = favourable ÷ total = 15/31."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 47. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 47: 15. P = 15/47.",
+  "new": "Multiples of 3 from 1 to 47: 3, 6, ..., 45, which is 47 ÷ 3 = 15 numbers (ignoring the remainder). P = favourable ÷ total = 15/47."
+ },
+ {
+  "question": "Find the LCM of 2, 19 and 15.",
+  "old": "LCM(2, 19) = 38, and LCM with 15 = 570.",
+  "new": "LCM(2, 19) = 38, and LCM(38, 15) = 570. So 570 is the smallest number that 2, 19 and 15 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 38 and 40?",
+  "old": "LCM = (38 × 40) ÷ HCF = 1520 ÷ 2 = 760.",
+  "new": "LCM = product ÷ HCF. The HCF of 38 and 40 is 2, so LCM = 38 × 40 ÷ 2 = 1,520 ÷ 2 = 760."
+ },
+ {
+  "question": "Find the LCM of 8, 17 and 5.",
+  "old": "LCM(8, 17) = 136, and LCM with 5 = 680.",
+  "new": "LCM(8, 17) = 136, and LCM(136, 5) = 680. So 680 is the smallest number that 8, 17 and 5 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 34 and 36?",
+  "old": "LCM = (34 × 36) ÷ HCF = 1224 ÷ 2 = 612.",
+  "new": "LCM = product ÷ HCF. The HCF of 34 and 36 is 2, so LCM = 34 × 36 ÷ 2 = 1,224 ÷ 2 = 612."
+ },
+ {
+  "question": "Find the LCM of 16, 9 and 6.",
+  "old": "LCM(16, 9) = 144, and LCM with 6 = 144.",
+  "new": "LCM(16, 9) = 144, and LCM(144, 6) = 144. So 144 is the smallest number that 16, 9 and 6 all divide exactly."
+ },
+ {
+  "question": "If 4 is a root of x² + kx − 12 = 0, what is the value of k?",
+  "old": "Put x = 4: 16 + 4k − 12 = 0, so k = −1.",
+  "new": "A root makes the equation true, so put x = 4: 4² + 4k − 12 = 0, i.e. 16 − 12 + 4k = 0, so 4k = −4 and k = −1."
+ },
+ {
+  "question": "If −5 is a root of x² + kx − 15 = 0, what is the value of k?",
+  "old": "Put x = −5: 25 − 5k − 15 = 0, so k = 2.",
+  "new": "A root makes the equation true, so put x = −5: (−5)² − 5k − 15 = 0, i.e. 25 − 15 − 5k = 0, so −5k = −10 and k = 2."
+ },
+ {
+  "question": "If −8 is a root of x² + kx − 40 = 0, what is the value of k?",
+  "old": "Put x = −8: 64 − 8k − 40 = 0, so k = 3.",
+  "new": "A root makes the equation true, so put x = −8: (−8)² − 8k − 40 = 0, i.e. 64 − 40 − 8k = 0, so −8k = −24 and k = 3."
+ },
+ {
+  "question": "If −7 is a root of x² + kx − 42 = 0, what is the value of k?",
+  "old": "Put x = −7: 49 − 7k − 42 = 0, so k = 1.",
+  "new": "A root makes the equation true, so put x = −7: (−7)² − 7k − 42 = 0, i.e. 49 − 42 − 7k = 0, so −7k = −7 and k = 1."
+ },
+ {
+  "question": "If 8 is a root of x² + kx − 32 = 0, what is the value of k?",
+  "old": "Put x = 8: 64 + 8k − 32 = 0, so k = −4.",
+  "new": "A root makes the equation true, so put x = 8: 8² + 8k − 32 = 0, i.e. 64 − 32 + 8k = 0, so 8k = −32 and k = −4."
+ },
+ {
+  "question": "Express 0.625 as a fraction in its lowest terms.",
+  "old": "0.625 = 625/1000 = 5/8 in lowest terms.",
+  "new": "0.625 has 3 decimal places, so write it over 1,000: 0.625 = 625/1,000. Divide top and bottom by their HCF, 125: 5/8."
+ },
+ {
+  "question": "Express 0.16 as a fraction in its lowest terms.",
+  "old": "0.16 = 160/1000 = 4/25 in lowest terms.",
+  "new": "0.16 has 2 decimal places, so write it over 100: 0.16 = 16/100. Divide top and bottom by their HCF, 4: 4/25."
+ },
+ {
+  "question": "Express 0.45 as a fraction in its lowest terms.",
+  "old": "0.45 = 450/1000 = 9/20 in lowest terms.",
+  "new": "0.45 has 2 decimal places, so write it over 100: 0.45 = 45/100. Divide top and bottom by their HCF, 5: 9/20."
+ },
+ {
+  "question": "What is the sum of the first 72 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 72 × 73 ÷ 2 = 2,628.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 72 × 73 ÷ 2 = 5,256 ÷ 2 = 2,628. The trick: pair the first and last numbers, each pair adds to 73."
+ },
+ {
+  "question": "What is the sum of the first 81 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 81 × 82 ÷ 2 = 3,321.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 81 × 82 ÷ 2 = 6,642 ÷ 2 = 3,321. The trick: pair the first and last numbers, each pair adds to 82."
+ },
+ {
+  "question": "What is the sum of the first 85 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 85 × 86 ÷ 2 = 3,655.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 85 × 86 ÷ 2 = 7,310 ÷ 2 = 3,655. The trick: pair the first and last numbers, each pair adds to 86."
+ },
+ {
+  "question": "The physical parts of a computer that you can touch are called:",
+  "old": "Keyboard, monitor and CPU are hardware.",
+  "new": "Hardware is the physical parts of a computer that you can touch, such as the keyboard, monitor, CPU and hard disk. Software is the programs that run on it."
+ },
+ {
+  "question": "The Turing Test is used to judge whether a machine can:",
+  "old": "It was proposed by Alan Turing in 1950.",
+  "new": "The Turing Test, proposed by Alan Turing in 1950, checks whether a machine can show intelligent behaviour like a human: if a judge chatting by text cannot tell it from a person, it passes."
+ },
+ {
+  "question": "Dividing memory into fixed-size blocks that can be swapped with the disk is called:",
+  "old": "It is used to implement virtual memory.",
+  "new": "Paging divides memory into fixed-size blocks called pages that can be moved between RAM and the disk. It is how virtual memory is implemented."
+ },
+ {
+  "question": "In a flowchart, the start and end are shown by an:",
+  "old": "Every flowchart has a start and an end.",
+  "new": "In a flowchart the start and end are shown by an oval (terminator). Rectangles show processes, diamonds show decisions and parallelograms show input/output."
+ },
+ {
+  "question": "C++ was created by:",
+  "old": "It added object-oriented features to C.",
+  "new": "Bjarne Stroustrup created C++ at Bell Labs in the early 1980s, adding object-oriented features such as classes to C."
+ },
+ {
+  "question": "Which gates are called \"universal gates\" because any circuit can be built from them alone?",
+  "old": "Every other gate can be made from them.",
+  "new": "NAND and NOR are universal gates: AND, OR and NOT, and so any circuit, can be built using only NAND gates or only NOR gates."
+ },
+ {
+  "question": "Which topology is the most reliable because there are many alternative paths?",
+  "old": "It is also the most expensive to cable.",
+  "new": "A mesh topology connects devices with many alternative paths, so if one link fails, data takes another. It is the most reliable but the most expensive to cable."
+ },
+ {
+  "question": "What does \"IMAP\" stand for?",
+  "old": "IMAP: Internet Message Access Protocol.",
+  "new": "IMAP stands for Internet Message Access Protocol. It keeps email on the server and syncs it across devices, unlike POP3, which downloads it."
+ },
+ {
+  "question": "Which abbreviation stands for \"Internet Message Access Protocol\"?",
+  "old": "IMAP: Internet Message Access Protocol.",
+  "new": "IMAP is the abbreviation for Internet Message Access Protocol, used to read email stored on a mail server."
+ },
+ {
+  "question": "The number of rows in a table is called its:",
+  "old": "It changes as data is added or removed.",
+  "new": "A table's cardinality is its number of rows (tuples), which changes as data is added or removed. Its degree is the number of columns."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Header and Footer\" command is found on which tab?",
+  "old": "Header and Footer is on the Insert tab.",
+  "new": "Header and Footer commands are on the Insert tab. Double-clicking the top or bottom margin of a page also opens them."
+ },
+ {
+  "question": "The bar at the bottom of the Word window showing the page number and word count is the:",
+  "old": "Right-click it to choose what it shows.",
+  "new": "The status bar at the bottom of the Word window shows the page number, word count and language. Right-click it to choose what it shows."
+ },
+ {
+  "question": "What does the Excel function NOW do?",
+  "old": "NOW: Returns the current date and time.",
+  "new": "=NOW() returns the current date and time and updates when the sheet recalculates. =TODAY() returns only the date."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the current date and time?",
+  "old": "NOW: Returns the current date and time.",
+  "new": "NOW is the Excel function that returns the current date and time. It takes no arguments."
+ },
+ {
+  "question": "What does the Excel function PMT do?",
+  "old": "PMT: Calculates the payment for a loan.",
+  "new": "PMT calculates the regular payment for a loan from the interest rate, number of payments and loan amount, for example =PMT(10%/12, 60, 500000) for a monthly instalment."
+ },
+ {
+  "question": "Which Excel function is described as: Calculates the payment for a loan?",
+  "old": "PMT: Calculates the payment for a loan.",
+  "new": "PMT is the Excel function that calculates a loan's regular payment from its rate, number of periods and amount."
+ },
+ {
+  "question": "To make long text show on several lines inside one cell, use:",
+  "old": "Alt + Enter adds a line break manually.",
+  "new": "Wrap Text, on the Home tab, shows long text on several lines inside one cell. Alt + Enter adds a line break by hand."
+ },
+ {
+  "question": "What will the formula =5+3*2 return in Excel?",
+  "old": "Multiplication is done before addition.",
+  "new": "Excel does multiplication before addition: 3 × 2 = 6, then 5 + 6 = 11. Use brackets, =(5+3)*2, to get 16 instead."
+ },
+ {
+  "question": "What does the keyboard shortcut Alt + Tab do?",
+  "old": "Alt + Tab: Switch between open windows.",
+  "new": "Alt + Tab switches between open windows. Hold Alt and press Tab repeatedly to move through them."
+ },
+ {
+  "question": "Which shortcut is used to: Switch between open windows?",
+  "old": "Alt + Tab: Switch between open windows.",
+  "new": "Alt + Tab is the shortcut to switch between open windows. Windows key + Tab opens Task View."
+ },
+ {
+  "question": "In MS PowerPoint, what does Esc do?",
+  "old": "In PowerPoint, Esc: End the slide show.",
+  "new": "Esc ends a PowerPoint slide show and returns to the editing view."
+ },
+ {
+  "question": "In MS PowerPoint, which key or shortcut is used to: End the slide show?",
+  "old": "In PowerPoint, Esc: End the slide show.",
+  "new": "Esc ends the slide show in PowerPoint. F5 starts it from the beginning, and Shift + F5 from the current slide."
+ },
+ {
+  "question": "The visual effect when moving from one slide to the next is called a:",
+  "old": "Animations apply to objects on a slide.",
+  "new": "A transition is the visual effect when moving from one slide to the next, such as Fade or Push, set on the Transitions tab. Animations apply to objects on a slide."
+ },
+ {
+  "question": "Pressing the Print Screen (PrtSc) key:",
+  "old": "Windows key + PrtSc saves it as a file.",
+  "new": "Print Screen copies an image of the whole screen to the clipboard, ready to paste. Windows key + PrtSc saves it as a file in the Screenshots folder."
+ },
+ {
+  "question": "A powerful single-user computer used for engineering and graphic design is called a:",
+  "old": "It has a strong processor and graphics.",
+  "new": "A workstation is a powerful single-user computer for engineering, 3D design and video editing, with a strong processor, lots of RAM and a professional graphics card."
+ },
+ {
+  "question": "The cryptocurrency Bitcoin was created in 2009 by a person or group using the name:",
+  "old": "The creator's real identity is unknown.",
+  "new": "Bitcoin was created in 2009 by someone using the name Satoshi Nakamoto. The creator's real identity is still unknown."
+ },
+ {
+  "question": "Copyright law protects software by:",
+  "old": "Using pirated software breaks this law.",
+  "new": "Copyright gives software creators exclusive rights to copy and distribute their work. Using or sharing pirated software breaks this law."
+ },
+ {
+  "question": "Which of these is a magnetic storage device?",
+  "old": "Hard disks and tapes are also magnetic.",
+  "new": "A floppy disk stores data magnetically, like hard disks and tapes. CDs and DVDs are optical, and USB flash drives are solid-state."
+ },
+ {
+  "question": "The \"3-2-1\" backup rule recommends keeping:",
+  "old": "It protects against many kinds of loss.",
+  "new": "The 3-2-1 rule: keep 3 copies of your data, on 2 different types of media, with 1 copy off-site (such as in the cloud). It protects against theft, fire and disk failure."
+ },
+ {
+  "question": "The product of two numbers is 2,160 and their HCF is 12. What is their LCM?",
+  "old": "LCM = product ÷ HCF = 2,160 ÷ 12 = 180.",
+  "new": "For any two numbers, HCF × LCM = product of the numbers. So LCM = 2,160 ÷ 12 = 180."
+ },
+ {
+  "question": "A rectangle is 12 m long and 5 m wide. How long is its diagonal?",
+  "old": "By Pythagoras, √(144 + 25) = √169 = 13.",
+  "new": "The diagonal splits the rectangle into two right triangles, so by Pythagoras d = √(12² + 5²) = √(144 + 25) = √169 = 13 m."
+ },
+ {
+  "question": "A boat goes 16 km/h downstream and 10 km/h upstream. What is its speed in still water?",
+  "old": "Still-water speed = (16 + 10) ÷ 2 = 13.",
+  "new": "Downstream speed = boat + stream and upstream = boat − stream. Adding them cancels the stream: boat speed = (16 + 10) ÷ 2 = 13 km/h, and the stream is (16 − 10) ÷ 2 = 3 km/h."
+ },
+ {
+  "question": "What is the slope of the line passing through (2, 3) and (6, 11)?",
+  "old": "Slope = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2.",
+  "new": "Slope = change in y ÷ change in x = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2. For every 1 step right, the line rises 2."
+ },
+ {
+  "question": "Simplify: 2/5 + 1/10",
+  "old": "2/5 = 4/10, so 4/10 + 1/10 = 5/10 = 1/2.",
+  "new": "Use the common denominator 10: 2/5 = 4/10, so 4/10 + 1/10 = 5/10 = 1/2."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 2,465 and sells it for Rs. 2,490. What is his profit?",
+  "old": "Profit = Rs. 2,490 − Rs. 2,465 = Rs. 25.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,490 − Rs. 2,465 = Rs. 25. As a percentage of cost that is 1%."
+ },
+ {
+  "question": "Find the compound interest on Rs. 37,600 for 2 years at 20% per annum, compounded annually.",
+  "old": "A = Rs. 54,144. CI = A − P = Rs. 16,544.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 37,600 × 1.2 × 1.2 = Rs. 54,144. Compound interest = A − P = 54,144 − 37,600 = Rs. 16,544. Simple interest would be only Rs. 15,040."
+ },
+ {
+  "question": "Find the compound interest on Rs. 31,200 for 2 years at 20% per annum, compounded annually.",
+  "old": "A = Rs. 44,928. CI = A − P = Rs. 13,728.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 31,200 × 1.2 × 1.2 = Rs. 44,928. Compound interest = A − P = 44,928 − 31,200 = Rs. 13,728. Simple interest would be only Rs. 12,480."
+ },
+ {
+  "question": "Find the compound interest on Rs. 38,800 for 2 years at 20% per annum, compounded annually.",
+  "old": "A = Rs. 55,872. CI = A − P = Rs. 17,072.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 38,800 × 1.2 × 1.2 = Rs. 55,872. Compound interest = A − P = 55,872 − 38,800 = Rs. 17,072. Simple interest would be only Rs. 15,520."
+ },
+ {
+  "question": "Find the compound interest on Rs. 36,400 for 2 years at 20% per annum, compounded annually.",
+  "old": "A = Rs. 52,416. CI = A − P = Rs. 16,016.",
+  "new": "Amount A = P(1 + R/100)ⁿ = 36,400 × 1.2 × 1.2 = Rs. 52,416. Compound interest = A − P = 52,416 − 36,400 = Rs. 16,016. Simple interest would be only Rs. 14,560."
+ },
+ {
+  "question": "Find the mean proportional between 4 and 16.",
+  "old": "Mean proportional = √(4 × 16) = √64 = 8.",
+  "new": "The mean proportional x satisfies 4 : x = x : 16, so x² = 4 × 16 = 64 and x = √64 = 8."
+ },
+ {
+  "question": "A boat whose speed in still water is 10 km/h goes 99 km downstream and comes back. If the stream flows at 1 km/h, how long does the round trip take?",
+  "old": "Time = 99/11 + 99/9 = 9 + 11 = 20 hours.",
+  "new": "Downstream speed = 10 + 1 = 11 km/h, upstream = 10 − 1 = 9 km/h. Time = 99/11 + 99/9 = 9 + 11 = 20 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 10 km/h goes 91 km downstream and comes back. If the stream flows at 3 km/h, how long does the round trip take?",
+  "old": "Time = 91/13 + 91/7 = 7 + 13 = 20 hours.",
+  "new": "Downstream speed = 10 + 3 = 13 km/h, upstream = 10 − 3 = 7 km/h. Time = 91/13 + 91/7 = 7 + 13 = 20 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 7 km/h goes 90 km downstream and comes back. If the stream flows at 2 km/h, how long does the round trip take?",
+  "old": "Time = 90/9 + 90/5 = 10 + 18 = 28 hours.",
+  "new": "Downstream speed = 7 + 2 = 9 km/h, upstream = 7 − 2 = 5 km/h. Time = 90/9 + 90/5 = 10 + 18 = 28 hours."
+ },
+ {
+  "question": "Find the area of a circle of radius 21 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 21 × 21 = 1,386 cm².",
+  "new": "Area of a circle = πr² = 22/7 × 21 × 21 = 22/7 × 441 = 1,386 cm²."
+ },
+ {
+  "question": "Find the area of a circle of radius 28 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 28 × 28 = 2,464 cm².",
+  "new": "Area of a circle = πr² = 22/7 × 28 × 28 = 22/7 × 784 = 2,464 cm²."
+ },
+ {
+  "question": "Find the area of a circle of radius 35 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 35 × 35 = 3,850 cm².",
+  "new": "Area of a circle = πr² = 22/7 × 35 × 35 = 22/7 × 1,225 = 3,850 cm²."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 21 cm and corresponding height 6 cm.",
+  "old": "Area = base × height = 21 × 6 = 126 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 21 × 6 = 126 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 9 cm and corresponding height 18 cm.",
+  "old": "Area = base × height = 9 × 18 = 162 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 9 × 18 = 162 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a circle of radius 42 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 42 × 42 = 5,544 cm².",
+  "new": "Area of a circle = πr² = 22/7 × 42 × 42 = 22/7 × 1,764 = 5,544 cm²."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 45 cm and corresponding height 7 cm.",
+  "old": "Area = base × height = 45 × 7 = 315 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 45 × 7 = 315 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 27 cm and corresponding height 4 cm.",
+  "old": "Area = base × height = 27 × 4 = 108 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 27 × 4 = 108 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "What is the area of a rectangle 6 m long and 5 m wide?",
+  "old": "Area = length × breadth = 6 × 5 = 30 m².",
+  "new": "Area of a rectangle = length × breadth = 6 × 5 = 30 m². Its perimeter would be 2(6 + 5) = 22 m."
+ },
+ {
+  "question": "The perimeter of a square is 12 cm. What is its area?",
+  "old": "Side = 12 ÷ 4 = 3 cm. Area = 3² = 9 cm².",
+  "new": "A square has 4 equal sides, so each side is 12 ÷ 4 = 3 cm. Area = side² = 3 × 3 = 9 cm²."
+ },
+ {
+  "question": "The circumference of a circle is 660 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 660, so r = 660 × 7 ÷ 44 = 105 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 660, giving r = 660 × 7 ÷ 44 = 105 cm."
+ },
+ {
+  "question": "The circumference of a circle is 704 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 704, so r = 704 × 7 ÷ 44 = 112 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × r = 44/7 × r. So 44/7 × r = 704, giving r = 704 × 7 ÷ 44 = 112 cm."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 14 cm and height 18 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 14² × 18 = 11,088 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 14 × 14 × 18 = 22/7 × 196 × 18 = 11,088 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 21 cm and height 15 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 21² × 15 = 20,790 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 21 × 21 × 15 = 22/7 × 441 × 15 = 20,790 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 21 cm and height 24 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 21² × 24 = 33,264 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 21 × 21 × 24 = 22/7 × 441 × 24 = 33,264 cm³."
+ },
+ {
+  "question": "What is the volume of a sphere of radius 18 cm? Give the answer in terms of π.",
+  "old": "V = (4/3)πr³ = 4/3 × 18³ π = 7,776π cm³.",
+  "new": "Volume of a sphere = 4/3 πr³. With r = 18: 18³ = 5,832, and 4/3 × 5,832 = 7,776, so V = 7,776π cm³."
+ },
+ {
+  "question": "What is the volume of a sphere of radius 15 cm? Give the answer in terms of π.",
+  "old": "V = (4/3)πr³ = 4/3 × 15³ π = 4,500π cm³.",
+  "new": "Volume of a sphere = 4/3 πr³. With r = 15: 15³ = 3,375, and 4/3 × 3,375 = 4,500, so V = 4,500π cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 21 cm and height 18 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 21² × 18 = 24,948 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 21 × 21 × 18 = 22/7 × 441 × 18 = 24,948 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 28 cm and height 18 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 28² × 18 = 44,352 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 28 × 28 × 18 = 22/7 × 784 × 18 = 44,352 cm³."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 14 cm and height 19 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 14² × 19 = 11,704 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 14 × 14 × 19 = 22/7 × 196 × 19 = 11,704 cm³."
+ },
+ {
+  "question": "Find the LCM of 10, 11 and 5.",
+  "old": "LCM(10, 11) = 110, and LCM with 5 = 110.",
+  "new": "LCM(10, 11) = 110, and LCM(110, 5) = 110. So 110 is the smallest number that 10, 11 and 5 all divide exactly."
+ },
+ {
+  "question": "What is the LCM of 39 and 40?",
+  "old": "LCM = (39 × 40) ÷ HCF = 1560 ÷ 1 = 1560.",
+  "new": "39 and 40 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 39 × 40 = 1,560."
+ },
+ {
+  "question": "What is the LCM of 39 and 31?",
+  "old": "LCM = (39 × 31) ÷ HCF = 1209 ÷ 1 = 1209.",
+  "new": "39 and 31 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 39 × 31 = 1,209."
+ },
+ {
+  "question": "What is the LCM of 29 and 37?",
+  "old": "LCM = (29 × 37) ÷ HCF = 1073 ÷ 1 = 1073.",
+  "new": "29 and 37 have no common factor other than 1 (HCF = 1), so their LCM is simply their product: 29 × 37 = 1,073."
+ },
+ {
+  "question": "Solve for x: x/4 + x/2 = 6",
+  "old": "Multiply by 4: the equation gives x = 8.",
+  "new": "Multiply every term by 4 (the LCM of 4 and 2) to clear the fractions: x + 2x = 24, so 3x = 24 and x = 8. Check: 2 + 4 = 6."
+ },
+ {
+  "question": "If 6 is a root of x² + kx + 48 = 0, what is the value of k?",
+  "old": "Put x = 6: 36 + 6k + 48 = 0, so k = −14.",
+  "new": "A root makes the equation true, so put x = 6: 6² + 6k + 48 = 0, i.e. 36 + 48 + 6k = 0, so 6k = −84 and k = −14."
+ },
+ {
+  "question": "If −8 is a root of x² + kx + 56 = 0, what is the value of k?",
+  "old": "Put x = −8: 64 − 8k + 56 = 0, so k = 15.",
+  "new": "A root makes the equation true, so put x = −8: (−8)² − 8k + 56 = 0, i.e. 64 + 56 − 8k = 0, so −8k = −120 and k = 15."
+ },
+ {
+  "question": "Find the value of √169 + √81.",
+  "old": "√169 = 13 and √81 = 9, so the sum is 22.",
+  "new": "Both are perfect squares: √169 = 13 (since 13² = 169) and √81 = 9 (since 9² = 81). So the answer is 13 + 9 = 22. Note √169 + √81 is not the same as √(169 + 81)."
+ },
+ {
+  "question": "Simplify: 6/12 + 1/9",
+  "old": "Common denominator 36: the sum is 11/18.",
+  "new": "6/12 = 1/2. With the common denominator 18: 1/2 = 9/18 and 1/9 = 2/18, so the sum is 11/18."
+ },
+ {
+  "question": "Find the value of √225 + √36.",
+  "old": "√225 = 15 and √36 = 6, so the sum is 21.",
+  "new": "Both are perfect squares: √225 = 15 (since 15² = 225) and √36 = 6 (since 6² = 36). So the answer is 15 + 6 = 21. Note √225 + √36 is not the same as √(225 + 36)."
+ },
+ {
+  "question": "Simplify: 2/10 + 9/12",
+  "old": "Common denominator 60: the sum is 19/20.",
+  "new": "2/10 = 1/5 and 9/12 = 3/4. With the common denominator 20: 4/20 + 15/20 = 19/20."
+ },
+ {
+  "question": "What is 50% of 40% of 4,300?",
+  "old": "40% of 4,300 = 1,720; 50% of that = 860.",
+  "new": "Work from the inside: 40% of 4,300 = 1,720, then 50% of 1,720 = 860. Or multiply directly: 0.5 × 0.4 × 4,300 = 860."
+ },
+ {
+  "question": "Find the value of √784 + √25.",
+  "old": "√784 = 28 and √25 = 5, so the sum is 33.",
+  "new": "Both are perfect squares: √784 = 28 (since 28² = 784) and √25 = 5 (since 5² = 25). So the answer is 28 + 5 = 33. Note √784 + √25 is not the same as √(784 + 25)."
+ },
+ {
+  "question": "What is 40% of 40% of 3,600?",
+  "old": "40% of 3,600 = 1,440; 40% of that = 576.",
+  "new": "Work from the inside: 40% of 3,600 = 1,440, then 40% of 1,440 = 576. Or multiply directly: 0.4 × 0.4 × 3,600 = 576."
+ },
+ {
+  "question": "Find the value of √64 + √361.",
+  "old": "√64 = 8 and √361 = 19, so the sum is 27.",
+  "new": "Both are perfect squares: √64 = 8 (since 8² = 64) and √361 = 19 (since 19² = 361). So the answer is 8 + 19 = 27. Note √64 + √361 is not the same as √(64 + 361)."
+ },
+ {
+  "question": "What is 25% of 40% of 4,200?",
+  "old": "40% of 4,200 = 1,680; 25% of that = 420.",
+  "new": "Work from the inside: 40% of 4,200 = 1,680, then 25% of 1,680 = 420. Or multiply directly: 0.25 × 0.4 × 4,200 = 420."
+ },
+ {
+  "question": "Find the value of √529 + √81.",
+  "old": "√529 = 23 and √81 = 9, so the sum is 32.",
+  "new": "Both are perfect squares: √529 = 23 (since 23² = 529) and √81 = 9 (since 9² = 81). So the answer is 23 + 9 = 32. Note √529 + √81 is not the same as √(529 + 81)."
+ },
+ {
+  "question": "Find the value of √100 + √16.",
+  "old": "√100 = 10 and √16 = 4, so the sum is 14.",
+  "new": "Both are perfect squares: √100 = 10 (since 10² = 100) and √16 = 4 (since 4² = 16). So the answer is 10 + 4 = 14. Note √100 + √16 is not the same as √(100 + 16)."
+ },
+ {
+  "question": "What is 20% of 50% of 4,400?",
+  "old": "50% of 4,400 = 2,200; 20% of that = 440.",
+  "new": "Work from the inside: 50% of 4,400 = 2,200, then 20% of 2,200 = 440. Or multiply directly: 0.2 × 0.5 × 4,400 = 440."
+ },
+ {
+  "question": "The basic working cycle of a computer is:",
+  "old": "Storage is often added as a fourth step.",
+  "new": "The basic working cycle of a computer is Input, Process, Output: data goes in, the CPU processes it and the results come out. Storage is often added as a fourth step."
+ },
+ {
+  "question": "A large language model chatbot such as ChatGPT is an example of:",
+  "old": "It produces text in response to prompts.",
+  "new": "ChatGPT and similar chatbots are generative AI: large language models trained on huge amounts of text that produce new text in answer to prompts."
+ },
+ {
+  "question": "OCR software is used to:",
+  "old": "OCR means optical character recognition.",
+  "new": "OCR (optical character recognition) software turns scanned pages or photos of text into editable, searchable text."
+ },
+ {
+  "question": "Which device works as both an input and an output device?",
+  "old": "It shows output and accepts touch input.",
+  "new": "A touchscreen is both an input and an output device: it shows output on the screen and takes input from touches."
+ },
+ {
+  "question": "Which type of printer can make carbon copies because it strikes the paper?",
+  "old": "Dot-matrix printers are impact printers.",
+  "new": "Impact printers, such as dot-matrix printers, strike the paper through an inked ribbon, so they can print carbon copies of multi-part forms. Inkjet and laser printers are non-impact."
+ },
+ {
+  "question": "Which type of ROM is erased using ultraviolet light?",
+  "old": "EPROM is erased using ultraviolet light.",
+  "new": "EPROM (Erasable Programmable ROM) is erased by shining ultraviolet light through a small window on the chip, then it can be reprogrammed. EEPROM is erased electrically."
+ },
+ {
+  "question": "A \"head crash\" can damage which storage device?",
+  "old": "The read/write head touches the platter.",
+  "new": "A head crash damages a hard disk drive: the read/write head, which normally floats just above the spinning platter, touches it and scratches the surface, destroying data."
+ },
+ {
+  "question": "RAID 1 (mirroring) protects data by:",
+  "old": "If one disk fails, the other has a copy.",
+  "new": "RAID 1 (mirroring) writes the same data to two disks at once. If one disk fails, the other still has a full copy."
+ },
+ {
+  "question": "Which company or organisation developed Ubuntu Linux?",
+  "old": "Ubuntu Linux was developed by Canonical.",
+  "new": "Ubuntu Linux is developed by Canonical, a UK-based company founded by Mark Shuttleworth. It is one of the most popular Linux distributions."
+ },
+ {
+  "question": "Which operating system was developed by Canonical?",
+  "old": "Ubuntu Linux was developed by Canonical.",
+  "new": "Canonical develops Ubuntu, a free Linux distribution first released in 2004, widely used on desktops and servers."
+ },
+ {
+  "question": "A shortcut icon on the desktop is:",
+  "old": "Deleting it does not delete the program.",
+  "new": "A desktop shortcut is a small link that points to a file or program (it has a little arrow on its icon). Deleting the shortcut does not delete the program."
+ },
+ {
+  "question": "Software that provides a code editor, compiler and debugger in one place is called an:",
+  "old": "Visual Studio Code is often used as one.",
+  "new": "An IDE (integrated development environment) puts a code editor, compiler or interpreter and debugger in one program. Examples are Visual Studio, Eclipse and PyCharm."
+ },
+ {
+  "question": "What does the HTML tag <ol> do?",
+  "old": "<ol>: Creates a numbered (ordered) list.",
+  "new": "<ol> creates an ordered (numbered) list, and each item goes in an <li> tag. <ul> makes a bulleted list."
+ },
+ {
+  "question": "Which HTML tag is described as: Creates a numbered (ordered) list?",
+  "old": "<ol>: Creates a numbered (ordered) list.",
+  "new": "<ol> is the HTML tag for a numbered (ordered) list, with each item inside <li>."
+ },
+ {
+  "question": "Which system translates website names like google.com into IP addresses?",
+  "old": "It works like the internet's phone book.",
+  "new": "DNS (Domain Name System) translates names like google.com into IP addresses that computers use, like the internet's phone book."
+ },
+ {
+  "question": "In a relational database, a table is also called a:",
+  "old": "The relational model is built on tables.",
+  "new": "In the relational model a table is called a relation, its rows are tuples and its columns are attributes."
+ },
+ {
+  "question": "A table is in First Normal Form (1NF) when:",
+  "old": "This is the first step of normalisation.",
+  "new": "A table is in 1NF when every field holds a single (atomic) value and there are no repeating groups, for example one phone number per field, not a list."
+ },
+ {
+  "question": "In Microsoft Access, an object used to enter and view data in a user-friendly layout is a:",
+  "old": "Reports are used for printing summaries.",
+  "new": "A form in Microsoft Access is a user-friendly screen for entering and viewing data one record at a time. Reports are used to print summaries."
+ },
+ {
+  "question": "In MS Word, what does F7 do?",
+  "old": "In Word, F7: Check spelling and grammar.",
+  "new": "F7 runs the spelling and grammar check in Word. Shift + F7 opens the Thesaurus."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Check spelling and grammar?",
+  "old": "In Word, F7: Check spelling and grammar.",
+  "new": "F7 is Word's shortcut for checking spelling and grammar (Review > Spelling & Grammar)."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + 5 do?",
+  "old": "In Word, Ctrl + 5: Set 1.5 line spacing.",
+  "new": "In Word, Ctrl + 5 sets 1.5 line spacing. Ctrl + 1 sets single spacing and Ctrl + 2 double spacing."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Set 1.5 line spacing?",
+  "old": "In Word, Ctrl + 5: Set 1.5 line spacing.",
+  "new": "Ctrl + 5 sets 1.5 line spacing in Word; Ctrl + 1 and Ctrl + 2 set single and double spacing."
+ },
+ {
+  "question": "In MS Word, what does Shift + F7 do?",
+  "old": "In Word, Shift + F7: Open the Thesaurus.",
+  "new": "Shift + F7 opens the Thesaurus in Word, which suggests synonyms for the selected word. F7 alone checks spelling."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Open the Thesaurus?",
+  "old": "In Word, Shift + F7: Open the Thesaurus.",
+  "new": "Shift + F7 is Word's Thesaurus shortcut. The Thesaurus is also on the Review tab."
+ },
+ {
+  "question": "What does the Excel function COUNTA do?",
+  "old": "COUNTA: Counts cells that are not empty.",
+  "new": "COUNTA counts cells that are not empty, whatever they contain: numbers, text or errors. COUNT counts only numbers, and COUNTBLANK counts empty cells."
+ },
+ {
+  "question": "Which Excel function is described as: Counts cells that are not empty?",
+  "old": "COUNTA: Counts cells that are not empty.",
+  "new": "COUNTA is the Excel function that counts non-empty cells, for example =COUNTA(A1:A50)."
+ },
+ {
+  "question": "What does the Excel function UPPER do?",
+  "old": "UPPER: Converts text to capital letters.",
+  "new": "UPPER converts text to capital letters: =UPPER(\"pakistan\") gives PAKISTAN. LOWER and PROPER do lower case and title case."
+ },
+ {
+  "question": "Which Excel function is described as: Converts text to capital letters?",
+  "old": "UPPER: Converts text to capital letters.",
+  "new": "UPPER is the Excel function that converts text to capitals. PROPER capitalises the first letter of each word."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + T (in a browser) do?",
+  "old": "Ctrl + T (in a browser): Open a new tab.",
+  "new": "In a web browser, Ctrl + T opens a new tab, Ctrl + W closes the current tab and Ctrl + Shift + T reopens a closed tab."
+ },
+ {
+  "question": "Which shortcut is used to: Open a new tab?",
+  "old": "Ctrl + T (in a browser): Open a new tab.",
+  "new": "Ctrl + T opens a new browser tab in Chrome, Firefox, Edge and other browsers."
+ },
+ {
+  "question": "What does the keyboard shortcut Windows key + V do?",
+  "old": "Windows key + V: Open clipboard history.",
+  "new": "Windows key + V opens clipboard history in Windows 10 and 11, showing items copied earlier so you can paste any of them."
+ },
+ {
+  "question": "Which shortcut is used to: Open clipboard history?",
+  "old": "Windows key + V: Open clipboard history.",
+  "new": "Windows key + V opens clipboard history (it must be turned on the first time)."
+ },
+ {
+  "question": "Pressing Ctrl + Alt + Delete in Windows opens:",
+  "old": "It cannot be blocked by normal programs.",
+  "new": "Ctrl + Alt + Delete opens a Windows security screen with options such as Lock, Switch user, Sign out and Task Manager. Normal programs cannot block it."
+ },
+ {
+  "question": "A Braille keyboard and a screen reader help people who:",
+  "old": "Screen readers read out the screen text.",
+  "new": "Braille keyboards and screen readers help visually impaired people use computers: screen readers read the text on screen aloud, and Braille devices give touch input and output."
+ },
+ {
+  "question": "In \"DDR4 RAM\", DDR stands for:",
+  "old": "It transfers data twice per clock cycle.",
+  "new": "DDR stands for Double Data Rate: the RAM transfers data on both the rising and falling edge of each clock cycle, so twice per cycle."
+ },
+ {
+  "question": "Which storage device has the largest capacity in typical use today?",
+  "old": "Hard disks of many terabytes are common.",
+  "new": "Hard disk drives have the largest capacity in typical use, with drives of many terabytes being common and cheap per gigabyte. SSDs are faster but cost more per gigabyte."
+ },
+ {
+  "question": "HTML is best described as a:",
+  "old": "It describes the structure of web pages.",
+  "new": "HTML (HyperText Markup Language) is a markup language: its tags describe the structure of a web page, such as headings, paragraphs and links. It is not a programming language."
+ },
+ {
+  "question": "What is the value of (16)^(3/4)?",
+  "old": "The fourth root of 16 is 2, and 2^3 = 8.",
+  "new": "16^(3/4) means the fourth root of 16, cubed. The fourth root of 16 is 2 (since 2⁴ = 16), and 2³ = 8."
+ },
+ {
+  "question": "A shirt marked at Rs. 2,000 is sold at a 15% discount. What is the selling price?",
+  "old": "15% of 2,000 = 300; 2,000 − 300 = 1,700.",
+  "new": "15% of 2,000 = 300, so the selling price is 2,000 − 300 = Rs. 1,700. Or directly: 85% of 2,000 = 1,700."
+ },
+ {
+  "question": "If A's salary is 25% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 25 ÷ (100 + 25) × 100 = 20%.",
+  "new": "If B = 100, A = 125. B is less than A by 25, and as a percentage of A that is 25 ÷ 125 × 100 = 20%. The base changes, so it is not 25%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 1,325 and sells it for Rs. 1,825. What is his profit?",
+  "old": "Profit = Rs. 1,825 − Rs. 1,325 = Rs. 500.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 1,825 − Rs. 1,325 = Rs. 500. As a percentage of cost that is 37.7%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 2,055 and sells it for Rs. 2,620. What is his profit?",
+  "old": "Profit = Rs. 2,620 − Rs. 2,055 = Rs. 565.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,620 − Rs. 2,055 = Rs. 565. As a percentage of cost that is 27.5%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 2,535 and sells it for Rs. 2,895. What is his profit?",
+  "old": "Profit = Rs. 2,895 − Rs. 2,535 = Rs. 360.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,895 − Rs. 2,535 = Rs. 360. As a percentage of cost that is 14.2%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 2,595 and sells it for Rs. 2,755. What is his profit?",
+  "old": "Profit = Rs. 2,755 − Rs. 2,595 = Rs. 160.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,755 − Rs. 2,595 = Rs. 160. As a percentage of cost that is 6.2%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 1,790 and sells it for Rs. 2,215. What is his profit?",
+  "old": "Profit = Rs. 2,215 − Rs. 1,790 = Rs. 425.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,215 − Rs. 1,790 = Rs. 425. As a percentage of cost that is 23.7%."
+ },
+ {
+  "question": "A shopkeeper buys a chair for Rs. 2,275 and sells it for Rs. 2,405. What is his profit?",
+  "old": "Profit = Rs. 2,405 − Rs. 2,275 = Rs. 130.",
+  "new": "Selling price is more than cost price, so there is a profit. Profit = SP − CP = Rs. 2,405 − Rs. 2,275 = Rs. 130. As a percentage of cost that is 5.7%."
+ },
+ {
+  "question": "A pole 5√3 m high casts a shadow 5 m long. What is the angle of elevation of the sun?",
+  "old": "tan θ = height ÷ shadow = √3, so θ = 60°.",
+  "new": "tan θ = opposite ÷ adjacent = height ÷ shadow = 5√3 ÷ 5 = √3. Since tan 60° = √3, the angle of elevation is 60°."
+ },
+ {
+  "question": "A pole 19√3 m high casts a shadow 19 m long. What is the angle of elevation of the sun?",
+  "old": "tan θ = height ÷ shadow = √3, so θ = 60°.",
+  "new": "tan θ = height ÷ shadow = 19√3 ÷ 19 = √3, and tan 60° = √3, so the angle of elevation is 60°."
+ },
+ {
+  "question": "A pole 4√3 m high casts a shadow 4 m long. What is the angle of elevation of the sun?",
+  "old": "tan θ = height ÷ shadow = √3, so θ = 60°.",
+  "new": "tan θ = height ÷ shadow = 4√3 ÷ 4 = √3, and tan 60° = √3, so the angle of elevation is 60°."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 23 cm and corresponding height 30 cm.",
+  "old": "Area = base × height = 23 × 30 = 690 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 23 × 30 = 690 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 20 cm and corresponding height 30 cm.",
+  "old": "Area = base × height = 20 × 30 = 600 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 20 × 30 = 600 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "Find the area of a parallelogram with base 45 cm and corresponding height 11 cm.",
+  "old": "Area = base × height = 45 × 11 = 495 cm².",
+  "new": "Area of a parallelogram = base × perpendicular height = 45 × 11 = 495 cm². Use the height, not the slanted side."
+ },
+ {
+  "question": "The perimeter of a square is 20 cm. What is its area?",
+  "old": "Side = 20 ÷ 4 = 5 cm. Area = 5² = 25 cm².",
+  "new": "A square has 4 equal sides, so each side is 20 ÷ 4 = 5 cm. Area = side² = 5 × 5 = 25 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 16 cm. What is its area?",
+  "old": "Side = 16 ÷ 4 = 4 cm. Area = 4² = 16 cm².",
+  "new": "A square has 4 equal sides, so each side is 16 ÷ 4 = 4 cm. Area = side² = 4 × 4 = 16 cm²."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 7 cm and height 18 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 18 = 924 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 7 × 7 × 18 = 22 × 7 × 6 = 924 cm³. It is one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 14 cm and height 3 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 14² × 3 = 616 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 14 × 14 × 3 = 22/7 × 196 = 616 cm³."
+ },
+ {
+  "question": "What is the volume of a sphere of radius 27 cm? Give the answer in terms of π.",
+  "old": "V = (4/3)πr³ = 4/3 × 27³ π = 26,244π cm³.",
+  "new": "Volume of a sphere = 4/3 πr³. With r = 27: 27³ = 19,683, and 4/3 × 19,683 = 26,244, so V = 26,244π cm³."
+ },
+ {
+  "question": "What is the volume of a sphere of radius 24 cm? Give the answer in terms of π.",
+  "old": "V = (4/3)πr³ = 4/3 × 24³ π = 18,432π cm³.",
+  "new": "Volume of a sphere = 4/3 πr³. With r = 24: 24³ = 13,824, and 4/3 × 13,824 = 18,432, so V = 18,432π cm³."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 7 × 12 = 528 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 7 × 12 = 528 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 14 cm and height 7 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 14 × 7 = 616 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 14 × 7 = 616 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 4 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 4² π = 64π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 4² = 4 × 16π = 64π cm²."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 21 cm and height 2 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 21 × 2 = 264 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 21 × 2 = 264 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 28 cm and height 2 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 28 × 2 = 352 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 28 × 2 = 352 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 7 cm and height 22 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 7 × 22 = 968 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 7 × 22 = 968 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "How many diagonals does a polygon with 6 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 6 × 3 ÷ 2 = 9.",
+  "new": "Each vertex joins to the 6 − 3 = 3 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 6 × 3 ÷ 2 = 9."
+ },
+ {
+  "question": "How many diagonals does a polygon with 5 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 5 × 2 ÷ 2 = 5.",
+  "new": "Each vertex joins to the 5 − 3 = 2 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 5 × 2 ÷ 2 = 5."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a heart?",
+  "old": "Favourable cards = 13 out of 52. P = 1/4.",
+  "new": "A pack has 4 suits of 13 cards, so there are 13 hearts. P = 13/52 = 1/4."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a queen of clubs or diamonds?",
+  "old": "Favourable cards = 2 out of 52. P = 1/26.",
+  "new": "There is one queen of clubs and one queen of diamonds, so 2 favourable cards. P = 2/52 = 1/26."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a red king?",
+  "old": "Favourable cards = 2 out of 52. P = 1/26.",
+  "new": "There are 2 red kings (hearts and diamonds) among 52 cards. P = 2/52 = 1/26."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a black face card?",
+  "old": "Favourable cards = 6 out of 52. P = 3/26.",
+  "new": "Each suit has 3 face cards (jack, queen, king), and there are 2 black suits, so 6 black face cards. P = 6/52 = 3/26."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a king?",
+  "old": "Favourable cards = 4 out of 52. P = 1/13.",
+  "new": "There are 4 kings, one in each of the 4 suits. P = 4/52 = 1/13, the same as for any single rank such as aces or queens."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a red card?",
+  "old": "Favourable cards = 26 out of 52. P = 1/2.",
+  "new": "Half the pack, 26 cards (hearts and diamonds), is red. P = 26/52 = 1/2."
+ },
+ {
+  "question": "Find the LCM of 20, 9 and 13.",
+  "old": "LCM(20, 9) = 180, and LCM with 13 = 2340.",
+  "new": "LCM(20, 9) = 180, and LCM(180, 13) = 2340. So 2340 is the smallest number that 20, 9 and 13 all divide exactly."
+ },
+ {
+  "question": "Solve for x: x/4 + x/2 = 9",
+  "old": "Multiply by 4: the equation gives x = 12.",
+  "new": "Multiply every term by 4 (the LCM of 4 and 2) to clear the fractions: x + 2x = 36, so 3x = 36 and x = 12. Check: 3 + 6 = 9."
+ },
+ {
+  "question": "What is the remainder when 673 is divided by 4?",
+  "old": "673 = 4 × 168 + 1, so the remainder is 1.",
+  "new": "4 × 168 = 672, and 673 − 672 = 1, so the remainder is 1. Quick check: divisibility by 4 depends only on the last two digits, and 73 ÷ 4 leaves 1."
+ },
+ {
+  "question": "What is the remainder when 275 is divided by 18?",
+  "old": "275 = 18 × 15 + 5, so the remainder is 5.",
+  "new": "18 × 15 = 270, and 275 − 270 = 5, so the remainder is 5. The remainder must always be less than the divisor, 18."
+ },
+ {
+  "question": "ICT stands for:",
+  "old": "It covers computers, phones and networks.",
+  "new": "ICT stands for Information and Communication Technology: computers, phones, networks and the internet used to handle and share information."
+ },
+ {
+  "question": "First-generation computers were large and produced a lot of heat because they used:",
+  "old": "They also consumed huge amounts of power.",
+  "new": "First-generation computers used thousands of vacuum tubes, which were large, used huge amounts of power and gave off a lot of heat, so the machines filled whole rooms."
+ },
+ {
+  "question": "Which two companies are the main makers of processors for desktop PCs?",
+  "old": "Apple now designs its own M-series chips.",
+  "new": "Intel and AMD are the two main makers of desktop PC processors. Apple now designs its own M-series chips for Macs."
+ },
+ {
+  "question": "Which description fits PROM?",
+  "old": "PROM: Can be programmed once by the user.",
+  "new": "PROM (Programmable ROM) is blank when made and can be programmed only once by the user; after that it cannot be changed. EPROM and EEPROM can be erased and reused."
+ },
+ {
+  "question": "What is the typical storage capacity of A single-layer Blu-ray disc?",
+  "old": "A single-layer Blu-ray disc: About 25 GB.",
+  "new": "A single-layer Blu-ray disc holds about 25 GB, and a dual-layer disc 50 GB, far more than a DVD's 4.7 GB. Blu-ray uses a blue-violet laser."
+ },
+ {
+  "question": "Which storage medium typically holds About 25 GB?",
+  "old": "A single-layer Blu-ray disc: About 25 GB.",
+  "new": "A single-layer Blu-ray disc holds about 25 GB, enough for a high-definition film."
+ },
+ {
+  "question": "Compressing files into a ZIP file mainly:",
+  "old": "They must be extracted before normal use.",
+  "new": "Compressing files into a ZIP mainly reduces their size, which makes them quicker to send. They must be extracted before normal use."
+ },
+ {
+  "question": "Which type of file has the extension \".pptx\"?",
+  "old": ".pptx: Microsoft PowerPoint presentation.",
+  "new": ".pptx is the file extension of PowerPoint presentations since PowerPoint 2007. Older ones used .ppt."
+ },
+ {
+  "question": "Which file extension is used for: Microsoft PowerPoint presentation?",
+  "old": ".pptx: Microsoft PowerPoint presentation.",
+  "new": "PowerPoint presentations use the .pptx extension. .ppsx files open directly as a slide show."
+ },
+ {
+  "question": "Android is built on which kernel?",
+  "old": "Google developed Android on top of Linux.",
+  "new": "Android is built on the Linux kernel. Google adds its own software layers and apps on top."
+ },
+ {
+  "question": "The programming language JavaScript is mainly used for:",
+  "old": "JavaScript: Making web pages interactive.",
+  "new": "JavaScript makes web pages interactive: menus, form checks, live search and animations run in the browser. With Node.js it also runs on servers."
+ },
+ {
+  "question": "Which language is mainly used for: Making web pages interactive?",
+  "old": "JavaScript: Making web pages interactive.",
+  "new": "JavaScript is mainly used to make web pages interactive. HTML gives structure, CSS gives style and JavaScript gives behaviour."
+ },
+ {
+  "question": "The programming language Swift is mainly used for:",
+  "old": "Swift: Building apps for iPhone and iPad.",
+  "new": "Swift, released by Apple in 2014, is the main language for building iPhone, iPad and Mac apps. It replaced Objective-C."
+ },
+ {
+  "question": "Which language is mainly used for: Building apps for iPhone and iPad?",
+  "old": "Swift: Building apps for iPhone and iPad.",
+  "new": "Swift is Apple's language for building iPhone and iPad apps, introduced in 2014."
+ },
+ {
+  "question": "The 2's complement of a binary number is found by:",
+  "old": "It is used to represent negative numbers.",
+  "new": "To find the 2's complement, invert every bit (0↔1) and add 1. For example, 0101 (5) becomes 1010 + 1 = 1011, which represents −5 in 4-bit 2's complement."
+ },
+ {
+  "question": "A MAC address is how many bits long?",
+  "old": "It is written as six pairs of hex digits.",
+  "new": "A MAC address is 48 bits long, written as six pairs of hex digits such as 00:1A:2B:3C:4D:5E. The first half identifies the manufacturer."
+ },
+ {
+  "question": "5G refers to the:",
+  "old": "It offers higher speed and lower latency.",
+  "new": "5G is the fifth generation of mobile network technology. It offers much higher speeds and lower latency than 4G, and can connect many more devices."
+ },
+ {
+  "question": "What does the HTML tag <h1> do?",
+  "old": "<h1>: Creates the largest (main) heading.",
+  "new": "<h1> creates the largest, main heading of a page. Headings go down to <h6>, the smallest. Search engines treat <h1> as the page's main topic."
+ },
+ {
+  "question": "Which HTML tag is described as: Creates the largest (main) heading?",
+  "old": "<h1>: Creates the largest (main) heading.",
+  "new": "<h1> is the HTML tag for the main (largest) heading. There are six levels, <h1> to <h6>."
+ },
+ {
+  "question": "The part of the internet not indexed by search engines and reached with special software such as Tor is called the:",
+  "old": "It is often linked with illegal activity.",
+  "new": "The dark web is a part of the internet not indexed by search engines and reached only with special software such as Tor. It is often linked with illegal activity."
+ },
+ {
+  "question": "What does the SQL command UPDATE do?",
+  "old": "UPDATE: Changes existing data in a table.",
+  "new": "UPDATE changes existing data: UPDATE students SET city = 'Lahore' WHERE id = 5. Without WHERE it would change every row."
+ },
+ {
+  "question": "Which SQL command is described as: Changes existing data in a table?",
+  "old": "UPDATE: Changes existing data in a table.",
+  "new": "UPDATE is the SQL command that changes existing data in a table, usually with SET and a WHERE condition."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + J do?",
+  "old": "In Word, Ctrl + J: Justify the paragraph.",
+  "new": "Ctrl + J justifies a paragraph, lining up both the left and right edges. Ctrl + L, Ctrl + E and Ctrl + R align left, centre and right."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Justify the paragraph?",
+  "old": "In Word, Ctrl + J: Justify the paragraph.",
+  "new": "Ctrl + J is Word's shortcut to justify a paragraph, so both the left and right edges line up. Ctrl + L returns it to left alignment."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Insert Footnote\" command is found on which tab?",
+  "old": "Insert Footnote is on the References tab.",
+  "new": "Insert Footnote is on the References tab (shortcut Ctrl + Alt + F). Footnotes appear at the bottom of the page and endnotes at the end of the document."
+ },
+ {
+  "question": "How many points make one inch in font measurement?",
+  "old": "A 72-point letter is about one inch tall.",
+  "new": "In font measurement 72 points make one inch, so a 72-point letter is about one inch tall and 12-point text is about one sixth of an inch."
+ },
+ {
+  "question": "What does the Excel function COUNT do?",
+  "old": "COUNT: Counts cells that contain numbers.",
+  "new": "COUNT counts cells that contain numbers, ignoring text and blanks. =COUNT(A1:A10) gives how many numbers are in that range."
+ },
+ {
+  "question": "Which Excel function is described as: Counts cells that contain numbers?",
+  "old": "COUNT: Counts cells that contain numbers.",
+  "new": "COUNT is the Excel function that counts cells containing numbers. COUNTA counts all non-empty cells."
+ },
+ {
+  "question": "The view in which you normally create and edit slides is:",
+  "old": "It shows thumbnails, the slide and notes.",
+  "new": "Normal view is the usual view for creating and editing slides. It shows slide thumbnails on the left, the current slide and the notes pane."
+ },
+ {
+  "question": "The feature that records how long you spend on each slide while practising is:",
+  "old": "Timings can advance slides automatically.",
+  "new": "Rehearse Timings, on the Slide Show tab, records how long you spend on each slide while practising. The timings can then advance slides automatically."
+ },
+ {
+  "question": "Pressing Ctrl and scrolling the mouse wheel usually:",
+  "old": "It works in browsers and Office programs.",
+  "new": "Holding Ctrl and scrolling the mouse wheel zooms in or out in browsers, Office programs and many others. Ctrl + 0 resets the zoom in browsers."
+ },
+ {
+  "question": "The two main makers of graphics cards for PCs are:",
+  "old": "Graphics cards are also used for AI work.",
+  "new": "NVIDIA and AMD are the two main makers of PC graphics cards. Their GPUs are also widely used for AI work."
+ },
+ {
+  "question": "The area of a circle is 154 square cm. What is its radius? (Take pi = 22/7)",
+  "old": "pi r^2 = 154 gives r^2 = 49, so r = 7 cm.",
+  "new": "Area = πr², so 22/7 × r² = 154. Then r² = 154 × 7 ÷ 22 = 49 and r = 7 cm."
+ },
+ {
+  "question": "If A : B = 2 : 3 and B : C = 4 : 5, what is A : B : C?",
+  "old": "Make B equal: 2:3 = 8:12 and 4:5 = 12:15.",
+  "new": "B appears in both ratios as 3 and 4, so make B equal to 12. Multiply 2 : 3 by 4 to get 8 : 12, and 4 : 5 by 3 to get 12 : 15. So A : B : C = 8 : 12 : 15."
+ },
+ {
+  "question": "What is the compound interest on Rs. 8,000 at 5% per annum for 2 years, compounded annually?",
+  "old": "8,000 × 1.05² = 8,820, so interest = 820.",
+  "new": "A = 8,000 × 1.05 × 1.05 = 8,000 × 1.1025 = Rs. 8,820. Compound interest = 8,820 − 8,000 = Rs. 820, compared with Rs. 800 simple interest."
+ },
+ {
+  "question": "A 240 m train passes a 360 m platform in 30 seconds. What is its speed?",
+  "old": "Distance 600 m ÷ 30 s = 20 m/s = 72 km/h.",
+  "new": "To pass a platform the train covers its own length plus the platform: 240 + 360 = 600 m. Speed = 600 ÷ 30 = 20 m/s, and 20 × 18/5 = 72 km/h."
+ },
+ {
+  "question": "Compare Quantity A and Quantity B.\nQuantity A: 2¹⁰\nQuantity B: 1,000",
+  "old": "2¹⁰ = 1,024, which is greater than 1,000.",
+  "new": "2¹⁰ = 1,024, which is greater than 1,000, so Quantity A is greater. This is why 1 KB is 1,024 bytes, close to 1,000."
+ },
+ {
+  "question": "What is the sum of all the integers from 1 to 50?",
+  "old": "Sum = n(n + 1) ÷ 2 = 50 × 51 ÷ 2 = 1,275.",
+  "new": "Sum of 1 to n = n(n + 1) ÷ 2 = 50 × 51 ÷ 2 = 1,275. Pairing 1 + 50, 2 + 49 and so on gives 25 pairs of 51."
+ },
+ {
+  "question": "Compare Quantity A and Quantity B.\nGiven: x is 25% greater than y, and y > 0\nQuantity A: y\nQuantity B: 80% of x",
+  "old": "x = 1.25y, so 80% of x = 0.8 × 1.25y = y.",
+  "new": "x is 25% greater than y, so x = 1.25y. Then 80% of x = 0.8 × 1.25y = y. The two quantities are equal."
+ },
+ {
+  "question": "What is (1 + i)² equal to?",
+  "old": "(1 + i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i.",
+  "new": "(1 + i)² = 1 + 2i + i². Since i² = −1, this is 1 + 2i − 1 = 2i."
+ },
+ {
+  "question": "Find the third proportional to 8 and 16.",
+  "old": "If 8 : 16 = 16 : x, then x = 16² ÷ 8 = 32.",
+  "new": "The third proportional x satisfies 8 : 16 = 16 : x, so 8x = 16² = 256 and x = 256 ÷ 8 = 32."
+ },
+ {
+  "question": "Find the third proportional to 4 and 16.",
+  "old": "If 4 : 16 = 16 : x, then x = 16² ÷ 4 = 64.",
+  "new": "The third proportional x satisfies 4 : 16 = 16 : x, so 4x = 16² = 256 and x = 256 ÷ 4 = 64."
+ },
+ {
+  "question": "Find the third proportional to 5 and 10.",
+  "old": "If 5 : 10 = 10 : x, then x = 10² ÷ 5 = 20.",
+  "new": "The third proportional x satisfies 5 : 10 = 10 : x, so 5x = 10² = 100 and x = 100 ÷ 5 = 20."
+ },
+ {
+  "question": "Find the mean proportional between 4 and 36.",
+  "old": "Mean proportional = √(4 × 36) = √144 = 12.",
+  "new": "The mean proportional x satisfies 4 : x = x : 36, so x² = 4 × 36 = 144 and x = √144 = 12."
+ },
+ {
+  "question": "Find the third proportional to 4 and 12.",
+  "old": "If 4 : 12 = 12 : x, then x = 12² ÷ 4 = 36.",
+  "new": "The third proportional x satisfies 4 : 12 = 12 : x, so 4x = 12² = 144 and x = 144 ÷ 4 = 36."
+ },
+ {
+  "question": "Find the third proportional to 8 and 24.",
+  "old": "If 8 : 24 = 24 : x, then x = 24² ÷ 8 = 72.",
+  "new": "The third proportional x satisfies 8 : 24 = 24 : x, so 8x = 24² = 576 and x = 576 ÷ 8 = 72."
+ },
+ {
+  "question": "Find the fourth proportional to 3, 7 and 9.",
+  "old": "If 3 : 7 = 9 : x, then x = 7 × 9 ÷ 3 = 21.",
+  "new": "The fourth proportional x satisfies 3 : 7 = 9 : x, so 3x = 7 × 9 = 63 and x = 21."
+ },
+ {
+  "question": "Find the mean proportional between 81 and 9.",
+  "old": "Mean proportional = √(81 × 9) = √729 = 27.",
+  "new": "The mean proportional x satisfies 81 : x = x : 9, so x² = 81 × 9 = 729 and x = √729 = 27."
+ },
+ {
+  "question": "Find the mean proportional between 6 and 54.",
+  "old": "Mean proportional = √(6 × 54) = √324 = 18.",
+  "new": "The mean proportional x satisfies 6 : x = x : 54, so x² = 6 × 54 = 324 and x = √324 = 18."
+ },
+ {
+  "question": "Find the third proportional to 7 and 21.",
+  "old": "If 7 : 21 = 21 : x, then x = 21² ÷ 7 = 63.",
+  "new": "The third proportional x satisfies 7 : 21 = 21 : x, so 7x = 21² = 441 and x = 441 ÷ 7 = 63."
+ },
+ {
+  "question": "The average of 8 numbers is 29. If one number is removed, the average of the rest becomes 32. What number was removed?",
+  "old": "Removed = 8 × 29 − 7 × 32 = 232 − 224 = 8.",
+  "new": "The 8 numbers total 8 × 29 = 232. The remaining 7 total 7 × 32 = 224. So the number removed is 232 − 224 = 8."
+ },
+ {
+  "question": "A car covers 15 km in 3 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 15 ÷ 3 = 5 km/h.",
+  "new": "Speed = distance ÷ time = 15 km ÷ 3 h = 5 km/h, about walking pace. Distance = speed × time and time = distance ÷ speed come from the same formula."
+ },
+ {
+  "question": "What is the area of a rectangle 68 m long and 9 m wide?",
+  "old": "Area = length × breadth = 68 × 9 = 612 m².",
+  "new": "Area of a rectangle = length × breadth = 68 × 9 = 612 m². Its perimeter would be 2(68 + 9) = 154 m."
+ },
+ {
+  "question": "What is the area of a rectangle 98 m long and 4 m wide?",
+  "old": "Area = length × breadth = 98 × 4 = 392 m².",
+  "new": "Area of a rectangle = length × breadth = 98 × 4 = 392 m². Its perimeter would be 2(98 + 4) = 204 m."
+ },
+ {
+  "question": "What is the area of a rectangle 43 m long and 7 m wide?",
+  "old": "Area = length × breadth = 43 × 7 = 301 m².",
+  "new": "Area of a rectangle = length × breadth = 43 × 7 = 301 m². Its perimeter would be 2(43 + 7) = 100 m."
+ },
+ {
+  "question": "What is the area of a rectangle 25 m long and 9 m wide?",
+  "old": "Area = length × breadth = 25 × 9 = 225 m².",
+  "new": "Area of a rectangle = length × breadth = 25 × 9 = 225 m². Its perimeter would be 2(25 + 9) = 68 m."
+ },
+ {
+  "question": "Find the volume of a cuboid 8 cm long, 12 cm wide and 4 cm high.",
+  "old": "Volume = l × b × h = 8 × 12 × 4 = 384 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 8 × 12 × 4 = 384 cm³."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 14 cm and height 11 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 14 × 11 = 968 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 14 × 11 = 968 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "At a meeting, each of 27 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(27, 2) = 27 × 26 ÷ 2 = 351.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(27, 2) = 27 × 26 ÷ 2 = 351. Each person shakes 26 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 35 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(35, 2) = 35 × 34 ÷ 2 = 595.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(35, 2) = 35 × 34 ÷ 2 = 595. Each person shakes 34 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 38 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(38, 2) = 38 × 37 ÷ 2 = 703.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(38, 2) = 38 × 37 ÷ 2 = 703. Each person shakes 37 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 28 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(28, 2) = 28 × 27 ÷ 2 = 378.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(28, 2) = 28 × 27 ÷ 2 = 378. Each person shakes 27 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 21 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(21, 2) = 21 × 20 ÷ 2 = 210.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(21, 2) = 21 × 20 ÷ 2 = 210. Each person shakes 20 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 34 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(34, 2) = 34 × 33 ÷ 2 = 561.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(34, 2) = 34 × 33 ÷ 2 = 561. Each person shakes 33 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 20 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(20, 2) = 20 × 19 ÷ 2 = 190.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(20, 2) = 20 × 19 ÷ 2 = 190. Each person shakes 19 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 17 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(17, 2) = 17 × 16 ÷ 2 = 136.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(17, 2) = 17 × 16 ÷ 2 = 136. Each person shakes 16 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "How many diagonals does a polygon with 7 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 7 × 4 ÷ 2 = 14.",
+  "new": "Each vertex joins to the 7 − 3 = 4 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 7 × 4 ÷ 2 = 14."
+ },
+ {
+  "question": "At a meeting, each of 16 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(16, 2) = 16 × 15 ÷ 2 = 120.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(16, 2) = 16 × 15 ÷ 2 = 120. Each person shakes 15 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "At a meeting, each of 23 people shakes hands once with every other person. How many handshakes take place?",
+  "old": "Handshakes = C(23, 2) = 23 × 22 ÷ 2 = 253.",
+  "new": "Each handshake is a pair of people, so count the pairs: C(23, 2) = 23 × 22 ÷ 2 = 253. Each person shakes 22 hands, and dividing by 2 stops each handshake being counted twice."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a face card (jack, queen or king)?",
+  "old": "Favourable cards = 12 out of 52. P = 3/13.",
+  "new": "Each suit has 3 face cards (jack, queen, king), so there are 4 × 3 = 12. P = 12/52 = 3/13."
+ },
+ {
+  "question": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a numbered card from 2 to 10?",
+  "old": "Favourable cards = 36 out of 52. P = 9/13.",
+  "new": "Each suit has 9 numbered cards (2 to 10), so there are 4 × 9 = 36. P = 36/52 = 9/13."
+ },
+ {
+  "question": "Solve for x: x/3 + x/7 = 40",
+  "old": "Multiply by 21: the equation gives x = 84.",
+  "new": "Multiply every term by 21 (the LCM of 3 and 7) to clear the fractions: 7x + 3x = 840, so 10x = 840 and x = 84. Check: 28 + 12 = 40."
+ },
+ {
+  "question": "Solve for x: x/7 + x/2 = 27",
+  "old": "Multiply by 14: the equation gives x = 42.",
+  "new": "Multiply every term by 14 (the LCM of 7 and 2) to clear the fractions: 2x + 7x = 378, so 9x = 378 and x = 42. Check: 6 + 21 = 27."
+ },
+ {
+  "question": "Solve for x: x/7 + x/2 = 45",
+  "old": "Multiply by 14: the equation gives x = 70.",
+  "new": "Multiply every term by 14 (the LCM of 7 and 2) to clear the fractions: 2x + 7x = 630, so 9x = 630 and x = 70. Check: 10 + 35 = 45."
+ },
+ {
+  "question": "Solve for x: x/8 + x/5 = 26",
+  "old": "Multiply by 40: the equation gives x = 80.",
+  "new": "Multiply every term by 40 (the LCM of 8 and 5) to clear the fractions: 5x + 8x = 1040, so 13x = 1040 and x = 80. Check: 10 + 16 = 26."
+ },
+ {
+  "question": "Find the value of √289 + √484.",
+  "old": "√289 = 17 and √484 = 22, so the sum is 39.",
+  "new": "Both are perfect squares: √289 = 17 (since 17² = 289) and √484 = 22 (since 22² = 484). So the answer is 17 + 22 = 39. Note √289 + √484 is not the same as √(289 + 484)."
+ },
+ {
+  "question": "Find the value of √841 + √100.",
+  "old": "√841 = 29 and √100 = 10, so the sum is 39.",
+  "new": "Both are perfect squares: √841 = 29 (since 29² = 841) and √100 = 10 (since 10² = 100). So the answer is 29 + 10 = 39. Note √841 + √100 is not the same as √(841 + 100)."
+ },
+ {
+  "question": "Find the value of √121 + √841.",
+  "old": "√121 = 11 and √841 = 29, so the sum is 40.",
+  "new": "Both are perfect squares: √121 = 11 (since 11² = 121) and √841 = 29 (since 29² = 841). So the answer is 11 + 29 = 40. Note √121 + √841 is not the same as √(121 + 841)."
+ },
+ {
+  "question": "Find the value of √100 + √144.",
+  "old": "√100 = 10 and √144 = 12, so the sum is 22.",
+  "new": "Both are perfect squares: √100 = 10 (since 10² = 100) and √144 = 12 (since 12² = 144). So the answer is 10 + 12 = 22. Note √100 + √144 is not the same as √(100 + 144)."
+ },
+ {
+  "question": "What is the sum of the first 147 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 147 × 148 ÷ 2 = 10,878.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 147 × 148 ÷ 2 = 21,756 ÷ 2 = 10,878. The trick: pair the first and last numbers, each pair adds to 148."
+ },
+ {
+  "question": "What is the sum of the first 167 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 167 × 168 ÷ 2 = 14,028.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 167 × 168 ÷ 2 = 28,056 ÷ 2 = 14,028. The trick: pair the first and last numbers, each pair adds to 168."
+ },
+ {
+  "question": "What is the sum of the first 158 natural numbers?",
+  "old": "Sum = n(n + 1)/2 = 158 × 159 ÷ 2 = 12,561.",
+  "new": "Sum of the first n natural numbers = n(n + 1)/2 = 158 × 159 ÷ 2 = 25,122 ÷ 2 = 12,561. The trick: pair the first and last numbers, each pair adds to 159."
+ },
+ {
+  "question": "Which technology mainly characterised the Fourth generation of computers?",
+  "old": "Fourth generation: Microprocessors (VLSI).",
+  "new": "Fourth-generation computers (from about 1971) use microprocessors made with VLSI (very large scale integration), putting a whole CPU on one chip. Personal computers belong to this generation."
+ },
+ {
+  "question": "Computers based mainly on Microprocessors (VLSI) belong to which generation?",
+  "old": "Fourth generation: Microprocessors (VLSI).",
+  "new": "Computers built on microprocessors (VLSI chips) belong to the fourth generation, which began in the early 1970s with chips such as the Intel 4004."
+ },
+ {
+  "question": "What is the PS/2 port or connector mainly used for?",
+  "old": "PS/2: Connecting older keyboards and mice.",
+  "new": "PS/2 ports are small round 6-pin connectors used for older keyboards (purple) and mice (green). USB has replaced them."
+ },
+ {
+  "question": "Which port or connector is mainly used for: Connecting older keyboards and mice?",
+  "old": "PS/2: Connecting older keyboards and mice.",
+  "new": "PS/2 is the round connector used for older keyboards and mice, colour-coded purple and green."
+ },
+ {
+  "question": "A hard disk drive stores data:",
+  "old": "A read/write head moves over the platters.",
+  "new": "A hard disk stores data magnetically on spinning platters. A read/write head on an arm moves over the platters to read and write data."
+ },
+ {
+  "question": "Dividing a hard disk into separate sections such as C: and D: drives is called:",
+  "old": "Each partition acts like a separate drive.",
+  "new": "Partitioning divides a hard disk into separate sections such as C: and D:. Each partition acts like a separate drive and can have its own file system."
+ },
+ {
+  "question": "A group of 8 bits is called a:",
+  "old": "One byte can store one character in ASCII.",
+  "new": "A byte is 8 bits. In ASCII one byte stores one character, and 1,024 bytes make a kilobyte."
+ },
+ {
+  "question": "Which company or organisation developed Solaris?",
+  "old": "Solaris was developed by Sun Microsystems.",
+  "new": "Solaris is a Unix operating system developed by Sun Microsystems, which Oracle bought in 2010. Sun also created Java."
+ },
+ {
+  "question": "Which operating system was developed by Sun Microsystems?",
+  "old": "Solaris was developed by Sun Microsystems.",
+  "new": "Sun Microsystems developed Solaris, a Unix operating system used on servers. Oracle now owns it."
+ },
+ {
+  "question": "An API (application programming interface) allows:",
+  "old": "Apps use APIs to get weather or maps data.",
+  "new": "An API (application programming interface) lets different programs communicate. For example, an app can use a weather service's API to get forecasts."
+ },
+ {
+  "question": "What is the decimal value of the binary number 10101?",
+  "old": "10101 in binary = 16 + 0 + 4 + 0 + 1 = 21.",
+  "new": "Place values from the right are 1, 2, 4, 8 and 16. 10101 = 16 + 0 + 4 + 0 + 1 = 21."
+ },
+ {
+  "question": "What is the decimal value of the binary number 11011?",
+  "old": "11011 in binary = 16 + 8 + 0 + 2 + 1 = 27.",
+  "new": "Place values from the right are 1, 2, 4, 8 and 16. 11011 = 16 + 8 + 0 + 2 + 1 = 27."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number 1F?",
+  "old": "In hexadecimal, 1F = 1 × 16 + 15 (F) = 31.",
+  "new": "In hexadecimal F stands for 15. 1F = 1 × 16 + 15 = 31. In binary it is 0001 1111."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number 2A?",
+  "old": "In hexadecimal, 2A = 2 × 16 + 10 (A) = 42.",
+  "new": "In hexadecimal A stands for 10. 2A = 2 × 16 + 10 = 42. In binary it is 0010 1010."
+ },
+ {
+  "question": "In Boolean algebra, A · A' (A AND NOT A) equals:",
+  "old": "A value and its opposite cannot both be 1.",
+  "new": "A · A' = 0 (the complement law): A and NOT A cannot both be 1, so AND-ing them always gives 0. Similarly A + A' = 1."
+ },
+ {
+  "question": "What does \"HTTPS\" stand for?",
+  "old": "HTTPS: HyperText Transfer Protocol Secure.",
+  "new": "HTTPS stands for HyperText Transfer Protocol Secure: HTTP encrypted with TLS, shown by the padlock in the address bar."
+ },
+ {
+  "question": "Which abbreviation stands for \"HyperText Transfer Protocol Secure\"?",
+  "old": "HTTPS: HyperText Transfer Protocol Secure.",
+  "new": "HTTPS is the abbreviation for HyperText Transfer Protocol Secure, the encrypted version of HTTP."
+ },
+ {
+  "question": "What does the HTML tag <ul> do?",
+  "old": "<ul>: Creates a bulleted (unordered) list.",
+  "new": "<ul> creates an unordered (bulleted) list, with each item in an <li> tag. <ol> creates a numbered list."
+ },
+ {
+  "question": "Which HTML tag is described as: Creates a bulleted (unordered) list?",
+  "old": "<ul>: Creates a bulleted (unordered) list.",
+  "new": "<ul> is the HTML tag for a bulleted (unordered) list, with each item in <li>. CSS can change or remove the bullets."
+ },
+ {
+  "question": "In SQL, what does WHERE do?",
+  "old": "WHERE: Filters rows that meet a condition.",
+  "new": "WHERE filters rows that meet a condition: SELECT * FROM students WHERE city = 'Karachi'. It works with SELECT, UPDATE and DELETE."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Filters rows that meet a condition?",
+  "old": "WHERE: Filters rows that meet a condition.",
+  "new": "WHERE is the SQL clause that filters rows by a condition. HAVING filters groups after GROUP BY."
+ },
+ {
+  "question": "The overall design or structure of a database is called its:",
+  "old": "The data at a given moment is an instance.",
+  "new": "A schema is the overall design of a database: its tables, columns, data types and relationships. The data stored at a given moment is called an instance."
+ },
+ {
+  "question": "What does the Excel function SQRT do?",
+  "old": "SQRT: Returns the square root of a number.",
+  "new": "SQRT returns the square root of a number: =SQRT(144) gives 12. A negative number gives the #NUM! error."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the square root of a number?",
+  "old": "SQRT: Returns the square root of a number.",
+  "new": "SQRT is the Excel function that returns a square root, such as =SQRT(81) = 9."
+ },
+ {
+  "question": "What does the keyboard shortcut Windows key + D do?",
+  "old": "Windows key + D: Show or hide the desktop.",
+  "new": "Windows key + D shows the desktop by minimising all windows, and pressing it again brings them back."
+ },
+ {
+  "question": "Which shortcut is used to: Show or hide the desktop?",
+  "old": "Windows key + D: Show or hide the desktop.",
+  "new": "Windows key + D shows or hides the desktop. Windows key + M minimises all windows."
+ },
+ {
+  "question": "The default file extension for PowerPoint 2007 and later presentations is:",
+  "old": ".ppsx files open directly as a slide show.",
+  "new": "PowerPoint 2007 and later save presentations as .pptx by default. .ppsx files open directly as a slide show, and older versions used .ppt."
+ },
+ {
+  "question": "Printed pages showing several slides per page for the audience are called:",
+  "old": "You can print 1, 2, 3, 4, 6 or 9 per page.",
+  "new": "Handouts are printed pages with several slides per page (1, 2, 3, 4, 6 or 9) for the audience. The 3-per-page layout includes lines for notes."
+ },
+ {
+  "question": "During a slide show, pressing a slide number and then Enter:",
+  "old": "For example, 5 then Enter goes to slide 5.",
+  "new": "During a slide show, typing a slide number and pressing Enter jumps straight to that slide. For example, 5 then Enter goes to slide 5."
+ }
+]
