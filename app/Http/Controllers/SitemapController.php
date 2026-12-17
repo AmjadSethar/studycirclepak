@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\Cache;
  * XML sitemaps built from the database:
  *   /sitemap.xml                 → sitemap index
  *   /sitemaps/pages.xml          → static pages, categories, tests, exam groups, job postings
- *   /sitemaps/topics.xml         → every topic page (with its paginated pages)
+ *   /sitemaps/topics.xml         → every topic page (first page only; later pages are noindex)
  *   /sitemaps/questions-N.xml    → individual question pages, 5,000 per file
  * Cached for an hour; new or edited questions appear after the cache expires.
  */
@@ -110,11 +110,8 @@ class SitemapController extends Controller
             $lastmod = $topic->questions()->max('updated_at');
             $lastmod = $lastmod ? substr((string) $lastmod, 0, 10) : null;
             $url = route('mcqs.topic', [$category->slug, $topic->slug]);
+            // Page 2+ is noindex (see layouts/base); every question is listed in the questions sitemaps instead.
             $urls[] = [$url, $lastmod, '0.8'];
-            $pages = (int) ceil($count / McqController::TOPIC_PER_PAGE);
-            for ($p = 2; $p <= $pages; $p++) {
-                $urls[] = ["$url?page=$p", $lastmod, '0.6'];
-            }
         }
 
         return $urls;

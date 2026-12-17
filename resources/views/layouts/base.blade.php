@@ -29,7 +29,8 @@
     <meta name="twitter:image" content="{{ asset('og-image.png') }}">
     <meta name="twitter:title" content="{{ $fullTitle }}">
     <meta name="twitter:description" content="{{ $metaDescription }}">
-    @hasSection('noindex')<meta name="robots" content="noindex, follow">@endif
+    {{-- Page 2+ of a list repeats page 1's title and intro; keep it out of the index but let Google follow its links. --}}
+    @if (View::hasSection('noindex') || (int) request()->query('page', 1) > 1)<meta name="robots" content="noindex, follow">@endif
     <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="48x48">
     <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
     <link rel="icon" href="{{ asset('favicon-96x96.png') }}" type="image/png" sizes="96x96">

@@ -27,6 +27,9 @@ class SeoPagesTest extends TestCase
         $this->get('/mcqs/english/synonyms?page=2')->assertOk()
             ->assertSee('<link rel="canonical" href="' . route('mcqs.topic', ['english', 'synonyms']) . '?page=2">', false);
         $this->get('/mcqs/english/synonyms?page=999')->assertNotFound();
+        $this->get('/mcqs/english/synonyms?page=2')->assertSee('<meta name="robots" content="noindex, follow">', false);
+        $this->get('/mcqs/english/synonyms')->assertDontSee('noindex', false);
+        $this->assertStringNotContainsString('?page=', $this->get('/sitemaps/topics.xml')->getContent());
         $this->get('/mcqs/english/not-a-topic')->assertNotFound();
     }
 

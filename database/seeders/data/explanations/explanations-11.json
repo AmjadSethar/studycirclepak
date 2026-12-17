@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "How many characters can standard 7-bit ASCII represent?",
+  "old": "2⁷ = 128.",
+  "new": "Standard ASCII uses 7 bits for each character, and 7 bits can make 2⁷ = 128 different patterns. These 128 codes (0 to 127) cover English letters, digits, punctuation and control characters. Extended ASCII uses 8 bits for 256 codes."
+ },
+ {
+  "question": "One hexadecimal digit represents how many binary bits?",
+  "old": "F = 1111.",
+  "new": "Each hexadecimal digit stands for exactly 4 binary bits, because 2⁴ = 16 and hexadecimal has 16 digits (0 to 9 and A to F). For example, F = 1111 and A = 1010, which is why hex is a compact way to write binary."
+ },
+ {
+  "question": "What is 75 written in Roman numerals?",
+  "old": "75 = LXXV.",
+  "new": "75 = 50 + 20 + 5. In Roman numerals L = 50, XX = 20 and V = 5, so 75 is written LXXV."
+ },
+ {
+  "question": "What is 86 written in Roman numerals?",
+  "old": "86 = LXXXVI.",
+  "new": "86 = 50 + 30 + 6. L = 50, XXX = 30 and VI = 6, so 86 is written LXXXVI."
+ },
+ {
+  "question": "What is 245 written in Roman numerals?",
+  "old": "245 = CCXLV.",
+  "new": "245 = 200 + 40 + 5. CC = 200, XL = 40 (10 before 50 means 50 − 10) and V = 5, so 245 is CCXLV."
+ },
+ {
+  "question": "What is the value of 2¹⁰?",
+  "old": "2¹⁰ = 1,024.",
+  "new": "2¹⁰ means 2 multiplied by itself 10 times: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. This number matters in computing, where 1 kilobyte is traditionally 1,024 bytes."
+ },
+ {
+  "question": "The largest number that can be stored in 8 bits (unsigned) is:",
+  "old": "2⁸ − 1 = 255.",
+  "new": "With 8 bits the largest unsigned value has every bit set to 1: 11111111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255. In general, n bits store values from 0 to 2ⁿ − 1, so 8 bits give 0 to 255."
+ },
+ {
+  "question": "The sum of the squares of two consecutive positive integers is 61. What are the integers?",
+  "old": "25 + 36 = 61.",
+  "new": "Try consecutive integers: 5² + 6² = 25 + 36 = 61. Algebraically, n² + (n + 1)² = 61 gives 2n² + 2n − 60 = 0, so n² + n − 30 = 0 and n = 5 (the positive root)."
+ },
+ {
+  "question": "The temperature at noon was 12 degrees C and it fell by 17 degrees by midnight. What was the midnight temperature?",
+  "old": "12 - 17 = -5.",
+  "new": "A fall of 17 degrees from 12 °C means 12 − 17 = −5. The temperature passes 0 °C after falling 12 degrees and then drops 5 more, ending at −5 °C."
+ },
+ {
+  "question": "A store's sales in 2025, by category (in thousands of dollars): Books 120; Electronics 300; Clothing 180; Toys 60.\n\nElectronics sales were how many times Toys sales?",
+  "old": "300 ÷ 60 = 5.",
+  "new": "Electronics sales were 300 thousand and Toys sales were 60 thousand. 300 ÷ 60 = 5, so Electronics sold five times as much as Toys."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + X do?",
+  "old": "Ctrl + X: Cut.",
+  "new": "Ctrl + X cuts the selected text or file: it is removed from its place and copied to the clipboard, ready to be pasted with Ctrl + V. Ctrl + C copies without removing."
+ },
+ {
+  "question": "Which shortcut is used to: Cut?",
+  "old": "Ctrl + X: Cut.",
+  "new": "Cut is Ctrl + X. It removes the selection and keeps it on the clipboard so it can be pasted elsewhere with Ctrl + V, which is how text is moved."
+ },
+ {
+  "question": "What does the keyboard shortcut F1 do?",
+  "old": "F1: Open Help.",
+  "new": "In most Windows programs, pressing F1 opens the Help page or help pane for that program. The other function keys have different jobs, such as F2 to rename and F5 to refresh."
+ },
+ {
+  "question": "Which shortcut is used to: Open Help?",
+  "old": "F1: Open Help.",
+  "new": "F1 is the standard key for opening Help in Windows and in most programs, including MS Office."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 2, 6, 7, 9 if no digit is repeated?",
+  "old": "4 × 3 × 2 = 24.",
+  "new": "The hundreds place can take any of the 4 digits, the tens place any of the 3 left and the units place any of the 2 left. So there are 4 × 3 × 2 = 24 numbers. None of the digits is 0, so every arrangement is a valid 3-digit number."
+ },
+ {
+  "question": "What is 2,017 written in Roman numerals?",
+  "old": "2,017 = MMXVII.",
+  "new": "2,017 = 2,000 + 10 + 7. MM = 2,000, X = 10 and VII = 7, so 2,017 is MMXVII."
+ },
+ {
+  "question": "The largest digit used in the octal system is:",
+  "old": "Octal uses 0–7.",
+  "new": "The octal (base-8) system uses the eight digits 0 to 7, so the largest digit is 7. After 7 comes 10 in octal, which equals 8 in decimal."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 6, 7, 8, 9 if no digit is repeated?",
+  "old": "8 × 7 × 6 = 336.",
+  "new": "There are 8 digits, none of them 0. The first place has 8 choices, the second 7 and the third 6, giving 8 × 7 × 6 = 336 numbers with no repeated digit."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5, 6, 7, 8, 9 if no digit is repeated?",
+  "old": "9 × 8 × 7 = 504.",
+  "new": "With 9 non-zero digits, the hundreds place has 9 choices, the tens place 8 and the units place 7. So 9 × 8 × 7 = 504 numbers can be formed."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 1, 2, 4, 5, 6, 8 if no digit is repeated?",
+  "old": "6 × 5 × 4 = 120.",
+  "new": "There are 6 digits and none is 0, so the three places have 6, 5 and 4 choices. That gives 6 × 5 × 4 = 120 numbers."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 1, 2, 3, 5, 6, 7, 8, 9 if no digit is repeated?",
+  "old": "8 × 7 × 6 = 336.",
+  "new": "8 non-zero digits are available. Filling the hundreds, tens and units places in turn gives 8 × 7 × 6 = 336 numbers without repeating a digit."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 1, 3, 4, 5, 6, 7, 8 if no digit is repeated?",
+  "old": "7 × 6 × 5 = 210.",
+  "new": "7 digits are available and none is 0, so the hundreds, tens and units places have 7, 6 and 5 choices: 7 × 6 × 5 = 210 numbers."
+ },
+ {
+  "question": "How many 3-digit numbers can be formed from the digits 2, 3, 4, 6, 7, 8, 9 if no digit is repeated?",
+  "old": "7 × 6 × 5 = 210.",
+  "new": "There are 7 digits, none of them 0. The three places can be filled in 7 × 6 × 5 = 210 ways."
+ },
+ {
+  "question": "Express 3/4 as a percentage.",
+  "old": "3/4 × 100 = 75%.",
+  "new": "To turn a fraction into a percentage, multiply by 100: 3/4 × 100 = 300/4 = 75%. As a decimal, 3/4 = 0.75."
+ },
+ {
+  "question": "What is 1,994 written in Roman numerals?",
+  "old": "1,994 = MCMXCIV.",
+  "new": "1,994 = 1,000 + 900 + 90 + 4. M = 1,000, CM = 900, XC = 90 and IV = 4, so 1,994 is MCMXCIV."
+ },
+ {
+  "question": "What is 487 written in Roman numerals?",
+  "old": "487 = CDLXXXVII.",
+  "new": "487 = 400 + 80 + 7. CD = 400 (100 before 500), LXXX = 80 and VII = 7, so 487 is CDLXXXVII."
+ },
+ {
+  "question": "What is 1,999 written in Roman numerals?",
+  "old": "1,999 = MCMXCIX.",
+  "new": "1,999 = 1,000 + 900 + 90 + 9. M = 1,000, CM = 900, XC = 90 and IX = 9, so 1,999 is MCMXCIX. It is not written IMM, because I may only be placed before V and X."
+ },
+ {
+  "question": "Which type of file has the extension \".html\"?",
+  "old": ".html: Web page.",
+  "new": "Files ending in .html (or .htm) are web pages written in HTML, the HyperText Markup Language. A web browser reads the HTML tags and displays the page."
+ },
+ {
+  "question": "Which file extension is used for: Web page?",
+  "old": ".html: Web page.",
+  "new": "Web pages are saved with the .html (or .htm) extension, because they are written in HTML. Browsers open these files and show them as formatted pages."
+ },
+ {
+  "question": "The IEEE standard for wired Ethernet is:",
+  "old": "802.11 is Wi-Fi.",
+  "new": "IEEE 802.3 is the standard for wired Ethernet networks. The related standard 802.11 covers Wi-Fi (wireless LAN)."
+ },
+ {
+  "question": "Antivirus software protects a computer by:",
+  "old": "Keep it updated.",
+  "new": "Antivirus software scans files, email attachments and downloads, compares them with known threats and suspicious behaviour, and quarantines or deletes what it finds. It must be updated regularly to recognise new malware."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + V do?",
+  "old": "Ctrl + V: Paste.",
+  "new": "Ctrl + V pastes whatever is on the clipboard at the cursor position. It is used after copying with Ctrl + C or cutting with Ctrl + X."
+ },
+ {
+  "question": "Which shortcut is used to: Paste?",
+  "old": "Ctrl + V: Paste.",
+  "new": "Paste is Ctrl + V. It inserts the item last copied (Ctrl + C) or cut (Ctrl + X) to the clipboard."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + P do?",
+  "old": "Ctrl + P: Print.",
+  "new": "Ctrl + P opens the Print dialog in most programs, where you choose the printer, the pages and the number of copies."
+ },
+ {
+  "question": "Which shortcut is used to: Print?",
+  "old": "Ctrl + P: Print.",
+  "new": "Print is Ctrl + P. It opens the print settings for the current document or page."
+ },
+ {
+  "question": "30% of a number is 72. What is the number?",
+  "old": "72 ÷ 0.30 = 240.",
+  "new": "If 30% of the number is 72, then 1% is 72 ÷ 30 = 2.4 and 100% is 240. Equivalently, 72 ÷ 0.30 = 240. Check: 30% of 240 = 72."
+ },
+ {
+  "question": "What is 125% of 80?",
+  "old": "80 × 1.25 = 100.",
+  "new": "125% means 1.25 times. 80 × 1.25 = 100. Equivalently, 100% of 80 is 80 and 25% of 80 is 20, giving 100."
+ },
+ {
+  "question": "Express 7/20 as a percentage.",
+  "old": "7/20 × 100 = 35%.",
+  "new": "Multiply the fraction by 100: 7/20 × 100 = 700/20 = 35%. A quick route: 7/20 = 35/100."
+ },
+ {
+  "question": "What is 1,623 written in Roman numerals?",
+  "old": "1,623 = MDCXXIII.",
+  "new": "1,623 = 1,000 + 600 + 20 + 3. M = 1,000, DC = 600, XX = 20 and III = 3, so 1,623 is MDCXXIII."
+ },
+ {
+  "question": "Which key is used to cancel an action or close a menu?",
+  "old": "Esc means escape.",
+  "new": "Esc (Escape), at the top left of the keyboard, cancels the current action, closes a menu or dialog box, or exits full-screen mode."
+ },
+ {
+  "question": "Which type of file has the extension \".mp4\"?",
+  "old": ".mp4: Video file.",
+  "new": "Files ending in .mp4 are video files in the MPEG-4 format. They can hold video, audio and subtitles, and are widely used online and on phones."
+ },
+ {
+  "question": "Which file extension is used for: Video file?",
+  "old": ".mp4: Video file.",
+  "new": "Video files commonly use the .mp4 extension (MPEG-4). Other video formats include .avi, .mkv and .mov."
+ },
+ {
+  "question": "A user account with full control to install software and change settings is a/an:",
+  "old": "Use it carefully.",
+  "new": "An administrator account has full control of the computer: it can install software, change system settings and manage other users. For safety, daily work is better done from a standard account."
+ },
+ {
+  "question": "In OOP, hiding data inside a class and allowing access only through methods is called:",
+  "old": "It protects data.",
+  "new": "Encapsulation means bundling data with the methods that use it inside a class, and hiding the data so it can only be changed through those methods (for example, private fields with public getters and setters). This protects the data from misuse."
+ },
+ {
+  "question": "What is the octal equivalent of the decimal number 8?",
+  "old": "8 in octal is 10.",
+  "new": "Octal is base 8. Decimal 8 is one group of eight and nothing left over, so it is written 10 in octal (1 × 8 + 0)."
+ },
+ {
+  "question": "What is the default port number for SSH?",
+  "old": "SSH uses port 22.",
+  "new": "SSH (Secure Shell) uses TCP port 22 by default. It gives an encrypted command-line connection to a remote computer, replacing the insecure Telnet."
+ },
+ {
+  "question": "Which protocol uses default port 22?",
+  "old": "SSH uses port 22.",
+  "new": "Port 22 is the default for SSH (Secure Shell), the encrypted protocol used to log in to and manage remote computers and servers."
+ },
+ {
+  "question": "What is the default port number for DNS?",
+  "old": "DNS uses port 53.",
+  "new": "DNS (Domain Name System) uses port 53 by default. DNS turns names like studycirclepak.com into IP addresses."
+ },
+ {
+  "question": "Which protocol uses default port 53?",
+  "old": "DNS uses port 53.",
+  "new": "Port 53 belongs to DNS, the service that translates domain names into IP addresses."
+ },
+ {
+  "question": "A walkie-talkie, where only one side can talk at a time, is an example of:",
+  "old": "Users take turns.",
+  "new": "In half duplex, data can travel in both directions but only one way at a time, so the two sides take turns, as with a walkie-talkie. In full duplex, like a phone call, both sides can talk at once."
+ },
+ {
+  "question": "The relational model of databases was proposed by:",
+  "old": "He worked at IBM.",
+  "new": "Edgar F. Codd, a computer scientist at IBM, proposed the relational model in 1970. It stores data in tables of rows and columns linked by keys, and is the basis of SQL databases."
+ },
+ {
+  "question": "Convert the decimal number 3 into binary.",
+  "old": "3 = 11 in binary.",
+  "new": "3 = 2 + 1, so both the 2s bit and the 1s bit are 1: 3 in binary is 11."
+ },
+ {
+  "question": "Express 11/20 as a percentage.",
+  "old": "11/20 × 100 = 55%.",
+  "new": "Multiply by 100: 11/20 × 100 = 55%. Since 20 × 5 = 100, 11/20 = 55/100."
+ },
+ {
+  "question": "Express 3/8 as a percentage.",
+  "old": "3/8 × 100 = 37.5%.",
+  "new": "3/8 × 100 = 300/8 = 37.5%. As a decimal, 3/8 = 0.375."
+ },
+ {
+  "question": "What is the cube root of 8?",
+  "old": "2³ = 8, so ∛8 = 2.",
+  "new": "The cube root of 8 is the number that multiplied by itself three times gives 8. Since 2 × 2 × 2 = 8, ∛8 = 2."
+ },
+ {
+  "question": "What is 1,698 written in Roman numerals?",
+  "old": "1,698 = MDCXCVIII.",
+  "new": "1,698 = 1,000 + 600 + 90 + 8. M = 1,000, DC = 600, XC = 90 and VIII = 8, so 1,698 is MDCXCVIII."
+ },
+ {
+  "question": "Express 7/8 as a percentage.",
+  "old": "7/8 × 100 = 87.5%.",
+  "new": "7/8 × 100 = 700/8 = 87.5%. As a decimal, 7/8 = 0.875."
+ },
+ {
+  "question": "What is 1,739 written in Roman numerals?",
+  "old": "1,739 = MDCCXXXIX.",
+  "new": "1,739 = 1,000 + 700 + 30 + 9. M = 1,000, DCC = 700, XXX = 30 and IX = 9, so 1,739 is MDCCXXXIX."
+ },
+ {
+  "question": "A webcam is an example of a/an:",
+  "old": "It captures video.",
+  "new": "A webcam captures video and images and sends them into the computer, so it is an input device. Devices that show or produce results, such as monitors and printers, are output devices."
+ },
+ {
+  "question": "In binary measurement, 1 nibble is equal to:",
+  "old": "1 nibble = 4 bits.",
+  "new": "A nibble is half a byte, or 4 bits. One nibble can be shown as a single hexadecimal digit, and two nibbles make one byte (8 bits)."
+ },
+ {
+  "question": "Which unit is equal to 4 bits?",
+  "old": "1 nibble = 4 bits.",
+  "new": "4 bits make 1 nibble, which is half of a byte. One nibble holds values from 0 to 15, matching one hexadecimal digit."
+ },
+ {
+  "question": "An interface where users type text commands is called a:",
+  "old": "MS-DOS used a CLI.",
+  "new": "A command-line interface (CLI) is one where the user types text commands, as in MS-DOS, the Windows Command Prompt or a Linux terminal. A GUI uses windows, icons and a mouse instead."
+ },
+ {
+  "question": "Which of these is an example of a Media player?",
+  "old": "Media player: VLC.",
+  "new": "VLC is a free, open-source media player that plays almost every audio and video format. Other examples of media players are Windows Media Player and iTunes."
+ },
+ {
+  "question": "What type of software is VLC?",
+  "old": "Media player: VLC.",
+  "new": "VLC is media player software. It plays audio and video files, DVDs and streams, and is known for supporting nearly every format."
+ },
+ {
+  "question": "What is the octal equivalent of the decimal number 20?",
+  "old": "20 in octal is 24.",
+  "new": "Decimal 20 = 2 × 8 + 4. In octal that is 2 eights and 4 ones, written 24."
+ },
+ {
+  "question": "What is the octal equivalent of the decimal number 63?",
+  "old": "63 in octal is 77.",
+  "new": "Decimal 63 = 7 × 8 + 7. In octal that is 77, the largest two-digit octal number."
+ },
+ {
+  "question": "What is the default port number for HTTP?",
+  "old": "HTTP uses port 80.",
+  "new": "HTTP (HyperText Transfer Protocol) uses port 80 by default. Secure HTTPS uses port 443."
+ },
+ {
+  "question": "Which protocol uses default port 80?",
+  "old": "HTTP uses port 80.",
+  "new": "Port 80 is the default for HTTP, the protocol for unencrypted web pages. HTTPS uses port 443."
+ },
+ {
+  "question": "What is the default port number for SMTP?",
+  "old": "SMTP uses port 25.",
+  "new": "SMTP (Simple Mail Transfer Protocol) uses port 25 by default to send email between mail servers. Email clients often submit mail on port 587."
+ },
+ {
+  "question": "Which protocol uses default port 25?",
+  "old": "SMTP uses port 25.",
+  "new": "Port 25 is the default for SMTP, the protocol used to send and relay email."
+ },
+ {
+  "question": "In Excel, \"A1:C3\" refers to a:",
+  "old": "It covers 9 cells.",
+  "new": "A1:C3 is a range: the colon means 'from A1 to C3'. It covers columns A, B and C in rows 1, 2 and 3, a block of 3 × 3 = 9 cells."
+ },
+ {
+  "question": "What is 15% of 240?",
+  "old": "240 × 15/100 = 36.",
+  "new": "15% of 240 = 240 × 15/100 = 36. A quick way: 10% of 240 is 24 and 5% is 12, and 24 + 12 = 36."
+ },
+ {
+  "question": "If 3x − 7 = 11, what is x?",
+  "old": "3x = 18, so x = 6.",
+  "new": "Add 7 to both sides: 3x = 18. Divide both sides by 3: x = 6. Check: 3 × 6 − 7 = 11."
+ },
+ {
+  "question": "The volume of a cube is 729 cm³. What is the length of its side?",
+  "old": "Side = ∛729 = 9 cm.",
+  "new": "The volume of a cube is side³, so side = ∛729. Since 9 × 9 × 9 = 729, each side is 9 cm."
+ },
+ {
+  "question": "The volume of a cube is 512 cm³. What is the length of its side?",
+  "old": "Side = ∛512 = 8 cm.",
+  "new": "Volume = side³, so side = ∛512. Since 8 × 8 × 8 = 512, the side is 8 cm."
+ },
+ {
+  "question": "What is 1,398 written in Roman numerals?",
+  "old": "1,398 = MCCCXCVIII.",
+  "new": "1,398 = 1,000 + 300 + 90 + 8. M = 1,000, CCC = 300, XC = 90 and VIII = 8, so 1,398 is MCCCXCVIII."
+ },
+ {
+  "question": "What is the cube of 2?",
+  "old": "2³ = 2 × 2 × 2 = 8.",
+  "new": "The cube of a number is the number multiplied by itself three times: 2³ = 2 × 2 × 2 = 8."
+ },
+ {
+  "question": "Express 1/3 as a percentage.",
+  "old": "1/3 × 100 = 33.33%.",
+  "new": "1/3 × 100 = 33.33...%, usually written 33.33% or 33⅓%. As a decimal, 1/3 = 0.333..."
+ },
+ {
+  "question": "Express 1/6 as a percentage.",
+  "old": "1/6 × 100 = 16.67%.",
+  "new": "1/6 × 100 = 16.666...%, which rounds to 16.67% (exactly 16⅔%)."
+ },
+ {
+  "question": "VDU, an older name for the monitor, stands for:",
+  "old": "It displays output.",
+  "new": "VDU stands for Visual Display Unit, an older name for the monitor or screen. It is an output device that shows text, images and video."
+ },
+ {
+  "question": "The \"Blue Screen of Death\" in Windows indicates:",
+  "old": "It is a stop error.",
+  "new": "The 'Blue Screen of Death' is a stop error: Windows has hit a serious problem it cannot recover from, often caused by a faulty driver or hardware, so it halts and restarts to prevent damage."
+ },
+ {
+  "question": "Which of these is a mobile operating system?",
+  "old": "iOS is another one.",
+  "new": "Android, developed by Google, is the most widely used mobile operating system. Apple's iOS is the other major one. Windows and macOS are desktop systems."
+ },
+ {
+  "question": "A named storage location in a program whose value can change is a:",
+  "old": "For example, x = 5.",
+  "new": "A variable is a named place in memory that holds a value which can change while the program runs, for example x = 5 and later x = 10. A constant, by contrast, keeps the same value."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 5?",
+  "old": "5 in binary is 101.",
+  "new": "5 = 4 + 1, so the 4s bit and the 1s bit are 1 and the 2s bit is 0: 101."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 7?",
+  "old": "7 in binary is 111.",
+  "new": "7 = 4 + 2 + 1, so all three bits are 1: 111. It is the largest number that fits in 3 bits."
+ },
+ {
+  "question": "In BCD (binary-coded decimal), each decimal digit is written using:",
+  "old": "So 25 is 0010 0101.",
+  "new": "Binary-coded decimal writes each decimal digit separately as a 4-bit group. So 25 becomes 0010 (for 2) followed by 0101 (for 5), rather than the pure binary 11001."
+ },
+ {
+  "question": "In Boolean algebra, A + 1 equals:",
+  "old": "Anything OR 1 is 1.",
+  "new": "In Boolean algebra, + means OR. Anything OR 1 is 1, because OR is true when at least one input is true. So A + 1 = 1 whatever A is."
+ },
+ {
+  "question": "What is the default port number for POP3?",
+  "old": "POP3 uses port 110.",
+  "new": "POP3 (Post Office Protocol 3) uses port 110 by default. It downloads email from the server to one device, usually removing it from the server."
+ },
+ {
+  "question": "Which protocol uses default port 110?",
+  "old": "POP3 uses port 110.",
+  "new": "Port 110 is the default for POP3, used to download email from a mail server."
+ },
+ {
+  "question": "What is the default port number for IMAP?",
+  "old": "IMAP uses port 143.",
+  "new": "IMAP (Internet Message Access Protocol) uses port 143 by default. Unlike POP3, it keeps email on the server so it stays in sync across devices."
+ },
+ {
+  "question": "Which protocol uses default port 143?",
+  "old": "IMAP uses port 143.",
+  "new": "Port 143 is the default for IMAP, which reads email while leaving it stored on the server."
+ },
+ {
+  "question": "The \"tracert\" (traceroute) command shows:",
+  "old": "Each hop is listed.",
+  "new": "tracert (traceroute on Linux and macOS) lists each router, or hop, that packets pass through on the way to a destination, with the time taken at each step. It helps find where a connection is slow or failing."
+ },
+ {
+  "question": "Which is the longest key on a standard keyboard?",
+  "old": "It inserts a space.",
+  "new": "The spacebar is the longest key on a standard keyboard. It inserts a blank space between words and is pressed by the thumbs."
+ },
+ {
+  "question": "Convert the decimal number 9 into binary.",
+  "old": "9 = 1001 in binary.",
+  "new": "9 = 8 + 1, so the 8s bit and the 1s bit are 1, and the 4s and 2s bits are 0: 1001."
+ },
+ {
+  "question": "Two pipes can fill a tank in 20 hours and 30 hours. How long will they take together?",
+  "old": "1/20 + 1/30 = 1/12.",
+  "new": "In one hour the pipes fill 1/20 and 1/30 of the tank. Together: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12. So they fill the tank in 12 hours."
+ },
+ {
+  "question": "What is the square of 25?",
+  "old": "25² = 25 × 25 = 625.",
+  "new": "25² = 25 × 25 = 625. A shortcut for numbers ending in 5: 2 × 3 = 6, then write 25 after it, giving 625."
+ },
+ {
+  "question": "What is the square of 17?",
+  "old": "17² = 17 × 17 = 289.",
+  "new": "17² = 17 × 17 = 289. One way: (20 − 3)² = 400 − 120 + 9 = 289."
+ },
+ {
+  "question": "What is the cube of 4?",
+  "old": "4³ = 4 × 4 × 4 = 64.",
+  "new": "4³ = 4 × 4 × 4 = 16 × 4 = 64."
+ },
+ {
+  "question": "What is the cube root of 27?",
+  "old": "3³ = 27, so ∛27 = 3.",
+  "new": "The cube root of 27 is the number that cubed gives 27. Since 3 × 3 × 3 = 27, ∛27 = 3."
+ },
+ {
+  "question": "What is the square of 29?",
+  "old": "29² = 29 × 29 = 841.",
+  "new": "29² = 29 × 29 = 841. A quick way: (30 − 1)² = 900 − 60 + 1 = 841."
+ },
+ {
+  "question": "What is the square of 24?",
+  "old": "24² = 24 × 24 = 576.",
+  "new": "24² = 24 × 24 = 576. A quick way: (25 − 1)² = 625 − 50 + 1 = 576."
+ },
+ {
+  "question": "What is the cube root of 64?",
+  "old": "4³ = 64, so ∛64 = 4.",
+  "new": "The cube root of 64 is 4, because 4 × 4 × 4 = 64."
+ },
+ {
+  "question": "What is the square of 13?",
+  "old": "13² = 13 × 13 = 169.",
+  "new": "13² = 13 × 13 = 169. One way: (10 + 3)² = 100 + 60 + 9 = 169."
+ },
+ {
+  "question": "What is the square of 21?",
+  "old": "21² = 21 × 21 = 441.",
+  "new": "21² = 21 × 21 = 441. One way: (20 + 1)² = 400 + 40 + 1 = 441."
+ },
+ {
+  "question": "Machine learning is a branch of AI in which computers:",
+  "old": "Spam filters use it.",
+  "new": "In machine learning, a computer learns patterns from examples instead of following rules written for every case. An email spam filter, for instance, learns from emails marked as spam."
+ },
+ {
+  "question": "A CD-RW, unlike a CD-R, can be:",
+  "old": "RW means rewritable.",
+  "new": "A CD-R (Recordable) can be written once, while a CD-RW (ReWritable) can be erased and rewritten many times, like a reusable disc."
+ },
+ {
+  "question": "iOS is the operating system used on:",
+  "old": "It is made by Apple.",
+  "new": "iOS is Apple's operating system for the iPhone. Apple's iPads use the closely related iPadOS."
+ },
+ {
+  "question": "What is the octal equivalent of the decimal number 100?",
+  "old": "100 in octal is 144.",
+  "new": "Decimal 100 = 1 × 64 + 4 × 8 + 4. In octal (base 8) that is 144."
+ },
+ {
+  "question": "The ASCII code of the capital letter \"A\" is:",
+  "old": "Lowercase \"a\" is 97.",
+  "new": "In ASCII, capital 'A' is 65, 'B' is 66 and so on. Lowercase 'a' is 97, exactly 32 higher."
+ },
+ {
+  "question": "In binary addition, 1 + 1 equals:",
+  "old": "Write 0 and carry 1.",
+  "new": "In binary, 1 + 1 = 2, which is written 10: write 0 and carry 1 to the next column."
+ },
+ {
+  "question": "In binary addition, 1 + 1 + 1 equals:",
+  "old": "Write 1 and carry 1.",
+  "new": "1 + 1 + 1 = 3, which in binary is 11: write 1 and carry 1 to the next column."
+ },
+ {
+  "question": "In Boolean algebra, A · 0 equals:",
+  "old": "Anything AND 0 is 0.",
+  "new": "In Boolean algebra, · means AND. AND is true only when every input is true, so anything AND 0 is 0. A · 0 = 0 whatever A is."
+ },
+ {
+  "question": "What is the default port number for Telnet?",
+  "old": "Telnet uses port 23.",
+  "new": "Telnet uses port 23 by default. It gives remote command-line access but sends everything, including passwords, unencrypted, so SSH (port 22) has largely replaced it."
+ },
+ {
+  "question": "Which protocol uses default port 23?",
+  "old": "Telnet uses port 23.",
+  "new": "Port 23 belongs to Telnet, an old remote-login protocol that is not encrypted."
+ },
+ {
+  "question": "The HTTP error \"404\" means:",
+  "old": "403 means forbidden.",
+  "new": "HTTP status 404 'Not Found' means the server was reached but the requested page does not exist, for example because of a mistyped or deleted link. 403 means access is forbidden, and 500 is a server error."
+ },
+ {
+  "question": "In a URL such as https://www.site.pk/news, \"https\" is the:",
+  "old": "\"/news\" is the path.",
+  "new": "In https://www.site.pk/news, 'https' is the protocol (secure HTTP), 'www.site.pk' is the domain name and '/news' is the path to the page on that site."
+ },
+ {
+  "question": "Arranging data in ascending or descending order is called:",
+  "old": "A to Z is ascending.",
+  "new": "Sorting arranges data in a chosen order: ascending (A to Z, smallest to largest) or descending (Z to A, largest to smallest)."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + F do?",
+  "old": "Ctrl + F: Find text.",
+  "new": "Ctrl + F opens the Find box, which searches the document, web page or folder for the text you type."
+ },
+ {
+  "question": "Which shortcut is used to: Find text?",
+  "old": "Ctrl + F: Find text.",
+  "new": "Find is Ctrl + F in most programs and web browsers. Ctrl + H opens Find and Replace in MS Word."
+ },
+ {
+  "question": "There are 9 points in a plane, no three of which are in a straight line. How many straight lines can be formed by joining them?",
+  "old": "Lines = C(9, 2) = 36.",
+  "new": "Each line joins 2 of the 9 points, and with no three in a line every pair gives a different line. So the number of lines is C(9, 2) = 9 × 8 ÷ 2 = 36."
+ },
+ {
+  "question": "There are 6 points in a plane, no three of which are in a straight line. How many straight lines can be formed by joining them?",
+  "old": "Lines = C(6, 2) = 15.",
+  "new": "Each pair of points gives one line, so the count is C(6, 2) = 6 × 5 ÷ 2 = 15."
+ },
+ {
+  "question": "What is the square of 39?",
+  "old": "39² = 39 × 39 = 1521.",
+  "new": "39² = 39 × 39 = 1,521. A quick way: (40 − 1)² = 1,600 − 80 + 1 = 1,521."
+ },
+ {
+  "question": "What is the cube of 7?",
+  "old": "7³ = 7 × 7 × 7 = 343.",
+  "new": "7³ = 7 × 7 × 7 = 49 × 7 = 343."
+ },
+ {
+  "question": "What is the square of 38?",
+  "old": "38² = 38 × 38 = 1444.",
+  "new": "38² = 38 × 38 = 1,444. A quick way: (40 − 2)² = 1,600 − 160 + 4 = 1,444."
+ },
+ {
+  "question": "What is the square of 34?",
+  "old": "34² = 34 × 34 = 1156.",
+  "new": "34² = 34 × 34 = 1,156. A quick way: (35 − 1)² = 1,225 − 70 + 1 = 1,156."
+ },
+ {
+  "question": "What is the square of 32?",
+  "old": "32² = 32 × 32 = 1024.",
+  "new": "32² = 32 × 32 = 1,024. It is also 2¹⁰, since 32 = 2⁵."
+ },
+ {
+  "question": "What is the cube of 5?",
+  "old": "5³ = 5 × 5 × 5 = 125.",
+  "new": "5³ = 5 × 5 × 5 = 25 × 5 = 125."
+ },
+ {
+  "question": "What is the cube of 9?",
+  "old": "9³ = 9 × 9 × 9 = 729.",
+  "new": "9³ = 9 × 9 × 9 = 81 × 9 = 729."
+ },
+ {
+  "question": "A USB flash drive is also called a:",
+  "old": "It uses flash memory.",
+  "new": "A USB flash drive is commonly called a pen drive (or USB stick). It stores data on flash memory chips, so it has no moving parts and keeps data without power."
+ },
+ {
+  "question": "A situation where two processes each wait for the other forever is called:",
+  "old": "Neither can continue.",
+  "new": "Deadlock happens when each process holds a resource the other needs and waits for it forever, so neither can continue. Operating systems prevent it, for example by making processes request resources in a fixed order."
+ },
+ {
+  "question": "When an operating system is updated to fix security holes, the small update is called a:",
+  "old": "Keep systems updated.",
+  "new": "A patch is a small update that fixes a security hole or bug in software or an operating system. Installing patches promptly, for example through Windows Update, closes weaknesses before attackers can use them."
+ },
+ {
+  "question": "In OOP, a class acquiring the properties of another class is called:",
+  "old": "It allows code reuse.",
+  "new": "Inheritance lets a new (child) class take on the properties and methods of an existing (parent) class and add its own. For example, a Car class can inherit from a Vehicle class, which saves rewriting code."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 12?",
+  "old": "12 in binary is 1100.",
+  "new": "12 = 8 + 4, so the 8s and 4s bits are 1 and the 2s and 1s bits are 0: 1100."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 15?",
+  "old": "15 in binary is 1111.",
+  "new": "15 = 8 + 4 + 2 + 1, so all four bits are 1: 1111. It is the largest number that fits in 4 bits (one nibble), and equals F in hexadecimal."
+ },
+ {
+  "question": "A fake video or audio of a real person created using AI is called a:",
+  "old": "Always check sources.",
+  "new": "A deepfake is a video, image or audio clip in which AI makes a real person appear to say or do something they never did. Checking the source and looking for unnatural details helps spot them."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + A do?",
+  "old": "Ctrl + A: Select all.",
+  "new": "Ctrl + A selects everything in the current document, page, text box or folder, so it can then be copied, deleted or formatted at once."
+ },
+ {
+  "question": "Which shortcut is used to: Select all?",
+  "old": "Ctrl + A: Select all.",
+  "new": "Select all is Ctrl + A. It highlights all the text, cells or files in the current window."
+ },
+ {
+  "question": "Converting spoken words into text by computer is called:",
+  "old": "Voice typing uses it.",
+  "new": "Speech recognition is the computer converting spoken words into text or commands. Voice typing and assistants such as Siri and Google Assistant use it."
+ },
+ {
+  "question": "Which of these keeps data without power and has no moving parts?",
+  "old": "It uses flash memory.",
+  "new": "An SSD (solid-state drive) stores data on flash memory chips. It keeps data without power (non-volatile) and has no moving parts, unlike a hard disk with spinning platters."
+ },
+ {
+  "question": "Google Play Store and Apple App Store are used to:",
+  "old": "They distribute apps.",
+  "new": "The Google Play Store (Android) and Apple App Store (iPhone) are official app stores, used to find, download and update mobile apps."
+ },
+ {
+  "question": "Convert the decimal number 18 into binary.",
+  "old": "18 = 10010 in binary.",
+  "new": "18 = 16 + 2, so the 16s bit and the 2s bit are 1 and the rest are 0: 10010."
+ },
+ {
+  "question": "Convert the binary number 1111 into decimal.",
+  "old": "1111 = 15 in decimal.",
+  "new": "1111 = 8 + 4 + 2 + 1 = 15. Each 1 adds its place value: 8, 4, 2 and 1."
+ },
+ {
+  "question": "What is the square root of 0.0049?",
+  "old": "0.07 × 0.07 = 0.0049.",
+  "new": "0.0049 = 49/10,000, and √49 = 7 while √10,000 = 100, so the square root is 7/100 = 0.07. Check: 0.07 × 0.07 = 0.0049."
+ },
+ {
+  "question": "In how many ways can a committee of 2 be chosen from 5 people?",
+  "old": "5C2 = 5 × 4 / 2 = 10.",
+  "new": "Order does not matter in a committee, so use combinations: C(5, 2) = 5 × 4 ÷ 2 = 10. Listing pairs from A, B, C, D, E confirms there are 10."
+ },
+ {
+  "question": "The volume of a cube is 9,261 cm³. What is the length of its side?",
+  "old": "Side = ∛9,261 = 21 cm.",
+  "new": "Volume = side³, so side = ∛9,261. Since 21 × 21 × 21 = 441 × 21 = 9,261, the side is 21 cm."
+ },
+ {
+  "question": "The volume of a cube is 4,096 cm³. What is the length of its side?",
+  "old": "Side = ∛4,096 = 16 cm.",
+  "new": "Side = ∛4,096. Since 16 × 16 × 16 = 256 × 16 = 4,096, the side is 16 cm."
+ },
+ {
+  "question": "The volume of a cube is 6,859 cm³. What is the length of its side?",
+  "old": "Side = ∛6,859 = 19 cm.",
+  "new": "Side = ∛6,859. Since 19 × 19 × 19 = 361 × 19 = 6,859, the side is 19 cm."
+ },
+ {
+  "question": "The volume of a cube is 5,832 cm³. What is the length of its side?",
+  "old": "Side = ∛5,832 = 18 cm.",
+  "new": "Side = ∛5,832. Since 18 × 18 × 18 = 324 × 18 = 5,832, the side is 18 cm."
+ },
+ {
+  "question": "What is the cube root of 216?",
+  "old": "6³ = 216, so ∛216 = 6.",
+  "new": "∛216 = 6, because 6 × 6 × 6 = 36 × 6 = 216."
+ },
+ {
+  "question": "What is the cube root of 512?",
+  "old": "8³ = 512, so ∛512 = 8.",
+  "new": "∛512 = 8, because 8 × 8 × 8 = 64 × 8 = 512."
+ },
+ {
+  "question": "What is the cube root of 729?",
+  "old": "9³ = 729, so ∛729 = 9.",
+  "new": "∛729 = 9, because 9 × 9 × 9 = 81 × 9 = 729."
+ },
+ {
+  "question": "Which is regarded as the earliest known calculating device?",
+  "old": "It uses beads on rods.",
+  "new": "The abacus, a frame with beads sliding on rods, is the earliest known calculating device. It was used in ancient Mesopotamia, China and Rome, and is still used to teach arithmetic."
+ },
+ {
+  "question": "Which device converts printed text or pictures into digital form?",
+  "old": "It is an input device.",
+  "new": "A scanner reads printed text, photos or drawings and turns them into a digital image the computer can store. It is an input device. With OCR software, scanned text can also be edited."
+ },
+ {
+  "question": "Which device is used to input sound into a computer?",
+  "old": "Speakers output sound.",
+  "new": "A microphone converts sound into an electrical signal that the computer records, so it is an input device. Speakers and headphones do the opposite and are output devices."
+ },
+ {
+  "question": "Compared with a hard disk drive, an SSD is:",
+  "old": "SSDs use flash memory.",
+  "new": "An SSD uses flash memory chips with no moving parts, so it reads and writes data much faster, starts the computer quicker, is quieter and survives knocks better than a hard disk. Hard disks are still cheaper per gigabyte."
+ },
+ {
+  "question": "Which of these is NOT secondary storage?",
+  "old": "RAM is primary memory.",
+  "new": "RAM is primary (main) memory: it is volatile and loses its contents when power is off. Hard disks, SSDs, USB drives and DVDs are secondary storage, which keeps data permanently."
+ },
+ {
+  "question": "Most memory cards used in phones and cameras are of which type?",
+  "old": "They use flash memory.",
+  "new": "Phones and cameras mostly use SD or microSD cards, which store data on flash memory. microSD is the smaller size used in phones."
+ },
+ {
+  "question": "Which type of file has the extension \".txt\"?",
+  "old": ".txt: Plain text file.",
+  "new": "A .txt file holds plain text only, with no fonts, colours or images. Notepad creates .txt files, and almost any program can open them."
+ },
+ {
+  "question": "Which file extension is used for: Plain text file?",
+  "old": ".txt: Plain text file.",
+  "new": "Plain text files use the .txt extension. They hold unformatted characters only, unlike .docx files from MS Word."
+ },
+ {
+  "question": "Starting Windows with only the basic drivers to fix problems is called:",
+  "old": "It helps troubleshoot.",
+  "new": "Safe Mode starts Windows with only the essential drivers and services. If a problem disappears in Safe Mode, a driver or program that normally loads is likely the cause, so it can be removed or fixed."
+ },
+ {
+  "question": "In OOP, one function or method behaving differently for different objects is called:",
+  "old": "It means \"many forms\".",
+  "new": "Polymorphism ('many forms') lets the same method name behave differently for different classes. For example, draw() draws a circle for a Circle object and a square for a Square object."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 19?",
+  "old": "19 in binary is 10011.",
+  "new": "19 = 16 + 2 + 1, so the 16s, 2s and 1s bits are 1: 10011."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 25?",
+  "old": "25 in binary is 11001.",
+  "new": "25 = 16 + 8 + 1, so the 16s, 8s and 1s bits are 1: 11001."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 31?",
+  "old": "31 in binary is 11111.",
+  "new": "31 = 16 + 8 + 4 + 2 + 1, so all five bits are 1: 11111, the largest 5-bit number."
+ },
+ {
+  "question": "In an ER diagram, a relationship is shown as a:",
+  "old": "It links two entities.",
+  "new": "In an entity-relationship (ER) diagram, entities are rectangles, attributes are ovals and relationships are diamonds joining the entities they relate, such as Student 'enrols in' Course."
+ },
+ {
+  "question": "Text drawn through the middle, like this, is called:",
+  "old": "It shows deleted text.",
+  "new": "Strikethrough draws a line through the middle of text. It is used to show text that has been deleted or completed, and is on the Home tab in MS Word."
+ },
+ {
+  "question": "Highlighting text in yellow, like a marker pen, is done with the:",
+  "old": "It is on the Home tab.",
+  "new": "The Text Highlight Colour button on the Home tab marks text with a coloured background, yellow by default, like a highlighter pen."
+ },
+ {
+  "question": "Keeping the top row visible while scrolling is done with:",
+  "old": "It is on the View tab.",
+  "new": "Freeze Panes, on the View tab, keeps chosen rows or columns, such as a heading row, visible while you scroll through the rest of the sheet."
+ },
+ {
+  "question": "Showing only rows that meet certain criteria is done using:",
+  "old": "It is on the Data tab.",
+  "new": "Filter, on the Data tab, adds drop-down arrows to the column headings so you can show only the rows that meet chosen criteria and hide the rest without deleting them."
+ },
+ {
+  "question": "Automatically colouring cells based on their values (for example, marks below 33 in red) is done with:",
+  "old": "It is on the Home tab.",
+  "new": "Conditional Formatting, on the Home tab, formats cells automatically according to rules, for example turning marks below 33 red. The formatting updates when the values change."
+ },
+ {
+  "question": "Restricting what can be entered in a cell, such as only numbers from 0 to 100, is done with:",
+  "old": "It is on the Data tab.",
+  "new": "Data Validation, on the Data tab, limits what can be typed into a cell, such as whole numbers from 0 to 100 or a choice from a list, and shows an error for anything else."
+ },
+ {
+  "question": "Which What-If Analysis tool finds the input value needed to reach a desired result?",
+  "old": "It is on the Data tab.",
+  "new": "Goal Seek works backwards: you choose the result you want in a formula cell, and it finds the input value needed to reach it. It is under Data → What-If Analysis."
+ },
+ {
+  "question": "A formula that refers back to its own cell, directly or indirectly, creates a:",
+  "old": "Excel shows a warning.",
+  "new": "A circular reference is a formula that depends on its own cell, for example =A1+1 typed in A1. Excel warns about it because the calculation can never settle on an answer."
+ },
+ {
+  "question": "Testing individual functions or parts of a program separately is called:",
+  "old": "It catches bugs early.",
+  "new": "Unit testing checks the smallest parts of a program, such as individual functions, on their own. Finding bugs at this stage is cheaper than finding them after the parts are combined."
+ },
+ {
+  "question": "A stack data structure works on the principle:",
+  "old": "Like a pile of plates.",
+  "new": "A stack is Last In, First Out (LIFO): the last item pushed on is the first popped off, like a pile of plates. A queue is the opposite, First In, First Out."
+ },
+ {
+  "question": "Convert the decimal number 42 into binary.",
+  "old": "42 = 101010 in binary.",
+  "new": "42 = 32 + 8 + 2, so the 32s, 8s and 2s bits are 1: 101010."
+ },
+ {
+  "question": "The output of an AND gate with inputs 1 and 0 is:",
+  "old": "Both inputs must be 1.",
+  "new": "An AND gate outputs 1 only when all its inputs are 1. With inputs 1 and 0, one input is 0, so the output is 0."
+ },
+ {
+  "question": "WPA2 and WPA3 are:",
+  "old": "WPA3 is the newer one.",
+  "new": "WPA2 and WPA3 (Wi-Fi Protected Access) are security standards that encrypt traffic on a Wi-Fi network and control who can join. WPA3 is the newer and stronger one."
+ },
+ {
+  "question": "There are 16 points in a plane, no three of which are in a straight line. How many straight lines can be formed by joining them?",
+  "old": "Lines = C(16, 2) = 120.",
+  "new": "Each line is fixed by choosing 2 of the 16 points, so there are C(16, 2) = 16 × 15 ÷ 2 = 120 lines."
+ },
+ {
+  "question": "Connecting or removing a device while the computer is running is called:",
+  "old": "USB devices support it.",
+  "new": "Hot swapping means connecting or removing a device without switching the computer off. USB drives, mice and keyboards support it."
+ },
+ {
+  "question": "Running a processor faster than its rated speed is called:",
+  "old": "It produces extra heat.",
+  "new": "Overclocking runs a processor (or graphics card) above its rated clock speed for more performance. It produces extra heat, needs better cooling and can make the system unstable."
+ },
+ {
+  "question": "The smallest unit of data in a computer is a:",
+  "old": "A bit is either 0 or 1.",
+  "new": "A bit (binary digit) is the smallest unit of data and holds a single 0 or 1. Eight bits make one byte."
+ },
+ {
+  "question": "Main memory is also called:",
+  "old": "RAM is the main memory.",
+  "new": "Main memory is also called primary memory. RAM is the main example: the CPU uses it directly for running programs and data, but it is volatile."
+ },
+ {
+  "question": "Which technology do most modern SSDs use?",
+  "old": "It has no moving parts.",
+  "new": "Most SSDs store data in NAND flash memory chips. Flash memory is non-volatile, so data stays without power, and there are no moving parts."
+ },
+ {
+  "question": "Windows 11 was released in:",
+  "old": "It followed Windows 10.",
+  "new": "Microsoft released Windows 11 in October 2021 as the successor to Windows 10, with a redesigned Start menu and centred taskbar."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 37?",
+  "old": "37 in binary is 100101.",
+  "new": "37 = 32 + 4 + 1, so the 32s, 4s and 1s bits are 1: 100101."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 45?",
+  "old": "45 in binary is 101101.",
+  "new": "45 = 32 + 8 + 4 + 1, so the 32s, 8s, 4s and 1s bits are 1: 101101."
+ },
+ {
+  "question": "What is the decimal value of the binary number 110?",
+  "old": "110 in binary equals 6.",
+  "new": "110 in binary = 4 + 2 + 0 = 6."
+ },
+ {
+  "question": "The ASCII code of the lowercase letter \"a\" is:",
+  "old": "It is 32 more than \"A\".",
+  "new": "Lowercase 'a' is 97 in ASCII, exactly 32 more than capital 'A' (65). The same gap applies to every letter, so 'b' is 98 and 'B' is 66."
+ },
+ {
+  "question": "De Morgan's theorem states that (A + B)' equals:",
+  "old": "And (A · B)' = A' + B'.",
+  "new": "De Morgan's first theorem: NOT (A OR B) = (NOT A) AND (NOT B), written (A + B)' = A' · B'. The second is (A · B)' = A' + B'."
+ },
+ {
+  "question": "The IP address 127.0.0.1 refers to:",
+  "old": "It is called localhost.",
+  "new": "127.0.0.1 is the loopback address, also called localhost: it always refers to the computer you are using. It is used to test network programs without a real network."
+ },
+ {
+  "question": "Radio and TV broadcasting, where data flows in only one direction, is:",
+  "old": "Listeners cannot reply.",
+  "new": "In simplex communication data flows in one direction only, as with radio and TV broadcasts, where listeners cannot send anything back."
+ },
+ {
+  "question": "What does \"OTP\" stand for?",
+  "old": "OTP: One-Time Password.",
+  "new": "OTP stands for One-Time Password: a code, usually sent by SMS or an app, that works for a single login or transaction. It adds a second layer of security."
+ },
+ {
+  "question": "Which abbreviation stands for \"One-Time Password\"?",
+  "old": "OTP: One-Time Password.",
+  "new": "OTP is the abbreviation for One-Time Password, a code valid for only one login or transaction, used by banks and apps."
+ },
+ {
+  "question": "Which button shows or hides paragraph marks (¶) and other hidden formatting symbols?",
+  "old": "Press Ctrl + Shift + 8.",
+  "new": "The Show/Hide ¶ button on the Home tab (Ctrl + Shift + 8) displays hidden symbols such as paragraph marks, spaces and tabs, which helps fix formatting problems."
+ },
+ {
+  "question": "The view that shows how a document will look when printed is:",
+  "old": "It is the default view.",
+  "new": "Print Layout view shows the document as it will look on paper, with margins, headers and page breaks. It is MS Word's default view."
+ },
+ {
+  "question": "To make several selected lines into a list with dots in front, use:",
+  "old": "Numbering uses 1, 2, 3.",
+  "new": "The Bullets button on the Home tab puts a dot or other symbol before each selected line. Numbering puts 1, 2, 3 instead."
+ },
+ {
+  "question": "How many columns does a worksheet have in Excel 2007 and later?",
+  "old": "The last column is XFD.",
+  "new": "Since Excel 2007 a worksheet has 16,384 columns (A to XFD) and 1,048,576 rows. Older versions had 256 columns and 65,536 rows."
+ },
+ {
+  "question": "Convert the decimal number 77 into binary.",
+  "old": "77 = 1001101 in binary.",
+  "new": "77 = 64 + 8 + 4 + 1, so the 64s, 8s, 4s and 1s bits are 1: 1001101."
+ },
+ {
+  "question": "Convert the binary number 100000 into decimal.",
+  "old": "100000 = 32 in decimal.",
+  "new": "100000 has a 1 only in the 32s place, so it equals 32 (2⁵)."
+ },
+ {
+  "question": "Convert the binary number 111111 into decimal.",
+  "old": "111111 = 63 in decimal.",
+  "new": "111111 = 32 + 16 + 8 + 4 + 2 + 1 = 63, which is 2⁶ − 1."
+ },
+ {
+  "question": "A saved set of SQL statements stored in the database and run by name is a:",
+  "old": "It can take parameters.",
+  "new": "A stored procedure is a named set of SQL statements saved in the database. It can be run by name, can take parameters, and saves sending the same SQL repeatedly."
+ },
+ {
+  "question": "What is the area of a triangle with base 10 cm and height 8 cm?",
+  "old": "Area = ½ × 10 × 8 = 40.",
+  "new": "Area of a triangle = ½ × base × height = ½ × 10 × 8 = 40 cm²."
+ },
+ {
+  "question": "What is 0.125 written as a fraction in lowest terms?",
+  "old": "0.125 = 125/1000 = 1/8.",
+  "new": "0.125 = 125/1,000. Dividing top and bottom by 125 gives 1/8."
+ },
+ {
+  "question": "How many function keys (F1, F2 …) are on a standard keyboard?",
+  "old": "They are on the top row.",
+  "new": "A standard keyboard has 12 function keys, F1 to F12, along the top row. Their jobs vary by program, for example F1 for Help and F5 to refresh."
+ },
+ {
+  "question": "The first popular operating system for IBM PCs, which used text commands, was:",
+  "old": "It was released in 1981.",
+  "new": "MS-DOS (Microsoft Disk Operating System), released in 1981 for the IBM PC, was controlled by typed commands such as DIR and COPY. Windows began as a graphical program running on top of it."
+ },
+ {
+  "question": "Which of these is an example of a Video calling app?",
+  "old": "Video calling app: Zoom.",
+  "new": "Zoom is a video calling and online meeting app. Other examples are Google Meet, Microsoft Teams and Skype."
+ },
+ {
+  "question": "What type of software is Zoom?",
+  "old": "Video calling app: Zoom.",
+  "new": "Zoom is video calling software, used for online meetings, classes and webinars."
+ },
+ {
+  "question": "A diagram showing the steps of an algorithm using symbols is a:",
+  "old": "It uses standard shapes.",
+  "new": "A flowchart shows the steps of an algorithm with standard symbols: ovals for start and end, rectangles for processes, parallelograms for input and output, and diamonds for decisions, joined by arrows."
+ },
+ {
+  "question": "An algorithm written in plain, structured English rather than real code is called:",
+  "old": "It helps plan a program.",
+  "new": "Pseudocode describes an algorithm in structured plain English, without the exact syntax of any programming language. It is used to plan a program before writing real code."
+ },
+ {
+  "question": "An error caused by breaking the grammar rules of a programming language is a:",
+  "old": "The compiler reports it.",
+  "new": "A syntax error breaks the grammar rules of the language, such as a missing semicolon or bracket. The compiler or interpreter reports it, and the program cannot run until it is fixed."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 64?",
+  "old": "64 in binary is 1000000.",
+  "new": "64 = 2⁶, so it is a 1 followed by six 0s: 1000000."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1001?",
+  "old": "1001 in binary equals 9.",
+  "new": "1001 in binary = 8 + 0 + 0 + 1 = 9."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 26?",
+  "old": "26 in hexadecimal is 1A.",
+  "new": "26 = 1 × 16 + 10. The digit 10 is written A in hexadecimal, so 26 is 1A."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 47?",
+  "old": "47 in hexadecimal is 2F.",
+  "new": "47 = 2 × 16 + 15. 15 is F in hexadecimal, so 47 is 2F."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 75?",
+  "old": "75 in hexadecimal is 4B.",
+  "new": "75 = 4 × 16 + 11. 11 is B in hexadecimal, so 75 is 4B."
+ },
+ {
+  "question": "Boolean algebra, the basis of digital logic, was developed by:",
+  "old": "He published it in 1854.",
+  "new": "George Boole, an English mathematician, developed Boolean algebra, published in 1854 in 'The Laws of Thought'. Its true/false logic is the basis of digital circuits and computer programming."
+ },
+ {
+  "question": "The hexadecimal digit \"F\" represents the decimal value:",
+  "old": "A = 10, B = 11 … F = 15.",
+  "new": "Hexadecimal digits run 0 to 9 and then A to F for 10 to 15. So F = 15, the largest hex digit."
+ },
+ {
+  "question": "What does \"IoT\" stand for?",
+  "old": "IoT: Internet of Things.",
+  "new": "IoT stands for Internet of Things: everyday devices such as smart meters, cameras, watches and appliances connected to the internet so they can send data and be controlled remotely."
+ },
+ {
+  "question": "Which abbreviation stands for \"Internet of Things\"?",
+  "old": "IoT: Internet of Things.",
+  "new": "IoT is the abbreviation for Internet of Things, the network of everyday objects connected to the internet."
+ },
+ {
+  "question": "What does the HTML tag <p> do?",
+  "old": "<p>: Starts a paragraph.",
+  "new": "The <p> tag marks a paragraph in HTML. Browsers add space before and after each paragraph, and the text goes between <p> and </p>."
+ },
+ {
+  "question": "Which HTML tag is described as: Starts a paragraph?",
+  "old": "<p>: Starts a paragraph.",
+  "new": "<p> is the HTML paragraph tag. Text between <p> and </p> is displayed as one paragraph."
+ },
+ {
+  "question": "Small pieces of data that websites store in your browser to remember you are called:",
+  "old": "They keep you logged in.",
+  "new": "Cookies are small text files a website stores in your browser. They remember things like your login, language or shopping cart. Some third-party cookies also track browsing for adverts."
+ },
+ {
+  "question": "A request to retrieve or change data in a database is called a:",
+  "old": "SQL is a query language.",
+  "new": "A query asks a database to find, add, change or delete data, for example SELECT name FROM students WHERE marks > 80. SQL (Structured Query Language) is used to write queries."
+ },
+ {
+  "question": "Which feature suggests words with similar meanings?",
+  "old": "It is on the Review tab.",
+  "new": "The Thesaurus, on the Review tab (Shift + F7 in Word), suggests synonyms for the selected word, and sometimes antonyms."
+ },
+ {
+  "question": "Decorative styled text that can be stretched and coloured, from the Insert tab, is called:",
+  "old": "SmartArt makes diagrams.",
+  "new": "WordArt, on the Insert tab, creates decorative text with shadows, outlines and colours that can be resized and stretched. SmartArt, by contrast, makes diagrams."
+ },
+ {
+  "question": "Ready-made diagrams such as cycles, hierarchies and processes are created with:",
+  "old": "It is on the Insert tab.",
+  "new": "SmartArt, on the Insert tab, provides ready-made diagrams such as processes, cycles, hierarchies and lists. You type the text and it arranges the shapes."
+ },
+ {
+  "question": "Splitting text into two newspaper-style vertical sections is done with:",
+  "old": "It is on the Layout tab.",
+  "new": "Columns, on the Layout tab, splits text into two or more vertical sections side by side, as in a newspaper or newsletter."
+ },
+ {
+  "question": "A box that can hold text and be placed anywhere on the page is a:",
+  "old": "It is on the Insert tab.",
+  "new": "A text box, from the Insert tab, is a container for text that can be moved and placed anywhere on the page, for example for a sidebar or a caption."
+ },
+ {
+  "question": "A cell reference such as A$1 or $A1 is called:",
+  "old": "Only one part is locked.",
+  "new": "A mixed reference locks only the row or only the column. In A$1 the row stays fixed when the formula is copied; in $A1 the column stays fixed. $A$1 is absolute and A1 is relative."
+ },
+ {
+  "question": "A tool that summarises large data by dragging fields into rows, columns and values is a:",
+  "old": "It is on the Insert tab.",
+  "new": "A PivotTable, on the Insert tab, summarises large data by dragging fields into Rows, Columns and Values, for example total sales by region and month, without writing formulas."
+ },
+ {
+  "question": "Preventing others from changing cells in a worksheet is done with:",
+  "old": "It is on the Review tab.",
+  "new": "Protect Sheet, on the Review tab, stops others from changing locked cells, optionally with a password. Cells can be unlocked first so that only some of them stay editable."
+ },
+ {
+  "question": "The default slide size (aspect ratio) in modern PowerPoint is:",
+  "old": "Older versions used 4:3.",
+  "new": "Modern PowerPoint uses 16:9 widescreen slides by default, matching most screens and projectors. Versions up to 2010 used 4:3."
+ },
+ {
+  "question": "The compact disc (CD) was developed jointly by:",
+  "old": "It was launched in 1982.",
+  "new": "Sony and Philips developed the compact disc together, and CDs went on sale in 1982, first for music and later as CD-ROMs for computer data."
+ },
+ {
+  "question": "In the speed \"100 Mbps\", the lowercase \"b\" stands for:",
+  "old": "Capital \"B\" means bytes.",
+  "new": "A lowercase 'b' means bits and a capital 'B' means bytes. 100 Mbps is 100 megabits per second, about 12.5 megabytes per second, since 1 byte = 8 bits."
+ },
+ {
+  "question": "In many programming languages, the % operator gives the:",
+  "old": "For example, 10 % 3 = 1.",
+  "new": "The % (modulus) operator gives the remainder after division. For example, 10 % 3 = 1 because 10 = 3 × 3 + 1. It is often used to test whether a number is even (n % 2 == 0)."
+ },
+ {
+  "question": "A half adder circuit produces two outputs, called:",
+  "old": "It adds two single bits.",
+  "new": "A half adder adds two single bits and gives two outputs: the Sum (an XOR of the inputs) and the Carry (an AND of the inputs). A full adder also takes a carry-in."
+ },
+ {
+  "question": "The output of an OR gate with inputs 1 and 0 is:",
+  "old": "At least one input is 1.",
+  "new": "An OR gate outputs 1 when at least one input is 1. With inputs 1 and 0, the output is 1."
+ },
+ {
+  "question": "Which device is needed to connect a home network to the internet and share one connection among devices?",
+  "old": "It often includes Wi-Fi.",
+  "new": "A router connects the home network to the internet through the ISP and shares that one connection among all devices. Most home routers also provide Wi-Fi."
+ },
+ {
+  "question": "In most web browsers, F11 switches to:",
+  "old": "Press F11 again to exit.",
+  "new": "In most web browsers F11 switches full-screen mode on, hiding the toolbars and taskbar. Pressing F11 again exits it."
+ },
+ {
+  "question": "What is the average of the first 10 natural numbers?",
+  "old": "Sum = 55; 55 ÷ 10 = 5.5.",
+  "new": "The first 10 natural numbers are 1 to 10. Their sum is 10 × 11 ÷ 2 = 55, so the average is 55 ÷ 10 = 5.5, the same as (1 + 10) ÷ 2."
+ },
+ {
+  "question": "There are 8 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(8, 3) = 56.",
+  "new": "A triangle needs 3 points, and with no three in a line every choice of 3 points forms a triangle. C(8, 3) = 8 × 7 × 6 ÷ 6 = 56."
+ },
+ {
+  "question": "There are 7 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(7, 3) = 35.",
+  "new": "Each triangle is a choice of 3 of the 7 points: C(7, 3) = 7 × 6 × 5 ÷ 6 = 35."
+ },
+ {
+  "question": "Which type of file has the extension \".exe\"?",
+  "old": ".exe: Executable program.",
+  "new": "A .exe file is an executable program in Windows: double-clicking it runs the program. Executable files from unknown sources can contain viruses."
+ },
+ {
+  "question": "Which file extension is used for: Executable program?",
+  "old": ".exe: Executable program.",
+  "new": "Executable programs in Windows use the .exe extension, as do most installers."
+ },
+ {
+  "question": "Which type of file has the extension \".zip\"?",
+  "old": ".zip: Compressed archive.",
+  "new": "A .zip file is a compressed archive: it packs one or more files into a single, usually smaller file for storage or sending. Windows can open it without extra software."
+ },
+ {
+  "question": "Which file extension is used for: Compressed archive?",
+  "old": ".zip: Compressed archive.",
+  "new": "Compressed archives commonly use the .zip extension. Others include .rar and .7z."
+ },
+ {
+  "question": "Files deleted with Shift + Delete in Windows:",
+  "old": "Be careful when using it.",
+  "new": "Shift + Delete removes files permanently: they skip the Recycle Bin, so they cannot simply be restored from there. Normal Delete sends files to the Recycle Bin first."
+ },
+ {
+  "question": "In a flowchart, a decision (yes/no) is shown by a:",
+  "old": "It has two or more exits.",
+  "new": "A diamond is the decision symbol in a flowchart. It holds a yes/no question and has a separate exit for each answer."
+ },
+ {
+  "question": "An error such as dividing by zero that happens while the program is running is a:",
+  "old": "It may crash the program.",
+  "new": "A runtime error happens while the program is running, even though the code compiled, for example dividing by zero or opening a missing file. It can crash the program unless it is handled."
+ },
+ {
+  "question": "A data type that can only be true or false is called:",
+  "old": "Named after George Boole.",
+  "new": "A Boolean data type holds only two values, true or false. It is named after George Boole and is used for conditions and flags."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 100?",
+  "old": "100 in binary is 1100100.",
+  "new": "100 = 64 + 32 + 4, so the 64s, 32s and 4s bits are 1: 1100100."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 127?",
+  "old": "127 in binary is 1111111.",
+  "new": "127 = 64 + 32 + 16 + 8 + 4 + 2 + 1, so all seven bits are 1: 1111111 (2⁷ − 1)."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1101?",
+  "old": "1101 in binary equals 13.",
+  "new": "1101 in binary = 8 + 4 + 0 + 1 = 13."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 171?",
+  "old": "171 in hexadecimal is AB.",
+  "new": "171 = 10 × 16 + 11. 10 is A and 11 is B in hexadecimal, so 171 is AB."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 255?",
+  "old": "255 in hexadecimal is FF.",
+  "new": "255 = 15 × 16 + 15, and 15 is F, so 255 is FF, the largest two-digit hex number and the maximum value of one byte."
+ },
+ {
+  "question": "The ASCII code of the digit \"0\" is:",
+  "old": "The digits 0–9 are 48–57.",
+  "new": "In ASCII the digits '0' to '9' have codes 48 to 57, so '0' is 48. The character '0' is different from the number zero, whose code is 0."
+ },
+ {
+  "question": "What does the HTML tag <a> do?",
+  "old": "<a>: Creates a hyperlink.",
+  "new": "The <a> (anchor) tag creates a hyperlink. Its href attribute holds the address, for example <a href=\"https://example.com\">Visit</a>."
+ },
+ {
+  "question": "Which HTML tag is described as: Creates a hyperlink?",
+  "old": "<a>: Creates a hyperlink.",
+  "new": "<a> is the anchor tag, used to create hyperlinks to other pages or files."
+ },
+ {
+  "question": "What does the HTML tag <img> do?",
+  "old": "<img>: Displays an image.",
+  "new": "The <img> tag displays an image. The src attribute gives the file and the alt attribute gives a text description. It has no closing tag."
+ },
+ {
+  "question": "Which HTML tag is described as: Displays an image?",
+  "old": "<img>: Displays an image.",
+  "new": "<img> is the HTML image tag. It needs a src attribute for the file and should have an alt attribute describing the picture."
+ },
+ {
+  "question": "What does the HTML tag <table> do?",
+  "old": "<table>: Creates a table.",
+  "new": "The <table> tag creates a table in HTML. Rows go inside <tr>, header cells inside <th> and ordinary cells inside <td>."
+ },
+ {
+  "question": "Which HTML tag is described as: Creates a table?",
+  "old": "<table>: Creates a table.",
+  "new": "<table> is the HTML tag for a table. It contains <tr> rows, which contain <th> or <td> cells."
+ },
+ {
+  "question": "Google, Bing and DuckDuckGo are examples of:",
+  "old": "They help find web pages.",
+  "new": "Google, Bing and DuckDuckGo are search engines: they index pages across the web and show the most relevant ones for the words you type."
+ },
+ {
+  "question": "Converting data into a secret code so only authorised people can read it is called:",
+  "old": "Decryption turns it back.",
+  "new": "Encryption scrambles data into ciphertext with a key so only people with the right key can read it. Decryption turns it back into readable plaintext. HTTPS and WhatsApp messages use encryption."
+ },
+ {
+  "question": "YouTube is owned by:",
+  "old": "Google bought it in 2006.",
+  "new": "YouTube, founded in 2005, was bought by Google in 2006 for about US$1.65 billion. It is now part of Alphabet, Google's parent company."
+ },
+ {
+  "question": "Downloading means:",
+  "old": "Uploading is the reverse.",
+  "new": "Downloading copies data, such as a file, video or app, from the internet or a server onto your own device. Uploading is the reverse: sending data from your device to the internet."
+ },
+ {
+  "question": "Students and courses, where a student takes many courses and a course has many students, is a:",
+  "old": "It needs a linking table.",
+  "new": "When each student takes many courses and each course has many students, the relationship is many-to-many. Relational databases represent it with a linking table, such as Enrolments, holding student and course IDs."
+ },
+ {
+  "question": "An index on a database column is used mainly to:",
+  "old": "Like the index of a book.",
+  "new": "An index lets the database find rows quickly without scanning the whole table, much like a book's index points to page numbers. It speeds up searches but takes extra space and slows inserts a little."
+ },
+ {
+  "question": "The default file extension for documents in MS Word 2007 and later is:",
+  "old": "Older versions used .doc.",
+  "new": "Since Word 2007, documents are saved as .docx by default, an XML-based format that produces smaller files. Word 2003 and earlier used .doc."
+ },
+ {
+  "question": "In MS Word, the \"Read Mode\" view is designed for:",
+  "old": "Editing tools are hidden.",
+  "new": "Read Mode in MS Word shows the document in columns that fit the screen, with editing tools hidden, so it is comfortable to read on screen."
+ },
+ {
+  "question": "The shortcut for AutoSum in Excel is:",
+  "old": "It inserts a SUM formula.",
+  "new": "Alt + = (AutoSum) inserts a SUM formula that adds up the numbers in the cells above or to the left of the selected cell."
+ },
+ {
+  "question": "To add audio or video to a slide, use the:",
+  "old": "Look for the Media group.",
+  "new": "On the Insert tab, the Media group has Video and Audio buttons for adding sound or video files to a slide."
+ },
+ {
+  "question": "Holding Shift and pressing an arrow key in a document:",
+  "old": "It extends the selection.",
+  "new": "Holding Shift while pressing an arrow key extends the selection one character or line at a time in that direction. Shift + Ctrl + arrow selects a whole word at a time."
+ },
+ {
+  "question": "Presenting someone else's work found online as your own is called:",
+  "old": "Always cite your sources.",
+  "new": "Plagiarism is presenting someone else's words, ideas or work as your own without credit. Citing sources and using quotation marks avoids it."
+ },
+ {
+  "question": "Full HD resolution has an aspect ratio of:",
+  "old": "It is 1920 × 1080 pixels.",
+  "new": "Full HD is 1920 × 1080 pixels. 1920 ÷ 1080 = 16 ÷ 9, so the aspect ratio is 16:9, the standard widescreen shape."
+ },
+ {
+  "question": "Which unit comes after the exabyte?",
+  "old": "The yottabyte follows it.",
+  "new": "Storage units go kilobyte, megabyte, gigabyte, terabyte, petabyte, exabyte, zettabyte, yottabyte. Each is 1,000 (or 1,024) times the one before, so the zettabyte follows the exabyte."
+ },
+ {
+  "question": "The legal agreement you accept when installing software is called the:",
+  "old": "It sets the terms of use.",
+  "new": "The EULA (End-User Licence Agreement) is the legal contract you accept when installing software. It sets how the software may be used, for example on how many computers."
+ },
+ {
+  "question": "Convert the decimal number 150 into binary.",
+  "old": "150 = 10010110 in binary.",
+  "new": "150 = 128 + 16 + 4 + 2, so the 128s, 16s, 4s and 2s bits are 1: 10010110."
+ },
+ {
+  "question": "Convert the binary number 1100100 into decimal.",
+  "old": "1100100 = 100 in decimal.",
+  "new": "1100100 = 64 + 32 + 4 = 100."
+ },
+ {
+  "question": "What is the decimal value of the octal number 17?",
+  "old": "Octal 17 = 15 in decimal.",
+  "new": "Octal is base 8, so 17 means 1 × 8 + 7 = 15 in decimal."
+ },
+ {
+  "question": "What is the decimal value of the octal number 25?",
+  "old": "Octal 25 = 21 in decimal.",
+  "new": "Octal 25 = 2 × 8 + 5 = 16 + 5 = 21 in decimal."
+ },
+ {
+  "question": "Pressing the Windows key on its own:",
+  "old": "Ctrl + Esc does the same.",
+  "new": "Pressing the Windows key on its own opens the Start menu. Ctrl + Esc does the same, and Windows + another key gives shortcuts such as Windows + E for File Explorer."
+ },
+ {
+  "question": "What is the fourth proportional to 3, 6 and 9?",
+  "old": "3 : 6 = 9 : x, so x = 18.",
+  "new": "The fourth proportional x satisfies 3 : 6 = 9 : x. So 3x = 6 × 9 = 54 and x = 18."
+ },
+ {
+  "question": "The \"brain\" of the computer is the:",
+  "old": "It processes instructions.",
+  "new": "The CPU (Central Processing Unit) is called the brain of the computer because it carries out instructions and calculations and controls the other parts."
+ },
+ {
+  "question": "Which device is used to mark MCQ answer sheets in tests such as NTS?",
+  "old": "It detects filled bubbles.",
+  "new": "An OMR (Optical Mark Reader) shines light on an answer sheet and detects which bubbles have been filled in, so MCQ tests such as NTS can be marked quickly and accurately."
+ },
+ {
+  "question": "Screen resolution such as 1920 × 1080 refers to the number of:",
+  "old": "It is also called Full HD.",
+  "new": "Resolution is the number of pixels across and down the screen. 1920 × 1080 means 1,920 pixels wide and 1,080 high, about 2 million pixels, known as Full HD."
+ },
+ {
+  "question": "The part of a laptop that replaces a mouse is the:",
+  "old": "It senses finger movement.",
+  "new": "A laptop's touchpad (trackpad) senses finger movements and taps, moving the pointer and clicking in place of a mouse."
+ },
+ {
+  "question": "Data stored in RAM is lost when the computer is switched off because RAM is:",
+  "old": "Save your work to storage.",
+  "new": "RAM is volatile memory: it needs power to hold data, so everything in it is lost when the computer is switched off. Work must be saved to storage such as an SSD to keep it."
+ },
+ {
+  "question": "The part of an operating system that takes user commands and passes them to the kernel is the:",
+  "old": "Command Prompt is a shell.",
+  "new": "The shell is the part of the operating system that takes commands from the user and passes them to the kernel, the core that controls the hardware. Command Prompt, PowerShell and Bash are shells."
+ },
+ {
+  "question": "Starting a computer that was completely switched off is called a:",
+  "old": "Restarting is a warm boot.",
+  "new": "A cold boot starts a computer that was completely off, by pressing the power button. A warm boot restarts a computer that is already on, without cutting the power."
+ },
+ {
+  "question": "The bar at the bottom of the Windows screen showing open programs is the:",
+  "old": "The Start button is on it.",
+  "new": "The taskbar runs along the bottom of the Windows screen. It holds the Start button, buttons for open and pinned programs, and the notification area with the clock."
+ },
+ {
+  "question": "Software used to do a specific user task, such as writing letters, is called:",
+  "old": "MS Word is an application.",
+  "new": "Application software performs specific tasks for the user, such as writing documents (MS Word), calculations (Excel) or browsing (Chrome). System software, like the operating system, runs the computer itself."
+ },
+ {
+  "question": "What is the binary equivalent of the decimal number 200?",
+  "old": "200 in binary is 11001000.",
+  "new": "200 = 128 + 64 + 8, so the 128s, 64s and 8s bits are 1: 11001000."
+ },
+ {
+  "question": "What is the decimal value of the binary number 10101?",
+  "old": "10101 in binary equals 21.",
+  "new": "10101 in binary = 16 + 0 + 4 + 0 + 1 = 21."
+ },
+ {
+  "question": "What is the decimal value of the binary number 11011?",
+  "old": "11011 in binary equals 27.",
+  "new": "11011 in binary = 16 + 8 + 0 + 2 + 1 = 27."
+ },
+ {
+  "question": "What is the hexadecimal equivalent of the decimal number 300?",
+  "old": "300 in hexadecimal is 12C.",
+  "new": "300 ÷ 16 = 18 remainder 12 (C), and 18 ÷ 16 = 1 remainder 2. Reading the remainders upward gives 12C. Check: 1 × 256 + 2 × 16 + 12 = 300."
+ },
+ {
+  "question": "A truth table for a circuit with 3 inputs has how many rows?",
+  "old": "There are 2³ combinations.",
+  "new": "Each input can be 0 or 1, so 3 inputs give 2 × 2 × 2 = 2³ = 8 combinations, and the truth table has one row for each."
+ },
+ {
+  "question": "What does \"POP\" stand for?",
+  "old": "POP: Post Office Protocol.",
+  "new": "POP stands for Post Office Protocol. POP3, its current version, downloads email from a mail server to one device."
+ },
+ {
+  "question": "Which abbreviation stands for \"Post Office Protocol\"?",
+  "old": "POP: Post Office Protocol.",
+  "new": "POP is the abbreviation for Post Office Protocol, used to download email. POP3 uses port 110."
+ },
+ {
+  "question": "What does \"SSL\" stand for?",
+  "old": "SSL: Secure Sockets Layer.",
+  "new": "SSL stands for Secure Sockets Layer, a protocol for encrypting data between a browser and a website. It has been replaced by the stronger TLS, though 'SSL certificate' is still common."
+ },
+ {
+  "question": "Which abbreviation stands for \"Secure Sockets Layer\"?",
+  "old": "SSL: Secure Sockets Layer.",
+  "new": "SSL is the abbreviation for Secure Sockets Layer, the encryption protocol behind early HTTPS, now succeeded by TLS."
+ },
+ {
+  "question": "In a relational database, a row is also called a:",
+  "old": "Each row holds one record.",
+  "new": "In a relational database a row is called a tuple or record: one complete entry, such as one student's details. A column is an attribute or field."
+ },
+ {
+  "question": "MySQL, Oracle, PostgreSQL and Microsoft SQL Server are examples of:",
+  "old": "They store data in tables.",
+  "new": "MySQL, Oracle, PostgreSQL and SQL Server are relational database management systems (RDBMS). They store data in related tables and use SQL for queries."
+ },
+ {
+  "question": "A field with no value entered is said to contain:",
+  "old": "NULL is not the same as 0.",
+  "new": "NULL means no value has been entered or the value is unknown. It is not the same as 0 or an empty text string, and is tested with IS NULL rather than = NULL."
+ },
+ {
+  "question": "Which feature creates personalised letters for many people from one document and a list of names?",
+  "old": "It is on the Mailings tab.",
+  "new": "Mail Merge, on the Mailings tab, combines one main document with a list of names and addresses to produce a personalised letter, envelope or label for each person."
+ },
+ {
+  "question": "How many rows does a worksheet have in Excel 2007 and later?",
+  "old": "Older versions had 65,536.",
+  "new": "Since Excel 2007 a worksheet has 1,048,576 rows (2²⁰) and 16,384 columns. Excel 2003 had 65,536 rows."
+ },
+ {
+  "question": "The address of the cell in column C and row 5 is:",
+  "old": "Column letter comes first.",
+  "new": "A cell address is the column letter followed by the row number, so column C, row 5 is C5."
+ },
+ {
+  "question": "Which operator is used for exponents (powers) in Excel formulas?",
+  "old": "For example, =2^3 gives 8.",
+  "new": "The caret ^ raises a number to a power in Excel formulas. =2^3 gives 2 × 2 × 2 = 8. The POWER function does the same: =POWER(2,3)."
+ },
+ {
+  "question": "Which chart type is best for showing parts of a whole, such as a budget breakdown?",
+  "old": "All slices add up to 100%.",
+  "new": "A pie chart shows how parts make up a whole: each slice is a share of the total, and the slices add up to 100%, as in a budget breakdown."
+ },
+ {
+  "question": "Which 1984 computer made the graphical user interface popular with ordinary users?",
+  "old": "It used a mouse and icons.",
+  "new": "The Apple Macintosh (1984) brought the graphical user interface, with windows, icons and a mouse, to ordinary users at an affordable price."
+ },
+ {
+  "question": "Illegally copying or distributing software is called:",
+  "old": "It violates copyright law.",
+  "new": "Software piracy is copying, distributing or using software without a valid licence. It breaks copyright law and pirated copies often carry malware."
+ },
+ {
+  "question": "A named value in a program that cannot change while it runs is a:",
+  "old": "For example, PI = 3.14159.",
+  "new": "A constant is a named value that cannot change while the program runs, such as PI = 3.14159. A variable's value can change."
+ },
+ {
+  "question": "A LEFT JOIN returns:",
+  "old": "Missing matches show NULL.",
+  "new": "A LEFT JOIN returns every row from the left table and the matching rows from the right table. Where there is no match, the right table's columns are NULL. An INNER JOIN returns only matching rows."
+ },
+ {
+  "question": "What is 1/2 + 1/3 + 1/6?",
+  "old": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
+  "new": "Use the common denominator 6: 1/2 = 3/6, 1/3 = 2/6 and 1/6 = 1/6. Adding gives 6/6 = 1."
+ },
+ {
+  "question": "What is 25% of 80?",
+  "old": "25% = 1/4, and 80 ÷ 4 = 20.",
+  "new": "25% is one quarter, so 25% of 80 = 80 ÷ 4 = 20."
+ },
+ {
+  "question": "If 10% of a number is 3, what is the number?",
+  "old": "Number = 3 × 100 ÷ 10 = 30.",
+  "new": "If 10% is 3, then 100% is 10 times as much: 3 × 10 = 30."
+ },
+ {
+  "question": "How many small cubes of side 4 cm can be cut from a cube of side 8 cm?",
+  "old": "Number = (8 ÷ 4)³ = 2³ = 8.",
+  "new": "Along each edge, 8 ÷ 4 = 2 small cubes fit. In three dimensions that is 2 × 2 × 2 = 8 cubes. Equivalently, the volumes are 512 cm³ and 64 cm³, and 512 ÷ 64 = 8."
+ },
+ {
+  "question": "What is the volume of a cube with side 7 cm?",
+  "old": "Volume = a³ = 7³ = 343 cm³.",
+  "new": "Volume of a cube = side³ = 7 × 7 × 7 = 343 cm³."
+ },
+ {
+  "question": "How many small cubes of side 3 cm can be cut from a cube of side 6 cm?",
+  "old": "Number = (6 ÷ 3)³ = 2³ = 8.",
+  "new": "6 ÷ 3 = 2 cubes fit along each edge, so 2³ = 8 small cubes. Check by volume: 216 ÷ 27 = 8."
+ },
+ {
+  "question": "There are 13 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(13, 3) = 286.",
+  "new": "Any 3 of the points form a triangle, since no three are in a line. C(13, 3) = 13 × 12 × 11 ÷ 6 = 286."
+ },
+ {
+  "question": "There are 16 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(16, 3) = 560.",
+  "new": "C(16, 3) = 16 × 15 × 14 ÷ 6 = 560 triangles."
+ },
+ {
+  "question": "There are 15 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(15, 3) = 455.",
+  "new": "C(15, 3) = 15 × 14 × 13 ÷ 6 = 455 triangles."
+ },
+ {
+  "question": "There are 12 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(12, 3) = 220.",
+  "new": "C(12, 3) = 12 × 11 × 10 ÷ 6 = 220 triangles."
+ },
+ {
+  "question": "There are 14 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "Triangles = C(14, 3) = 364.",
+  "new": "C(14, 3) = 14 × 13 × 12 ÷ 6 = 364 triangles."
+ },
+ {
+  "question": "Simplify: 80 × 3 ÷ 10",
+  "old": "80 ÷ 10 = 8, then × 3 = 24.",
+  "new": "Multiplication and division are done left to right, but here it is easiest to divide first: 80 ÷ 10 = 8, then 8 × 3 = 24. Going left to right also gives 240 ÷ 10 = 24."
+ },
+ {
+  "question": "What is the cube of 15?",
+  "old": "15³ = 15 × 15 × 15 = 3,375.",
+  "new": "15³ = 15 × 15 × 15 = 225 × 15 = 3,375."
+ },
+ {
+  "question": "What is the cube of 10?",
+  "old": "10³ = 10 × 10 × 10 = 1,000.",
+  "new": "10³ = 10 × 10 × 10 = 1,000. Cubing 10 adds three zeros."
+ },
+ {
+  "question": "What is the cube of 12?",
+  "old": "12³ = 12 × 12 × 12 = 1,728.",
+  "new": "12³ = 12 × 12 × 12 = 144 × 12 = 1,728."
+ },
+ {
+  "question": "What is the cube of 14?",
+  "old": "14³ = 14 × 14 × 14 = 2,744.",
+  "new": "14³ = 14 × 14 × 14 = 196 × 14 = 2,744."
+ },
+ {
+  "question": "What is the cube of 13?",
+  "old": "13³ = 13 × 13 × 13 = 2,197.",
+  "new": "13³ = 13 × 13 × 13 = 169 × 13 = 2,197."
+ },
+ {
+  "question": "A joystick is mainly used for:",
+  "old": "It moves in all directions.",
+  "new": "A joystick is a lever that tilts in all directions. It is mainly used for games and for controlling flight simulators, cranes and wheelchairs."
+ },
+ {
+  "question": "Most smartphones use processors based on which chip design?",
+  "old": "ARM chips use little power.",
+  "new": "Most smartphones use processors based on ARM designs, which use little power and produce little heat, so batteries last longer. Apple's iPhone chips and Qualcomm Snapdragon chips are ARM-based."
+ },
+ {
+  "question": "The number of bits a CPU can process at one time (such as 32-bit or 64-bit) is called its:",
+  "old": "Most modern PCs are 64-bit.",
+  "new": "Word size is the number of bits a CPU handles at once in its registers and calculations. A 64-bit CPU works with 64 bits at a time and can address far more memory than a 32-bit one."
+ },
+ {
+  "question": "A KVM switch lets one person control several computers using one:",
+  "old": "It is used in server rooms.",
+  "new": "A KVM (Keyboard, Video, Mouse) switch lets one keyboard, monitor and mouse control several computers, switching between them. It is common in server rooms."
+ },
+ {
+  "question": "Hard disks, SSDs and USB drives are examples of:",
+  "old": "They keep data permanently.",
+  "new": "Hard disks, SSDs and USB drives are secondary storage: they keep data permanently, even without power, unlike RAM."
+ },
+ {
+  "question": "Magnetic tape allows only:",
+  "old": "Data must be read in order.",
+  "new": "Magnetic tape stores data in a long strip, so it can only be read in order from the start (sequential access). Disks allow direct (random) access, which is why tape is now used mainly for backups."
+ },
+ {
+  "question": "Which of these is an example of a Web browser?",
+  "old": "Web browser: Google Chrome.",
+  "new": "Google Chrome is a web browser. Others include Mozilla Firefox, Microsoft Edge and Safari."
+ },
+ {
+  "question": "What type of software is Google Chrome?",
+  "old": "Web browser: Google Chrome.",
+  "new": "Google Chrome is web browser software, used to open and display websites."
+ },
+ {
+  "question": "What is the base of the octal number system?",
+  "old": "The octal system is base 8.",
+  "new": "The octal system is base 8: it uses the digits 0 to 7, and each place is worth 8 times the one to its right."
+ },
+ {
+  "question": "Which number system has base 8?",
+  "old": "Base 8 is the octal system.",
+  "new": "Base 8 is the octal system, which uses the digits 0 to 7. Base 2 is binary, base 10 decimal and base 16 hexadecimal."
+ },
+ {
+  "question": "What is the decimal value of the binary number 100001?",
+  "old": "100001 in binary equals 33.",
+  "new": "100001 in binary = 32 + 1 = 33."
+ },
+ {
+  "question": "What is the decimal value of the binary number 110010?",
+  "old": "110010 in binary equals 50.",
+  "new": "110010 in binary = 32 + 16 + 2 = 50."
+ },
+ {
+  "question": "In Boolean algebra, A + A equals:",
+  "old": "This is the idempotent law.",
+  "new": "By the idempotent law, A OR A = A: if A is 1 the result is 1, and if A is 0 it is 0. Likewise A · A = A."
+ },
+ {
+  "question": "What is the default port number for FTP (control)?",
+  "old": "FTP (control) uses port 21.",
+  "new": "FTP (File Transfer Protocol) uses port 21 for its control connection, where commands are sent. Data is transferred on port 20 in active mode."
+ },
+ {
+  "question": "Which protocol uses default port 21?",
+  "old": "FTP (control) uses port 21.",
+  "new": "Port 21 is FTP's control port, used for login and commands when transferring files."
+ },
+ {
+  "question": "A network of devices around one person, such as a phone and smartwatch, is a:",
+  "old": "Bluetooth often forms PANs.",
+  "new": "A Personal Area Network (PAN) links devices around one person, such as a phone, smartwatch and wireless earbuds, usually over Bluetooth within a few metres."
+ },
+ {
+  "question": "The IEEE standard family for Wi-Fi is:",
+  "old": "802.11ax is called Wi-Fi 6.",
+  "new": "Wi-Fi is defined by the IEEE 802.11 family of standards, such as 802.11n (Wi-Fi 4), 802.11ac (Wi-Fi 5) and 802.11ax (Wi-Fi 6). Wired Ethernet is 802.3."
+ },
+ {
+  "question": "What does the HTML tag <br> do?",
+  "old": "<br>: Inserts a line break.",
+  "new": "<br> inserts a line break, so the following text starts on a new line without starting a new paragraph. It has no closing tag."
+ },
+ {
+  "question": "Which HTML tag is described as: Inserts a line break?",
+  "old": "<br>: Inserts a line break.",
+  "new": "<br> is the HTML line-break tag. It moves the following text to the next line."
+ },
+ {
+  "question": "Hackers who test systems with permission to find weaknesses are called:",
+  "old": "They help improve security.",
+  "new": "Ethical or white-hat hackers test systems with the owner's permission to find weaknesses before criminals do, and report them so they can be fixed. Black-hat hackers break in illegally."
+ },
+ {
+  "question": "Which feature copies formatting from one piece of text to another?",
+  "old": "It looks like a paintbrush.",
+  "new": "Format Painter (the paintbrush on the Home tab) copies the formatting of selected text, such as font, size and colour, and applies it to other text. Double-click it to apply the formatting several times."
+ },
+ {
+  "question": "To save a Word document as a PDF, you use:",
+  "old": "PDFs keep the layout fixed.",
+  "new": "Use File > Save As (or File > Export) and choose PDF as the file type. A PDF keeps the layout fixed and opens the same on any device."
+ },
+ {
+  "question": "A Word document can be protected with a password from:",
+  "old": "Do not forget the password.",
+  "new": "Go to File > Info > Protect Document > Encrypt with Password. Anyone opening the file must then enter the password, and a forgotten password cannot easily be recovered."
+ },
+ {
+  "question": "Which key cycles a selected cell reference between relative and absolute in a formula?",
+  "old": "It adds or removes $ signs.",
+  "new": "While editing a formula, F4 cycles the selected reference through A1, $A$1, A$1 and $A1: relative, absolute and the two mixed forms."
+ },
+ {
+  "question": "Which chart type is best for showing a trend over time?",
+  "old": "For example, monthly sales.",
+  "new": "A line chart joins data points over time, which makes rises and falls easy to see, for example monthly sales over a year."
+ },
+ {
+  "question": "An animation that moves an object along a drawn line is called a:",
+  "old": "You can draw a custom path.",
+  "new": "A motion path animation moves an object along a set line or curve during a slide show. PowerPoint has ready-made paths, or you can draw a custom one."
+ },
+ {
+  "question": "Python is especially popular for:",
+  "old": "Its syntax is easy to read.",
+  "new": "Python is popular for data science, AI and machine learning, automation scripts and web development, thanks to its readable syntax and libraries such as NumPy, pandas and TensorFlow."
+ },
+ {
+  "question": "What is the decimal value of the octal number 144?",
+  "old": "Octal 144 = 100 in decimal.",
+  "new": "Octal 144 = 1 × 64 + 4 × 8 + 4 = 64 + 32 + 4 = 100 in decimal."
+ },
+ {
+  "question": "Fibre-to-the-home (FTTH) broadband carries data to houses using:",
+  "old": "It offers very high speeds.",
+  "new": "FTTH (fibre to the home) runs optical fibre cables all the way to the house. Light signals in glass fibre carry far more data over long distances than copper wire, giving very high speeds."
+ },
+ {
+  "question": "A salary rises from Rs. 40,000 to Rs. 46,000. What is the percentage increase?",
+  "old": "6,000 ÷ 40,000 × 100 = 15%.",
+  "new": "The increase is 46,000 − 40,000 = 6,000. As a percentage of the original: 6,000 ÷ 40,000 × 100 = 15%."
+ },
+ {
+  "question": "What is the volume of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7)",
+  "old": "V = 22/7 × 7² × 10 = 1,540.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 7 × 7 × 10 = 22 × 7 × 10 = 1,540 cm³."
+ },
+ {
+  "question": "If x + 5 = 12, what is the value of x?",
+  "old": "x + 5 = 12 → x = 12 − 5 = 7.",
+  "new": "Subtract 5 from both sides: x = 12 − 5 = 7. Check: 7 + 5 = 12."
+ },
+ {
+  "question": "What is the square root of 144?",
+  "old": "12 × 12 = 144, so √144 = 12.",
+  "new": "√144 = 12, because 12 × 12 = 144."
+ },
+ {
+  "question": "If 40% of a number is 32, what is the number?",
+  "old": "Number = 32 × 100 ÷ 40 = 80.",
+  "new": "If 40% is 32, then 10% is 8 and 100% is 80. Equivalently, 32 × 100 ÷ 40 = 80."
+ },
+ {
+  "question": "A tank holds 360 litres. A pipe fills it at 40 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 360 ÷ 40 = 9 minutes.",
+  "new": "Time = amount ÷ rate = 360 litres ÷ 40 litres per minute = 9 minutes."
+ },
+ {
+  "question": "How many small cubes of side 2 cm can be cut from a cube of side 8 cm?",
+  "old": "Number = (8 ÷ 2)³ = 4³ = 64.",
+  "new": "8 ÷ 2 = 4 small cubes fit along each edge, so the number is 4 × 4 × 4 = 64. Check by volume: 512 ÷ 8 = 64."
+ },
+ {
+  "question": "How many small cubes of side 5 cm can be cut from a cube of side 10 cm?",
+  "old": "Number = (10 ÷ 5)³ = 2³ = 8.",
+  "new": "10 ÷ 5 = 2 cubes fit along each edge, so 2³ = 8 small cubes. By volume: 1,000 ÷ 125 = 8."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 3 cm?",
+  "old": "TSA = 6a² = 6 × 3² = 54 cm².",
+  "new": "A cube has 6 square faces, each of area 3 × 3 = 9 cm². Total surface area = 6 × 9 = 54 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 2 cm?",
+  "old": "TSA = 6a² = 6 × 2² = 24 cm².",
+  "new": "Each of the 6 faces has area 2 × 2 = 4 cm², so the total surface area is 6 × 4 = 24 cm²."
+ },
+ {
+  "question": "Solve for x: 2x + 6 = 44",
+  "old": "2x = 44 − 6 = 38, so x = 19.",
+  "new": "Subtract 6 from both sides: 2x = 38. Divide by 2: x = 19. Check: 2 × 19 + 6 = 44."
+ },
+ {
+  "question": "What is the cube root of 8,000?",
+  "old": "20³ = 8,000, so ∛8,000 = 20.",
+  "new": "∛8,000 = 20, because 20 × 20 × 20 = 8,000. (∛8 = 2 and ∛1,000 = 10, so ∛8,000 = 2 × 10.)"
+ },
+ {
+  "question": "What is the cube root of 6,859?",
+  "old": "19³ = 6,859, so ∛6,859 = 19.",
+  "new": "∛6,859 = 19, because 19 × 19 × 19 = 361 × 19 = 6,859."
+ },
+ {
+  "question": "What is the square root of 196?",
+  "old": "14 × 14 = 196, so √196 = 14.",
+  "new": "√196 = 14, because 14 × 14 = 196."
+ },
+ {
+  "question": "What is the square root of 676?",
+  "old": "26 × 26 = 676, so √676 = 26.",
+  "new": "√676 = 26, because 26 × 26 = 676. A number ending in 6 has a square root ending in 4 or 6, and 26² fits."
+ },
+ {
+  "question": "What is the cube root of 2,197?",
+  "old": "13³ = 2,197, so ∛2,197 = 13.",
+  "new": "∛2,197 = 13, because 13 × 13 × 13 = 169 × 13 = 2,197."
+ },
+ {
+  "question": "What is the cube root of 2,744?",
+  "old": "14³ = 2,744, so ∛2,744 = 14.",
+  "new": "∛2,744 = 14, because 14 × 14 × 14 = 196 × 14 = 2,744."
+ },
+ {
+  "question": "A laptop, desktop and tablet are all examples of:",
+  "old": "They are personal computers.",
+  "new": "Laptops, desktops and tablets are microcomputers (personal computers): small computers built around a single microprocessor and used by one person at a time."
+ },
+ {
+  "question": "What is the typical storage capacity of A standard CD?",
+  "old": "A standard CD: About 700 MB.",
+  "new": "A standard CD holds about 700 MB (80 minutes of audio). A single-layer DVD holds about 4.7 GB and a single-layer Blu-ray about 25 GB."
+ },
+ {
+  "question": "Which storage medium typically holds About 700 MB?",
+  "old": "A standard CD: About 700 MB.",
+  "new": "About 700 MB is the capacity of a standard CD. DVDs hold about 4.7 GB and Blu-ray discs 25 GB or more."
+ },
+ {
+  "question": "SRAM is faster than DRAM and is mainly used for:",
+  "old": "It does not need refreshing.",
+  "new": "SRAM (static RAM) is faster than DRAM and does not need constant refreshing, but it is more expensive, so it is used for small, fast CPU cache memory. DRAM is used for main memory."
+ },
+ {
+  "question": "CDs, DVDs and Blu-ray discs are examples of:",
+  "old": "They are read using a laser.",
+  "new": "CDs, DVDs and Blu-ray discs are optical storage: a laser reads tiny pits on the disc's surface. Blu-ray uses a blue-violet laser to hold more data."
+ },
+ {
+  "question": "Which type of memory is non-volatile?",
+  "old": "It keeps data without power.",
+  "new": "ROM (read-only memory) is non-volatile: it keeps its contents without power, which is why it holds firmware such as the BIOS. RAM is volatile."
+ },
+ {
+  "question": "Which type of file has the extension \".mp3\"?",
+  "old": ".mp3: Compressed audio file.",
+  "new": "A .mp3 file is compressed audio. MP3 compression removes sounds the ear hardly notices, making files about a tenth of the size of CD audio."
+ },
+ {
+  "question": "Which file extension is used for: Compressed audio file?",
+  "old": ".mp3: Compressed audio file.",
+  "new": "Compressed audio files commonly use the .mp3 extension. Other audio formats include .wav (uncompressed) and .aac."
+ },
+ {
+  "question": "An interface that uses windows, icons and menus is called a:",
+  "old": "Windows and macOS have GUIs.",
+  "new": "A GUI (graphical user interface) lets users work with windows, icons, menus and a pointer instead of typing commands. Windows, macOS and Android all have GUIs."
+ },
+ {
+  "question": "A step-by-step procedure to solve a problem is called a/an:",
+  "old": "It is written before coding.",
+  "new": "An algorithm is a finite, step-by-step set of instructions for solving a problem. It is planned, often as a flowchart or pseudocode, before being written as code."
+ },
+ {
+  "question": "In a flowchart, input and output are shown by a:",
+  "old": "A rectangle shows a process.",
+  "new": "In a flowchart a parallelogram shows input or output, such as 'Read marks' or 'Print result'. Rectangles show processes and diamonds show decisions."
+ },
+ {
+  "question": "What is the base of the binary number system?",
+  "old": "The binary system is base 2.",
+  "new": "Binary is base 2: it uses only the digits 0 and 1, and each place is worth twice the one to its right (1, 2, 4, 8 and so on)."
+ },
+ {
+  "question": "Which number system has base 2?",
+  "old": "Base 2 is the binary system.",
+  "new": "Base 2 is the binary system, using only 0 and 1. Computers use it because circuits have two states, on and off."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1100011?",
+  "old": "1100011 in binary equals 99.",
+  "new": "1100011 in binary = 64 + 32 + 0 + 0 + 0 + 2 + 1 = 99."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number 1F?",
+  "old": "1F in hexadecimal equals 31.",
+  "new": "In hexadecimal, 1F = 1 × 16 + 15 (F) = 31."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number 2A?",
+  "old": "2A in hexadecimal equals 42.",
+  "new": "In hexadecimal, 2A = 2 × 16 + 10 (A) = 42."
+ },
+ {
+  "question": "The \"ping\" command is used to:",
+  "old": "It measures round-trip time.",
+  "new": "ping sends small test packets to another device and waits for replies. It shows whether the device can be reached and the round-trip time in milliseconds, which helps diagnose network problems."
+ },
+ {
+  "question": "What does \"FTP\" stand for?",
+  "old": "FTP: File Transfer Protocol.",
+  "new": "FTP stands for File Transfer Protocol, used to upload and download files between a computer and a server. It uses port 21 for commands, and SFTP is a secure alternative."
+ },
+ {
+  "question": "Which abbreviation stands for \"File Transfer Protocol\"?",
+  "old": "FTP: File Transfer Protocol.",
+  "new": "FTP is the abbreviation for File Transfer Protocol, the standard protocol for transferring files to and from a server."
+ },
+ {
+  "question": "What does \"CSS\" stand for?",
+  "old": "CSS: Cascading Style Sheets.",
+  "new": "CSS stands for Cascading Style Sheets, the language that controls how HTML pages look: colours, fonts, spacing and layout. 'Cascading' refers to how several style rules combine."
+ },
+ {
+  "question": "Which abbreviation stands for \"Cascading Style Sheets\"?",
+  "old": "CSS: Cascading Style Sheets.",
+  "new": "CSS is the abbreviation for Cascading Style Sheets, used to style web pages written in HTML."
+ },
+ {
+  "question": "What does \"SaaS\" stand for?",
+  "old": "SaaS: Software as a Service.",
+  "new": "SaaS stands for Software as a Service: software used over the internet, usually by subscription, instead of being installed, such as Gmail, Google Docs or Microsoft 365."
+ },
+ {
+  "question": "Which abbreviation stands for \"Software as a Service\"?",
+  "old": "SaaS: Software as a Service.",
+  "new": "SaaS is the abbreviation for Software as a Service, cloud software used through a browser or app on subscription."
+ },
+ {
+  "question": "In email, \"BCC\" lets you:",
+  "old": "BCC means blind carbon copy.",
+  "new": "BCC (blind carbon copy) sends a copy of the email to someone without the other recipients seeing their address. CC (carbon copy) recipients are visible to everyone."
+ },
+ {
+  "question": "In SQL, what does ORDER BY do?",
+  "old": "ORDER BY: Sorts the results.",
+  "new": "ORDER BY sorts the query results by one or more columns, ascending (ASC, the default) or descending (DESC). For example, ORDER BY marks DESC lists the highest marks first."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Sorts the results?",
+  "old": "ORDER BY: Sorts the results.",
+  "new": "ORDER BY is the SQL clause that sorts results, for example SELECT * FROM students ORDER BY name."
+ },
+ {
+  "question": "The bar that shows the contents or formula of the active cell is the:",
+  "old": "You can edit formulas there.",
+  "new": "The formula bar, above the column letters, shows the actual contents of the selected cell, including the formula behind a calculated value, and lets you edit it."
+ },
+ {
+  "question": "Combining several cells into one larger cell and centring the text is done with:",
+  "old": "It is often used for titles.",
+  "new": "Merge & Center, on the Home tab, joins the selected cells into one larger cell and centres the text in it, which is often used for a title across a table."
+ },
+ {
+  "question": "Which operator joins text in Excel formulas?",
+  "old": "For example, =\"Ali\"&\" Khan\".",
+  "new": "The ampersand & joins (concatenates) text in Excel. =\"Ali\"&\" Khan\" gives 'Ali Khan'. The CONCAT function does the same job."
+ },
+ {
+  "question": "Excel stores dates internally as:",
+  "old": "This allows date arithmetic.",
+  "new": "Excel stores each date as a serial number counting days from 1 January 1900, which is day 1. That is why subtracting one date from another gives the number of days between them."
+ },
+ {
+  "question": "The panel that lists all animations on a slide and their order is the:",
+  "old": "It is on the Animations tab.",
+  "new": "The Animation Pane, opened from the Animations tab, lists every animation on the slide in order and lets you reorder them and change their timing."
+ },
+ {
+  "question": "To hide a slide so it is not shown during the slide show without deleting it, use:",
+  "old": "It is on the Slide Show tab.",
+  "new": "Hide Slide, on the Slide Show tab, skips the slide during the slide show but keeps it in the file, so it can be shown again later."
+ },
+ {
+  "question": "Buttons placed on slides to jump to other slides, such as \"Next\" or \"Home\", are called:",
+  "old": "They are found under Shapes.",
+  "new": "Action buttons are ready-made shapes (under Insert > Shapes) that jump to another slide, such as Next, Previous or Home, when clicked during a slide show."
+ },
+ {
+  "question": "Computer vision is the field of AI that enables computers to:",
+  "old": "Face recognition is one use.",
+  "new": "Computer vision lets computers interpret images and video: recognising faces, reading number plates, detecting objects and helping self-driving cars see the road."
+ },
+ {
+  "question": "The Num Lock key switches the numeric keypad between:",
+  "old": "A light shows when it is on.",
+  "new": "Num Lock switches the numeric keypad between typing numbers and acting as arrow and navigation keys (Home, End, PgUp). A light on the keyboard usually shows when it is on."
+ },
+ {
+  "question": "Data saved on a USB flash drive is stored in:",
+  "old": "It keeps data without power.",
+  "new": "USB flash drives store data in flash memory, a non-volatile chip memory, so the data stays when the drive is unplugged and there are no moving parts."
+ },
+ {
+  "question": "An INNER JOIN returns:",
+  "old": "Unmatched rows are left out.",
+  "new": "An INNER JOIN returns only the rows where the join column has matching values in both tables. Rows without a match in the other table are left out, unlike a LEFT JOIN."
+ },
+ {
+  "question": "SQL code that runs automatically when data in a table is inserted, updated or deleted is a:",
+  "old": "It is used to enforce rules.",
+  "new": "A trigger is SQL code that runs automatically when a row is inserted, updated or deleted in a table, for example to log changes or enforce a business rule."
+ },
+ {
+  "question": "\"Data about data\", such as column names and data types, is called:",
+  "old": "A data dictionary stores it.",
+  "new": "Metadata is data that describes other data, such as table and column names, data types and sizes, or a photo's date and camera. A database's data dictionary stores its metadata."
+ },
+ {
+  "question": "The sum of two numbers is 50 and their difference is 10. What is the larger number?",
+  "old": "Larger = (50 + 10) ÷ 2 = 30.",
+  "new": "Adding the two facts: (sum + difference) ÷ 2 = (50 + 10) ÷ 2 = 30 is the larger number, and the smaller is 50 − 30 = 20."
+ },
+ {
+  "question": "What is the total surface area of a cube with an edge of 5 cm?",
+  "old": "Surface area = 6 × 5² = 150.",
+  "new": "A cube has 6 faces, each 5 × 5 = 25 cm², so the total surface area is 6 × 25 = 150 cm²."
+ },
+ {
+  "question": "An item is sold for Rs. 1,150 at a profit of 15%. What was its cost price?",
+  "old": "Cost = 1,150 ÷ 1.15 = 1,000.",
+  "new": "A 15% profit means the selling price is 115% of the cost. Cost = 1,150 ÷ 1.15 = Rs. 1,000. Check: 15% of 1,000 is 150, and 1,000 + 150 = 1,150."
+ },
+ {
+  "question": "Rs 7,200 is divided among A, B and C in the ratio 2 : 3 : 4. What is C's share?",
+  "old": "C gets 4/9 of 7,200 = 3,200.",
+  "new": "The ratio has 2 + 3 + 4 = 9 parts, so one part is 7,200 ÷ 9 = 800. C gets 4 parts: 4 × 800 = Rs 3,200."
+ },
+ {
+  "question": "The sum of two numbers is 50 and their difference is 14. What is the larger number?",
+  "old": "Larger = (50 + 14) ÷ 2 = 32.",
+  "new": "Larger number = (sum + difference) ÷ 2 = (50 + 14) ÷ 2 = 32. The smaller is 50 − 32 = 18."
+ },
+ {
+  "question": "An article marked Rs 2,000 is sold after successive discounts of 10% and 5%. What is the selling price?",
+  "old": "2,000 × 0.90 × 0.95 = 1,710.",
+  "new": "After 10% off, 2,000 × 0.90 = 1,800. A further 5% off 1,800 is 90, leaving 1,710. Successive discounts are not added: 10% and 5% equal 14.5%, not 15%."
+ },
+ {
+  "question": "If 40% of a number is 72, what is the number?",
+  "old": "Number = 72 × 100 ÷ 40 = 180.",
+  "new": "If 40% is 72, then 10% is 18 and 100% is 180. Or: 72 × 100 ÷ 40 = 180."
+ },
+ {
+  "question": "If 30% of a number is 90, what is the number?",
+  "old": "Number = 90 × 100 ÷ 30 = 300.",
+  "new": "If 30% is 90, then 10% is 30 and 100% is 300."
+ },
+ {
+  "question": "If 20% of a number is 82, what is the number?",
+  "old": "Number = 82 × 100 ÷ 20 = 410.",
+  "new": "If 20% is 82, then 10% is 41 and 100% is 410. Or: 82 × 5 = 410, since 20% is one fifth."
+ },
+ {
+  "question": "What is 5% of 580?",
+  "old": "5% of 580 = 5/100 × 580 = 29.",
+  "new": "10% of 580 is 58, so 5% is half of that: 29."
+ },
+ {
+  "question": "If 40% of a number is 60, what is the number?",
+  "old": "Number = 60 × 100 ÷ 40 = 150.",
+  "new": "If 40% is 60, then 10% is 15 and 100% is 150."
+ },
+ {
+  "question": "If 15% of a number is 63, what is the number?",
+  "old": "Number = 63 × 100 ÷ 15 = 420.",
+  "new": "If 15% is 63, then 5% is 21 and 100% is 20 × 21 = 420."
+ },
+ {
+  "question": "If 25% of a number is 90, what is the number?",
+  "old": "Number = 90 × 100 ÷ 25 = 360.",
+  "new": "25% is one quarter, so the number is 90 × 4 = 360."
+ },
+ {
+  "question": "A tank holds 960 litres. A pipe fills it at 30 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 960 ÷ 30 = 32 minutes.",
+  "new": "Time = capacity ÷ rate = 960 ÷ 30 = 32 minutes."
+ },
+ {
+  "question": "A tank holds 960 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 960 ÷ 15 = 64 minutes.",
+  "new": "Time = 960 ÷ 15 = 64 minutes. Halving the rate (from 30 to 15 litres a minute) doubles the time."
+ },
+ {
+  "question": "A tank holds 420 litres. A pipe fills it at 10 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 420 ÷ 10 = 42 minutes.",
+  "new": "Time = 420 litres ÷ 10 litres per minute = 42 minutes."
+ },
+ {
+  "question": "A tank holds 360 litres. A pipe fills it at 30 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 360 ÷ 30 = 12 minutes.",
+  "new": "Time = 360 litres ÷ 30 litres per minute = 12 minutes. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "A tank holds 420 litres. A pipe fills it at 30 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 420 ÷ 30 = 14 minutes.",
+  "new": "Time = 420 litres ÷ 30 litres per minute = 14 minutes. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "A tank holds 360 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 360 ÷ 15 = 24 minutes.",
+  "new": "Time = 360 litres ÷ 15 litres per minute = 24 minutes. At 30 litres a minute it would take half as long, 12 minutes."
+ },
+ {
+  "question": "A tank holds 420 litres. A pipe fills it at 20 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 420 ÷ 20 = 21 minutes.",
+  "new": "Time = 420 litres ÷ 20 litres per minute = 21 minutes. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "A tank holds 720 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 720 ÷ 15 = 48 minutes.",
+  "new": "Time = 720 litres ÷ 15 litres per minute = 48 minutes. Doubling the rate to 30 litres a minute would halve it to 24 minutes."
+ },
+ {
+  "question": "A tank holds 240 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 240 ÷ 15 = 16 minutes.",
+  "new": "Time = 240 litres ÷ 15 litres per minute = 16 minutes. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "A tank holds 720 litres. A pipe fills it at 40 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 720 ÷ 40 = 18 minutes.",
+  "new": "Time = 720 litres ÷ 40 litres per minute = 18 minutes. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "A tank holds 720 litres. A pipe fills it at 10 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 720 ÷ 10 = 72 minutes.",
+  "new": "Time = 720 ÷ 10 = 72 minutes, or 1 hour 12 minutes."
+ },
+ {
+  "question": "A tank holds 360 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 360 ÷ 12 = 30 minutes.",
+  "new": "Time = 360 litres ÷ 12 litres per minute = 30 minutes, or half an hour. Time to fill = capacity ÷ rate, so a faster pipe fills the same tank in less time."
+ },
+ {
+  "question": "How many small cubes of side 1 cm can be cut from a cube of side 6 cm?",
+  "old": "Number = (6 ÷ 1)³ = 6³ = 216.",
+  "new": "6 small cubes fit along each edge, so the total is 6 × 6 × 6 = 216. This equals the big cube's volume in cm³."
+ },
+ {
+  "question": "How many small cubes of side 1 cm can be cut from a cube of side 5 cm?",
+  "old": "Number = (5 ÷ 1)³ = 5³ = 125.",
+  "new": "5 cubes fit along each edge, so the total is 5 × 5 × 5 = 125."
+ },
+ {
+  "question": "How many small cubes of side 4 cm can be cut from a cube of side 12 cm?",
+  "old": "Number = (12 ÷ 4)³ = 3³ = 27.",
+  "new": "12 ÷ 4 = 3 cubes fit along each edge, so the total is 3 × 3 × 3 = 27. Check by volume: 1,728 ÷ 64 = 27."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 9 cm?",
+  "old": "TSA = 6a² = 6 × 9² = 486 cm².",
+  "new": "Each face is 9 × 9 = 81 cm², and a cube has 6 faces, so the total surface area is 6 × 81 = 486 cm²."
+ },
+ {
+  "question": "A bag contains 2 red and 6 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(2, 2) ÷ C(8, 2) = 1/28.",
+  "new": "There are C(8, 2) = 28 ways to draw 2 of the 8 balls, and only C(2, 2) = 1 way to draw both reds. So P = 1/28. Step by step: 2/8 × 1/7 = 2/56 = 1/28."
+ },
+ {
+  "question": "Solve for x: 12x + 28 = 76",
+  "old": "12x = 76 − 28 = 48, so x = 4.",
+  "new": "Subtract 28: 12x = 48. Divide by 12: x = 4. Check: 12 × 4 + 28 = 76."
+ },
+ {
+  "question": "Solve for x: 4x − 28 = −16",
+  "old": "4x = −16 + 28 = 12, so x = 3.",
+  "new": "Add 28 to both sides: 4x = 12. Divide by 4: x = 3. Check: 4 × 3 − 28 = −16."
+ },
+ {
+  "question": "Solve for x: 2x − 24 = 26",
+  "old": "2x = 26 + 24 = 50, so x = 25.",
+  "new": "Add 24: 2x = 50. Divide by 2: x = 25. Check: 50 − 24 = 26."
+ },
+ {
+  "question": "Simplify: 38 × 22 ÷ 2",
+  "old": "38 ÷ 2 = 19, then × 22 = 418.",
+  "new": "Divide first to keep the numbers small: 38 ÷ 2 = 19, then 19 × 22 = 418."
+ },
+ {
+  "question": "Simplify: 63 × 20 ÷ 3",
+  "old": "63 ÷ 3 = 21, then × 20 = 420.",
+  "new": "Divide first to keep the numbers small: 63 ÷ 3 = 21, then 21 × 20 = 420. Multiplying first (1,260 ÷ 3) gives the same answer."
+ },
+ {
+  "question": "Simplify: 88 × 15 ÷ 4",
+  "old": "88 ÷ 4 = 22, then × 15 = 330.",
+  "new": "Divide first: 88 ÷ 4 = 22, then 22 × 15 = 330. Multiplying first (1,320 ÷ 4) gives the same answer with bigger numbers."
+ },
+ {
+  "question": "Simplify: 69 × 13 ÷ 3",
+  "old": "69 ÷ 3 = 23, then × 13 = 299.",
+  "new": "Divide first: 69 ÷ 3 = 23, then 23 × 13 = 299. Multiplying first (897 ÷ 3) gives the same answer."
+ },
+ {
+  "question": "Which device is used to read the product codes at a supermarket checkout?",
+  "old": "It reads the pattern of bars.",
+  "new": "A barcode reader shines light on the black and white bars and reads the pattern as a product code. The till then looks up the item's name and price. It is an input device."
+ },
+ {
+  "question": "Which is the fastest type of memory in a computer?",
+  "old": "Next come cache and then RAM.",
+  "new": "Registers inside the CPU are the fastest memory. Next come cache, then RAM, then storage such as SSDs and hard disks. Faster memory is smaller and more expensive."
+ },
+ {
+  "question": "Which company or organisation developed macOS?",
+  "old": "macOS was developed by Apple.",
+  "new": "macOS is developed by Apple for its Mac computers. It is based on Unix and was earlier called Mac OS X."
+ },
+ {
+  "question": "Which operating system was developed by Apple?",
+  "old": "macOS was developed by Apple.",
+  "new": "Apple developed macOS (formerly Mac OS X), which runs on Mac computers. Apple also makes iOS for the iPhone."
+ },
+ {
+  "question": "The core part of an operating system that stays in memory and controls the hardware is the:",
+  "old": "All other parts depend on it.",
+  "new": "The kernel is the core of the operating system. It stays in memory and controls the CPU, memory and devices, and the other parts of the OS and all programs depend on it."
+ },
+ {
+  "question": "The self-test a computer runs when it is switched on is called:",
+  "old": "It checks memory and devices.",
+  "new": "POST (Power-On Self-Test) is run by the BIOS or UEFI firmware when the computer is switched on. It checks the CPU, memory, keyboard and drives, and beeps or shows an error if something fails."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number A0?",
+  "old": "A0 in hexadecimal equals 160.",
+  "new": "In hexadecimal, A stands for 10, so A0 = 10 × 16 + 0 × 1 = 160. In binary it is 1010 0000, one group of four bits per hex digit."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number C8?",
+  "old": "C8 in hexadecimal equals 200.",
+  "new": "In hexadecimal, C8 = 12 × 16 + 8 = 192 + 8 = 200."
+ },
+ {
+  "question": "The leftmost bit of a binary number, with the highest place value, is called the:",
+  "old": "The rightmost bit is the LSB.",
+  "new": "The most significant bit (MSB) is the leftmost bit, with the highest place value. The rightmost bit, worth 1, is the least significant bit (LSB)."
+ },
+ {
+  "question": "In the hexadecimal system, which symbols are used after the digits 0–9?",
+  "old": "A stands for 10 and F for 15.",
+  "new": "Hexadecimal needs 16 symbols, so after 0 to 9 it uses the letters A to F for the values 10 to 15."
+ },
+ {
+  "question": "A network covering a single building or campus is a:",
+  "old": "Schools and offices use LANs.",
+  "new": "A LAN (Local Area Network) connects devices in a small area such as one building, school or campus. A WAN covers much larger areas, such as cities or countries."
+ },
+ {
+  "question": "Cable TV connections traditionally use:",
+  "old": "It has a central copper core.",
+  "new": "Cable TV traditionally uses coaxial cable: a central copper wire surrounded by insulation, a metal shield and an outer jacket. The shield keeps interference out."
+ },
+ {
+  "question": "Buying and selling goods over the internet is called:",
+  "old": "Daraz is a Pakistani example.",
+  "new": "E-commerce is buying and selling goods and services online, as on Daraz or Amazon. It includes online payment and delivery."
+ },
+ {
+  "question": "A \"blog\" is:",
+  "old": "The word comes from \"weblog\".",
+  "new": "A blog (from 'weblog') is a website with posts or articles added regularly and usually shown newest first. Blogs can be personal, news or educational."
+ },
+ {
+  "question": "Online lessons and courses delivered over the internet are called:",
+  "old": "Many universities offer them.",
+  "new": "E-learning is education delivered over the internet: online courses, video lessons and tests. Examples include Coursera, Khan Academy and virtual universities."
+ },
+ {
+  "question": "The rule that a foreign key value must match an existing primary key value is called:",
+  "old": "It prevents \"orphan\" records.",
+  "new": "Referential integrity means every foreign key value must match an existing primary key value in the linked table, so there are no 'orphan' records pointing to nothing."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Margins\" command is found on which tab?",
+  "old": "Margins is on the Layout tab.",
+  "new": "In Word 2016 and later, Margins is on the Layout tab, together with Orientation, Size and Columns."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Columns\" command is found on which tab?",
+  "old": "Columns is on the Layout tab.",
+  "new": "The Columns command, which splits text into newspaper-style columns, is on the Layout tab in Word 2016 and later."
+ },
+ {
+  "question": "A paragraph in which the first line starts at the margin and the other lines are indented has a:",
+  "old": "It is used in bibliographies.",
+  "new": "In a hanging indent the first line starts at the margin and the following lines are indented. It is used in bibliographies and reference lists."
+ },
+ {
+  "question": "Which feature automatically fixes common typing mistakes, such as \"teh\" to \"the\"?",
+  "old": "You can add your own entries.",
+  "new": "AutoCorrect fixes common typing mistakes as you type, such as 'teh' to 'the', and can capitalise the first letter of a sentence. You can add your own entries in its options."
+ },
+ {
+  "question": "The default font size in a new MS Word document is usually:",
+  "old": "Users can change the default.",
+  "new": "From Word 2007 to Word 2021 a new document used Calibri 11 pt by default. Recent Microsoft 365 versions switched to the Aptos font, and users can set their own default."
+ },
+ {
+  "question": "To check the number of words in a document, you use:",
+  "old": "The status bar also shows it.",
+  "new": "Word Count, on the Review tab, shows the number of words, characters, paragraphs and pages. The status bar at the bottom of the window also shows the word count."
+ },
+ {
+  "question": "Tiny charts that fit inside a single cell are called:",
+  "old": "They show trends at a glance.",
+  "new": "Sparklines (Insert > Sparklines) are tiny line, column or win/loss charts inside a single cell. They show the trend of a row of data at a glance."
+ },
+ {
+  "question": "A ready-made set of colours, fonts and backgrounds for slides is called a:",
+  "old": "Themes are on the Design tab.",
+  "new": "A theme is a ready-made set of colours, fonts and background designs applied to all slides at once, so the presentation looks consistent. Themes are on the Design tab."
+ },
+ {
+  "question": "Which tab contains the commands to start the slide show and set it up?",
+  "old": "It also has Rehearse Timings.",
+  "new": "The Slide Show tab has commands to start the show from the beginning (F5) or from the current slide, set up the show, rehearse timings and record narration."
+ },
+ {
+  "question": "Industrial robots are widely used for:",
+  "old": "They work fast and precisely.",
+  "new": "Industrial robots do repetitive, heavy or dangerous jobs such as welding, painting and assembling cars. They work quickly and precisely without tiring."
+ },
+ {
+  "question": "A smartwatch or fitness band is an example of a:",
+  "old": "It often connects to a phone.",
+  "new": "Smartwatches and fitness bands are wearable devices, worn on the body. They track steps, heart rate and sleep, and usually connect to a phone by Bluetooth."
+ },
+ {
+  "question": "Desktop RAM is installed in slots on the motherboard as modules called:",
+  "old": "Laptops use smaller SO-DIMMs.",
+  "new": "Desktop RAM comes on DIMMs (Dual In-line Memory Modules) that slot into the motherboard. Laptops use smaller SO-DIMMs."
+ },
+ {
+  "question": "Sharing a phone's mobile internet with other devices is called:",
+  "old": "The phone acts like a router.",
+  "new": "A mobile hotspot (tethering) shares a phone's mobile data with other devices over Wi-Fi, USB or Bluetooth, so the phone acts like a router."
+ },
+ {
+  "question": "An attack in which malicious SQL code is typed into a website's input box is called:",
+  "old": "Validating input prevents it.",
+  "new": "In SQL injection an attacker types SQL code into a form field so that the website runs it against its database, possibly revealing or deleting data. Validating input and using parameterised queries prevent it."
+ },
+ {
+  "question": "Rs. 1,200 is divided between Asad and Bilal in the ratio 5:3. What is Bilal's share?",
+  "old": "Bilal gets 3/8 of 1200 = 450.",
+  "new": "The ratio 5 : 3 has 8 parts, so one part is 1,200 ÷ 8 = 150. Bilal gets 3 parts: 3 × 150 = Rs. 450, and Asad gets Rs. 750."
+ },
+ {
+  "question": "A shopkeeper buys an item for Rs. 500 and sells it for Rs. 600. What is the profit percentage?",
+  "old": "Profit 100 on cost 500 = 20%.",
+  "new": "Profit = 600 − 500 = 100. Profit % = 100 ÷ 500 × 100 = 20%, always worked out on the cost price."
+ },
+ {
+  "question": "What are the roots of x² − 5x + 6 = 0?",
+  "old": "x² − 5x + 6 = (x − 2)(x − 3).",
+  "new": "Find two numbers that multiply to 6 and add to −5: −2 and −3. So x² − 5x + 6 = (x − 2)(x − 3) = 0, giving x = 2 or x = 3."
+ },
+ {
+  "question": "What are the roots of x² − x − 20 = 0?",
+  "old": "x² − x − 20 = (x − 5)(x + 4).",
+  "new": "Find two numbers that multiply to −20 and add to −1: −5 and 4. So x² − x − 20 = (x − 5)(x + 4) = 0, giving x = 5 or x = −4."
+ },
+ {
+  "question": "In how many different orders can 5 people stand in a line for a photograph?",
+  "old": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+  "new": "The first place can be taken by 5 people, the next by 4, then 3, 2 and 1. So 5! = 5 × 4 × 3 × 2 × 1 = 120 orders."
+ },
+ {
+  "question": "If 3^(2x) = 81, what is the value of x?",
+  "old": "81 = 3⁴, so 2x = 4 and x = 2.",
+  "new": "81 = 3⁴, so 3^(2x) = 3⁴. With equal bases the powers are equal: 2x = 4, so x = 2."
+ },
+ {
+  "question": "What is the binary number 101101 in decimal?",
+  "old": "101101 = 32 + 8 + 4 + 1 = 45.",
+  "new": "Place values from the right are 1, 2, 4, 8, 16, 32. 101101 = 32 + 0 + 8 + 4 + 0 + 1 = 45. Check: 45 = 32 + 13 and 13 = 1101."
+ },
+ {
+  "question": "If 20% of a number is 100, what is the number?",
+  "old": "Number = 100 × 100 ÷ 20 = 500.",
+  "new": "If 20% (one fifth) is 100, the whole number is 5 × 100 = 500."
+ },
+ {
+  "question": "If 30% of a number is 165, what is the number?",
+  "old": "Number = 165 × 100 ÷ 30 = 550.",
+  "new": "If 30% is 165, then 10% is 55 and 100% is 550."
+ },
+ {
+  "question": "If 30% of a number is 180, what is the number?",
+  "old": "Number = 180 × 100 ÷ 30 = 600.",
+  "new": "If 30% is 180, then 10% is 60 and 100% is 600."
+ },
+ {
+  "question": "What is the volume of a cube with side 12 cm?",
+  "old": "Volume = a³ = 12³ = 1,728 cm³.",
+  "new": "Volume of a cube = side³ = 12 × 12 × 12 = 144 × 12 = 1,728 cm³."
+ },
+ {
+  "question": "What is the volume of a cube with side 11 cm?",
+  "old": "Volume = a³ = 11³ = 1,331 cm³.",
+  "new": "Volume = 11 × 11 × 11 = 121 × 11 = 1,331 cm³."
+ },
+ {
+  "question": "How many small cubes of side 3 cm can be cut from a cube of side 21 cm?",
+  "old": "Number = (21 ÷ 3)³ = 7³ = 343.",
+  "new": "21 ÷ 3 = 7 small cubes fit along each edge, so the total is 7 × 7 × 7 = 343."
+ },
+ {
+  "question": "What is the volume of a cube with side 20 cm?",
+  "old": "Volume = a³ = 20³ = 8,000 cm³.",
+  "new": "Volume of a cube = side³ = 20 × 20 × 20 = 400 × 20 = 8,000 cm³. Since 1,000 cm³ is 1 litre, the cube holds 8 litres."
+ },
+ {
+  "question": "How many small cubes of side 5 cm can be cut from a cube of side 25 cm?",
+  "old": "Number = (25 ÷ 5)³ = 5³ = 125.",
+  "new": "25 ÷ 5 = 5 cubes fit along each edge, so 5 × 5 × 5 = 125 small cubes."
+ },
+ {
+  "question": "What is the volume of a cube with side 16 cm?",
+  "old": "Volume = a³ = 16³ = 4,096 cm³.",
+  "new": "Volume = 16 × 16 × 16 = 256 × 16 = 4,096 cm³."
+ },
+ {
+  "question": "How many small cubes of side 4 cm can be cut from a cube of side 28 cm?",
+  "old": "Number = (28 ÷ 4)³ = 7³ = 343.",
+  "new": "28 ÷ 4 = 7 cubes fit along each edge, so 7³ = 343 small cubes."
+ },
+ {
+  "question": "How many small cubes of side 4 cm can be cut from a cube of side 32 cm?",
+  "old": "Number = (32 ÷ 4)³ = 8³ = 512.",
+  "new": "32 ÷ 4 = 8 cubes fit along each edge, so 8³ = 512 small cubes."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 10 cm?",
+  "old": "TSA = 6a² = 6 × 10² = 600 cm².",
+  "new": "Each face is 10 × 10 = 100 cm², and 6 faces give 600 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 11 cm?",
+  "old": "TSA = 6a² = 6 × 11² = 726 cm².",
+  "new": "Each face is 11 × 11 = 121 cm², and 6 faces give 6 × 121 = 726 cm²."
+ },
+ {
+  "question": "In how many ways can a committee of 2 men and 3 women be formed from 4 men and 3 women?",
+  "old": "C(4, 2) × C(3, 3) = 6 × 1 = 6.",
+  "new": "Choose 2 of the 4 men in C(4, 2) = 6 ways and all 3 women in C(3, 3) = 1 way. Total = 6 × 1 = 6 ways."
+ },
+ {
+  "question": "Two dice are thrown. What is the probability of getting two different numbers?",
+  "old": "36 − 6 doublets = 30. P = 5/6.",
+  "new": "Two dice give 6 × 6 = 36 outcomes, of which 6 are doublets (1-1 to 6-6). The other 30 show different numbers, so P = 30/36 = 5/6."
+ },
+ {
+  "question": "Two dice are thrown. What is the probability of getting a doublet (both dice show the same number)?",
+  "old": "6 doublets out of 36. P = 1/6.",
+  "new": "Of the 36 equally likely outcomes, 6 are doublets: (1,1), (2,2), (3,3), (4,4), (5,5), (6,6). P = 6/36 = 1/6."
+ },
+ {
+  "question": "A bag contains 6 red and 2 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(6, 2) ÷ C(8, 2) = 15/28.",
+  "new": "Ways to draw 2 reds: C(6, 2) = 15. Ways to draw any 2 balls: C(8, 2) = 28. P = 15/28. Step by step: 6/8 × 5/7 = 30/56 = 15/28."
+ },
+ {
+  "question": "Solve for x: 3x + 30 = 126",
+  "old": "3x = 126 − 30 = 96, so x = 32.",
+  "new": "Subtract 30: 3x = 96. Divide by 3: x = 32. Check: 96 + 30 = 126."
+ },
+ {
+  "question": "Solve for x: 9x + 2 = 227",
+  "old": "9x = 227 − 2 = 225, so x = 25.",
+  "new": "Subtract 2: 9x = 225. Divide by 9: x = 25. Check: 225 + 2 = 227."
+ },
+ {
+  "question": "Solve for x: 3(x + 6) = 45",
+  "old": "x + 6 = 45 ÷ 3 = 15, so x = 9.",
+  "new": "Divide both sides by 3: x + 6 = 15. Subtract 6: x = 9. Check: 3 × 15 = 45."
+ },
+ {
+  "question": "Solve: x² = 81",
+  "old": "x² = 81 gives x = 9 or x = −9.",
+  "new": "Both 9 × 9 and (−9) × (−9) equal 81, so x = 9 or x = −9, written x = ±9."
+ },
+ {
+  "question": "Solve: x² = 36",
+  "old": "x² = 36 gives x = 6 or x = −6.",
+  "new": "Take the square root of both sides, remembering both signs: 6² = 36 and (−6)² = 36, so x = 6 or x = −6, written x = ±6."
+ },
+ {
+  "question": "Solve: x² = 25",
+  "old": "x² = 25 gives x = 5 or x = −5.",
+  "new": "Take the square root of both sides, remembering both signs: 5² = 25 and (−5)² = 25, so x = 5 or x = −5, written x = ±5."
+ },
+ {
+  "question": "Simplify: 216 × 13 ÷ 8",
+  "old": "216 ÷ 8 = 27, then × 13 = 351.",
+  "new": "Divide first: 216 ÷ 8 = 27, then 27 × 13 = 351."
+ },
+ {
+  "question": "Simplify: 189 × 15 ÷ 7",
+  "old": "189 ÷ 7 = 27, then × 15 = 405.",
+  "new": "Divide first: 189 ÷ 7 = 27, then 27 × 15 = 405. Multiplying first (2,835 ÷ 7) gives the same answer with bigger numbers."
+ },
+ {
+  "question": "Simplify: 108 × 25 ÷ 6",
+  "old": "108 ÷ 6 = 18, then × 25 = 450.",
+  "new": "Divide first: 108 ÷ 6 = 18, then 18 × 25 = 450. Multiplying first (2,700 ÷ 6) gives the same answer."
+ },
+ {
+  "question": "The smallest dot of a digital image or screen is called a:",
+  "old": "Pixel means \"picture element\".",
+  "new": "A pixel ('picture element') is the smallest dot of a digital image or screen. Each pixel shows one colour, and millions of them together form the picture."
+ },
+ {
+  "question": "The Caps Lock key is used to:",
+  "old": "Press it again to turn it off.",
+  "new": "Caps Lock makes letters type as capitals without holding Shift. Press it again to turn it off. Numbers and symbols are not affected."
+ },
+ {
+  "question": "Which of these is NOT an input device?",
+  "old": "A plotter is an output device.",
+  "new": "A plotter draws large, precise drawings such as maps and engineering plans on paper, so it is an output device. Keyboards, mice and scanners are input devices."
+ },
+ {
+  "question": "In binary measurement, 1 kilobyte (KB) is equal to:",
+  "old": "1 kilobyte (KB) = 1,024 bytes.",
+  "new": "In binary measurement 1 KB = 2¹⁰ = 1,024 bytes, because computers count in powers of 2. In the decimal (SI) system 1 kB = 1,000 bytes."
+ }
+]
