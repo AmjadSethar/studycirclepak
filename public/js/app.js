@@ -306,3 +306,70 @@
     try { localStorage.setItem('theme', next); } catch (err) { /* private mode: still switches for this page */ }
   });
 })();
+
+/* Live search: <form data-live-search> shows matching subjects, exams and questions while typing.
+   Enter with nothing highlighted still submits the form to the full results page. */
+(function ($) {
+  'use strict';
+  $('form[data-live-search]').each(function () {
+    var $form = $(this), $input = $form.find('input[name="q"]');
+    var $box = $('<div class="live-search" role="listbox" hidden></div>').appendTo($form);
+    var timer = null, request = null, active = -1, lastQuery = null;
+    $input.attr({ role: 'combobox', 'aria-autocomplete': 'list', 'aria-expanded': 'false' });
+
+    function close() { $box.attr('hidden', true).empty(); active = -1; $input.attr('aria-expanded', 'false'); }
+    function items() { return $box.find('a.ls-item'); }
+    function highlight(i) {
+      var $items = items();
+      if (!$items.length) return;
+      active = (i + $items.length) % $items.length;
+      $items.removeClass('active').attr('aria-selected', 'false').eq(active).addClass('active').attr('aria-selected', 'true');
+    }
+    function group(title, icon, rows) {
+      if (!rows || !rows.length) return null;
+      var $g = $('<div class="ls-group"></div>').append($('<div class="ls-heading"></div>').text(title));
+      rows.forEach(function (row) {
+        var $a = $('<a class="ls-item" role="option"></a>').attr('href', row.url);
+        $a.append($('<i class="bi"></i>').addClass('bi-' + icon));
+        var $text = $('<span class="ls-text"></span>').append($('<span class="ls-title"></span>').text(row.title));
+        if (row.meta) $text.append($('<span class="ls-meta"></span>').text(row.meta));
+        $g.append($a.append($text));
+      });
+      return $g;
+    }
+    function render(q, data) {
+      $box.empty(); active = -1;
+      var groups = [group('Subjects', 'grid', data.categories), group('Exams', 'bank', data.exams), group('Questions', 'book', data.questions)]
+        .filter(Boolean);
+      if (!groups.length) {
+        $box.append($('<div class="ls-empty"></div>').text('No quick matches. Press Enter to search everything.'));
+      } else {
+        $box.append(groups);
+      }
+      $box.append($('<a class="ls-item ls-all" role="option"></a>').attr('href', $form.attr('action') + '?q=' + encodeURIComponent(q))
+        .append($('<i class="bi bi-search"></i>'), $('<span class="ls-text"></span>').text('See all results for “' + q + '”')));
+      $box.removeAttr('hidden'); $input.attr('aria-expanded', 'true');
+    }
+    function lookup() {
+      var q = $.trim($input.val());
+      if (q.length < 2) { lastQuery = null; close(); return; }
+      if (q === lastQuery) return;
+      lastQuery = q;
+      if (request) request.abort();
+      request = $.getJSON(appUrl('search/suggest'), { q: q })
+        .done(function (data) { if ($.trim($input.val()) === q) render(q, data); })
+        .always(function () { request = null; });
+    }
+
+    $input.on('input', function () { clearTimeout(timer); timer = setTimeout(lookup, 250); });
+    $input.on('focus', function () { if ($box.children().length) { $box.removeAttr('hidden'); $input.attr('aria-expanded', 'true'); } });
+    $input.on('keydown', function (e) {
+      if ($box.is('[hidden]')) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); highlight(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); highlight(active - 1); }
+      else if (e.key === 'Escape') { close(); }
+      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); window.location.href = items().eq(active).attr('href'); }
+    });
+    $(document).on('click', function (e) { if (!$.contains($form[0], e.target)) { $box.attr('hidden', true); $input.attr('aria-expanded', 'false'); } });
+  });
+})(jQuery);

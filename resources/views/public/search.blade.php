@@ -9,9 +9,9 @@
     <h1 class="page-title">Search StudyCirclePak</h1>
     <p class="page-sub">Search across questions, subjects, categories, exams and tests.</p>
 
-    <form method="GET" action="{{ route('search') }}" class="search-pill lg mt-4" data-no-loading>
+    <form method="GET" action="{{ route('search') }}" class="search-pill lg mt-4" data-no-loading data-live-search>
         <i class="bi bi-search"></i>
-        <input type="text" name="q" value="{{ $query }}" placeholder="Search questions, subjects, exams or topics..." aria-label="Search">
+        <input type="text" name="q" value="{{ $query }}" placeholder="Search questions, subjects, exams or topics..." aria-label="Search" autocomplete="off">
         <button type="submit">Search</button>
     </form>
 

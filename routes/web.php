@@ -23,6 +23,7 @@ Route::get('/current-affairs/{section}', [McqController::class, 'currentAffairs'
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
 Route::get('/sitemaps/{name}.xml', [SitemapController::class, 'show'])->where('name', 'pages|topics|questions-\d+')->name('sitemap.part');
 Route::get('/search', [McqController::class, 'search'])->name('search');
+Route::get('/search/suggest', [McqController::class, 'suggest'])->middleware('throttle:120,1')->name('search.suggest');
 Route::get('/categories', [CatalogController::class, 'categories'])->name('categories');
 Route::get('/quizzes', [CatalogController::class, 'quizzes'])->name('quizzes');
 Route::get('/practice-tests', [CatalogController::class, 'practiceTests'])->name('practice-tests');

@@ -136,11 +136,30 @@ class McqController extends Controller
         return view('public.search', compact('query', 'results', 'total'));
     }
 
+    /** Results shown while typing in a search box (see app.js): a few subjects, exams and questions, as JSON. */
+    public function suggest(Request $request)
+    {
+        $query = trim((string) $request->query('q', ''));
+        if (mb_strlen($query) < 2) {
+            return response()->json(['categories' => [], 'exams' => [], 'questions' => []]);
+        }
+        $like = '%' . addcslashes($query, '\\%_') . '%';
+
+        return response()->json([
+            'categories' => Category::where('name', 'like', $like)->orderBy('name')->take(3)->get()
+                ->map(fn (Category $c) => ['title' => $c->name, 'url' => route('mcqs', $c->slug)]),
+            'exams' => Exam::where(fn ($q) => $q->where('name', 'like', $like)->orWhere('organization', 'like', $like))->orderBy('name')->take(3)->get()
+                ->map(fn (Exam $e) => ['title' => $e->name, 'url' => $e->url()]),
+            'questions' => $this->rankedQuestions($query, $like, 6)
+                ->map(fn (Question $q) => ['title' => $q->text, 'url' => $q->url(), 'meta' => $q->category?->name]),
+        ]);
+    }
+
     /**
      * Questions containing the exact phrase come first, then those whose text contains the most of the typed words
      * (filler words like "who" included, so "who accept islam" prefers "Who was ... to accept Islam?"), shortest first.
      */
-    private function rankedQuestions(string $query, string $like)
+    private function rankedQuestions(string $query, string $like, int $limit = 20)
     {
         $words = array_slice(array_values(array_unique(preg_split('/[^\p{L}\p{N}\']+/u', strtolower($query), -1, PREG_SPLIT_NO_EMPTY))), 0, 8);
         $score = implode(' + ', array_fill(0, count($words), '(text LIKE ?)')) ?: '0';
@@ -150,6 +169,6 @@ class McqController extends Controller
             ->orderByRaw('CASE WHEN text LIKE ? THEN 0 ELSE 1 END', [$like])
             ->orderByRaw("({$score}) DESC", $bindings)
             ->orderByRaw('CHAR_LENGTH(text)')
-            ->take(20)->get();
+            ->take($limit)->get();
     }
 }

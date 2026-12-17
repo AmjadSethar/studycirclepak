@@ -120,9 +120,9 @@
     {{-- Search --}}
     <section class="mx-auto px-3 px-sm-4 pb-5 pt-2 text-center" style="max-width: 56rem;">
         <h2 class="fs-4 fw-bold text-slate-900">Search questions, subjects, exams or topics…</h2>
-        <form action="{{ route('search') }}" method="GET" class="search-pill lg mt-4" data-no-loading>
+        <form action="{{ route('search') }}" method="GET" class="search-pill lg mt-4" data-no-loading data-live-search>
             <i class="bi bi-search"></i>
-            <input type="text" name="q" placeholder="Search questions, subjects, exams or topics..." aria-label="Search">
+            <input type="text" name="q" placeholder="Search questions, subjects, exams or topics..." aria-label="Search" autocomplete="off">
             <button type="submit">Search</button>
         </form>
         <div class="mt-4 d-flex flex-wrap justify-content-center gap-2">
