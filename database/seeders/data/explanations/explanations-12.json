@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "Convert the binary number 1100100 into decimal.",
+  "old": "1100100 = 64 + 32 + 4 = 100.",
+  "new": "Place values from the right are 1, 2, 4, 8, 16, 32 and 64. 1100100 has 1s in the 64, 32 and 4 places, so it equals 64 + 32 + 4 = 100."
+ },
+ {
+  "question": "What is the cube of 4?",
+  "old": "4³ = 4 × 4 × 4 = 16 × 4 = 64.",
+  "new": "The cube of a number is the number multiplied by itself three times: 4³ = 4 × 4 × 4 = 16 × 4 = 64. So the cube root of 64 is 4."
+ },
+ {
+  "question": "What is the cube of 7?",
+  "old": "7³ = 7 × 7 × 7 = 49 × 7 = 343.",
+  "new": "The cube of a number is the number multiplied by itself three times: 7³ = 7 × 7 × 7 = 49 × 7 = 343. So the cube root of 343 is 7."
+ },
+ {
+  "question": "What is the cube of 5?",
+  "old": "5³ = 5 × 5 × 5 = 25 × 5 = 125.",
+  "new": "The cube of a number is the number multiplied by itself three times: 5³ = 5 × 5 × 5 = 25 × 5 = 125. So the cube root of 125 is 5."
+ },
+ {
+  "question": "What is the cube of 9?",
+  "old": "9³ = 9 × 9 × 9 = 81 × 9 = 729.",
+  "new": "The cube of a number is the number multiplied by itself three times: 9³ = 9 × 9 × 9 = 81 × 9 = 729. So the cube root of 729 is 9."
+ },
+ {
+  "question": "Which unit is equal to 1,024 bytes?",
+  "old": "1 kilobyte (KB) = 1,024 bytes.",
+  "new": "1 kilobyte (KB) = 2¹⁰ = 1,024 bytes, because computers count in powers of 2. Likewise 1 MB = 1,024 KB and 1 GB = 1,024 MB."
+ },
+ {
+  "question": "When files are split into scattered pieces across a hard disk, this is called:",
+  "old": "Defragmenting rearranges them.",
+  "new": "Fragmentation happens when a file is saved in scattered pieces across a hard disk, which slows reading. Defragmenting rearranges the pieces so each file sits together. SSDs do not need defragmenting."
+ },
+ {
+  "question": "The maximum size of a single file on a FAT32 drive is about:",
+  "old": "NTFS allows much larger files.",
+  "new": "FAT32 stores file sizes in 32 bits, so one file can be at most 4 GB (minus 1 byte). NTFS and exFAT allow much larger files, which is why big videos often fail to copy to a FAT32 USB drive."
+ },
+ {
+  "question": "The programming language Kotlin is mainly used for:",
+  "old": "Kotlin: Building Android apps.",
+  "new": "Kotlin, made by JetBrains, is Google's preferred language for Android apps since 2019. It runs on the Java Virtual Machine and works alongside Java code."
+ },
+ {
+  "question": "Which language is mainly used for: Building Android apps?",
+  "old": "Kotlin: Building Android apps.",
+  "new": "Kotlin is mainly used for building Android apps. Google made it the preferred Android language in 2019, and it works together with existing Java code."
+ },
+ {
+  "question": "Which of these is an example of a Image editor?",
+  "old": "Image editor: Adobe Photoshop.",
+  "new": "Adobe Photoshop is an image editor used to edit photos and create graphics with layers, filters and retouching tools. GIMP is a free alternative."
+ },
+ {
+  "question": "What type of software is Adobe Photoshop?",
+  "old": "Image editor: Adobe Photoshop.",
+  "new": "Adobe Photoshop is image-editing software for retouching photos and making graphics. It works mainly with raster (pixel) images."
+ },
+ {
+  "question": "Which computer scientist is linked with popularising the term \"debugging\" after a moth was found in a computer?",
+  "old": "She also helped develop COBOL.",
+  "new": "In 1947 a moth was found stuck in a relay of the Harvard Mark II computer, and Grace Hopper's team taped it into the log book as the first actual 'bug'. She also helped develop COBOL."
+ },
+ {
+  "question": "A sequence of characters such as \"Pakistan\" is stored as which data type?",
+  "old": "Strings are written in quotes.",
+  "new": "A string is a sequence of characters such as letters, digits and spaces, like \"Pakistan\". In most languages strings are written inside quotation marks."
+ },
+ {
+  "question": "What is the base of the decimal number system?",
+  "old": "The decimal system is base 10.",
+  "new": "The decimal system has base 10 because it uses ten digits, 0 to 9. Each place is worth 10 times the place to its right: ones, tens, hundreds and so on."
+ },
+ {
+  "question": "Which number system has base 10?",
+  "old": "Base 10 is the decimal system.",
+  "new": "The decimal number system has base 10 and uses the digits 0 to 9. Binary is base 2, octal base 8 and hexadecimal base 16."
+ },
+ {
+  "question": "What is the decimal value of the binary number 110?",
+  "old": "110 in binary = 4 + 2 + 0 = 6.",
+  "new": "Place values from the right are 1, 2 and 4. 110 = 4 + 2 + 0 = 6."
+ },
+ {
+  "question": "Which protocol automatically assigns IP addresses to devices on a network?",
+  "old": "Home routers usually run DHCP.",
+  "new": "DHCP (Dynamic Host Configuration Protocol) automatically gives each device on a network an IP address, subnet mask and gateway. Home routers usually run DHCP, so devices connect without manual setup."
+ },
+ {
+  "question": "What does \"TLS\" stand for?",
+  "old": "TLS: Transport Layer Security.",
+  "new": "TLS stands for Transport Layer Security. It encrypts data between a browser and a website, and is the 'S' in HTTPS. It replaced the older SSL."
+ },
+ {
+  "question": "Which abbreviation stands for \"Transport Layer Security\"?",
+  "old": "TLS: Transport Layer Security.",
+  "new": "TLS is the abbreviation for Transport Layer Security, the encryption protocol behind HTTPS and the padlock in the browser's address bar."
+ },
+ {
+  "question": "What does \"CDN\" stand for?",
+  "old": "CDN: Content Delivery Network.",
+  "new": "CDN stands for Content Delivery Network: servers spread around the world that keep copies of a website's files, so users load them from a nearby server and pages open faster."
+ },
+ {
+  "question": "Which abbreviation stands for \"Content Delivery Network\"?",
+  "old": "CDN: Content Delivery Network.",
+  "new": "CDN is the abbreviation for Content Delivery Network, a network of servers that delivers web content from locations close to the user."
+ },
+ {
+  "question": "A virtual table based on the result of a query is called a:",
+  "old": "It does not store data itself.",
+  "new": "A view is a virtual table defined by a saved SELECT query. It shows data from one or more tables but does not store data itself, and it can hide columns users should not see."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Show Ruler\" command is found on which tab?",
+  "old": "Show Ruler is on the View tab.",
+  "new": "Show Ruler is a checkbox on the View tab in Word 2016 and later. The ruler is used to set margins, indents and tab stops."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Drop Cap\" command is found on which tab?",
+  "old": "Drop Cap is on the Insert tab.",
+  "new": "Drop Cap, on the Insert tab, makes the first letter of a paragraph large and dropped over several lines, as in newspapers and books."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"SmartArt\" command is found on which tab?",
+  "old": "SmartArt is on the Insert tab.",
+  "new": "SmartArt, on the Insert tab, creates ready-made diagrams such as lists, processes, cycles and hierarchies (organisation charts) from bullet text."
+ },
+ {
+  "question": "What will the formula =(5+3)*2 return in Excel?",
+  "old": "Brackets are calculated first.",
+  "new": "Excel follows the order of operations, so brackets are calculated first: 5 + 3 = 8, then 8 × 2 = 16. Without brackets, =5+3*2 would give 11."
+ },
+ {
+  "question": "The tabs at the bottom of the Excel window (Sheet1, Sheet2) are called:",
+  "old": "Double-click one to rename it.",
+  "new": "The sheet tabs at the bottom of the window switch between worksheets in a workbook. Double-click a tab to rename it, or right-click it to insert, delete, move or colour a sheet."
+ },
+ {
+  "question": "Which tab is used to apply themes and change the slide size?",
+  "old": "Variants change theme colours.",
+  "new": "The Design tab applies themes and their variants and changes the slide size (standard 4:3 or widescreen 16:9). Variants change a theme's colours and fonts."
+ },
+ {
+  "question": "Which component would you upgrade first to improve performance in modern 3D games?",
+  "old": "Games rely heavily on the GPU.",
+  "new": "3D games depend heavily on the graphics card (GPU), which draws every frame. A faster GPU gives higher frame rates and better detail than upgrading most other parts."
+ },
+ {
+  "question": "A queue data structure works on the principle:",
+  "old": "Like a line at a bank counter.",
+  "new": "A queue is First In, First Out (FIFO): items are added at the rear and removed from the front, like a line at a bank counter. A stack is the opposite, Last In, First Out."
+ },
+ {
+  "question": "Big O notation is used to describe an algorithm's:",
+  "old": "For example, O(n) or O(log n).",
+  "new": "Big O notation describes how an algorithm's time or memory grows as the input gets bigger. For example, linear search is O(n) and binary search is O(log n)."
+ },
+ {
+  "question": "By default, ORDER BY sorts results in:",
+  "old": "Add DESC for descending order.",
+  "new": "ORDER BY sorts in ascending order (A to Z, smallest to largest) unless DESC is added. For example, ORDER BY marks DESC lists the highest marks first."
+ },
+ {
+  "question": "During a PowerPoint slide show, pressing N, Enter, Spacebar or the right arrow:",
+  "old": "P or the left arrow goes back.",
+  "new": "During a slide show, N, Enter, Spacebar, Page Down or the right arrow moves to the next slide or animation. P, Backspace or the left arrow goes back, and Esc ends the show."
+ },
+ {
+  "question": "The sum of three consecutive integers is 72. What is the largest?",
+  "old": "The numbers are 23, 24 and 25.",
+  "new": "Let the numbers be n − 1, n and n + 1. Their sum is 3n = 72, so n = 24 and the numbers are 23, 24 and 25. The largest is 25."
+ },
+ {
+  "question": "What is the sum of the roots of 2x² − 8x + 5 = 0?",
+  "old": "Sum of roots = −b/a = 8/2 = 4.",
+  "new": "For ax² + bx + c = 0, the sum of the roots is −b/a. Here a = 2 and b = −8, so the sum is 8/2 = 4. The product of the roots is c/a = 5/2."
+ },
+ {
+  "question": "What is 10% of 760?",
+  "old": "10% of 760 = 10/100 × 760 = 76.",
+  "new": "10% means 10 out of every 100, so 10/100 × 760 = 76. To find 10% of a number, just divide it by 10."
+ },
+ {
+  "question": "What is 40% of 160?",
+  "old": "40% of 160 = 40/100 × 160 = 64.",
+  "new": "40% means 40 out of every 100, so 40/100 × 160 = 64. Quick method: 10% of 160 is 16, and 4 × 16 = 64."
+ },
+ {
+  "question": "A tank holds 1,260 litres. A pipe fills it at 20 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,260 ÷ 20 = 63 minutes.",
+  "new": "Time = capacity ÷ rate = 1,260 litres ÷ 20 litres per minute = 63 minutes. That is 1 hour 3 minutes. Check: 63 × 20 = 1,260 litres."
+ },
+ {
+  "question": "A tank holds 1,380 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,380 ÷ 15 = 92 minutes.",
+  "new": "Time = capacity ÷ rate = 1,380 litres ÷ 15 litres per minute = 92 minutes. That is 1 hour 32 minutes. Check: 92 × 15 = 1,380 litres."
+ },
+ {
+  "question": "A tank holds 2,820 litres. A pipe fills it at 30 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,820 ÷ 30 = 94 minutes.",
+  "new": "Time = capacity ÷ rate = 2,820 litres ÷ 30 litres per minute = 94 minutes. That is 1 hour 34 minutes. Check: 94 × 30 = 2,820 litres."
+ },
+ {
+  "question": "What is the volume of a hemisphere of radius 9 cm? Give the answer in terms of π.",
+  "old": "V = ⅔πr³ = ⅔ × 9³ π = 486π cm³.",
+  "new": "A hemisphere is half a sphere, so V = ½ × 4/3 πr³ = ⅔πr³. With r = 9: 9³ = 729, and ⅔ × 729 = 486, so V = 486π cm³."
+ },
+ {
+  "question": "A water tank is 6 m long, 3 m wide and 3 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 54 m³ = 54,000 litres.",
+  "new": "Volume = length × width × depth = 6 × 3 × 3 = 54 m³. Each cubic metre holds 1,000 litres, so the tank holds 54 × 1,000 = 54,000 litres."
+ },
+ {
+  "question": "A water tank is 3 m long, 4 m wide and 5 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 60 m³ = 60,000 litres.",
+  "new": "Volume = length × width × depth = 3 × 4 × 5 = 60 m³. Each cubic metre holds 1,000 litres, so the tank holds 60 × 1,000 = 60,000 litres."
+ },
+ {
+  "question": "A water tank is 6 m long, 2 m wide and 5 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 60 m³ = 60,000 litres.",
+  "new": "Volume = length × width × depth = 6 × 2 × 5 = 60 m³. Each cubic metre holds 1,000 litres, so the tank holds 60 × 1,000 = 60,000 litres."
+ },
+ {
+  "question": "A water tank is 9 m long, 1 m wide and 3 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 27 m³ = 27,000 litres.",
+  "new": "Volume = length × width × depth = 9 × 1 × 3 = 27 m³. Each cubic metre holds 1,000 litres, so the tank holds 27 × 1,000 = 27,000 litres."
+ },
+ {
+  "question": "A water tank is 4 m long, 4 m wide and 5 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 80 m³ = 80,000 litres.",
+  "new": "Volume = length × width × depth = 4 × 4 × 5 = 80 m³. Each cubic metre holds 1,000 litres, so the tank holds 80 × 1,000 = 80,000 litres."
+ },
+ {
+  "question": "A water tank is 4 m long, 6 m wide and 3 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 72 m³ = 72,000 litres.",
+  "new": "Volume = length × width × depth = 4 × 6 × 3 = 72 m³. Each cubic metre holds 1,000 litres, so the tank holds 72 × 1,000 = 72,000 litres."
+ },
+ {
+  "question": "What is the volume of a cube with side 25 cm?",
+  "old": "Volume = a³ = 25³ = 15,625 cm³.",
+  "new": "Volume of a cube = side³ = 25 × 25 × 25 = 625 × 25 = 15,625 cm³."
+ },
+ {
+  "question": "A water tank is 9 m long, 1 m wide and 2 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 18 m³ = 18,000 litres.",
+  "new": "Volume = length × width × depth = 9 × 1 × 2 = 18 m³. Each cubic metre holds 1,000 litres, so the tank holds 18 × 1,000 = 18,000 litres."
+ },
+ {
+  "question": "In how many ways can a committee of 1 man and 2 women be formed from 9 men and 3 women?",
+  "old": "C(9, 1) × C(3, 2) = 9 × 3 = 27.",
+  "new": "Choose 1 of the 9 men in C(9, 1) = 9 ways and 2 of the 3 women in C(3, 2) = 3 ways. Each choice of men can go with each choice of women, so multiply: 9 × 3 = 27 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 2 women be formed from 4 men and 4 women?",
+  "old": "C(4, 3) × C(4, 2) = 4 × 6 = 24.",
+  "new": "Choose 3 of the 4 men in C(4, 3) = 4 ways and 2 of the 4 women in C(4, 2) = 6 ways. Each choice of men can go with each choice of women, so multiply: 4 × 6 = 24 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 1 woman be formed from 4 men and 5 women?",
+  "old": "C(4, 3) × C(5, 1) = 4 × 5 = 20.",
+  "new": "Choose 3 of the 4 men in C(4, 3) = 4 ways and 1 of the 5 women in C(5, 1) = 5 ways. Each choice of men can go with each choice of women, so multiply: 4 × 5 = 20 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 1 man and 1 woman be formed from 8 men and 6 women?",
+  "old": "C(8, 1) × C(6, 1) = 8 × 6 = 48.",
+  "new": "Choose 1 of the 8 men in C(8, 1) = 8 ways and 1 of the 6 women in C(6, 1) = 6 ways. Each choice of men can go with each choice of women, so multiply: 8 × 6 = 48 ways."
+ },
+ {
+  "question": "A bag contains 9 red and 2 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(9, 2) ÷ C(11, 2) = 36/55.",
+  "new": "Ways to draw 2 red balls: C(9, 2) = 36. Ways to draw any 2 of the 11 balls: C(11, 2) = 55. P = 36/55 = 36/55. Step by step: 9/11 × 8/10 = 36/55."
+ },
+ {
+  "question": "A bag contains 7 red and 4 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(7, 2) ÷ C(11, 2) = 21/55.",
+  "new": "Ways to draw 2 red balls: C(7, 2) = 21. Ways to draw any 2 of the 11 balls: C(11, 2) = 55. P = 21/55 = 21/55. Step by step: 7/11 × 6/10 = 21/55."
+ },
+ {
+  "question": "A bag contains 8 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(8, 2) ÷ C(11, 2) = 28/55.",
+  "new": "Ways to draw 2 red balls: C(8, 2) = 28. Ways to draw any 2 of the 11 balls: C(11, 2) = 55. P = 28/55 = 28/55. Step by step: 8/11 × 7/10 = 28/55."
+ },
+ {
+  "question": "Solve for x: 4x + 7 = −73",
+  "old": "4x = −73 − 7 = −80, so x = −20.",
+  "new": "Subtract 7 from both sides: 4x = −80. Divide by 4: x = −20. Check: 4 × (−20) + 7 = −73."
+ },
+ {
+  "question": "Solve for x: 2(x + 12) = 38",
+  "old": "x + 12 = 38 ÷ 2 = 19, so x = 7.",
+  "new": "Divide both sides by 2: x + 12 = 38 ÷ 2 = 19. Subtract 12: x = 7. Check: 2 × (7 + 12) = 2 × 19 = 38."
+ },
+ {
+  "question": "Solve for x: 2(x + 8) = 58",
+  "old": "x + 8 = 58 ÷ 2 = 29, so x = 21.",
+  "new": "Divide both sides by 2: x + 8 = 58 ÷ 2 = 29. Subtract 8: x = 21. Check: 2 × (21 + 8) = 2 × 29 = 58."
+ },
+ {
+  "question": "Solve for x: 10x + 28 = 18",
+  "old": "10x = 18 − 28 = −10, so x = −1.",
+  "new": "Subtract 28 from both sides: 10x = −10. Divide by 10: x = −1. Check: 10 × (−1) + 28 = 18."
+ },
+ {
+  "question": "Solve for x: 3x + 5 = −25",
+  "old": "3x = −25 − 5 = −30, so x = −10.",
+  "new": "Subtract 5 from both sides: 3x = −30. Divide by 3: x = −10. Check: 3 × (−10) + 5 = −25."
+ },
+ {
+  "question": "Solve for x: 3(x + 9) = 96",
+  "old": "x + 9 = 96 ÷ 3 = 32, so x = 23.",
+  "new": "Divide both sides by 3: x + 9 = 96 ÷ 3 = 32. Subtract 9: x = 23. Check: 3 × (23 + 9) = 3 × 32 = 96."
+ },
+ {
+  "question": "Solve for x: 6(x + 1) = 66",
+  "old": "x + 1 = 66 ÷ 6 = 11, so x = 10.",
+  "new": "Divide both sides by 6: x + 1 = 66 ÷ 6 = 11. Subtract 1: x = 10. Check: 6 × (10 + 1) = 6 × 11 = 66."
+ },
+ {
+  "question": "Simplify: 110 × 25 ÷ 11",
+  "old": "110 ÷ 11 = 10, then × 25 = 250.",
+  "new": "Divide first to keep the numbers small: 110 ÷ 11 = 10, then 10 × 25 = 250. Multiplying first (2,750 ÷ 11) gives the same answer."
+ },
+ {
+  "question": "Simplify: 121 × 19 ÷ 11",
+  "old": "121 ÷ 11 = 11, then × 19 = 209.",
+  "new": "Divide first to keep the numbers small: 121 ÷ 11 = 11, then 11 × 19 = 209. Multiplying first (2,299 ÷ 11) gives the same answer."
+ },
+ {
+  "question": "Which technology mainly characterised the First generation of computers?",
+  "old": "First generation: Vacuum tubes.",
+  "new": "First-generation computers (about 1940 to 1956), such as ENIAC and UNIVAC, used vacuum tubes. They were huge, used a lot of power, produced much heat and often failed."
+ },
+ {
+  "question": "Computers based mainly on Vacuum tubes belong to which generation?",
+  "old": "First generation: Vacuum tubes.",
+  "new": "Computers built with vacuum tubes belong to the first generation (about 1940 to 1956), such as ENIAC. Transistors replaced vacuum tubes in the second generation."
+ },
+ {
+  "question": "Which technology mainly characterised the Second generation of computers?",
+  "old": "Second generation: Transistors.",
+  "new": "Second-generation computers (about 1956 to 1963) used transistors instead of vacuum tubes, so they were smaller, faster, cheaper and more reliable."
+ },
+ {
+  "question": "Computers based mainly on Transistors belong to which generation?",
+  "old": "Second generation: Transistors.",
+  "new": "Computers built mainly with transistors belong to the second generation (about 1956 to 1963). Integrated circuits came next in the third generation."
+ },
+ {
+  "question": "\"GIGO\" in computing stands for:",
+  "old": "Wrong input gives wrong output.",
+  "new": "GIGO means Garbage In, Garbage Out: a computer's output can only be as good as its input. Wrong or poor data gives wrong results, however correct the program is."
+ },
+ {
+  "question": "An optical mouse detects movement using:",
+  "old": "Older mice used a rolling ball.",
+  "new": "An optical mouse shines an LED or laser onto the surface, and a tiny camera sensor takes many pictures a second to detect movement. Older mice used a rolling ball."
+ },
+ {
+  "question": "Which part holds the processor, memory slots and expansion slots?",
+  "old": "Everything connects through it.",
+  "new": "The motherboard is the main circuit board. It holds the CPU socket, RAM slots and expansion slots, and connects all the other parts of the computer."
+ },
+ {
+  "question": "Which type of file has the extension \".docx\"?",
+  "old": ".docx: Microsoft Word document.",
+  "new": ".docx is the file extension of Microsoft Word documents since Word 2007. Older Word files used .doc."
+ },
+ {
+  "question": "Which file extension is used for: Microsoft Word document?",
+  "old": ".docx: Microsoft Word document.",
+  "new": "Microsoft Word documents use the .docx extension, introduced with Word 2007. It is a compressed XML format that replaced the older .doc."
+ },
+ {
+  "question": "Chrome OS, used on Chromebooks, is developed by:",
+  "old": "It is designed around web apps.",
+  "new": "Chrome OS (now ChromeOS) is developed by Google and is based on Linux. It is designed around the Chrome browser and web apps, with files stored mainly in the cloud."
+ },
+ {
+  "question": "Which of these is an example of a Word processor?",
+  "old": "Word processor: Microsoft Word.",
+  "new": "Microsoft Word is a word processor, used to type, edit and format documents such as letters and reports. Google Docs is another example."
+ },
+ {
+  "question": "What type of software is Microsoft Word?",
+  "old": "Word processor: Microsoft Word.",
+  "new": "Microsoft Word is word-processing software for creating and formatting text documents. It is part of Microsoft Office (Microsoft 365)."
+ },
+ {
+  "question": "Software whose source code is freely available to view and modify is called:",
+  "old": "Linux and Firefox are examples.",
+  "new": "Open-source software has source code that anyone can view, change and share. Linux, Firefox and LibreOffice are examples. Closed (proprietary) software keeps its code private."
+ },
+ {
+  "question": "A collection of elements of the same type stored under one name is an:",
+  "old": "Elements are accessed by index.",
+  "new": "An array stores many elements of the same type under one name. Each element is reached by its index, which starts at 0 in most languages, so marks[0] is the first element."
+ },
+ {
+  "question": "What is the decimal value of the binary number 100001?",
+  "old": "100001 in binary = 32 + 1 = 33.",
+  "new": "Place values from the right are 1, 2, 4, 8, 16 and 32. 100001 has 1s in the 32 and 1 places, so it equals 32 + 1 = 33."
+ },
+ {
+  "question": "What is the decimal value of the hexadecimal number 3E8?",
+  "old": "3E8 in hexadecimal equals 1000.",
+  "new": "Hex place values are 1, 16 and 256. 3E8 = 3 × 256 + 14 (E) × 16 + 8 = 768 + 224 + 8 = 1,000."
+ },
+ {
+  "question": "The largest WAN in the world is the:",
+  "old": "It connects networks worldwide.",
+  "new": "The internet is the largest WAN (Wide Area Network) in the world, linking millions of networks across every country."
+ },
+ {
+  "question": "The delay before data begins to arrive across a network is called:",
+  "old": "It is measured in milliseconds.",
+  "new": "Latency is the delay before data starts to arrive, measured in milliseconds (ms). Low latency matters for online games and video calls. Bandwidth is a different thing: how much data can flow per second."
+ },
+ {
+  "question": "What does \"2FA\" stand for?",
+  "old": "2FA: Two-Factor Authentication.",
+  "new": "2FA stands for Two-Factor Authentication: logging in needs two different proofs, such as a password plus a code sent to your phone. It protects an account even if the password is stolen."
+ },
+ {
+  "question": "Which abbreviation stands for \"Two-Factor Authentication\"?",
+  "old": "2FA: Two-Factor Authentication.",
+  "new": "2FA is the abbreviation for Two-Factor Authentication, which asks for a second proof, such as a one-time code, in addition to the password."
+ },
+ {
+  "question": "A clickable link that takes you to another web page is called a:",
+  "old": "It is created with the <a> tag.",
+  "new": "A hyperlink is clickable text or an image that opens another page or file. In HTML it is made with the <a> tag and its href attribute."
+ },
+ {
+  "question": "The first popular graphical web browser, released in 1993, was:",
+  "old": "It helped make the web popular.",
+  "new": "Mosaic, released in 1993 at NCSA in the USA, was the first popular graphical web browser, showing pictures alongside text. Its developers later made Netscape Navigator."
+ },
+ {
+  "question": "A large store of data collected from many sources for analysis and reporting is a:",
+  "old": "It supports business decisions.",
+  "new": "A data warehouse is a large central store of data collected from many systems, organised for analysis and reporting rather than daily transactions. It supports business decisions."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Watermark\" command is found on which tab?",
+  "old": "Watermark is on the Design tab.",
+  "new": "Watermark is on the Design tab in Word 2016 and later, together with Page Color and Page Borders. Typical watermarks are CONFIDENTIAL and DRAFT."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Thesaurus\" command is found on which tab?",
+  "old": "Thesaurus is on the Review tab.",
+  "new": "Thesaurus is on the Review tab, with Spelling & Grammar and Word Count. It suggests synonyms for a word. The shortcut is Shift + F7."
+ },
+ {
+  "question": "The bar at the very top of the Word window showing the document name is the:",
+  "old": "It also shows the program name.",
+  "new": "The title bar is the bar at the very top of the Word window. It shows the document name and program name, and has the minimise, maximise and close buttons."
+ },
+ {
+  "question": "Labels like \"Figure 1\" or \"Table 2\" added to pictures and tables are called:",
+  "old": "They are on the References tab.",
+  "new": "Captions are labels such as 'Figure 1' or 'Table 2' added to pictures and tables with Insert Caption on the References tab. Word numbers them automatically and can list them in a table of figures."
+ },
+ {
+  "question": "Columns in Excel are labelled with:",
+  "old": "Rows are labelled with numbers.",
+  "new": "Excel columns are labelled with letters (A, B, ... Z, AA, AB ...) and rows with numbers, so each cell has an address like B3."
+ },
+ {
+  "question": "A cell reference written as $A$1 is called:",
+  "old": "It does not change when copied.",
+  "new": "In $A$1 the dollar signs fix both the column and the row, so the reference does not change when the formula is copied. Press F4 to add the dollar signs. A1 alone is a relative reference."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + Z do?",
+  "old": "Ctrl + Z: Undo the last action.",
+  "new": "Ctrl + Z undoes the last action in most programs, and can be pressed again to undo more. Ctrl + Y redoes what was undone."
+ },
+ {
+  "question": "Which shortcut is used to: Undo the last action?",
+  "old": "Ctrl + Z: Undo the last action.",
+  "new": "Ctrl + Z is the shortcut for Undo. Ctrl + Y (or Ctrl + Shift + Z in some programs) is Redo."
+ },
+ {
+  "question": "What does the keyboard shortcut Windows key + I do?",
+  "old": "Windows key + I: Open Settings.",
+  "new": "Windows key + I opens the Settings app in Windows 10 and 11. Windows key + E opens File Explorer."
+ },
+ {
+  "question": "Which shortcut is used to: Open Settings?",
+  "old": "Windows key + I: Open Settings.",
+  "new": "Windows key + I opens Settings. Other useful shortcuts: Windows key + D shows the desktop, and Windows key + L locks the computer."
+ },
+ {
+  "question": "Effects applied to text or objects within a slide, such as \"Fly In\", are called:",
+  "old": "They are on the Animations tab.",
+  "new": "Animations are effects on text or objects within a slide, such as Fly In or Fade, added from the Animations tab. Transitions are the effects between slides."
+ },
+ {
+  "question": "The three main types of animation effects are:",
+  "old": "Motion paths are a fourth type.",
+  "new": "PowerPoint's main animation types are Entrance (how an object appears), Emphasis (draws attention while it is shown) and Exit (how it leaves). Motion paths are a fourth type."
+ },
+ {
+  "question": "The speaker's private notes for each slide are typed in the:",
+  "old": "The audience does not see them.",
+  "new": "The Notes pane, below the slide in Normal view, holds the speaker's private notes. In Presenter View the speaker sees them, but the audience does not."
+ },
+ {
+  "question": "Artificial neural networks are inspired by the:",
+  "old": "They are used in deep learning.",
+  "new": "Artificial neural networks are loosely modelled on the human brain: layers of connected 'neurons' pass signals and learn by adjusting connection weights. They are the basis of deep learning."
+ },
+ {
+  "question": "The time taken for a hard disk's head to move to the correct track is called:",
+  "old": "It is measured in milliseconds.",
+  "new": "Seek time is how long a hard disk's read/write head takes to move to the right track, usually a few milliseconds. SSDs have no moving head, so they have almost no seek time."
+ },
+ {
+  "question": "Deleted files can often be recovered because deleting usually:",
+  "old": "Special tools can recover them.",
+  "new": "Deleting a file usually only marks its space as free in the file system; the data stays until it is overwritten. That is why recovery tools can often get files back."
+ },
+ {
+  "question": "A temporary memory area that holds data while it moves between devices, such as when streaming video, is a:",
+  "old": "Videos \"buffer\" before playing.",
+  "new": "A buffer is a temporary memory area that holds data while it moves between devices or programs. Videos 'buffer' by loading a few seconds ahead so playback does not stop."
+ },
+ {
+  "question": "A development model in which each phase is completed before the next begins is the:",
+  "old": "It is simple but less flexible.",
+  "new": "In the Waterfall model each phase (requirements, design, coding, testing, maintenance) is finished before the next begins. It is simple but hard to change later, unlike Agile."
+ },
+ {
+  "question": "In a web browser, pressing F5:",
+  "old": "Ctrl + F5 forces a full reload.",
+  "new": "F5 reloads (refreshes) the current page. Ctrl + F5 forces a full reload that ignores the cached copy."
+ },
+ {
+  "question": "What are the roots of x^2 - 7x + 12 = 0?",
+  "old": "x^2 - 7x + 12 = (x - 3)(x - 4).",
+  "new": "Find two numbers that multiply to 12 and add to −7: −3 and −4. So x² − 7x + 12 = (x − 3)(x − 4) = 0, giving x = 3 or x = 4."
+ },
+ {
+  "question": "What is the simple interest on Rs. 5,000 at 8% per year for 3 years?",
+  "old": "SI = 5000 x 8 x 3 / 100 = 1200.",
+  "new": "Simple interest = P × R × T ÷ 100 = 5,000 × 8 × 3 ÷ 100 = Rs. 1,200. The total amount after 3 years is Rs. 6,200."
+ },
+ {
+  "question": "What is the least number that is exactly divisible by 12, 15 and 20?",
+  "old": "The LCM of 12, 15 and 20 is 60.",
+  "new": "The least number divisible by all three is their LCM. 12 = 2² × 3, 15 = 3 × 5 and 20 = 2² × 5, so LCM = 2² × 3 × 5 = 60."
+ },
+ {
+  "question": "The ages of two brothers are in the ratio 3 : 5 and their sum is 64 years. How old is the elder brother?",
+  "old": "64 ÷ 8 = 8; elder = 5 × 8 = 40.",
+  "new": "The ratio 3 : 5 has 8 parts, so one part is 64 ÷ 8 = 8 years. The elder brother has 5 parts: 5 × 8 = 40 years, and the younger is 24."
+ },
+ {
+  "question": "A committee of 3 is chosen from 5 men and 4 women. In how many ways can it have exactly 2 women?",
+  "old": "C(4, 2) × C(5, 1) = 6 × 5 = 30.",
+  "new": "Choose 2 of the 4 women in C(4, 2) = 6 ways and the remaining 1 member from the 5 men in 5 ways. Total = 6 × 5 = 30 ways."
+ },
+ {
+  "question": "What is 60% of 480?",
+  "old": "60% of 480 = 60/100 × 480 = 288.",
+  "new": "60% means 60 out of every 100, so 60/100 × 480 = 288. Quick method: 10% of 480 is 48, and 6 × 48 = 288."
+ },
+ {
+  "question": "What is 75% of 600?",
+  "old": "75% of 600 = 75/100 × 600 = 450.",
+  "new": "75% means 75 out of every 100, so 75/100 × 600 = 450. Quick method: 10% is 60, 5% is half of that (30), and they combine to give 450."
+ },
+ {
+  "question": "What is 80% of 180?",
+  "old": "80% of 180 = 80/100 × 180 = 144.",
+  "new": "80% means 80 out of every 100, so 80/100 × 180 = 144. Quick method: 10% of 180 is 18, and 8 × 18 = 144."
+ },
+ {
+  "question": "What is 15% of 820?",
+  "old": "15% of 820 = 15/100 × 820 = 123.",
+  "new": "15% means 15 out of every 100, so 15/100 × 820 = 123. Quick method: 10% is 82, 5% is half of that (41), and they combine to give 123."
+ },
+ {
+  "question": "A television is marked at Rs. 775. How much is saved with a discount of 4%?",
+  "old": "Saving = 4% of Rs. 775 = Rs. 31.",
+  "new": "Saving = 4% of Rs. 775 = 4/100 × 775 = Rs. 31. The customer pays Rs. 775 − 31 = Rs. 744."
+ },
+ {
+  "question": "A tank holds 2,280 litres. A pipe fills it at 10 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,280 ÷ 10 = 228 minutes.",
+  "new": "Time = capacity ÷ rate = 2,280 litres ÷ 10 litres per minute = 228 minutes. That is 3 hours 48 minutes. Check: 228 × 10 = 2,280 litres."
+ },
+ {
+  "question": "A tank holds 2,220 litres. A pipe fills it at 10 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,220 ÷ 10 = 222 minutes.",
+  "new": "Time = capacity ÷ rate = 2,220 litres ÷ 10 litres per minute = 222 minutes. That is 3 hours 42 minutes. Check: 222 × 10 = 2,220 litres."
+ },
+ {
+  "question": "A tank holds 1,320 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,320 ÷ 12 = 110 minutes.",
+  "new": "Time = capacity ÷ rate = 1,320 litres ÷ 12 litres per minute = 110 minutes. That is 1 hour 50 minutes. Check: 110 × 12 = 1,320 litres."
+ },
+ {
+  "question": "A tank holds 2,160 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,160 ÷ 12 = 180 minutes.",
+  "new": "Time = capacity ÷ rate = 2,160 litres ÷ 12 litres per minute = 180 minutes. That is exactly 3 hours. Check: 180 × 12 = 2,160 litres."
+ },
+ {
+  "question": "A tank holds 2,460 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,460 ÷ 12 = 205 minutes.",
+  "new": "Time = capacity ÷ rate = 2,460 litres ÷ 12 litres per minute = 205 minutes. That is 3 hours 25 minutes. Check: 205 × 12 = 2,460 litres."
+ },
+ {
+  "question": "A tank holds 2,940 litres. A pipe fills it at 20 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,940 ÷ 20 = 147 minutes.",
+  "new": "Time = capacity ÷ rate = 2,940 litres ÷ 20 litres per minute = 147 minutes. That is 2 hours 27 minutes. Check: 147 × 20 = 2,940 litres."
+ },
+ {
+  "question": "A tank holds 3,000 litres. A pipe fills it at 20 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 3,000 ÷ 20 = 150 minutes.",
+  "new": "Time = capacity ÷ rate = 3,000 litres ÷ 20 litres per minute = 150 minutes. That is 2 hours 30 minutes. Check: 150 × 20 = 3,000 litres."
+ },
+ {
+  "question": "A tank holds 1,200 litres. A pipe fills it at 10 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,200 ÷ 10 = 120 minutes.",
+  "new": "Time = capacity ÷ rate = 1,200 litres ÷ 10 litres per minute = 120 minutes. That is exactly 2 hours. Check: 120 × 10 = 1,200 litres."
+ },
+ {
+  "question": "A tank holds 1,980 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,980 ÷ 15 = 132 minutes.",
+  "new": "Time = capacity ÷ rate = 1,980 litres ÷ 15 litres per minute = 132 minutes. That is 2 hours 12 minutes. Check: 132 × 15 = 1,980 litres."
+ },
+ {
+  "question": "A tank holds 1,620 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,620 ÷ 15 = 108 minutes.",
+  "new": "Time = capacity ÷ rate = 1,620 litres ÷ 15 litres per minute = 108 minutes. That is 1 hour 48 minutes. Check: 108 × 15 = 1,620 litres."
+ },
+ {
+  "question": "A tank holds 2,100 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,100 ÷ 12 = 175 minutes.",
+  "new": "Time = capacity ÷ rate = 2,100 litres ÷ 12 litres per minute = 175 minutes. That is 2 hours 55 minutes. Check: 175 × 12 = 2,100 litres."
+ },
+ {
+  "question": "A tank holds 2,760 litres. A pipe fills it at 15 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,760 ÷ 15 = 184 minutes.",
+  "new": "Time = capacity ÷ rate = 2,760 litres ÷ 15 litres per minute = 184 minutes. That is 3 hours 4 minutes. Check: 184 × 15 = 2,760 litres."
+ },
+ {
+  "question": "A tank holds 2,760 litres. A pipe fills it at 20 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 2,760 ÷ 20 = 138 minutes.",
+  "new": "Time = capacity ÷ rate = 2,760 litres ÷ 20 litres per minute = 138 minutes. That is 2 hours 18 minutes. Check: 138 × 20 = 2,760 litres."
+ },
+ {
+  "question": "A tank holds 1,920 litres. A pipe fills it at 12 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = 1,920 ÷ 12 = 160 minutes.",
+  "new": "Time = capacity ÷ rate = 1,920 litres ÷ 12 litres per minute = 160 minutes. That is 2 hours 40 minutes. Check: 160 × 12 = 1,920 litres."
+ },
+ {
+  "question": "The volume of a cuboid is 864 cm³. Its length is 16 cm and breadth 18 cm. What is its height?",
+  "old": "Height = 864 ÷ (16 × 18) = 3 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 864 ÷ (16 × 18) = 864 ÷ 288 = 3 cm. Check: 16 × 18 × 3 = 864."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 26 cm?",
+  "old": "TSA = 6a² = 6 × 26² = 4,056 cm².",
+  "new": "A cube has 6 equal square faces. Each face is 26 × 26 = 676 cm², so the total surface area is 6 × 676 = 4,056 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 30 cm?",
+  "old": "TSA = 6a² = 6 × 30² = 5,400 cm².",
+  "new": "A cube has 6 equal square faces. Each face is 30 × 30 = 900 cm², so the total surface area is 6 × 900 = 5,400 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 18 cm?",
+  "old": "TSA = 6a² = 6 × 18² = 1,944 cm².",
+  "new": "A cube has 6 equal square faces. Each face is 18 × 18 = 324 cm², so the total surface area is 6 × 324 = 1,944 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 14 cm?",
+  "old": "TSA = 6a² = 6 × 14² = 1,176 cm².",
+  "new": "A cube has 6 equal square faces. Each face is 14 × 14 = 196 cm², so the total surface area is 6 × 196 = 1,176 cm²."
+ },
+ {
+  "question": "What is the total surface area of a cube with side 20 cm?",
+  "old": "TSA = 6a² = 6 × 20² = 2,400 cm².",
+  "new": "A cube has 6 equal square faces. Each face is 20 × 20 = 400 cm², so the total surface area is 6 × 400 = 2,400 cm²."
+ },
+ {
+  "question": "In how many ways can a committee of 1 man and 3 women be formed from 9 men and 5 women?",
+  "old": "C(9, 1) × C(5, 3) = 9 × 10 = 90.",
+  "new": "Choose 1 of the 9 men in C(9, 1) = 9 ways and 3 of the 5 women in C(5, 3) = 10 ways. Each choice of men can go with each choice of women, so multiply: 9 × 10 = 90 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 3 women be formed from 9 men and 3 women?",
+  "old": "C(9, 3) × C(3, 3) = 84 × 1 = 84.",
+  "new": "Choose 3 of the 9 men in C(9, 3) = 84 ways and 3 of the 3 women in C(3, 3) = 1 way. Each choice of men can go with each choice of women, so multiply: 84 × 1 = 84 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 3 women be formed from 6 men and 4 women?",
+  "old": "C(6, 3) × C(4, 3) = 20 × 4 = 80.",
+  "new": "Choose 3 of the 6 men in C(6, 3) = 20 ways and 3 of the 4 women in C(4, 3) = 4 ways. Each choice of men can go with each choice of women, so multiply: 20 × 4 = 80 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 2 men and 2 women be formed from 8 men and 3 women?",
+  "old": "C(8, 2) × C(3, 2) = 28 × 3 = 84.",
+  "new": "Choose 2 of the 8 men in C(8, 2) = 28 ways and 2 of the 3 women in C(3, 2) = 3 ways. Each choice of men can go with each choice of women, so multiply: 28 × 3 = 84 ways."
+ },
+ {
+  "question": "Solve for x: 5(x + 5) = 170",
+  "old": "x + 5 = 170 ÷ 5 = 34, so x = 29.",
+  "new": "Divide both sides by 5: x + 5 = 170 ÷ 5 = 34. Subtract 5: x = 29. Check: 5 × (29 + 5) = 5 × 34 = 170."
+ },
+ {
+  "question": "Solve for x: 11x − 19 = 223",
+  "old": "11x = 223 + 19 = 242, so x = 22.",
+  "new": "Add 19 to both sides: 11x = 242. Divide by 11: x = 22. Check: 11 × 22 − 19 = 223."
+ },
+ {
+  "question": "Solve for x: 6(x + 2) = 150",
+  "old": "x + 2 = 150 ÷ 6 = 25, so x = 23.",
+  "new": "Divide both sides by 6: x + 2 = 150 ÷ 6 = 25. Subtract 2: x = 23. Check: 6 × (23 + 2) = 6 × 25 = 150."
+ },
+ {
+  "question": "Solve for x: 3x − 2 = 2x + 4",
+  "old": "Collect terms: 1x = 6, so x = 6.",
+  "new": "Move the x terms to the left and the numbers to the right: 3x − 2x = 4 − (−2), so x = 6. Check: both sides equal 16."
+ },
+ {
+  "question": "Solve for x: 8x − 3 = 5x + 6",
+  "old": "Collect terms: 3x = 9, so x = 3.",
+  "new": "Move the x terms to the left and the numbers to the right: 8x − 5x = 6 − (−3), so 3x = 9 and x = 3. Check: both sides equal 21."
+ },
+ {
+  "question": "Solve for x: 8(x + 17) = 176",
+  "old": "x + 17 = 176 ÷ 8 = 22, so x = 5.",
+  "new": "Divide both sides by 8: x + 17 = 176 ÷ 8 = 22. Subtract 17: x = 5. Check: 8 × (5 + 17) = 8 × 22 = 176."
+ },
+ {
+  "question": "Solve for x: 11x − 19 = 245",
+  "old": "11x = 245 + 19 = 264, so x = 24.",
+  "new": "Add 19 to both sides: 11x = 264. Divide by 11: x = 24. Check: 11 × 24 − 19 = 245."
+ },
+ {
+  "question": "Solve for x: 5(x + 12) = 105",
+  "old": "x + 12 = 105 ÷ 5 = 21, so x = 9.",
+  "new": "Divide both sides by 5: x + 12 = 105 ÷ 5 = 21. Subtract 12: x = 9. Check: 5 × (9 + 12) = 5 × 21 = 105."
+ },
+ {
+  "question": "What is the square root of 1,225?",
+  "old": "35 × 35 = 1,225, so √1,225 = 35.",
+  "new": "35 × 35 = 1,225, so √1,225 = 35. Hint: a square ending in 5 has a root ending in 5."
+ },
+ {
+  "question": "What is the square root of 4,225?",
+  "old": "65 × 65 = 4,225, so √4,225 = 65.",
+  "new": "65 × 65 = 4,225, so √4,225 = 65. Hint: a square ending in 5 has a root ending in 5."
+ },
+ {
+  "question": "What is the square root of 4,624?",
+  "old": "68 × 68 = 4,624, so √4,624 = 68.",
+  "new": "68 × 68 = 4,624, so √4,624 = 68. Hint: a square ending in 4 has a root ending in 2 or 8."
+ },
+ {
+  "question": "What is the square root of 2,601?",
+  "old": "51 × 51 = 2,601, so √2,601 = 51.",
+  "new": "51 × 51 = 2,601, so √2,601 = 51. Hint: a square ending in 1 has a root ending in 1 or 9."
+ },
+ {
+  "question": "What is the square root of 2,704?",
+  "old": "52 × 52 = 2,704, so √2,704 = 52.",
+  "new": "52 × 52 = 2,704, so √2,704 = 52. Hint: a square ending in 4 has a root ending in 2 or 8."
+ },
+ {
+  "question": "What is the square root of 6,400?",
+  "old": "80 × 80 = 6,400, so √6,400 = 80.",
+  "new": "80 × 80 = 6,400, so √6,400 = 80. Hint: a square ending in 0 has a root ending in 0."
+ },
+ {
+  "question": "What is the square root of 7,225?",
+  "old": "85 × 85 = 7,225, so √7,225 = 85.",
+  "new": "85 × 85 = 7,225, so √7,225 = 85. Hint: a square ending in 5 has a root ending in 5."
+ },
+ {
+  "question": "Computer literacy means:",
+  "old": "It is an essential modern skill.",
+  "new": "Computer literacy is the ability to use computers and related technology effectively: typing, using software, the internet and email, and handling files safely."
+ },
+ {
+  "question": "Printer print quality is usually measured in:",
+  "old": "Higher DPI means sharper prints.",
+  "new": "Print quality is measured in DPI (dots per inch): how many ink or toner dots fit in one inch. Higher DPI gives sharper prints, and 300 DPI is common for good quality."
+ },
+ {
+  "question": "The most common keyboard layout is named after its first six letters:",
+  "old": "It was designed for typewriters.",
+  "new": "QWERTY is named after the first six letters of the top letter row. It was designed for typewriters in the 1870s and is still the most common layout."
+ },
+ {
+  "question": "What is the typical storage capacity of A 3.5-inch floppy disk?",
+  "old": "A 3.5-inch floppy disk: 1.44 MB.",
+  "new": "A 3.5-inch high-density floppy disk holds 1.44 MB. Floppy disks were common in the 1990s and are now obsolete."
+ },
+ {
+  "question": "Which storage medium typically holds 1.44 MB?",
+  "old": "A 3.5-inch floppy disk: 1.44 MB.",
+  "new": "The 3.5-inch high-density floppy disk holds 1.44 MB, roughly a single high-quality photo today."
+ },
+ {
+  "question": "Preparing a storage device for use by setting up a file system is called:",
+  "old": "Formatting erases existing data.",
+  "new": "Formatting prepares a disk or USB drive by creating a file system such as NTFS, FAT32 or exFAT. It erases (or hides) the existing data."
+ },
+ {
+  "question": "M.2 NVMe SSDs are faster than SATA SSDs because they connect through:",
+  "old": "PCIe offers much more bandwidth.",
+  "new": "M.2 NVMe SSDs connect through PCI Express lanes, which carry far more data than the SATA connection used by SATA SSDs (about 600 MB/s). NVMe drives can reach several GB/s."
+ },
+ {
+  "question": "Which company or organisation developed Android?",
+  "old": "Android was developed by Google.",
+  "new": "Android was developed by Google, which bought Android Inc. in 2005. It is based on Linux and is the world's most used mobile operating system."
+ },
+ {
+  "question": "Which operating system was developed by Google?",
+  "old": "Android was developed by Google.",
+  "new": "Google developed Android, the Linux-based mobile operating system used on most smartphones. Google also makes ChromeOS."
+ },
+ {
+  "question": "Which type of file has the extension \".xlsx\"?",
+  "old": ".xlsx: Microsoft Excel workbook.",
+  "new": ".xlsx is the file extension of Microsoft Excel workbooks since Excel 2007. Workbooks with macros use .xlsm, and older ones used .xls."
+ },
+ {
+  "question": "Which file extension is used for: Microsoft Excel workbook?",
+  "old": ".xlsx: Microsoft Excel workbook.",
+  "new": "Excel workbooks use the .xlsx extension (Excel 2007 and later). Macro-enabled workbooks use .xlsm."
+ },
+ {
+  "question": "The smallest unit of execution within a process is a:",
+  "old": "A process can have many threads.",
+  "new": "A thread is the smallest unit of execution that the CPU schedules. One process can have several threads that run at the same time and share its memory."
+ },
+ {
+  "question": "The top-level folder of a drive, such as C:\\, is called the:",
+  "old": "All other folders are inside it.",
+  "new": "The root directory is the top-level folder of a drive, such as C:\\ in Windows or / in Linux. All other folders branch out from it."
+ },
+ {
+  "question": "The programming language R is mainly used for:",
+  "old": "R: Statistics and data analysis.",
+  "new": "R is a programming language for statistics and data analysis, widely used for graphs and research. RStudio is a popular editor for it."
+ },
+ {
+  "question": "Which language is mainly used for: Statistics and data analysis?",
+  "old": "R: Statistics and data analysis.",
+  "new": "R is mainly used for statistics and data analysis, with many packages for statistical tests and charts. Python is also used heavily in data analysis."
+ },
+ {
+  "question": "The programming language COBOL is mainly used for:",
+  "old": "COBOL: Business data processing.",
+  "new": "COBOL (Common Business-Oriented Language), from 1959, is used for business data processing such as banking and payroll. Many banks still run COBOL systems."
+ },
+ {
+  "question": "Which language is mainly used for: Business data processing?",
+  "old": "COBOL: Business data processing.",
+  "new": "COBOL is mainly used for business data processing, such as banking, insurance and payroll records. Grace Hopper helped develop it."
+ },
+ {
+  "question": "Antivirus, backup and disk cleanup programs are examples of:",
+  "old": "They help maintain the computer.",
+  "new": "Utility software helps maintain and protect a computer: antivirus, backup, disk cleanup, defragmenters and compression tools are examples."
+ },
+ {
+  "question": "Notes written in code that the computer ignores are called:",
+  "old": "They explain the code to people.",
+  "new": "Comments are notes in code that the computer ignores. They explain the code to people. Python uses #, and C, Java and JavaScript use // or /* */."
+ },
+ {
+  "question": "Standard ASCII uses how many bits per character?",
+  "old": "It can represent 128 characters.",
+  "new": "Standard ASCII uses 7 bits per character, giving 2⁷ = 128 characters. Extended ASCII uses 8 bits for 256 characters, and Unicode covers almost every writing system."
+ },
+ {
+  "question": "Communication in which data flows in both directions at the same time is called:",
+  "old": "A telephone call is full duplex.",
+  "new": "Full duplex means data flows in both directions at the same time, like a telephone call. Half duplex, like a walkie-talkie, allows only one direction at a time."
+ },
+ {
+  "question": "A set of rules for communication between devices on a network is called a:",
+  "old": "TCP/IP is a family of protocols.",
+  "new": "A protocol is a set of rules that devices follow to communicate. Examples include TCP/IP, HTTP, FTP and SMTP."
+ },
+ {
+  "question": "What does \"XML\" stand for?",
+  "old": "XML: eXtensible Markup Language.",
+  "new": "XML stands for eXtensible Markup Language. It stores and carries data with user-defined tags, while HTML displays content with fixed tags."
+ },
+ {
+  "question": "Which abbreviation stands for \"eXtensible Markup Language\"?",
+  "old": "XML: eXtensible Markup Language.",
+  "new": "XML is the abbreviation for eXtensible Markup Language, a format for storing and exchanging structured data."
+ },
+ {
+  "question": "What does \"SEO\" stand for?",
+  "old": "SEO: Search Engine Optimisation.",
+  "new": "SEO stands for Search Engine Optimisation: improving a website so it ranks higher in search results such as Google, using good content, keywords and fast pages."
+ },
+ {
+  "question": "Which abbreviation stands for \"Search Engine Optimisation\"?",
+  "old": "SEO: Search Engine Optimisation.",
+  "new": "SEO is the abbreviation for Search Engine Optimisation, the practice of helping web pages appear higher in search engine results."
+ },
+ {
+  "question": "Saving a web page address in the browser for quick access later is called a:",
+  "old": "Press Ctrl + D in most browsers.",
+  "new": "A bookmark (called a favourite in some browsers) saves a web page's address for quick access later. Ctrl + D adds one in most browsers."
+ },
+ {
+  "question": "Which Pakistani law deals with cybercrimes such as hacking and online harassment?",
+  "old": "The FIA investigates cybercrime.",
+  "new": "Pakistan's Prevention of Electronic Crimes Act (PECA) 2016 covers cybercrimes such as hacking, online harassment and identity theft. The FIA's Cyber Crime Wing investigates these cases."
+ },
+ {
+  "question": "The ACID properties of transactions stand for:",
+  "old": "They keep transactions reliable.",
+  "new": "ACID stands for Atomicity (all or nothing), Consistency (rules stay valid), Isolation (transactions do not interfere) and Durability (saved changes survive crashes). It keeps transactions reliable."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Word Count\" command is found on which tab?",
+  "old": "Word Count is on the Review tab.",
+  "new": "Word Count is on the Review tab. It shows the number of pages, words, characters and paragraphs. The status bar also shows the word count."
+ },
+ {
+  "question": "Faint text or a picture behind the main text, such as \"CONFIDENTIAL\", is a:",
+  "old": "It is added from the Design tab.",
+  "new": "A watermark is faint text or a picture behind the main text, such as CONFIDENTIAL or DRAFT. In Word it is added from the Design tab."
+ },
+ {
+  "question": "Small raised text, as in x², is called:",
+  "old": "Subscript is lowered, as in H₂O.",
+  "new": "Superscript text is small and raised, as in x² or 1st. Subscript is small and lowered, as in H₂O. The shortcuts are Ctrl + Shift + = and Ctrl + =."
+ },
+ {
+  "question": "What does the Excel function MAX do?",
+  "old": "MAX: Returns the largest number.",
+  "new": "MAX returns the largest number in a range, for example =MAX(A1:A10). MIN returns the smallest."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the largest number?",
+  "old": "MAX: Returns the largest number.",
+  "new": "MAX is the Excel function that returns the largest number in a range, such as =MAX(B2:B20). MIN does the opposite."
+ },
+ {
+  "question": "What does the Excel function TODAY do?",
+  "old": "TODAY: Returns the current date.",
+  "new": "=TODAY() returns the current date and updates every time the workbook recalculates. =NOW() returns the date and time together."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the current date?",
+  "old": "TODAY: Returns the current date.",
+  "new": "TODAY is the Excel function that returns the current date. It takes no arguments: =TODAY(). Ctrl + ; enters today's date as a fixed value."
+ },
+ {
+  "question": "The default file extension for Excel 2007 and later workbooks is:",
+  "old": "Workbooks with macros use .xlsm.",
+  "new": "Excel 2007 and later save workbooks as .xlsx by default. Workbooks with macros must be saved as .xlsm, and older versions used .xls."
+ },
+ {
+  "question": "By default, how are numbers aligned in an Excel cell?",
+  "old": "Text is left-aligned by default.",
+  "new": "Excel right-aligns numbers (and dates) by default and left-aligns text. This is a quick way to see that a number has been stored as text by mistake."
+ },
+ {
+  "question": "Recorded Excel macros are written in which language?",
+  "old": "Workbooks with macros use .xlsm.",
+  "new": "Recorded Excel macros are written in VBA (Visual Basic for Applications). They can be edited in the Visual Basic Editor (Alt + F11), and the workbook must be saved as .xlsm."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + S do?",
+  "old": "Ctrl + S: Save the current file.",
+  "new": "Ctrl + S saves the current file. The first time, it opens Save As to choose a name and location. Saving often avoids losing work."
+ },
+ {
+  "question": "Which shortcut is used to: Save the current file?",
+  "old": "Ctrl + S: Save the current file.",
+  "new": "Ctrl + S is the Save shortcut in almost every program. F12 opens Save As in Microsoft Office."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + O do?",
+  "old": "Ctrl + O: Open an existing file.",
+  "new": "Ctrl + O opens an existing file through the Open dialog. Ctrl + N creates a new file, and Ctrl + S saves."
+ },
+ {
+  "question": "Which shortcut is used to: Open an existing file?",
+  "old": "Ctrl + O: Open an existing file.",
+  "new": "Ctrl + O is the Open shortcut in most programs, including Word, Excel and web browsers."
+ },
+ {
+  "question": "The dotted boxes on a new slide that hold titles, text or pictures are called:",
+  "old": "They come from the slide layout.",
+  "new": "Placeholders are the dotted boxes on a new slide that hold a title, text, pictures or charts. They come from the slide layout and keep slides consistent."
+ },
+ {
+  "question": "The word \"bit\" is short for:",
+  "old": "It is the smallest unit of data.",
+  "new": "'Bit' is short for binary digit, a 0 or a 1. It is the smallest unit of data, and 8 bits make 1 byte."
+ },
+ {
+  "question": "Using computers in an energy-efficient and environmentally friendly way is called:",
+  "old": "Turning off idle machines helps.",
+  "new": "Green computing means using computers in an energy-efficient, environmentally friendly way: turning off idle machines, using power-saving settings and recycling e-waste safely."
+ },
+ {
+  "question": "The gap between people who have access to computers and the internet and those who do not is called the:",
+  "old": "It affects rural areas the most.",
+  "new": "The digital divide is the gap between people who have computers and internet access and those who do not. In Pakistan it is widest between cities and rural areas."
+ },
+ {
+  "question": "Siri, Alexa and Google Assistant are examples of:",
+  "old": "They respond to spoken commands.",
+  "new": "Siri (Apple), Alexa (Amazon) and Google Assistant are virtual voice assistants. They use speech recognition and AI to answer questions and carry out spoken commands."
+ },
+ {
+  "question": "The brightness of a multimedia projector is measured in:",
+  "old": "Brighter rooms need more lumens.",
+  "new": "Projector brightness is measured in lumens. A brighter room needs a projector with more lumens, often 3,000 or more for classrooms."
+ },
+ {
+  "question": "In ASCII, one character usually takes up:",
+  "old": "Unicode characters may use more.",
+  "new": "ASCII characters are stored in 1 byte (8 bits) each. Unicode in UTF-8 uses 1 to 4 bytes, so Urdu letters take 2 bytes each."
+ },
+ {
+  "question": "Smaller RAM modules designed for laptops are called:",
+  "old": "Desktop PCs use full-size DIMMs.",
+  "new": "SO-DIMMs (Small Outline DIMMs) are smaller RAM modules used in laptops and mini PCs. Desktop PCs use full-size DIMMs."
+ },
+ {
+  "question": "An incremental backup copies:",
+  "old": "It is faster than a full backup.",
+  "new": "An incremental backup copies only the data changed since the last backup of any kind, so it is fast and small. Restoring needs the last full backup plus every incremental one."
+ },
+ {
+  "question": "Software that runs inside a web browser without installation, such as Google Docs, is a:",
+  "old": "It needs an internet connection.",
+  "new": "A web application runs inside a browser without installation, such as Google Docs or Gmail. It usually needs an internet connection, and the data is stored online."
+ },
+ {
+  "question": "Windows key + Left Arrow:",
+  "old": "Useful for working side by side.",
+  "new": "Windows key + Left Arrow snaps the active window to the left half of the screen, and Windows key + Right Arrow to the right, which is useful for working with two windows side by side."
+ },
+ {
+  "question": "A salary rises by 20% and then falls by 20%. What is the net change?",
+  "old": "1.2 x 0.8 = 0.96, a 4% decrease.",
+  "new": "A 20% rise multiplies by 1.2 and a 20% fall by 0.8: 1.2 × 0.8 = 0.96, which is 4% less than at the start. The fall is taken on the larger, raised amount, so it is bigger."
+ },
+ {
+  "question": "An article bought for Rs. 800 is sold for Rs. 1,000. What is the profit percentage?",
+  "old": "Profit = 200, and 200/800 = 25%.",
+  "new": "Profit = 1,000 − 800 = Rs. 200. Profit % = 200 ÷ 800 × 100 = 25%, always worked out on the cost price."
+ },
+ {
+  "question": "Which integers n satisfy -6 < 3n <= 6?",
+  "old": "Dividing by 3 gives -2 < n <= 2.",
+  "new": "Divide every part by 3: −2 < n ≤ 2. n must be greater than −2 and at most 2, so the integers are −1, 0, 1 and 2."
+ },
+ {
+  "question": "The perimeter of a square is 48 cm. What is its area?",
+  "old": "Side = 12 cm, so area = 144 cm².",
+  "new": "A square has 4 equal sides, so each side is 48 ÷ 4 = 12 cm. Area = side² = 12 × 12 = 144 cm²."
+ },
+ {
+  "question": "If 2^(x + 1) = 32, what is x?",
+  "old": "32 = 2⁵, so x + 1 = 5 and x = 4.",
+  "new": "32 = 2⁵, so 2^(x + 1) = 2⁵. With equal bases the powers are equal: x + 1 = 5, so x = 4."
+ },
+ {
+  "question": "What is the hexadecimal number 2F in decimal?",
+  "old": "2F = 2 × 16 + 15 = 32 + 15 = 47.",
+  "new": "In hexadecimal F stands for 15. 2F = 2 × 16 + 15 = 32 + 15 = 47."
+ },
+ {
+  "question": "What is 15% of 200?",
+  "old": "15% of 200 = (15/100) × 200 = 30.",
+  "new": "15% means 15 out of every 100, so 15/100 × 200 = 30. Quick method: 10% is 20, 5% is half of that (10), and they combine to give 30."
+ },
+ {
+  "question": "What is the square root of 144?",
+  "old": "√144 = 12, because 12 × 12 = 144.",
+  "new": "12 × 12 = 144, so √144 = 12. Hint: a square ending in 4 has a root ending in 2 or 8."
+ },
+ {
+  "question": "36 is what percent of 720?",
+  "old": "Percentage = 36 ÷ 720 × 100 = 5%.",
+  "new": "Percentage = part ÷ whole × 100 = 36 ÷ 720 × 100 = 5%. Check: 5% of 720 is 36."
+ },
+ {
+  "question": "What is 5% of 1,400?",
+  "old": "5% of 1,400 = 5/100 × 1,400 = 70.",
+  "new": "5% means 5 out of every 100, so 5/100 × 1,400 = 70. Quick method: 10% is 140, 5% is half of that (70), and they combine to give 70."
+ },
+ {
+  "question": "A water tank is 9 m long, 4 m wide and 4 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 144 m³ = 144,000 litres.",
+  "new": "Volume = length × width × depth = 9 × 4 × 4 = 144 m³. Each cubic metre holds 1,000 litres, so the tank holds 144 × 1,000 = 144,000 litres."
+ },
+ {
+  "question": "The volume of a cuboid is 1,701 cm³. Its length is 7 cm and breadth 27 cm. What is its height?",
+  "old": "Height = 1,701 ÷ (7 × 27) = 9 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 1,701 ÷ (7 × 27) = 1,701 ÷ 189 = 9 cm. Check: 7 × 27 × 9 = 1,701."
+ },
+ {
+  "question": "A water tank is 10 m long, 5 m wide and 3 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 150 m³ = 150,000 litres.",
+  "new": "Volume = length × width × depth = 10 × 5 × 3 = 150 m³. Each cubic metre holds 1,000 litres, so the tank holds 150 × 1,000 = 150,000 litres."
+ },
+ {
+  "question": "A water tank is 10 m long, 6 m wide and 3 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 180 m³ = 180,000 litres.",
+  "new": "Volume = length × width × depth = 10 × 6 × 3 = 180 m³. Each cubic metre holds 1,000 litres, so the tank holds 180 × 1,000 = 180,000 litres."
+ },
+ {
+  "question": "A water tank is 10 m long, 6 m wide and 2 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 120 m³ = 120,000 litres.",
+  "new": "Volume = length × width × depth = 10 × 6 × 2 = 120 m³. Each cubic metre holds 1,000 litres, so the tank holds 120 × 1,000 = 120,000 litres."
+ },
+ {
+  "question": "A water tank is 8 m long, 4 m wide and 4 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 128 m³ = 128,000 litres.",
+  "new": "Volume = length × width × depth = 8 × 4 × 4 = 128 m³. Each cubic metre holds 1,000 litres, so the tank holds 128 × 1,000 = 128,000 litres."
+ },
+ {
+  "question": "A water tank is 10 m long, 6 m wide and 5 m deep. How many litres of water can it hold? (1 m³ = 1000 litres)",
+  "old": "Volume = 300 m³ = 300,000 litres.",
+  "new": "Volume = length × width × depth = 10 × 6 × 5 = 300 m³. Each cubic metre holds 1,000 litres, so the tank holds 300 × 1,000 = 300,000 litres."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 1 woman be formed from 8 men and 6 women?",
+  "old": "C(8, 3) × C(6, 1) = 56 × 6 = 336.",
+  "new": "Choose 3 of the 8 men in C(8, 3) = 56 ways and 1 of the 6 women in C(6, 1) = 6 ways. Each choice of men can go with each choice of women, so multiply: 56 × 6 = 336 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 2 men and 1 woman be formed from 9 men and 4 women?",
+  "old": "C(9, 2) × C(4, 1) = 36 × 4 = 144.",
+  "new": "Choose 2 of the 9 men in C(9, 2) = 36 ways and 1 of the 4 women in C(4, 1) = 4 ways. Each choice of men can go with each choice of women, so multiply: 36 × 4 = 144 ways."
+ },
+ {
+  "question": "In how many ways can a committee of 2 men and 1 woman be formed from 7 men and 7 women?",
+  "old": "C(7, 2) × C(7, 1) = 21 × 7 = 147.",
+  "new": "Choose 2 of the 7 men in C(7, 2) = 21 ways and 1 of the 7 women in C(7, 1) = 7 ways. Each choice of men can go with each choice of women, so multiply: 21 × 7 = 147 ways."
+ },
+ {
+  "question": "Solve for x: 5(x + 13) = 150",
+  "old": "x + 13 = 150 ÷ 5 = 30, so x = 17.",
+  "new": "Divide both sides by 5: x + 13 = 150 ÷ 5 = 30. Subtract 13: x = 17. Check: 5 × (17 + 13) = 5 × 30 = 150."
+ },
+ {
+  "question": "Solve for x: 5x − 18 = 2x + 3",
+  "old": "Collect terms: 3x = 21, so x = 7.",
+  "new": "Move the x terms to the left and the numbers to the right: 5x − 2x = 3 − (−18), so 3x = 21 and x = 7. Check: both sides equal 17."
+ },
+ {
+  "question": "Solve for x: 3(x + 17) = 105",
+  "old": "x + 17 = 105 ÷ 3 = 35, so x = 18.",
+  "new": "Divide both sides by 3: x + 17 = 105 ÷ 3 = 35. Subtract 17: x = 18. Check: 3 × (18 + 17) = 3 × 35 = 105."
+ },
+ {
+  "question": "Solve for x: 9(x + 15) = 378",
+  "old": "x + 15 = 378 ÷ 9 = 42, so x = 27.",
+  "new": "Divide both sides by 9: x + 15 = 378 ÷ 9 = 42. Subtract 15: x = 27. Check: 9 × (27 + 15) = 9 × 42 = 378."
+ },
+ {
+  "question": "Solve: x² = 121",
+  "old": "x² = 121 gives x = 11 or x = −11.",
+  "new": "Take the square root of both sides, remembering both signs: 11² = 121 and (−11)² = 121, so x = 11 or x = −11, written x = ±11."
+ },
+ {
+  "question": "Solve: x² = 256",
+  "old": "x² = 256 gives x = 16 or x = −16.",
+  "new": "Take the square root of both sides, remembering both signs: 16² = 256 and (−16)² = 256, so x = 16 or x = −16, written x = ±16."
+ },
+ {
+  "question": "Solve: x² = 225",
+  "old": "x² = 225 gives x = 15 or x = −15.",
+  "new": "Take the square root of both sides, remembering both signs: 15² = 225 and (−15)² = 225, so x = 15 or x = −15, written x = ±15."
+ },
+ {
+  "question": "Solve: x² = 361",
+  "old": "x² = 361 gives x = 19 or x = −19.",
+  "new": "Take the square root of both sides, remembering both signs: 19² = 361 and (−19)² = 361, so x = 19 or x = −19, written x = ±19."
+ },
+ {
+  "question": "What is the discriminant of 4x² + 9x + 1 = 0?",
+  "old": "D = b² − 4ac = 9² − 4(4)(1) = 65.",
+  "new": "D = b² − 4ac with a = 4, b = 9, c = 1: D = 9² − 4(4)(1) = 81 − 16 = 65. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "Solve: x² = 400",
+  "old": "x² = 400 gives x = 20 or x = −20.",
+  "new": "Take the square root of both sides, remembering both signs: 20² = 400 and (−20)² = 400, so x = 20 or x = −20, written x = ±20."
+ },
+ {
+  "question": "Solve: x² = 144",
+  "old": "x² = 144 gives x = 12 or x = −12.",
+  "new": "Take the square root of both sides, remembering both signs: 12² = 144 and (−12)² = 144, so x = 12 or x = −12, written x = ±12."
+ },
+ {
+  "question": "Solve: x² = 169",
+  "old": "x² = 169 gives x = 13 or x = −13.",
+  "new": "Take the square root of both sides, remembering both signs: 13² = 169 and (−13)² = 169, so x = 13 or x = −13, written x = ±13."
+ },
+ {
+  "question": "What is the square root of 196?",
+  "old": "√196 = 14, because 14 × 14 = 196.",
+  "new": "14 × 14 = 196, so √196 = 14. Hint: a square ending in 6 has a root ending in 4 or 6."
+ },
+ {
+  "question": "Programs and instructions that tell a computer what to do are called:",
+  "old": "Windows and MS Word are software.",
+  "new": "Software is the set of programs and instructions that tell a computer what to do, such as Windows and MS Word. Hardware is the physical parts."
+ },
+ {
+  "question": "The first microprocessor, released in 1971, was the:",
+  "old": "It started the fourth generation.",
+  "new": "The Intel 4004, released in 1971, was the first commercial microprocessor: a whole CPU on one chip. Microprocessors mark the fourth generation of computers."
+ },
+ {
+  "question": "The speed of a processor is commonly measured in:",
+  "old": "It shows clock cycles per second.",
+  "new": "Processor speed (clock speed) is measured in gigahertz (GHz). 1 GHz means one billion clock cycles per second."
+ },
+ {
+  "question": "Old CRT monitors were bulky because they used:",
+  "old": "Flat-panel screens replaced them.",
+  "new": "CRT (cathode-ray tube) monitors fired electron beams at a glass screen from a deep tube behind it, which made them bulky and heavy. Thin LCD and LED flat panels replaced them."
+ },
+ {
+  "question": "What is the typical storage capacity of A single-layer DVD?",
+  "old": "A single-layer DVD: About 4.7 GB.",
+  "new": "A single-layer DVD holds about 4.7 GB. A dual-layer DVD holds about 8.5 GB, compared with about 700 MB on a CD."
+ },
+ {
+  "question": "Which storage medium typically holds About 4.7 GB?",
+  "old": "A single-layer DVD: About 4.7 GB.",
+  "new": "A single-layer DVD holds about 4.7 GB, enough for a full-length film. A CD holds about 700 MB and a single-layer Blu-ray 25 GB."
+ },
+ {
+  "question": "Making an extra copy of data so it can be recovered if lost is called a:",
+  "old": "Keep backups in a separate place.",
+  "new": "A backup is an extra copy of data kept so it can be restored if the original is lost or damaged. Keep backups in a separate place, such as an external drive or the cloud."
+ },
+ {
+  "question": "In memory hierarchy, as speed increases, the cost per byte generally:",
+  "old": "This is why fast memory is small.",
+  "new": "Faster memory costs more per byte, so registers and cache are small, RAM is larger and disks are largest but slowest. This trade-off creates the memory hierarchy."
+ },
+ {
+  "question": "Excessive swapping of pages between RAM and disk that slows the computer is called:",
+  "old": "It happens when RAM is too small.",
+  "new": "Thrashing happens when RAM is too small and the system spends more time swapping pages between RAM and disk than running programs, so everything slows down. More RAM fixes it."
+ },
+ {
+  "question": "A small program that lets the operating system communicate with a hardware device is a:",
+  "old": "New printers often need a driver.",
+  "new": "A device driver is a small program that lets the operating system talk to a hardware device, such as a printer or graphics card. New hardware often needs its driver installed."
+ },
+ {
+  "question": "The programming language PHP is mainly used for:",
+  "old": "PHP: Server-side web development.",
+  "new": "PHP is a server-side language for building websites. It runs on the web server and produces HTML. WordPress and Laravel are built with PHP."
+ },
+ {
+  "question": "Which language is mainly used for: Server-side web development?",
+  "old": "PHP: Server-side web development.",
+  "new": "PHP is mainly used for server-side web development. The code runs on the server and sends ordinary HTML to the browser."
+ },
+ {
+  "question": "Which of these is an example of a File compression utility?",
+  "old": "File compression utility: WinRAR.",
+  "new": "WinRAR is a file compression utility that makes RAR and ZIP archives to shrink files and bundle them together. 7-Zip is a free alternative."
+ },
+ {
+  "question": "What type of software is WinRAR?",
+  "old": "File compression utility: WinRAR.",
+  "new": "WinRAR is file compression software (a utility) that creates and extracts RAR and ZIP archives."
+ },
+ {
+  "question": "The only language a computer understands directly is:",
+  "old": "Everything is translated into it.",
+  "new": "A computer directly understands only machine language: binary instructions made of 0s and 1s. Programs in other languages are translated into it by compilers, interpreters or assemblers."
+ },
+ {
+  "question": "Python, Java and C++ are examples of:",
+  "old": "They are close to human language.",
+  "new": "Python, Java and C++ are high-level languages: they use English-like words and are easy for people to read. They are translated into machine code before the computer runs them."
+ },
+ {
+  "question": "In object-oriented programming, a blueprint for creating objects is called a:",
+  "old": "Objects are instances of a class.",
+  "new": "A class is a blueprint that defines the data (attributes) and actions (methods) of its objects. For example, a Car class can create many car objects, each an instance of the class."
+ },
+ {
+  "question": "A pre-release version of software given to users for testing is called a:",
+  "old": "Users report bugs before release.",
+  "new": "A beta version is a pre-release version given to users for testing. They report bugs before the final release. An alpha version is earlier and tested mostly inside the company."
+ },
+ {
+  "question": "Software that is legally owned and whose code is kept secret by a company is called:",
+  "old": "Microsoft Windows is proprietary.",
+  "new": "Proprietary software is owned by a company that keeps its source code secret and controls how it is used through a licence. Microsoft Windows and Adobe Photoshop are examples."
+ },
+ {
+  "question": "In the OSI model, what is layer 3 called?",
+  "old": "OSI layer 3 is the Network layer.",
+  "new": "OSI layer 3 is the Network layer. It handles logical (IP) addresses and routing between networks. Routers work at this layer."
+ },
+ {
+  "question": "In the OSI model, which number is the Network layer?",
+  "old": "OSI layer 3 is the Network layer.",
+  "new": "The Network layer is layer 3 of the 7-layer OSI model. It routes packets using IP addresses."
+ },
+ {
+  "question": "In the OSI model, what is layer 5 called?",
+  "old": "OSI layer 5 is the Session layer.",
+  "new": "OSI layer 5 is the Session layer. It sets up, manages and ends the sessions (conversations) between two applications."
+ },
+ {
+  "question": "In the OSI model, which number is the Session layer?",
+  "old": "OSI layer 5 is the Session layer.",
+  "new": "The Session layer is layer 5 of the OSI model, between the Transport layer (4) and the Presentation layer (6)."
+ },
+ {
+  "question": "A subnet mask such as 255.255.255.0 is used to:",
+  "old": "It divides networks into subnets.",
+  "new": "A subnet mask shows which part of an IP address is the network and which part is the host. With 255.255.255.0, the first three numbers name the network and the last one the device."
+ },
+ {
+  "question": "Which organisation regulates telecom services such as mobile networks in Pakistan?",
+  "old": "It also issues spectrum licences.",
+  "new": "PTA (Pakistan Telecommunication Authority) regulates telecom services in Pakistan, such as mobile networks and internet providers. It also issues licences and blocks unregistered phones."
+ },
+ {
+  "question": "Which top-level domain belongs to Pakistan?",
+  "old": "For example, .gov.pk and .edu.pk.",
+  "new": ".pk is Pakistan's country-code top-level domain, used in addresses such as .gov.pk and .edu.pk. Each country has its own two-letter code."
+ },
+ {
+  "question": "In the address www.example.com, \".com\" is called the:",
+  "old": "It originally meant \"commercial\".",
+  "new": "In www.example.com, .com is the top-level domain (TLD), the last part of the name. 'example' is the second-level domain."
+ },
+ {
+  "question": "Watching a video online without fully downloading it first is called:",
+  "old": "YouTube and Netflix stream video.",
+  "new": "Streaming plays audio or video while it downloads, without saving the whole file first. YouTube and Netflix stream their content."
+ },
+ {
+  "question": "What does the SQL command INSERT do?",
+  "old": "INSERT: Adds new rows to a table.",
+  "new": "INSERT adds new rows to a table: INSERT INTO students (name, age) VALUES ('Ali', 18). UPDATE changes existing rows and DELETE removes them."
+ },
+ {
+  "question": "Which SQL command is described as: Adds new rows to a table?",
+  "old": "INSERT: Adds new rows to a table.",
+  "new": "INSERT is the SQL command that adds new rows to a table, usually written INSERT INTO table (columns) VALUES (...)."
+ },
+ {
+  "question": "Second Normal Form (2NF) removes:",
+  "old": "The table must already be in 1NF.",
+  "new": "Second Normal Form (2NF) removes partial dependency: every non-key column must depend on the whole composite key, not just part of it. The table must already be in 1NF."
+ },
+ {
+  "question": "Third Normal Form (3NF) removes:",
+  "old": "The table must already be in 2NF.",
+  "new": "Third Normal Form (3NF) removes transitive dependency: a non-key column must not depend on another non-key column. The table must already be in 2NF."
+ },
+ {
+  "question": "Text that appears at the top of every page is called the:",
+  "old": "The footer appears at the bottom.",
+  "new": "A header is text that appears at the top of every page, such as a title or chapter name. The footer appears at the bottom and often holds page numbers."
+ },
+ {
+  "question": "Extra margin space added for binding a document is called the:",
+  "old": "It is usually on the left or top.",
+  "new": "The gutter is extra margin space added where pages will be bound, usually on the left or top, so binding does not hide text."
+ },
+ {
+  "question": "The set of tabs and buttons across the top of MS Word is called the:",
+  "old": "It was introduced in Office 2007.",
+  "new": "The Ribbon is the set of tabs and buttons across the top of Word and other Office programs. It replaced the old menus and toolbars in Office 2007."
+ },
+ {
+  "question": "What does the Excel function MIN do?",
+  "old": "MIN: Returns the smallest number.",
+  "new": "MIN returns the smallest number in a range, for example =MIN(A1:A10). MAX returns the largest."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the smallest number?",
+  "old": "MIN: Returns the smallest number.",
+  "new": "MIN is the Excel function that returns the smallest number in a range, such as =MIN(B2:B20)."
+ },
+ {
+  "question": "Which key lets you edit the active cell directly?",
+  "old": "It places the cursor in the cell.",
+  "new": "F2 puts the active cell into edit mode with the cursor at the end of its contents, so you can change it without retyping it all."
+ },
+ {
+  "question": "Switching rows into columns when pasting is called:",
+  "old": "It is an option in Paste Special.",
+  "new": "Transpose switches rows into columns (and columns into rows) when pasting. It is an option in Paste Special, and there is also a TRANSPOSE function."
+ },
+ {
+  "question": "Working from home using computers and the internet is called:",
+  "old": "It became common during COVID-19.",
+  "new": "Telecommuting means working from home or elsewhere using computers and the internet. It became common during the COVID-19 pandemic."
+ },
+ {
+  "question": "A basic memory circuit that can store one bit is a:",
+  "old": "Registers are made of flip-flops.",
+  "new": "A flip-flop is a basic circuit that stores one bit (0 or 1). Registers and static RAM are built from flip-flops."
+ },
+ {
+  "question": "The SQL data type VARCHAR is used to store:",
+  "old": "For example, names and addresses.",
+  "new": "VARCHAR stores text of variable length, such as names and addresses, up to a set maximum, e.g. VARCHAR(100). It uses only the space the text needs, unlike CHAR."
+ },
+ {
+  "question": "Windows key + Tab opens:",
+  "old": "It also manages virtual desktops.",
+  "new": "Windows key + Tab opens Task View, which shows all open windows and lets you create and switch between virtual desktops."
+ },
+ {
+  "question": "A number is increased by 20% and the result is decreased by 20%. What is the net change?",
+  "old": "1.2 × 0.8 = 0.96, i.e. a 4% fall.",
+  "new": "A 20% rise multiplies by 1.2 and a 20% fall by 0.8: 1.2 × 0.8 = 0.96, a net 4% decrease. Equal percentage rises and falls always leave a net loss."
+ },
+ {
+  "question": "A father is four times as old as his son. In 20 years he will be twice as old as his son. How old is the son now?",
+  "old": "4x + 20 = 2(x + 20) gives x = 10.",
+  "new": "Let the son be x, so the father is 4x. In 20 years: 4x + 20 = 2(x + 20) = 2x + 40, so 2x = 20 and x = 10. The father is 40 now, and in 20 years they will be 60 and 30."
+ },
+ {
+  "question": "If x/y = 3/4 and y = 20, what is x + y?",
+  "old": "x = 3/4 × 20 = 15, so x + y = 35.",
+  "new": "x/y = 3/4 with y = 20 gives x = 3/4 × 20 = 15. So x + y = 15 + 20 = 35."
+ },
+ {
+  "question": "A cylinder has a radius of 3 and a height of 10. What is its volume?",
+  "old": "Volume = πr²h = π × 9 × 10 = 90π.",
+  "new": "Volume of a cylinder = πr²h = π × 3² × 10 = π × 9 × 10 = 90π, about 282.7 cubic units."
+ },
+ {
+  "question": "54 is what percent of 540?",
+  "old": "Percentage = 54 ÷ 540 × 100 = 10%.",
+  "new": "Percentage = part ÷ whole × 100 = 54 ÷ 540 × 100 = 10%. Check: 10% of 540 is 54."
+ },
+ {
+  "question": "90 is what percent of 900?",
+  "old": "Percentage = 90 ÷ 900 × 100 = 10%.",
+  "new": "Percentage = part ÷ whole × 100 = 90 ÷ 900 × 100 = 10%. Check: 10% of 900 is 90."
+ },
+ {
+  "question": "A television is marked at Rs. 925. How much is saved with a discount of 12%?",
+  "old": "Saving = 12% of Rs. 925 = Rs. 111.",
+  "new": "Saving = 12% of Rs. 925 = 12/100 × 925 = Rs. 111. The customer pays Rs. 925 − 111 = Rs. 814."
+ },
+ {
+  "question": "A television is marked at Rs. 1,750. How much is saved with a discount of 4%?",
+  "old": "Saving = 4% of Rs. 1,750 = Rs. 70.",
+  "new": "Saving = 4% of Rs. 1,750 = 4/100 × 1,750 = Rs. 70. The customer pays Rs. 1,750 − 70 = Rs. 1,680."
+ },
+ {
+  "question": "Find the average of 59, 63, 72, 74, 62.",
+  "old": "Sum = 330. Average = 330 ÷ 5 = 66.",
+  "new": "Average = sum ÷ count. Sum = 59 + 63 + 72 + 74 + 62 = 330, and there are 5 numbers, so the average is 330 ÷ 5 = 66."
+ },
+ {
+  "question": "Find the average of 64, 72, 70, 83, 66.",
+  "old": "Sum = 355. Average = 355 ÷ 5 = 71.",
+  "new": "Average = sum ÷ count. Sum = 64 + 72 + 70 + 83 + 66 = 355, and there are 5 numbers, so the average is 355 ÷ 5 = 71."
+ },
+ {
+  "question": "Find the average of 94, 79, 97, 81, 89.",
+  "old": "Sum = 440. Average = 440 ÷ 5 = 88.",
+  "new": "Average = sum ÷ count. Sum = 94 + 79 + 97 + 81 + 89 = 440, and there are 5 numbers, so the average is 440 ÷ 5 = 88."
+ },
+ {
+  "question": "Find the average of 76, 90, 83, 74, 92.",
+  "old": "Sum = 415. Average = 415 ÷ 5 = 83.",
+  "new": "Average = sum ÷ count. Sum = 76 + 90 + 83 + 74 + 92 = 415, and there are 5 numbers, so the average is 415 ÷ 5 = 83."
+ },
+ {
+  "question": "Find the average of 15, 27, 17, 16, 25.",
+  "old": "Sum = 100. Average = 100 ÷ 5 = 20.",
+  "new": "Average = sum ÷ count. Sum = 15 + 27 + 17 + 16 + 25 = 100, and there are 5 numbers, so the average is 100 ÷ 5 = 20."
+ },
+ {
+  "question": "Find the average of 74, 65, 67, 71, 68.",
+  "old": "Sum = 345. Average = 345 ÷ 5 = 69.",
+  "new": "Average = sum ÷ count. Sum = 74 + 65 + 67 + 71 + 68 = 345, and there are 5 numbers, so the average is 345 ÷ 5 = 69."
+ },
+ {
+  "question": "Find the average of 36, 31, 21, 28, 19.",
+  "old": "Sum = 135. Average = 135 ÷ 5 = 27.",
+  "new": "Average = sum ÷ count. Sum = 36 + 31 + 21 + 28 + 19 = 135, and there are 5 numbers, so the average is 135 ÷ 5 = 27."
+ },
+ {
+  "question": "Find the average of 87, 88, 92, 90, 63.",
+  "old": "Sum = 420. Average = 420 ÷ 5 = 84.",
+  "new": "Average = sum ÷ count. Sum = 87 + 88 + 92 + 90 + 63 = 420, and there are 5 numbers, so the average is 420 ÷ 5 = 84."
+ },
+ {
+  "question": "Find the average of 67, 58, 57, 60, 63.",
+  "old": "Sum = 305. Average = 305 ÷ 5 = 61.",
+  "new": "Average = sum ÷ count. Sum = 67 + 58 + 57 + 60 + 63 = 305, and there are 5 numbers, so the average is 305 ÷ 5 = 61."
+ },
+ {
+  "question": "Find the average of 36, 30, 26, 33, 25.",
+  "old": "Sum = 150. Average = 150 ÷ 5 = 30.",
+  "new": "Average = sum ÷ count. Sum = 36 + 30 + 26 + 33 + 25 = 150, and there are 5 numbers, so the average is 150 ÷ 5 = 30."
+ },
+ {
+  "question": "Find the average of 42, 44, 43, 34, 47.",
+  "old": "Sum = 210. Average = 210 ÷ 5 = 42.",
+  "new": "Average = sum ÷ count. Sum = 42 + 44 + 43 + 34 + 47 = 210, and there are 5 numbers, so the average is 210 ÷ 5 = 42."
+ },
+ {
+  "question": "Find the average of 21, 24, 23, 27, 20.",
+  "old": "Sum = 115. Average = 115 ÷ 5 = 23.",
+  "new": "Average = sum ÷ count. Sum = 21 + 24 + 23 + 27 + 20 = 115, and there are 5 numbers, so the average is 115 ÷ 5 = 23."
+ },
+ {
+  "question": "Find the average of 42, 20, 29, 16, 18.",
+  "old": "Sum = 125. Average = 125 ÷ 5 = 25.",
+  "new": "Average = sum ÷ count. Sum = 42 + 20 + 29 + 16 + 18 = 125, and there are 5 numbers, so the average is 125 ÷ 5 = 25."
+ },
+ {
+  "question": "Find the average of 36, 49, 35, 43, 52.",
+  "old": "Sum = 215. Average = 215 ÷ 5 = 43.",
+  "new": "Average = sum ÷ count. Sum = 36 + 49 + 35 + 43 + 52 = 215, and there are 5 numbers, so the average is 215 ÷ 5 = 43."
+ },
+ {
+  "question": "What is the volume of a hemisphere of radius 12 cm? Give the answer in terms of π.",
+  "old": "V = ⅔πr³ = ⅔ × 12³ π = 1,152π cm³.",
+  "new": "A hemisphere is half a sphere, so V = ½ × 4/3 πr³ = ⅔πr³. With r = 12: 12³ = 1,728, and ⅔ × 1,728 = 1,152, so V = 1,152π cm³."
+ },
+ {
+  "question": "The volume of a cuboid is 4,212 cm³. Its length is 39 cm and breadth 27 cm. What is its height?",
+  "old": "Height = 4,212 ÷ (39 × 27) = 4 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 4,212 ÷ (39 × 27) = 4,212 ÷ 1053 = 4 cm. Check: 39 × 27 × 4 = 4,212."
+ },
+ {
+  "question": "The volume of a cuboid is 1,200 cm³. Its length is 5 cm and breadth 20 cm. What is its height?",
+  "old": "Height = 1,200 ÷ (5 × 20) = 12 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 1,200 ÷ (5 × 20) = 1,200 ÷ 100 = 12 cm. Check: 5 × 20 × 12 = 1,200."
+ },
+ {
+  "question": "What is the volume of a hemisphere of radius 21 cm? Give the answer in terms of π.",
+  "old": "V = ⅔πr³ = ⅔ × 21³ π = 6,174π cm³.",
+  "new": "A hemisphere is half a sphere, so V = ½ × 4/3 πr³ = ⅔πr³. With r = 21: 21³ = 9,261, and ⅔ × 9,261 = 6,174, so V = 6,174π cm³."
+ },
+ {
+  "question": "The volume of a cuboid is 1,740 cm³. Its length is 30 cm and breadth 29 cm. What is its height?",
+  "old": "Height = 1,740 ÷ (30 × 29) = 2 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 1,740 ÷ (30 × 29) = 1,740 ÷ 870 = 2 cm. Check: 30 × 29 × 2 = 1,740."
+ },
+ {
+  "question": "The volume of a cuboid is 1,056 cm³. Its length is 11 cm and breadth 16 cm. What is its height?",
+  "old": "Height = 1,056 ÷ (11 × 16) = 6 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 1,056 ÷ (11 × 16) = 1,056 ÷ 176 = 6 cm. Check: 11 × 16 × 6 = 1,056."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 8 cm?",
+  "old": "Diagonal of a cube = a√3 = 8√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 8√3 cm (about 13.86 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 5 cm?",
+  "old": "Diagonal of a cube = a√3 = 5√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 5√3 cm (about 8.66 cm)."
+ },
+ {
+  "question": "In how many ways can a committee of 3 men and 3 women be formed from 6 men and 6 women?",
+  "old": "C(6, 3) × C(6, 3) = 20 × 20 = 400.",
+  "new": "Choose 3 of the 6 men in C(6, 3) = 20 ways and 3 of the 6 women in C(6, 3) = 20 ways. Each choice of men can go with each choice of women, so multiply: 20 × 20 = 400 ways."
+ },
+ {
+  "question": "In how many different ways can the letters of the word \"MULTAN\" be arranged?",
+  "old": "Number of arrangements = 6! = 720.",
+  "new": "MULTAN has 6 different letters, so they can be arranged in 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720 ways. If a letter repeated, you would divide by the repeats."
+ },
+ {
+  "question": "Solve for x: 10x + 11 = 6x + 7",
+  "old": "Collect terms: 4x = −4, so x = −1.",
+  "new": "Move the x terms to the left and the numbers to the right: 10x − 6x = 7 − 11, so 4x = −4 and x = −1. Check: both sides equal 1."
+ },
+ {
+  "question": "Solve for x: 3x − 3 = 2x − 7",
+  "old": "Collect terms: 1x = −4, so x = −4.",
+  "new": "Move the x terms to the left and the numbers to the right: 3x − 2x = −7 − (−3), so x = −4. Check: both sides equal −15."
+ },
+ {
+  "question": "Solve for x: 7x − 11 = 3x + 53",
+  "old": "Collect terms: 4x = 64, so x = 16.",
+  "new": "Move the x terms to the left and the numbers to the right: 7x − 3x = 53 − (−11), so 4x = 64 and x = 16. Check: both sides equal 101."
+ },
+ {
+  "question": "Solve for x: 9x + 10 = −125",
+  "old": "9x = −125 − 10 = −135, so x = −15.",
+  "new": "Subtract 10 from both sides: 9x = −135. Divide by 9: x = −15. Check: 9 × (−15) + 10 = −125."
+ },
+ {
+  "question": "Solve for x: 5x − 18 = 2x + 30",
+  "old": "Collect terms: 3x = 48, so x = 16.",
+  "new": "Move the x terms to the left and the numbers to the right: 5x − 2x = 30 − (−18), so 3x = 48 and x = 16. Check: both sides equal 62."
+ },
+ {
+  "question": "Solve for x: 4x + 9 = 3x + 27",
+  "old": "Collect terms: 1x = 18, so x = 18.",
+  "new": "Move the x terms to the left and the numbers to the right: 4x − 3x = 27 − 9, so x = 18. Check: both sides equal 81."
+ },
+ {
+  "question": "What is the discriminant of 5x² + 3x − 2 = 0?",
+  "old": "D = b² − 4ac = 3² − 4(5)(−2) = 49.",
+  "new": "D = b² − 4ac with a = 5, b = 3, c = −2: D = 3² − 4(5)(−2) = 9 − (−40) = 49. Since D is positive, the equation has two different rational roots, since 49 is a perfect square."
+ },
+ {
+  "question": "What is the discriminant of 4x² − 9x = 0?",
+  "old": "D = b² − 4ac = −9² − 4(4)(0) = 81.",
+  "new": "D = b² − 4ac with a = 4, b = −9, c = 0: D = (−9)² − 4(4)(0) = 81 − 0 = 81. Since D is positive, the equation has two different rational roots, since 81 is a perfect square."
+ },
+ {
+  "question": "What is the discriminant of 4x² + 7x − 2 = 0?",
+  "old": "D = b² − 4ac = 7² − 4(4)(−2) = 81.",
+  "new": "D = b² − 4ac with a = 4, b = 7, c = −2: D = 7² − 4(4)(−2) = 49 − (−32) = 81. Since D is positive, the equation has two different rational roots, since 81 is a perfect square."
+ },
+ {
+  "question": "What is the discriminant of 4x² + 6x − 1 = 0?",
+  "old": "D = b² − 4ac = 6² − 4(4)(−1) = 52.",
+  "new": "D = b² − 4ac with a = 4, b = 6, c = −1: D = 6² − 4(4)(−1) = 36 − (−16) = 52. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is 50% of 10% of 600?",
+  "old": "10% of 600 = 60; 50% of that = 30.",
+  "new": "Work from the inside: 10% of 600 = 60, then 50% (half) of 60 = 30. Or multiply: 0.5 × 0.1 × 600 = 30."
+ },
+ {
+  "question": "Teaching students with the help of computers is called:",
+  "old": "E-learning platforms are examples.",
+  "new": "Computer-aided instruction (CAI) uses computers to teach, with lessons, drills, quizzes and instant feedback. Online learning platforms are modern examples."
+ },
+ {
+  "question": "A graphics tablet with a stylus is mainly used by:",
+  "old": "It gives natural pen-like control.",
+  "new": "A graphics tablet with a stylus is used mainly by artists and designers for drawing. It gives natural, pressure-sensitive pen control that a mouse cannot."
+ },
+ {
+  "question": "\"Plug and Play\" means that a device:",
+  "old": "The OS installs the driver itself.",
+  "new": "Plug and Play means a device works as soon as it is connected: the operating system detects it and installs its driver automatically, without manual setup."
+ },
+ {
+  "question": "A multimedia projector is an example of a/an:",
+  "old": "It shows images on a large screen.",
+  "new": "A multimedia projector is an output device: it takes the computer's output and shows it on a large screen or wall."
+ },
+ {
+  "question": "A biometric scanner identifies a person by:",
+  "old": "NADRA uses biometric verification.",
+  "new": "A biometric scanner identifies a person by physical features such as fingerprints, the face or the iris. NADRA uses biometric verification for SIM and bank checks."
+ },
+ {
+  "question": "A device that lets a computer send data over telephone lines by converting signals is a:",
+  "old": "Modem means modulator–demodulator.",
+  "new": "A modem (modulator-demodulator) converts digital computer data into signals that can travel over telephone or cable lines, and converts them back at the other end."
+ },
+ {
+  "question": "In binary measurement, 1 megabyte (MB) is equal to:",
+  "old": "1 megabyte (MB) = 1,024 kilobytes.",
+  "new": "In binary measurement 1 MB = 1,024 KB = 2²⁰ bytes, because each step up is 2¹⁰ = 1,024."
+ },
+ {
+  "question": "Which unit is equal to 1,024 kilobytes?",
+  "old": "1 megabyte (MB) = 1,024 kilobytes.",
+  "new": "1 megabyte (MB) = 1,024 kilobytes in binary measurement. The next unit, 1 GB, is 1,024 MB."
+ },
+ {
+  "question": "In binary measurement, 1 gigabyte (GB) is equal to:",
+  "old": "1 gigabyte (GB) = 1,024 megabytes.",
+  "new": "In binary measurement 1 GB = 1,024 MB = 2³⁰ bytes, about 1.07 billion bytes."
+ },
+ {
+  "question": "Which unit is equal to 1,024 megabytes?",
+  "old": "1 gigabyte (GB) = 1,024 megabytes.",
+  "new": "1 gigabyte (GB) = 1,024 megabytes in binary measurement. Next comes the terabyte: 1 TB = 1,024 GB."
+ },
+ {
+  "question": "In binary measurement, 1 terabyte (TB) is equal to:",
+  "old": "1 terabyte (TB) = 1,024 gigabytes.",
+  "new": "In binary measurement 1 TB = 1,024 GB = 2⁴⁰ bytes. Hard disks are often sold in terabytes."
+ },
+ {
+  "question": "Which unit is equal to 1,024 gigabytes?",
+  "old": "1 terabyte (TB) = 1,024 gigabytes.",
+  "new": "1 terabyte (TB) = 1,024 gigabytes in binary measurement. Next comes the petabyte: 1 PB = 1,024 TB."
+ },
+ {
+  "question": "In binary measurement, 1 petabyte (PB) is equal to:",
+  "old": "1 petabyte (PB) = 1,024 terabytes.",
+  "new": "In binary measurement 1 PB = 1,024 TB = 2⁵⁰ bytes. Petabytes are used for huge data centres."
+ },
+ {
+  "question": "Which unit is equal to 1,024 terabytes?",
+  "old": "1 petabyte (PB) = 1,024 terabytes.",
+  "new": "1 petabyte (PB) = 1,024 terabytes in binary measurement. The order is KB, MB, GB, TB, PB, EB."
+ },
+ {
+  "question": "Which company or organisation developed HarmonyOS?",
+  "old": "HarmonyOS was developed by Huawei.",
+  "new": "Huawei developed HarmonyOS, first released in 2019, for its phones, watches and other devices after US restrictions limited its use of Google services."
+ },
+ {
+  "question": "Which operating system was developed by Huawei?",
+  "old": "HarmonyOS was developed by Huawei.",
+  "new": "HarmonyOS is Huawei's operating system for phones, tablets, watches and smart devices, launched in 2019."
+ },
+ {
+  "question": "Which company or organisation developed MS-DOS?",
+  "old": "MS-DOS was developed by Microsoft.",
+  "new": "Microsoft developed MS-DOS (Microsoft Disk Operating System), released in 1981 for IBM PCs. It was a command-line system, before Windows became popular."
+ },
+ {
+  "question": "Which operating system was developed by Microsoft?",
+  "old": "MS-DOS was developed by Microsoft.",
+  "new": "MS-DOS was Microsoft's command-line operating system from 1981. Microsoft later made Windows, which first ran on top of DOS."
+ },
+ {
+  "question": "Placing print jobs in a queue so the computer can continue working is called:",
+  "old": "The printer takes jobs one by one.",
+  "new": "Spooling places print jobs in a queue on the disk so the computer can carry on working while the slower printer prints them one by one."
+ },
+ {
+  "question": "Which of these is an example of a Database management system?",
+  "old": "Database management system: MySQL.",
+  "new": "MySQL is a database management system (DBMS), widely used with websites and PHP. Oracle, SQL Server and PostgreSQL are other examples."
+ },
+ {
+  "question": "What type of software is MySQL?",
+  "old": "Database management system: MySQL.",
+  "new": "MySQL is an open-source relational database management system that uses SQL to store and query data."
+ },
+ {
+  "question": "What is the base of the hexadecimal number system?",
+  "old": "The hexadecimal system is base 16.",
+  "new": "Hexadecimal is base 16. It uses 0 to 9 and A to F (10 to 15), and each hex digit stands for exactly 4 binary bits."
+ },
+ {
+  "question": "Which number system has base 16?",
+  "old": "Base 16 is the hexadecimal system.",
+  "new": "Hexadecimal is the base-16 number system. It is used for colour codes (#FF0000) and memory addresses because it is a short way to write binary."
+ },
+ {
+  "question": "Which character encoding can represent the scripts of almost all languages, including Urdu?",
+  "old": "UTF-8 is a common form of Unicode.",
+  "new": "Unicode can represent the scripts of almost every language, including Urdu, Arabic and Chinese. UTF-8 is its most common encoding on the web."
+ },
+ {
+  "question": "In the OSI model, what is layer 1 called?",
+  "old": "OSI layer 1 is the Physical layer.",
+  "new": "OSI layer 1 is the Physical layer. It sends raw bits as electrical, light or radio signals over cables and wireless links. Hubs and cables work here."
+ },
+ {
+  "question": "In the OSI model, which number is the Physical layer?",
+  "old": "OSI layer 1 is the Physical layer.",
+  "new": "The Physical layer is layer 1 of the OSI model, the lowest layer, dealing with cables, signals and bits."
+ },
+ {
+  "question": "UDP is often preferred for live video calls and online games because it is:",
+  "old": "A few lost packets are acceptable.",
+  "new": "UDP sends data without setting up a connection or resending lost packets, so it is faster with less overhead. For live calls and games, a few lost packets matter less than delay."
+ },
+ {
+  "question": "The maximum amount of data that can be sent over a network per second is called:",
+  "old": "It is measured in bits per second.",
+  "new": "Bandwidth is the maximum amount of data a connection can carry per second, measured in bits per second (bps), such as 50 Mbps."
+ },
+ {
+  "question": "Unnecessary repetition of the same data in a database is called:",
+  "old": "It wastes space and causes errors.",
+  "new": "Data redundancy is the unnecessary repetition of the same data. It wastes space and can cause inconsistencies when one copy is updated and another is not. Normalisation reduces it."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Mail Merge\" command is found on which tab?",
+  "old": "Mail Merge is on the Mailings tab.",
+  "new": "Mail Merge is on the Mailings tab. It combines a letter with a list of names and addresses to make many personalised letters, envelopes or labels."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Page Borders\" command is found on which tab?",
+  "old": "Page Borders is on the Design tab.",
+  "new": "Page Borders is on the Design tab in Word 2016 and later, with Watermark and Page Color."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Page Numbers\" command is found on which tab?",
+  "old": "Page Numbers is on the Insert tab.",
+  "new": "Page Numbers is on the Insert tab in the Header & Footer group. Word can place them at the top or bottom of each page."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Format Painter\" command is found on which tab?",
+  "old": "Format Painter is on the Home tab.",
+  "new": "Format Painter is on the Home tab. It copies formatting from one piece of text to another. Double-click it to apply the formatting several times."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Styles gallery\" command is found on which tab?",
+  "old": "Styles gallery is on the Home tab.",
+  "new": "The Styles gallery is on the Home tab. Styles such as Heading 1 apply consistent formatting and are used to build a table of contents."
+ },
+ {
+  "question": "Which Excel shortcut inserts the current date into a cell?",
+  "old": "Ctrl + Shift + ; inserts the time.",
+  "new": "Ctrl + ; inserts today's date as a fixed value, and Ctrl + Shift + ; inserts the current time. =TODAY() gives a date that updates."
+ },
+ {
+  "question": "Which chart type is best for showing the relationship between two numeric variables?",
+  "old": "Each point has an X and a Y value.",
+  "new": "A scatter (XY) chart plots pairs of numbers as points, which shows the relationship (correlation) between two numeric variables, such as height and weight."
+ },
+ {
+  "question": "Paste Special > Values is used to:",
+  "old": "Useful when sharing final figures.",
+  "new": "Paste Special > Values pastes only the results of formulas, not the formulas themselves. It is used to share final figures or stop values changing."
+ },
+ {
+  "question": "Each page of a PowerPoint presentation is called a:",
+  "old": "A presentation is a set of slides.",
+  "new": "Each page of a PowerPoint presentation is a slide, and a presentation is a set of slides. Ctrl + M adds a new slide."
+ },
+ {
+  "question": "Which view shows small thumbnails of all slides so they can be rearranged easily?",
+  "old": "Drag slides to change their order.",
+  "new": "Slide Sorter view shows thumbnails of all slides, so they can be rearranged by dragging, deleted or duplicated easily."
+ },
+ {
+  "question": "The organisation that promotes Pakistan's software and IT services exports is the:",
+  "old": "It runs software technology parks.",
+  "new": "The Pakistan Software Export Board (PSEB), under the IT ministry, promotes software and IT services exports. It runs software technology parks and registers IT companies."
+ },
+ {
+  "question": "Moving an item by holding the mouse button and moving the pointer is called:",
+  "old": "It is used to move files and text.",
+  "new": "Drag and drop means holding the mouse button on an item, moving the pointer and releasing it at the new place. It is used to move files, text and objects."
+ },
+ {
+  "question": "The Tab key is used to:",
+  "old": "In forms it jumps to the next box.",
+  "new": "The Tab key moves to the next tab stop in a document or the next field in a form. Shift + Tab moves back."
+ },
+ {
+  "question": "The floppy disk was invented by:",
+  "old": "Early floppies were 8 inches wide.",
+  "new": "IBM invented the floppy disk; its engineers introduced the 8-inch floppy in 1971. Later came the 5.25-inch and then the 3.5-inch disk holding 1.44 MB."
+ },
+ {
+  "question": "Why do SSDs eventually wear out?",
+  "old": "Modern SSDs still last many years.",
+  "new": "SSDs store data in flash memory cells, which can be erased and rewritten only a limited number of times before they wear out. Wear levelling spreads writes evenly, so modern SSDs still last many years."
+ },
+ {
+  "question": "A circuit that selects one of several inputs and sends it to a single output is a:",
+  "old": "Its select lines choose the input.",
+  "new": "A multiplexer (MUX) selects one of several inputs and passes it to a single output. Its select lines choose which input is used: 2 select lines can choose among 4 inputs."
+ },
+ {
+  "question": "A 150 m long train moving at 54 km/h passes a pole in how many seconds?",
+  "old": "54 km/h = 15 m/s; 150 ÷ 15 = 10 s.",
+  "new": "Convert the speed: 54 km/h × 1000/3600 = 54 × 5/18 = 15 m/s. To pass a pole the train covers its own length: 150 ÷ 15 = 10 seconds."
+ },
+ {
+  "question": "What is the smallest number exactly divisible by 8, 12 and 15?",
+  "old": "LCM(8, 12, 15) = 2³ × 3 × 5 = 120.",
+  "new": "The smallest number divisible by all three is their LCM. 8 = 2³, 12 = 2² × 3 and 15 = 3 × 5, so LCM = 2³ × 3 × 5 = 120."
+ },
+ {
+  "question": "If the price of sugar rises by 25%, by what percentage must a family cut its consumption to keep its spending the same?",
+  "old": "Cut = 25 ÷ (100 + 25) × 100 = 20%.",
+  "new": "Spending = price × quantity. If the price becomes 125%, the quantity must become 100/125 = 80% of before, a cut of 20%. Formula: cut = r ÷ (100 + r) × 100 = 25 ÷ 125 × 100 = 20%."
+ },
+ {
+  "question": "Three bells ring at intervals of 12, 15 and 20 minutes. If they ring together at 9:00 a.m., when will they next ring together?",
+  "old": "LCM of 12, 15 and 20 = 60 minutes.",
+  "new": "They ring together again after the LCM of 12, 15 and 20, which is 60 minutes. So 9:00 a.m. + 1 hour = 10:00 a.m."
+ },
+ {
+  "question": "Compare Quantity A and Quantity B.\nQuantity A: 40% of 30\nQuantity B: 30% of 50",
+  "old": "40% of 30 = 12 and 30% of 50 = 15.",
+  "new": "Quantity A: 40% of 30 = 0.4 × 30 = 12. Quantity B: 30% of 50 = 0.3 × 50 = 15. Since 15 > 12, Quantity B is greater."
+ },
+ {
+  "question": "350 is what percent of 700?",
+  "old": "Percentage = 350 ÷ 700 × 100 = 50%.",
+  "new": "Percentage = part ÷ whole × 100 = 350 ÷ 700 × 100 = 50%. Check: 50% of 700 is 350."
+ },
+ {
+  "question": "120 is what percent of 300?",
+  "old": "Percentage = 120 ÷ 300 × 100 = 40%.",
+  "new": "Percentage = part ÷ whole × 100 = 120 ÷ 300 × 100 = 40%. Check: 40% of 300 is 120."
+ },
+ {
+  "question": "675 is what percent of 900?",
+  "old": "Percentage = 675 ÷ 900 × 100 = 75%.",
+  "new": "Percentage = part ÷ whole × 100 = 675 ÷ 900 × 100 = 75%. Check: 75% of 900 is 675."
+ },
+ {
+  "question": "230 is what percent of 920?",
+  "old": "Percentage = 230 ÷ 920 × 100 = 25%.",
+  "new": "Percentage = part ÷ whole × 100 = 230 ÷ 920 × 100 = 25%. Check: 25% of 920 is 230."
+ },
+ {
+  "question": "120 is what percent of 160?",
+  "old": "Percentage = 120 ÷ 160 × 100 = 75%.",
+  "new": "Percentage = part ÷ whole × 100 = 120 ÷ 160 × 100 = 75%. Check: 75% of 160 is 120."
+ },
+ {
+  "question": "160 is what percent of 400?",
+  "old": "Percentage = 160 ÷ 400 × 100 = 40%.",
+  "new": "Percentage = part ÷ whole × 100 = 160 ÷ 400 × 100 = 40%. Check: 40% of 400 is 160."
+ },
+ {
+  "question": "A television is marked at Rs. 5,350. How much is saved with a discount of 8%?",
+  "old": "Saving = 8% of Rs. 5,350 = Rs. 428.",
+  "new": "Saving = 8% of Rs. 5,350 = 8/100 × 5,350 = Rs. 428. The customer pays Rs. 5,350 − 428 = Rs. 4,922."
+ },
+ {
+  "question": "The volume of a cuboid is 5,460 cm³. Its length is 21 cm and breadth 20 cm. What is its height?",
+  "old": "Height = 5,460 ÷ (21 × 20) = 13 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 5,460 ÷ (21 × 20) = 5,460 ÷ 420 = 13 cm. Check: 21 × 20 × 13 = 5,460."
+ },
+ {
+  "question": "Find the volume of a cylinder with radius 7 cm and height 4 cm. (Take π = 22/7)",
+  "old": "V = πr²h = 22/7 × 7² × 4 = 616 cm³.",
+  "new": "Volume of a cylinder = πr²h = 22/7 × 7 × 7 × 4. The 7 cancels: 22 × 7 × 4 = 616 cm³."
+ },
+ {
+  "question": "The volume of a cuboid is 5,742 cm³. Its length is 29 cm and breadth 18 cm. What is its height?",
+  "old": "Height = 5,742 ÷ (29 × 18) = 11 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 5,742 ÷ (29 × 18) = 5,742 ÷ 522 = 11 cm. Check: 29 × 18 × 11 = 5,742."
+ },
+ {
+  "question": "The volume of a cuboid is 6,624 cm³. Its length is 24 cm and breadth 23 cm. What is its height?",
+  "old": "Height = 6,624 ÷ (24 × 23) = 12 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 6,624 ÷ (24 × 23) = 6,624 ÷ 552 = 12 cm. Check: 24 × 23 × 12 = 6,624."
+ },
+ {
+  "question": "The volume of a cuboid is 5,445 cm³. Its length is 33 cm and breadth 15 cm. What is its height?",
+  "old": "Height = 5,445 ÷ (33 × 15) = 11 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 5,445 ÷ (33 × 15) = 5,445 ÷ 495 = 11 cm. Check: 33 × 15 × 11 = 5,445."
+ },
+ {
+  "question": "The volume of a cuboid is 3,536 cm³. Its length is 13 cm and breadth 17 cm. What is its height?",
+  "old": "Height = 3,536 ÷ (13 × 17) = 16 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 3,536 ÷ (13 × 17) = 3,536 ÷ 221 = 16 cm. Check: 13 × 17 × 16 = 3,536."
+ },
+ {
+  "question": "The volume of a cuboid is 4,914 cm³. Its length is 13 cm and breadth 27 cm. What is its height?",
+  "old": "Height = 4,914 ÷ (13 × 27) = 14 cm.",
+  "new": "Volume = length × breadth × height, so height = volume ÷ (length × breadth) = 4,914 ÷ (13 × 27) = 4,914 ÷ 351 = 14 cm. Check: 13 × 27 × 14 = 4,914."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 23 cm?",
+  "old": "Diagonal of a cube = a√3 = 23√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 23√3 cm (about 39.84 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 29 cm?",
+  "old": "Diagonal of a cube = a√3 = 29√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 29√3 cm (about 50.23 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 30 cm?",
+  "old": "Diagonal of a cube = a√3 = 30√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 30√3 cm (about 51.96 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 22 cm?",
+  "old": "Diagonal of a cube = a√3 = 22√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 22√3 cm (about 38.10 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 14 cm?",
+  "old": "Diagonal of a cube = a√3 = 14√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 14√3 cm (about 24.25 cm)."
+ },
+ {
+  "question": "What is the length of the diagonal of a cube with side 25 cm?",
+  "old": "Diagonal of a cube = a√3 = 25√3 cm.",
+  "new": "The space diagonal of a cube runs from one corner to the opposite corner. By Pythagoras, d² = a² + a² + a² = 3a², so d = a√3 = 25√3 cm (about 43.30 cm)."
+ },
+ {
+  "question": "Find the value of P(5, 3), the number of permutations of 5 things taken 3 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 5!/2! = 60.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 3 numbers counting down from 5: P(5, 3) = 5 × 4 × 3 = 60. Order matters in permutations; for combinations divide by 3!."
+ },
+ {
+  "question": "In how many different ways can the letters of the word \"SIALKOT\" be arranged?",
+  "old": "Number of arrangements = 7! = 5040.",
+  "new": "SIALKOT has 7 different letters, so they can be arranged in 7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5,040 ways."
+ },
+ {
+  "question": "Find the value of P(4, 2), the number of permutations of 4 things taken 2 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 4!/2! = 12.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 2 numbers counting down from 4: P(4, 2) = 4 × 3 = 12. Order matters in permutations; for combinations divide by 2!."
+ },
+ {
+  "question": "Find the value of P(6, 2), the number of permutations of 6 things taken 2 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 6!/4! = 30.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 2 numbers counting down from 6: P(6, 2) = 6 × 5 = 30. Order matters in permutations; for combinations divide by 2!."
+ },
+ {
+  "question": "A bag contains 4 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both are red?",
+  "old": "P = C(4, 2) ÷ C(7, 2) = 6/21 = 2/7.",
+  "new": "Ways to draw 2 red balls: C(4, 2) = 6. Ways to draw any 2 of the 7 balls: C(7, 2) = 21. P = 6/21 = 2/7. Step by step: 4/7 × 3/6 = 2/7."
+ },
+ {
+  "question": "One number is 2 times another, and their sum is 81. What is the smaller number?",
+  "old": "x + 2x = 81, so 3x = 81 and x = 27.",
+  "new": "Let the smaller number be x, so the larger is 2x. Then x + 2x = 3x = 81, giving x = 81 ÷ 3 = 27. The larger number is 54."
+ },
+ {
+  "question": "One number is 5 times another, and their sum is 84. What is the smaller number?",
+  "old": "x + 5x = 84, so 6x = 84 and x = 14.",
+  "new": "Let the smaller number be x, so the larger is 5x. Then x + 5x = 6x = 84, giving x = 84 ÷ 6 = 14. The larger number is 70."
+ },
+ {
+  "question": "One number is 5 times another, and their sum is 72. What is the smaller number?",
+  "old": "x + 5x = 72, so 6x = 72 and x = 12.",
+  "new": "Let the smaller number be x, so the larger is 5x. Then x + 5x = 6x = 72, giving x = 72 ÷ 6 = 12. The larger number is 60."
+ },
+ {
+  "question": "One number is 2 times another, and their sum is 96. What is the smaller number?",
+  "old": "x + 2x = 96, so 3x = 96 and x = 32.",
+  "new": "Let the smaller number be x, so the larger is 2x. Then x + 2x = 3x = 96, giving x = 96 ÷ 3 = 32. The larger number is 64."
+ },
+ {
+  "question": "Solve for x: 9x + 20 = 6x − 7",
+  "old": "Collect terms: 3x = −27, so x = −9.",
+  "new": "Move the x terms to the left and the numbers to the right: 9x − 6x = −7 − 20, so 3x = −27 and x = −9. Check: both sides equal −61."
+ },
+ {
+  "question": "Solve for x: 11x + 17 = 2x − 1",
+  "old": "Collect terms: 9x = −18, so x = −2.",
+  "new": "Move the x terms to the left and the numbers to the right: 11x − 2x = −1 − 17, so 9x = −18 and x = −2. Check: both sides equal −5."
+ },
+ {
+  "question": "What is the discriminant of x² − 5x − 5 = 0?",
+  "old": "D = b² − 4ac = −5² − 4(1)(−5) = 45.",
+  "new": "D = b² − 4ac with a = 1, b = −5, c = −5: D = (−5)² − 4(1)(−5) = 25 − (−20) = 45. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is the discriminant of 5x² − 4x + 3 = 0?",
+  "old": "D = b² − 4ac = −4² − 4(5)(3) = −44.",
+  "new": "D = b² − 4ac with a = 5, b = −4, c = 3: D = (−4)² − 4(5)(3) = 16 − 60 = −44. Since D is negative, the equation has no real roots."
+ },
+ {
+  "question": "What is the discriminant of 2x² + 12x + 2 = 0?",
+  "old": "D = b² − 4ac = 12² − 4(2)(2) = 128.",
+  "new": "D = b² − 4ac with a = 2, b = 12, c = 2: D = 12² − 4(2)(2) = 144 − 16 = 128. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is the discriminant of x² + 11x + 10 = 0?",
+  "old": "D = b² − 4ac = 11² − 4(1)(10) = 81.",
+  "new": "D = b² − 4ac with a = 1, b = 11, c = 10: D = 11² − 4(1)(10) = 121 − 40 = 81. Since D is positive, the equation has two different rational roots, since 81 is a perfect square."
+ },
+ {
+  "question": "What is the discriminant of 4x² + 8x − 8 = 0?",
+  "old": "D = b² − 4ac = 8² − 4(4)(−8) = 192.",
+  "new": "D = b² − 4ac with a = 4, b = 8, c = −8: D = 8² − 4(4)(−8) = 64 − (−128) = 192. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is 60% of 50% of 300?",
+  "old": "50% of 300 = 150; 60% of that = 90.",
+  "new": "Work from the inside: 50% of 300 = 150, then 60% of 150 = 90. Or multiply: 0.6 × 0.5 × 300 = 90."
+ },
+ {
+  "question": "Raw, unprocessed facts and figures are called:",
+  "old": "Processed data becomes information.",
+  "new": "Data is raw, unprocessed facts and figures, such as a list of marks. When data is processed and organised to give meaning, such as an average or a grade, it becomes information."
+ },
+ {
+  "question": "A blockchain is best described as:",
+  "old": "Bitcoin uses blockchain technology.",
+  "new": "A blockchain is a shared, tamper-resistant digital record (ledger) of transactions. Records are grouped into blocks linked by cryptography and copied across many computers. Bitcoin uses it."
+ },
+ {
+  "question": "A light pen is used to:",
+  "old": "It was used with older CRT screens.",
+  "new": "A light pen points at or draws directly on the screen. It was used with older CRT screens; touchscreens and styluses do this job today."
+ },
+ {
+  "question": "Concentric circles on the surface of a disk are called:",
+  "old": "Each track is divided into sectors.",
+  "new": "Tracks are concentric circles on a disk's surface. Each track is divided into sectors, the smallest units the disk reads and writes."
+ },
+ {
+  "question": "Storing files on Google Drive or OneDrive is an example of:",
+  "old": "Files are kept on internet servers.",
+  "new": "Google Drive and OneDrive are cloud storage: files are kept on the company's internet servers and can be reached from any device with an internet connection."
+ },
+ {
+  "question": "The operating system manages RAM by giving and taking back memory from programs. This is called:",
+  "old": "It is one of the main OS functions.",
+  "new": "Memory management is the OS function that gives RAM to programs when they need it, takes it back when they finish and keeps programs from using each other's memory."
+ },
+ {
+  "question": "Software you can try for free for a limited time before paying is called:",
+  "old": "Many programs offer trial versions.",
+  "new": "Shareware can be tried free for a limited time or with limited features, and then you pay to keep using it. WinRAR is a well-known example."
+ },
+ {
+  "question": "An error or fault in a program is called a:",
+  "old": "Finding and fixing it is debugging.",
+  "new": "A bug is an error or fault in a program that makes it behave wrongly. Finding and fixing bugs is called debugging."
+ },
+ {
+  "question": "The stages of building software (planning, analysis, design, coding, testing, maintenance) are called the:",
+  "old": "Models include waterfall and agile.",
+  "new": "The software development life cycle (SDLC) is the series of stages for building software: planning, analysis, design, coding, testing and maintenance. Waterfall and Agile are SDLC models."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1001?",
+  "old": "1001 in binary = 8 + 0 + 0 + 1 = 9.",
+  "new": "Place values from the right are 1, 2, 4 and 8. 1001 = 8 + 0 + 0 + 1 = 9."
+ },
+ {
+  "question": "In the OSI model, what is layer 2 called?",
+  "old": "OSI layer 2 is the Data Link layer.",
+  "new": "OSI layer 2 is the Data Link layer. It moves frames between devices on the same network using MAC addresses and checks for errors. Switches work at this layer."
+ },
+ {
+  "question": "In the OSI model, which number is the Data Link layer?",
+  "old": "OSI layer 2 is the Data Link layer.",
+  "new": "The Data Link layer is layer 2 of the OSI model, above the Physical layer. It uses MAC addresses."
+ },
+ {
+  "question": "In the OSI model, what is layer 4 called?",
+  "old": "OSI layer 4 is the Transport layer.",
+  "new": "OSI layer 4 is the Transport layer. It delivers data between programs end to end, using TCP (reliable) or UDP (fast), and handles port numbers."
+ },
+ {
+  "question": "In the OSI model, which number is the Transport layer?",
+  "old": "OSI layer 4 is the Transport layer.",
+  "new": "The Transport layer is layer 4 of the OSI model. TCP and UDP work at this layer."
+ },
+ {
+  "question": "Breaking data into small units that travel separately and are reassembled is called:",
+  "old": "The internet uses packet switching.",
+  "new": "Packet switching breaks data into small packets that travel separately, possibly by different routes, and are put back together at the destination. The internet works this way."
+ },
+ {
+  "question": "Which topology fails completely if the single main cable breaks?",
+  "old": "All devices depend on the backbone.",
+  "new": "In a bus topology every device is attached to one main cable (the backbone). If that cable breaks, the whole network fails."
+ },
+ {
+  "question": "What does \"TCP\" stand for?",
+  "old": "TCP: Transmission Control Protocol.",
+  "new": "TCP stands for Transmission Control Protocol. It delivers data reliably and in order, resending lost packets, and works with IP as TCP/IP."
+ },
+ {
+  "question": "Which abbreviation stands for \"Transmission Control Protocol\"?",
+  "old": "TCP: Transmission Control Protocol.",
+  "new": "TCP is the abbreviation for Transmission Control Protocol, the reliable transport protocol used for web pages, email and file transfers."
+ },
+ {
+  "question": "What does \"VoIP\" stand for?",
+  "old": "VoIP: Voice over Internet Protocol.",
+  "new": "VoIP stands for Voice over Internet Protocol: voice calls carried over the internet instead of phone lines, as in WhatsApp and Skype calls."
+ },
+ {
+  "question": "Which abbreviation stands for \"Voice over Internet Protocol\"?",
+  "old": "VoIP: Voice over Internet Protocol.",
+  "new": "VoIP is the abbreviation for Voice over Internet Protocol, which sends voice calls as data packets over the internet."
+ },
+ {
+  "question": "What is meant by \"Spam\"?",
+  "old": "Spam: Unwanted bulk email messages.",
+  "new": "Spam is unwanted bulk email, usually advertising or scams, sent to many people at once. Email filters move most of it to the spam folder."
+ },
+ {
+  "question": "Which cyber threat is described as: Unwanted bulk email messages?",
+  "old": "Spam: Unwanted bulk email messages.",
+  "new": "Spam is the name for unwanted bulk email messages. Some spam carries phishing links or malware, so it should not be opened."
+ },
+ {
+  "question": "Google Chrome, Mozilla Firefox and Microsoft Edge are examples of:",
+  "old": "Google and Bing are search engines.",
+  "new": "Chrome, Firefox and Edge are web browsers: programs for opening and viewing web pages. Google and Bing are search engines, which are websites you open in a browser."
+ },
+ {
+  "question": "The padlock icon and \"https://\" in the address bar show that:",
+  "old": "It does not prove a site is honest.",
+  "new": "The padlock and https:// mean the connection is encrypted with TLS, so others cannot read the data on the way. It does not prove the site itself is honest: phishing sites can have HTTPS too."
+ },
+ {
+  "question": "Which of these is the strongest password?",
+  "old": "Use length, symbols and mixed case.",
+  "new": "T7#rq!9Lm$2z is the strongest: it is 12 characters long and mixes upper and lower case letters, numbers and symbols, with no dictionary words or personal details."
+ },
+ {
+  "question": "What does the SQL command GRANT do?",
+  "old": "GRANT: Gives permissions to a user.",
+  "new": "GRANT gives a user permissions, for example GRANT SELECT ON students TO ali. REVOKE takes permissions away."
+ },
+ {
+  "question": "Which SQL command is described as: Gives permissions to a user?",
+  "old": "GRANT: Gives permissions to a user.",
+  "new": "GRANT is the SQL command that gives permissions to a user. It is part of DCL (Data Control Language), together with REVOKE."
+ },
+ {
+  "question": "One customer placing many orders is an example of which relationship?",
+  "old": "Each order belongs to one customer.",
+  "new": "One customer can place many orders, but each order belongs to one customer, so this is a one-to-many relationship. The orders table stores the customer's ID as a foreign key."
+ },
+ {
+  "question": "A primary key column can never contain:",
+  "old": "It must uniquely identify each row.",
+  "new": "A primary key must identify each row uniquely, so it can never be NULL (empty) or contain duplicate values."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + = do?",
+  "old": "In Word, Ctrl + =: Apply subscript.",
+  "new": "In Word, Ctrl + = applies subscript (lowered text, as in H₂O). Ctrl + Shift + = applies superscript (as in x²)."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Apply subscript?",
+  "old": "In Word, Ctrl + =: Apply subscript.",
+  "new": "Ctrl + = is Word's subscript shortcut. Press it again to switch subscript off."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Track Changes\" command is found on which tab?",
+  "old": "Track Changes is on the Review tab.",
+  "new": "Track Changes is on the Review tab. It records insertions, deletions and formatting changes so others can accept or reject them. The shortcut is Ctrl + Shift + E."
+ },
+ {
+  "question": "The default page orientation in Word is:",
+  "old": "Landscape is wider than it is tall.",
+  "new": "Word's default orientation is portrait, taller than it is wide. Landscape is wider than it is tall and is set from the Layout tab."
+ },
+ {
+  "question": "The view that shows a document's headings as a collapsible structure is:",
+  "old": "It helps reorganise long documents.",
+  "new": "Outline view shows the document's headings as a collapsible structure. Whole sections can be moved by dragging their headings, which helps reorganise long documents."
+ },
+ {
+  "question": "Which shortcut inserts a new worksheet in Excel?",
+  "old": "F11 creates a chart on a new sheet.",
+  "new": "Shift + F11 inserts a new worksheet. F11 on its own makes a chart of the selected data on a new chart sheet."
+ },
+ {
+  "question": "What does the keyboard shortcut Alt + F4 do?",
+  "old": "Alt + F4: Close the active program.",
+  "new": "Alt + F4 closes the active window or program. On the desktop it opens the Shut Down Windows box."
+ },
+ {
+  "question": "Which shortcut is used to: Close the active program?",
+  "old": "Alt + F4: Close the active program.",
+  "new": "Alt + F4 closes the active program or window. Ctrl + W closes just the current document or browser tab."
+ },
+ {
+  "question": "What does the keyboard shortcut Windows key + L do?",
+  "old": "Windows key + L: Lock the computer.",
+  "new": "Windows key + L locks the computer at once, so nobody can use it without the password. It is a good habit when leaving your desk."
+ },
+ {
+  "question": "Which shortcut is used to: Lock the computer?",
+  "old": "Windows key + L: Lock the computer.",
+  "new": "Windows key + L locks the computer. Programs keep running, and you sign back in with your password or PIN."
+ },
+ {
+  "question": "The master layout that controls the design of all slides in a presentation is the:",
+  "old": "Changes there apply to every slide.",
+  "new": "The Slide Master controls the design of all slides: fonts, colours, backgrounds and placeholder positions. Changes made there apply to every slide. Open it from the View tab."
+ },
+ {
+  "question": "To make a slide show repeat continuously until Esc is pressed, choose:",
+  "old": "Useful for displays at exhibitions.",
+  "new": "In Set Up Slide Show, 'Loop continuously until Esc' makes the slide show repeat until Esc is pressed. It is useful for displays at exhibitions and reception areas."
+ },
+ {
+  "question": "A PowerPoint presentation can be exported as a video in which format?",
+  "old": "Use File > Export > Create a Video.",
+  "new": "PowerPoint can export a presentation as an MP4 video (or WMV) through File > Export > Create a Video, keeping timings, narration and animations."
+ },
+ {
+  "question": "An AI program that copies the decision-making of a human expert, such as a doctor, is an:",
+  "old": "It uses a knowledge base and rules.",
+  "new": "An expert system copies the decision-making of a human expert, such as a doctor. It uses a knowledge base of facts and rules and an inference engine to reach conclusions."
+ },
+ {
+  "question": "Which small, reversible connector is used for charging and data on most new phones and laptops?",
+  "old": "It can carry power, data and video.",
+  "new": "USB Type-C is the small, reversible connector on most new phones and laptops. It carries charging power, data and even video through one cable."
+ },
+ {
+  "question": "Which of these is an output device that produces sound?",
+  "old": "Headphones are also output devices.",
+  "new": "A speaker is an output device that turns electrical signals into sound. Headphones are also output devices, while a microphone is an input device."
+ },
+ {
+  "question": "DDR4 and DDR5 are types of:",
+  "old": "DDR5 is the newer, faster standard.",
+  "new": "DDR4 and DDR5 are generations of RAM modules (Double Data Rate SDRAM). DDR5 is newer and faster, and the two do not fit in each other's slots."
+ },
+ {
+  "question": "Building software in short cycles called sprints, with frequent feedback, is the:",
+  "old": "Scrum is a popular Agile framework.",
+  "new": "Agile builds software in short cycles called sprints, usually 1 to 4 weeks, with frequent feedback from users. Scrum is a popular Agile framework."
+ },
+ {
+  "question": "The maximum recommended length of a single Cat 5e or Cat 6 Ethernet cable run is about:",
+  "old": "Longer runs need switches or fibre.",
+  "new": "A single Cat 5e or Cat 6 Ethernet cable run should be no longer than about 100 metres. Longer distances need a switch in between or fibre-optic cable."
+ },
+ {
+  "question": "The average age of 30 students is 15 years. When the teacher is included, the average becomes 16. What is the teacher’s age?",
+  "old": "31 × 16 − 30 × 15 = 496 − 450 = 46.",
+  "new": "Total age of 30 students = 30 × 15 = 450. With the teacher there are 31 people, total 31 × 16 = 496. The teacher's age = 496 − 450 = 46 years."
+ },
+ {
+  "question": "A batsman averages 40 runs in 10 innings. How many runs must he score in the 11th innings to raise his average to 42?",
+  "old": "11 × 42 − 10 × 40 = 462 − 400 = 62.",
+  "new": "Runs so far = 10 × 40 = 400. An average of 42 over 11 innings needs 11 × 42 = 462 runs. So he must score 462 − 400 = 62 in the 11th innings."
+ },
+ {
+  "question": "12 men can finish a job in 15 days. How many days will 18 men take?",
+  "old": "Work = 180 man-days; 180 ÷ 18 = 10.",
+  "new": "Total work = 12 men × 15 days = 180 man-days. 18 men need 180 ÷ 18 = 10 days. More men means fewer days (inverse proportion)."
+ },
+ {
+  "question": "Solve for x: 3x − 7 = 11",
+  "old": "3x = 11 + 7 = 18, so x = 18 ÷ 3 = 6.",
+  "new": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6. Check: 3 × 6 − 7 = 11."
+ },
+ {
+  "question": "What is 40% of 1,540?",
+  "old": "40% of 1,540 = 40/100 × 1,540 = 616.",
+  "new": "40% means 40 out of every 100, so 40/100 × 1,540 = 616. Quick method: 10% of 1,540 is 154, and 4 × 154 = 616."
+ },
+ {
+  "question": "What is 30% of 1,520?",
+  "old": "30% of 1,520 = 30/100 × 1,520 = 456.",
+  "new": "30% means 30 out of every 100, so 30/100 × 1,520 = 456. Quick method: 10% of 1,520 is 152, and 3 × 152 = 456."
+ },
+ {
+  "question": "What is 45% of 1,760?",
+  "old": "45% of 1,760 = 45/100 × 1,760 = 792.",
+  "new": "45% means 45 out of every 100, so 45/100 × 1,760 = 792. Quick method: 10% is 176, 5% is half of that (88), and they combine to give 792."
+ },
+ {
+  "question": "What is 15% of 1,500?",
+  "old": "15% of 1,500 = 15/100 × 1,500 = 225.",
+  "new": "15% means 15 out of every 100, so 15/100 × 1,500 = 225. Quick method: 10% is 150, 5% is half of that (75), and they combine to give 225."
+ },
+ {
+  "question": "Find the compound interest on Rs. 2,000 for 2 years at 20% per annum, compounded annually.",
+  "old": "A = Rs. 2,880. CI = A − P = Rs. 880.",
+  "new": "A = P(1 + r/100)ⁿ = 2,000 × 1.2 × 1.2 = 2,000 × 1.44 = Rs. 2,880. CI = A − P = 2,880 − 2,000 = Rs. 880. Simple interest would be only Rs. 800."
+ },
+ {
+  "question": "Find the compound interest on Rs. 8,400 for 2 years at 5% per annum, compounded annually.",
+  "old": "A = Rs. 9,261. CI = A − P = Rs. 861.",
+  "new": "A = P(1 + r/100)ⁿ = 8,400 × 1.05 × 1.05 = 8,400 × 1.1025 = Rs. 9,261. CI = 9,261 − 8,400 = Rs. 861."
+ },
+ {
+  "question": "How many shares of face value Rs. 100 can be bought for Rs. 4,050 if the market price is Rs. 150 per share?",
+  "old": "Number of shares = 4,050 ÷ 150 = 27.",
+  "new": "Shares are bought at the market price, not the face value. Number of shares = 4,050 ÷ 150 = 27."
+ },
+ {
+  "question": "Find the area of a circle of radius 7 cm. (Take π = 22/7)",
+  "old": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+  "new": "Area = πr² = 22/7 × 7 × 7. The 7 cancels: 22 × 7 = 154 cm²."
+ },
+ {
+  "question": "The circumference of a circle is 44 cm. What is its radius? (Take π = 22/7)",
+  "old": "2πr = 44, so r = 44 × 7 ÷ 44 = 7 cm.",
+  "new": "Circumference = 2πr, so 2 × 22/7 × r = 44, which means 44/7 × r = 44 and r = 7 cm."
+ },
+ {
+  "question": "Find the value of P(7, 3), the number of permutations of 7 things taken 3 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 7!/4! = 210.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 3 numbers counting down from 7: P(7, 3) = 7 × 6 × 5 = 210. Order matters in permutations; for combinations divide by 3!."
+ },
+ {
+  "question": "Find the value of P(9, 3), the number of permutations of 9 things taken 3 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 9!/6! = 504.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 3 numbers counting down from 9: P(9, 3) = 9 × 8 × 7 = 504. Order matters in permutations; for combinations divide by 3!."
+ },
+ {
+  "question": "Find the value of P(8, 3), the number of permutations of 8 things taken 3 at a time.",
+  "old": "P(n, r) = n!/(n − r)! = 8!/5! = 336.",
+  "new": "P(n, r) = n!/(n − r)!, which is the product of 3 numbers counting down from 8: P(8, 3) = 8 × 7 × 6 = 336. Order matters in permutations; for combinations divide by 3!."
+ },
+ {
+  "question": "Find the LCM of 7, 4 and 6.",
+  "old": "LCM(7, 4) = 28, and LCM with 6 = 84.",
+  "new": "LCM(7, 4) = 28, and LCM(28, 6) = 84. So 84 is the smallest number that 7, 4 and 6 all divide exactly."
+ },
+ {
+  "question": "Find the LCM of 8, 3 and 6.",
+  "old": "LCM(8, 3) = 24, and LCM with 6 = 24.",
+  "new": "LCM(8, 3) = 24, and LCM(24, 6) = 24. So 24 is the smallest number that 8, 3 and 6 all divide exactly."
+ },
+ {
+  "question": "Solve for x: 12x − 3 = 1x − 91",
+  "old": "Collect terms: 11x = −88, so x = −8.",
+  "new": "Move the x terms to the left and the numbers to the right: 12x − x = −91 − (−3), so 11x = −88 and x = −8. Check: both sides equal −99."
+ },
+ {
+  "question": "What is the discriminant of 5x² − 8x − 6 = 0?",
+  "old": "D = b² − 4ac = −8² − 4(5)(−6) = 184.",
+  "new": "D = b² − 4ac with a = 5, b = −8, c = −6: D = (−8)² − 4(5)(−6) = 64 − (−120) = 184. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is the discriminant of 2x² − 2x − 10 = 0?",
+  "old": "D = b² − 4ac = −2² − 4(2)(−10) = 84.",
+  "new": "D = b² − 4ac with a = 2, b = −2, c = −10: D = (−2)² − 4(2)(−10) = 4 − (−80) = 84. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is the discriminant of x² − 7x − 11 = 0?",
+  "old": "D = b² − 4ac = −7² − 4(1)(−11) = 93.",
+  "new": "D = b² − 4ac with a = 1, b = −7, c = −11: D = (−7)² − 4(1)(−11) = 49 − (−44) = 93. Since D is positive, the equation has two different real roots."
+ },
+ {
+  "question": "What is the discriminant of 5x² − 10x = 0?",
+  "old": "D = b² − 4ac = −10² − 4(5)(0) = 100.",
+  "new": "D = b² − 4ac with a = 5, b = −10, c = 0: D = (−10)² − 4(5)(0) = 100 − 0 = 100. Since D is positive, the equation has two different rational roots, since 100 is a perfect square."
+ },
+ {
+  "question": "Designing products on a computer is known as:",
+  "old": "CAM is computer-aided manufacturing.",
+  "new": "CAD (computer-aided design) is designing products, buildings and parts on a computer, as with AutoCAD. CAM (computer-aided manufacturing) uses computers to control the machines that make them."
+ },
+ {
+  "question": "The instructions used to start the computer (boot instructions) are stored in:",
+  "old": "They are not lost when power is off.",
+  "new": "The boot instructions (BIOS or UEFI firmware) are kept in ROM or flash memory on the motherboard, which is non-volatile, so they are not lost when the power is off."
+ },
+ {
+  "question": "Each location in main memory is identified by a unique:",
+  "old": "The CPU uses addresses to find data.",
+  "new": "Every location in main memory has a unique address, like a house number. The CPU uses these addresses to read and write data."
+ },
+ {
+  "question": "Increasing the RAM of a computer usually:",
+  "old": "RAM holds programs that are running.",
+  "new": "More RAM lets a computer keep more programs and data in fast memory at once, so it runs several programs smoothly with less swapping to disk."
+ },
+ {
+  "question": "Linux is an example of:",
+  "old": "Its source code is freely available.",
+  "new": "Linux is open-source software: its source code is freely available to view, change and share. Android is based on the Linux kernel."
+ },
+ {
+  "question": "A function that calls itself is using:",
+  "old": "Factorial is often written this way.",
+  "new": "Recursion is when a function calls itself, each time on a smaller problem, until it reaches a base case. Factorial is a classic example: n! = n × (n − 1)!."
+ },
+ {
+  "question": "The program instructions written by a programmer in a language like C++ are called:",
+  "old": "They are compiled into machine code.",
+  "new": "Source code is the set of instructions a programmer writes in a language like C++. A compiler translates it into machine code (object code) that the computer can run."
+ },
+ {
+  "question": "COBOL was developed mainly with the help of:",
+  "old": "It is still used in banking systems.",
+  "new": "Grace Hopper played a key part in developing COBOL in 1959, building on her earlier FLOW-MATIC language. COBOL is still used in banking systems."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1101?",
+  "old": "1101 in binary = 8 + 4 + 0 + 1 = 13.",
+  "new": "Place values from the right are 1, 2, 4 and 8. 1101 = 8 + 4 + 0 + 1 = 13."
+ },
+ {
+  "question": "What is the decimal value of the binary number 110010?",
+  "old": "110010 in binary = 32 + 16 + 2 = 50.",
+  "new": "Place values from the right are 1, 2, 4, 8, 16 and 32. 110010 has 1s in the 32, 16 and 2 places, so it equals 32 + 16 + 2 = 50."
+ },
+ {
+  "question": "A MAC address identifies a:",
+  "old": "It is burned in by the manufacturer.",
+  "new": "A MAC address is a unique 48-bit hardware address of a network interface card, set by the manufacturer and written in hex, such as 00:1A:2B:3C:4D:5E. IP addresses can change; MAC addresses usually do not."
+ },
+ {
+  "question": "Addresses starting with 192.168 are commonly used for:",
+  "old": "They are not routed on the internet.",
+  "new": "Addresses starting with 192.168 are private addresses for home and office networks. They are not routed on the internet, so a router uses NAT to share one public address."
+ },
+ {
+  "question": "What does \"DDoS\" stand for?",
+  "old": "DDoS: Distributed Denial of Service.",
+  "new": "DDoS stands for Distributed Denial of Service: many infected computers (a botnet) flood a website or server with traffic until real users cannot reach it."
+ },
+ {
+  "question": "Which abbreviation stands for \"Distributed Denial of Service\"?",
+  "old": "DDoS: Distributed Denial of Service.",
+  "new": "DDoS is the abbreviation for Distributed Denial of Service, an attack that overloads a server with traffic from many computers at once."
+ },
+ {
+  "question": "A CAPTCHA on a website is used to:",
+  "old": "It may ask you to identify pictures.",
+  "new": "A CAPTCHA tells humans apart from automated bots, for example by asking you to type distorted letters or pick pictures. It stops bots creating fake accounts or spam."
+ },
+ {
+  "question": "The trail of data you leave behind when using the internet is called your:",
+  "old": "Posts and searches can be permanent.",
+  "new": "Your digital footprint is the trail of data you leave online: posts, photos, searches and comments. Much of it is permanent, so think before posting."
+ },
+ {
+  "question": "Good manners and polite behaviour on the internet are called:",
+  "old": "For example, not typing in ALL CAPS.",
+  "new": "Netiquette is polite behaviour online: being respectful, not typing in ALL CAPS (which reads as shouting), not spamming and respecting others' privacy."
+ },
+ {
+  "question": "In SQL, what does COUNT() do?",
+  "old": "COUNT(): Returns the number of rows.",
+  "new": "COUNT() returns the number of rows, for example SELECT COUNT(*) FROM students. COUNT(column) ignores NULL values in that column."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Returns the number of rows?",
+  "old": "COUNT(): Returns the number of rows.",
+  "new": "COUNT() is the SQL aggregate function that returns the number of rows. Other aggregate functions are SUM, AVG, MIN and MAX."
+ },
+ {
+  "question": "In a relational database, a column is also called an:",
+  "old": "Each column stores one kind of data.",
+  "new": "A column in a relational table is also called an attribute or field, and stores one kind of data, such as name or age. A row is called a record or tuple."
+ },
+ {
+  "question": "Finding useful patterns in large amounts of data is called:",
+  "old": "Shops use it to study buying habits.",
+  "new": "Data mining finds useful patterns in large amounts of data. Shops use it to study buying habits, and banks use it to detect fraud."
+ },
+ {
+  "question": "A large first letter that drops down several lines at the start of a paragraph is called a:",
+  "old": "It is common in books and magazines.",
+  "new": "A drop cap is a large first letter that drops down several lines at the start of a paragraph, common in books and magazines. In Word it is on the Insert tab."
+ },
+ {
+  "question": "The blank space around the edges of a page is called the:",
+  "old": "Margins are set from the Layout tab.",
+  "new": "The margin is the blank space around the edges of a page. In Word, margins are set from the Layout tab, and the default is 1 inch (2.54 cm) on each side."
+ },
+ {
+  "question": "The small customisable toolbar above or below the ribbon with Save and Undo is the:",
+  "old": "You can add your favourite commands.",
+  "new": "The Quick Access Toolbar is the small toolbar above or below the Ribbon with buttons such as Save, Undo and Redo. You can add your favourite commands to it."
+ },
+ {
+  "question": "Which button removes all formatting from selected text?",
+  "old": "It looks like an \"A\" with an eraser.",
+  "new": "Clear All Formatting, on the Home tab, removes all formatting from the selected text and returns it to the Normal style. Its icon is an 'A' with an eraser. Ctrl + Space clears character formatting."
+ },
+ {
+  "question": "What does the keyboard shortcut Windows key + E do?",
+  "old": "Windows key + E: Open File Explorer.",
+  "new": "Windows key + E opens File Explorer, where you browse drives, folders and files."
+ },
+ {
+  "question": "Which shortcut is used to: Open File Explorer?",
+  "old": "Windows key + E: Open File Explorer.",
+  "new": "Windows key + E is the shortcut to open File Explorer. Windows key + R opens the Run box."
+ },
+ {
+  "question": "A digital camera is an example of a/an:",
+  "old": "It captures images for the computer.",
+  "new": "A digital camera is an input device: it captures images and sends them into the computer. A scanner and webcam are other image input devices."
+ },
+ {
+  "question": "When the CPU finds the data it needs in cache, it is called a:",
+  "old": "A miss means it must fetch from RAM.",
+  "new": "A cache hit is when the CPU finds the data it needs in cache memory, which is fast. A cache miss means it must fetch the data from slower RAM."
+ },
+ {
+  "question": "Testing a program's behaviour without looking at its internal code is called:",
+  "old": "White-box testing examines the code.",
+  "new": "Black-box testing checks what a program does (its inputs and outputs) without looking at the code inside. White-box testing examines the internal code and logic."
+ },
+ {
+  "question": "The output of an XOR gate with inputs 1 and 1 is:",
+  "old": "XOR gives 1 only when inputs differ.",
+  "new": "XOR (exclusive OR) outputs 1 only when the inputs are different. With inputs 1 and 1 they are the same, so the output is 0. With 1 and 0 it would be 1."
+ },
+ {
+  "question": "The average of five numbers is 20. When one number is removed, the average of the rest is 18. What number was removed?",
+  "old": "Total 100 − remaining total 72 = 28.",
+  "new": "The five numbers total 5 × 20 = 100. The remaining four total 4 × 18 = 72. So the number removed is 100 − 72 = 28."
+ }
+]
