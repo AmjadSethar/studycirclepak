@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "To group slides into named parts such as \"Introduction\" and \"Results\", use:",
+  "old": "Sections help organise long presentations.",
+  "new": "Sections group slides into named parts such as 'Introduction' and 'Results'. They help organise long presentations, and a whole section can be moved, collapsed or hidden at once. Add them from Home > Section."
+ },
+ {
+  "question": "Which key deletes the character to the left of the cursor?",
+  "old": "Delete removes the character to the right.",
+  "new": "Backspace deletes the character to the left of the cursor. Delete removes the character to the right. Ctrl + Backspace deletes a whole word."
+ },
+ {
+  "question": "DRAM stores each bit as:",
+  "old": "The charge leaks, so it must be refreshed.",
+  "new": "DRAM stores each bit as an electric charge in a tiny capacitor. The charge leaks away, so it must be refreshed thousands of times a second, which is why it is called dynamic. SRAM uses flip-flops and needs no refresh."
+ },
+ {
+  "question": "Rs. 720 is divided in the ratio 4 : 5. What is the larger share?",
+  "old": "720 ÷ 9 = 80; larger share = 5 × 80 = 400.",
+  "new": "The ratio 4 : 5 has 9 parts, so one part is 720 ÷ 9 = Rs. 80. The larger share has 5 parts: 5 × 80 = Rs. 400."
+ },
+ {
+  "question": "A boat’s speed in still water is 10 km/h and the stream flows at 2 km/h. How long does it take to go 36 km downstream?",
+  "old": "Downstream speed = 12 km/h; 36 ÷ 12 = 3 h.",
+  "new": "Downstream the stream helps, so speed = 10 + 2 = 12 km/h. Time = distance ÷ speed = 36 ÷ 12 = 3 hours. Upstream (8 km/h) it would take 4.5 hours."
+ },
+ {
+  "question": "A fair die is rolled. What is the probability of getting a prime number?",
+  "old": "The primes 2, 3 and 5 are 3 of 6 outcomes.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are the primes 2, 3 and 5: 3 outcomes. P = 3/6 = 1/2."
+ },
+ {
+  "question": "A right-angled triangle has shorter sides of 9 cm and 12 cm. How long is the hypotenuse?",
+  "old": "By Pythagoras, √(9² + 12²) = √225 = 15 cm.",
+  "new": "By Pythagoras, hypotenuse² = 9² + 12² = 81 + 144 = 225, so the hypotenuse is √225 = 15 cm. This is the 3-4-5 triangle scaled up by 3."
+ },
+ {
+  "question": "What is the average of 10, 20 and 30?",
+  "old": "Average = (10 + 20 + 30) / 3 = 60 / 3 = 20.",
+  "new": "Average = sum ÷ count = (10 + 20 + 30) ÷ 3 = 60 ÷ 3 = 20. For evenly spaced numbers the average is the middle one."
+ },
+ {
+  "question": "If A's salary is 60% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 60 ÷ (100 + 60) × 100 = 37.5%.",
+  "new": "Take B = 100, so A = 160. B is less than A by 60, and as a percentage of A that is 60 ÷ 160 × 100 = 37.5%. The base is A's larger salary, so the answer is smaller than 60%."
+ },
+ {
+  "question": "If A's salary is 300% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 300 ÷ (100 + 300) × 100 = 75%.",
+  "new": "Take B = 100, so A = 400. B is less than A by 300, and as a percentage of A that is 300 ÷ 400 × 100 = 75%. The base is A's larger salary, so the answer is smaller than 300%."
+ },
+ {
+  "question": "If A's salary is 100% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 100 ÷ (100 + 100) × 100 = 50%.",
+  "new": "Take B = 100, so A = 200. B is less than A by 100, and as a percentage of A that is 100 ÷ 200 × 100 = 50%. The base is A's larger salary, so the answer is smaller than 100%."
+ },
+ {
+  "question": "If A's salary is 10% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 10 ÷ (100 + 10) × 100 = 9.09%.",
+  "new": "Take B = 100, so A = 110. B is less than A by 10, and as a percentage of A that is 10 ÷ 110 × 100 = 9.09%. The base is A's larger salary, so the answer is smaller than 10%."
+ },
+ {
+  "question": "If A's salary is 150% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 150 ÷ (100 + 150) × 100 = 60%.",
+  "new": "Take B = 100, so A = 250. B is less than A by 150, and as a percentage of A that is 150 ÷ 250 × 100 = 60%. The base is A's larger salary, so the answer is smaller than 150%."
+ },
+ {
+  "question": "Two numbers are in the ratio 2 : 3 and their sum is 30. What is the larger number?",
+  "old": "One part = 30 ÷ 5 = 6. Larger = 3 × 6 = 18.",
+  "new": "The ratio 2 : 3 has 5 parts, so one part is 30 ÷ 5 = 6. The larger number has 3 parts: 3 × 6 = 18, and the smaller is 12."
+ },
+ {
+  "question": "Two numbers are in the ratio 3 : 5 and their sum is 48. What is the larger number?",
+  "old": "One part = 48 ÷ 8 = 6. Larger = 5 × 6 = 30.",
+  "new": "The ratio 3 : 5 has 8 parts, so one part is 48 ÷ 8 = 6. The larger number has 5 parts: 5 × 6 = 30, and the smaller is 18."
+ },
+ {
+  "question": "Find the third proportional to 7 and 35.",
+  "old": "If 7 : 35 = 35 : x, then x = 35² ÷ 7 = 175.",
+  "new": "The third proportional x satisfies 7 : 35 = 35 : x, so 7x = 35² = 1225 and x = 1225 ÷ 7 = 175."
+ },
+ {
+  "question": "Find the third proportional to 4 and 20.",
+  "old": "If 4 : 20 = 20 : x, then x = 20² ÷ 4 = 100.",
+  "new": "The third proportional x satisfies 4 : 20 = 20 : x, so 4x = 20² = 400 and x = 400 ÷ 4 = 100."
+ },
+ {
+  "question": "Two numbers are in the ratio 4 : 5 and their sum is 54. What is the larger number?",
+  "old": "One part = 54 ÷ 9 = 6. Larger = 5 × 6 = 30.",
+  "new": "The ratio 4 : 5 has 9 parts, so one part is 54 ÷ 9 = 6. The larger number has 5 parts: 5 × 6 = 30, and the smaller is 24."
+ },
+ {
+  "question": "The average of 7 numbers is 40. If one number is removed, the average of the rest becomes 45. What number was removed?",
+  "old": "Removed = 7 × 40 − 6 × 45 = 280 − 270 = 10.",
+  "new": "Total of all 7 numbers = 7 × 40 = 280. Total of the remaining 6 = 6 × 45 = 270. The number removed = 280 − 270 = 10."
+ },
+ {
+  "question": "The average of 6 numbers is 40. If one number is removed, the average of the rest becomes 44. What number was removed?",
+  "old": "Removed = 6 × 40 − 5 × 44 = 240 − 220 = 20.",
+  "new": "Total of all 6 numbers = 6 × 40 = 240. Total of the remaining 5 = 5 × 44 = 220. The number removed = 240 − 220 = 20."
+ },
+ {
+  "question": "The average of 7 numbers is 59. If one number is removed, the average of the rest becomes 61. What number was removed?",
+  "old": "Removed = 7 × 59 − 6 × 61 = 413 − 366 = 47.",
+  "new": "Total of all 7 numbers = 7 × 59 = 413. Total of the remaining 6 = 6 × 61 = 366. The number removed = 413 − 366 = 47."
+ },
+ {
+  "question": "The average of 5 numbers is 34. If one number is removed, the average of the rest becomes 28. What number was removed?",
+  "old": "Removed = 5 × 34 − 4 × 28 = 170 − 112 = 58.",
+  "new": "Total of all 5 numbers = 5 × 34 = 170. Total of the remaining 4 = 4 × 28 = 112. The number removed = 170 − 112 = 58."
+ },
+ {
+  "question": "The average of 6 numbers is 74. If one number is removed, the average of the rest becomes 71. What number was removed?",
+  "old": "Removed = 6 × 74 − 5 × 71 = 444 − 355 = 89.",
+  "new": "Total of all 6 numbers = 6 × 74 = 444. Total of the remaining 5 = 5 × 71 = 355. The number removed = 444 − 355 = 89."
+ },
+ {
+  "question": "A boat whose speed in still water is 20 km/h goes 182 km downstream and comes back. If the stream flows at 6 km/h, how long does the round trip take?",
+  "old": "Time = 182/26 + 182/14 = 7 + 13 = 20 hours.",
+  "new": "Downstream speed = 20 + 6 = 26 km/h, upstream = 20 − 6 = 14 km/h. Time = 182/26 + 182/14 = 7 + 13 = 20 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 10 km/h goes 182 km downstream and comes back. If the stream flows at 3 km/h, how long does the round trip take?",
+  "old": "Time = 182/13 + 182/7 = 14 + 26 = 40 hours.",
+  "new": "Downstream speed = 10 + 3 = 13 km/h, upstream = 10 − 3 = 7 km/h. Time = 182/13 + 182/7 = 14 + 26 = 40 hours."
+ },
+ {
+  "question": "What is the area of a rectangle 53 m long and 14 m wide?",
+  "old": "Area = length × breadth = 53 × 14 = 742 m².",
+  "new": "Area of a rectangle = length × breadth = 53 × 14 = 742 m². Its perimeter would be 2(53 + 14) = 134 m."
+ },
+ {
+  "question": "What is the area of a rectangle 52 m long and 19 m wide?",
+  "old": "Area = length × breadth = 52 × 19 = 988 m².",
+  "new": "Area of a rectangle = length × breadth = 52 × 19 = 988 m². Its perimeter would be 2(52 + 19) = 142 m."
+ },
+ {
+  "question": "The length of a rectangle is increased by 30% and its breadth is decreased by 20%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 30 − 20 − 6 = 4%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.3 × 0.8 = 1.04. That is a 4% increase. Shortcut: 30 − 20 − (30 × 20)/100 = 4%."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 7 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 7 = 44 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 7. The 7s cancel: 2 × 22 = 44 cm. Taking π = 22/7 works neatly whenever the radius is a multiple of 7."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 21 cm and height 9 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 21² × 9 = 4,158 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 21 × 21 × 9 = 4,158 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 21 cm and height 3 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 21² × 3 = 1,386 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 21 × 21 × 3 = 1,386 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 14 cm and height 6 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 14² × 6 = 1,232 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 14 × 14 × 6 = 1,232 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 7 cm and height 30 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 30 = 1,540 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 7 × 7 × 30 = 1,540 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 7 cm and height 36 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 7² × 36 = 1,848 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 7 × 7 × 36 = 1,848 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 11 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 11² π = 484π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 11² = 4 × 121π = 484π cm²."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 35 cm and height 8 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 35 × 8 = 1,760 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 35 × 8 = 1,760 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 12 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 12² π = 576π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 12² = 4 × 144π = 576π cm²."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 21 cm and height 9 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 21 × 9 = 1,188 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 21 × 9 = 1,188 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 10 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 10² π = 400π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 10² = 4 × 100π = 400π cm²."
+ },
+ {
+  "question": "How many diagonals does a polygon with 10 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 10 × 7 ÷ 2 = 35.",
+  "new": "Each vertex joins to the 10 − 3 = 7 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 10 × 7 ÷ 2 = 35."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 27. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 27: 9. P = 9/27 = 1/3.",
+  "new": "Multiples of 3 from 1 to 27: 3, 6, ..., 27, which is 27 ÷ 3 = 9 numbers (ignoring the remainder). P = favourable ÷ total = 9/27 = 1/3."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 14. What is the probability that it is a multiple of 3?",
+  "old": "Multiples of 3 up to 14: 4. P = 4/14 = 2/7.",
+  "new": "Multiples of 3 from 1 to 14: 3, 6, 9, 12, which is 14 ÷ 3 = 4 numbers (ignoring the remainder). P = favourable ÷ total = 4/14 = 2/7."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 35. What is the probability that it is a multiple of 5?",
+  "old": "Multiples of 5 up to 35: 7. P = 7/35 = 1/5.",
+  "new": "Multiples of 5 from 1 to 35: 5, 10, ..., 35, which is 35 ÷ 5 = 7 numbers (ignoring the remainder). P = favourable ÷ total = 7/35 = 1/5."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 16. What is the probability that it is a multiple of 7?",
+  "old": "Multiples of 7 up to 16: 2. P = 2/16 = 1/8.",
+  "new": "Multiples of 7 from 1 to 16: 7, 14, which is 16 ÷ 7 = 2 numbers (ignoring the remainder). P = favourable ÷ total = 2/16 = 1/8."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 12. What is the probability that it is a multiple of 4?",
+  "old": "Multiples of 4 up to 12: 3. P = 3/12 = 1/4.",
+  "new": "Multiples of 4 from 1 to 12: 4, 8, 12, which is 12 ÷ 4 = 3 numbers (ignoring the remainder). P = favourable ÷ total = 3/12 = 1/4."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 18. What is the probability that it is a multiple of 4?",
+  "old": "Multiples of 4 up to 18: 4. P = 4/18 = 2/9.",
+  "new": "Multiples of 4 from 1 to 18: 4, 8, 12, 16, which is 18 ÷ 4 = 4 numbers (ignoring the remainder). P = favourable ÷ total = 4/18 = 2/9."
+ },
+ {
+  "question": "Solve for x: x/6 + x/7 = 39",
+  "old": "Multiply by 42: the equation gives x = 126.",
+  "new": "Multiply every term by 42 (the LCM of 6 and 7) to clear the fractions: 7x + 6x = 1638, so 13x = 1638 and x = 126. Check: 21 + 18 = 39."
+ },
+ {
+  "question": "Solve for x: x/7 + x/4 = 66",
+  "old": "Multiply by 28: the equation gives x = 168.",
+  "new": "Multiply every term by 28 (the LCM of 7 and 4) to clear the fractions: 4x + 7x = 1848, so 11x = 1848 and x = 168. Check: 24 + 42 = 66."
+ },
+ {
+  "question": "Solve for x: x/4 + x/9 = 65",
+  "old": "Multiply by 36: the equation gives x = 180.",
+  "new": "Multiply every term by 36 (the LCM of 4 and 9) to clear the fractions: 9x + 4x = 2340, so 13x = 2340 and x = 180. Check: 45 + 20 = 65."
+ },
+ {
+  "question": "Solve for x: x/5 + x/9 = 56",
+  "old": "Multiply by 45: the equation gives x = 180.",
+  "new": "Multiply every term by 45 (the LCM of 5 and 9) to clear the fractions: 9x + 5x = 2520, so 14x = 2520 and x = 180. Check: 36 + 20 = 56."
+ },
+ {
+  "question": "Solve for x: x/8 + x/9 = 102",
+  "old": "Multiply by 72: the equation gives x = 432.",
+  "new": "Multiply every term by 72 (the LCM of 8 and 9) to clear the fractions: 9x + 8x = 7344, so 17x = 7344 and x = 432. Check: 54 + 48 = 102."
+ },
+ {
+  "question": "Simplify: 7/10 + 9/11",
+  "old": "Common denominator 110: the sum is 167/110.",
+  "new": "The denominators 10 and 11 share no factor, so the common denominator is 110. 7/10 = 77/110 and 9/11 = 90/110, so the sum is 167/110, or 1 57/110."
+ },
+ {
+  "question": "What is the cube root of 216?",
+  "old": "∛216 = 6, because 6 × 6 × 6 = 36 × 6 = 216.",
+  "new": "∛216 = 6, because 6 × 6 × 6 = 36 × 6 = 216. Knowing the cubes 1 to 10 (1, 8, 27, 64, 125, 216, 343, 512, 729, 1,000) makes these quick."
+ },
+ {
+  "question": "What is the cube root of 512?",
+  "old": "∛512 = 8, because 8 × 8 × 8 = 64 × 8 = 512.",
+  "new": "∛512 = 8, because 8 × 8 × 8 = 64 × 8 = 512. Also 512 = 2⁹, and the cube root of 2⁹ is 2³ = 8."
+ },
+ {
+  "question": "What is the cube root of 729?",
+  "old": "∛729 = 9, because 9 × 9 × 9 = 81 × 9 = 729.",
+  "new": "∛729 = 9, because 9 × 9 × 9 = 81 × 9 = 729. Also 729 = 3⁶, and the cube root of 3⁶ is 3² = 9."
+ },
+ {
+  "question": "What is the remainder when 1,624 is divided by 19?",
+  "old": "1,624 = 19 × 85 + 9, so the remainder is 9.",
+  "new": "19 × 85 = 1,615, and 1,624 − 1,615 = 9, so the remainder is 9. The remainder is always less than the divisor, 19."
+ },
+ {
+  "question": "What is the remainder when 430 is divided by 24?",
+  "old": "430 = 24 × 17 + 22, so the remainder is 22.",
+  "new": "24 × 17 = 408, and 430 − 408 = 22, so the remainder is 22. The remainder is always less than the divisor, 24."
+ },
+ {
+  "question": "What is the remainder when 582 is divided by 21?",
+  "old": "582 = 21 × 27 + 15, so the remainder is 15.",
+  "new": "21 × 27 = 567, and 582 − 567 = 15, so the remainder is 15. The remainder is always less than the divisor, 21."
+ },
+ {
+  "question": "The word \"computer\" comes from the word \"compute\", which means to:",
+  "old": "Early computers were built for calculation.",
+  "new": "'Computer' comes from 'compute', meaning to calculate. Early computers were built mainly for calculations, such as for science and the military."
+ },
+ {
+  "question": "Data that has been processed into a meaningful form is called:",
+  "old": "For example, a result card made from marks.",
+  "new": "Information is data that has been processed into a meaningful form. For example, a result card made from raw marks is information; the marks alone are data."
+ },
+ {
+  "question": "Quantum computers use units of information called:",
+  "old": "A qubit can be in a combination of 0 and 1.",
+  "new": "Quantum computers use qubits. Unlike a normal bit, which is 0 or 1, a qubit can be in a combination (superposition) of 0 and 1, which lets quantum computers attack some problems much faster."
+ },
+ {
+  "question": "The refresh rate of a monitor is measured in:",
+  "old": "A 60 Hz screen redraws 60 times per second.",
+  "new": "Refresh rate is measured in hertz (Hz): how many times per second the screen redraws. A 60 Hz screen redraws 60 times a second, and gaming monitors often run at 144 Hz or more."
+ },
+ {
+  "question": "Blu-ray discs store more data than DVDs because they use a:",
+  "old": "Smaller pits can be packed closer together.",
+  "new": "Blu-ray uses a blue-violet laser with a shorter wavelength (405 nm) than a DVD's red laser, so smaller pits can be packed closer together. That is how a single layer holds about 25 GB."
+ },
+ {
+  "question": "Magnetic tape is still used mainly for:",
+  "old": "It is cheap for very large amounts of data.",
+  "new": "Magnetic tape is still used for long-term backup and archiving, because it is very cheap for huge amounts of data and lasts for decades. It is slow to access, since it is sequential."
+ },
+ {
+  "question": "Which of these is an example of a Presentation program?",
+  "old": "Presentation program: Microsoft PowerPoint.",
+  "new": "Microsoft PowerPoint is a presentation program, used to make slide shows with text, pictures and animations. Google Slides and LibreOffice Impress are others."
+ },
+ {
+  "question": "What type of software is Microsoft PowerPoint?",
+  "old": "Presentation program: Microsoft PowerPoint.",
+  "new": "Microsoft PowerPoint is presentation software for creating and showing slides. It is part of Microsoft Office."
+ },
+ {
+  "question": "What does the SQL command DELETE do?",
+  "old": "DELETE: Removes selected rows from a table.",
+  "new": "DELETE removes selected rows: DELETE FROM students WHERE id = 5. Without WHERE it removes every row, but the table itself remains (DROP TABLE would remove it)."
+ },
+ {
+  "question": "Which SQL command is described as: Removes selected rows from a table?",
+  "old": "DELETE: Removes selected rows from a table.",
+  "new": "DELETE is the SQL command that removes selected rows from a table, usually with a WHERE condition."
+ },
+ {
+  "question": "What does the SQL command REVOKE do?",
+  "old": "REVOKE: Takes permissions away from a user.",
+  "new": "REVOKE takes permissions away from a user, for example REVOKE INSERT ON students FROM ali. GRANT gives them."
+ },
+ {
+  "question": "Which SQL command is described as: Takes permissions away from a user?",
+  "old": "REVOKE: Takes permissions away from a user.",
+  "new": "REVOKE is the SQL command that removes permissions from a user. GRANT and REVOKE make up DCL (Data Control Language)."
+ },
+ {
+  "question": "In SQL, what does HAVING do?",
+  "old": "HAVING: Filters groups created by GROUP BY.",
+  "new": "HAVING filters groups made by GROUP BY, for example GROUP BY city HAVING COUNT(*) > 10. WHERE filters individual rows before grouping."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Filters groups created by GROUP BY?",
+  "old": "HAVING: Filters groups created by GROUP BY.",
+  "new": "HAVING is the SQL clause that filters groups created by GROUP BY, often with aggregate functions such as COUNT or SUM."
+ },
+ {
+  "question": "The person responsible for managing and securing a database is the:",
+  "old": "They handle backups, users and performance.",
+  "new": "A database administrator (DBA) manages and secures a database: backups and recovery, user accounts and permissions, and performance tuning."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + I do?",
+  "old": "In Word, Ctrl + I: Italicise selected text.",
+  "new": "Ctrl + I italicises the selected text in Word; press it again to remove the italics. Ctrl + B makes text bold and Ctrl + U underlines it."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Italicise selected text?",
+  "old": "In Word, Ctrl + I: Italicise selected text.",
+  "new": "Ctrl + I is the italic shortcut in Word and most other programs."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + U do?",
+  "old": "In Word, Ctrl + U: Underline selected text.",
+  "new": "Ctrl + U underlines the selected text in Word. Ctrl + Shift + D gives a double underline."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Underline selected text?",
+  "old": "In Word, Ctrl + U: Underline selected text.",
+  "new": "Ctrl + U is the underline shortcut in Word and most other programs."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + Enter do?",
+  "old": "In Word, Ctrl + Enter: Insert a page break.",
+  "new": "Ctrl + Enter inserts a page break, so the text after it starts on a new page. It is better than pressing Enter many times."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Insert a page break?",
+  "old": "In Word, Ctrl + Enter: Insert a page break.",
+  "new": "Ctrl + Enter is Word's shortcut to insert a page break (also Insert > Page Break)."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + 1 do?",
+  "old": "In Word, Ctrl + 1: Set single line spacing.",
+  "new": "In Word, Ctrl + 1 sets single line spacing, Ctrl + 5 sets 1.5 spacing and Ctrl + 2 sets double spacing."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Set single line spacing?",
+  "old": "In Word, Ctrl + 1: Set single line spacing.",
+  "new": "Ctrl + 1 sets single line spacing in Word. Ctrl + 5 gives 1.5 spacing and Ctrl + 2 double spacing, and all three are also in the Line Spacing button on the Home tab."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + 2 do?",
+  "old": "In Word, Ctrl + 2: Set double line spacing.",
+  "new": "In Word, Ctrl + 2 sets double line spacing, often required for drafts and assignments."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Set double line spacing?",
+  "old": "In Word, Ctrl + 2: Set double line spacing.",
+  "new": "Ctrl + 2 sets double line spacing in Word; Ctrl + 1 returns it to single."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Table of Contents\" command is found on which tab?",
+  "old": "Table of Contents is on the References tab.",
+  "new": "Table of Contents is on the References tab. Word builds it from heading styles (Heading 1, Heading 2 ...), and it can be updated when headings change."
+ },
+ {
+  "question": "A note printed at the bottom of a page to explain or cite something is a:",
+  "old": "Endnotes appear at the end of the document.",
+  "new": "A footnote is a note at the bottom of a page that explains or cites something, marked by a small number in the text. Endnotes appear at the end of the document."
+ },
+ {
+  "question": "An Excel file is called a:",
+  "old": "A workbook contains one or more worksheets.",
+  "new": "An Excel file is called a workbook. A workbook contains one or more worksheets, shown as tabs at the bottom."
+ },
+ {
+  "question": "A slide show set up to show only selected slides in a chosen order is a:",
+  "old": "It is under Slide Show > Custom Slide Show.",
+  "new": "A custom slide show shows only selected slides in a chosen order, so one file can serve different audiences. It is under Slide Show > Custom Slide Show."
+ },
+ {
+  "question": "The End key moves the cursor to the:",
+  "old": "Ctrl + End goes to the end of the document.",
+  "new": "End moves the cursor to the end of the current line. Ctrl + End goes to the end of the whole document."
+ },
+ {
+  "question": "If 8^x = 4, what is the value of x?",
+  "old": "8 = 2^3 and 4 = 2^2, so 3x = 2 and x = 2/3.",
+  "new": "Write both as powers of 2: 8 = 2³ and 4 = 2². So (2³)^x = 2², which gives 3x = 2 and x = 2/3. Check: 8^(2/3) = (∛8)² = 2² = 4."
+ },
+ {
+  "question": "A invests Rs. 6,000 and B invests Rs. 9,000 for the same period. Out of a profit of Rs. 5,000, what is A’s share?",
+  "old": "Ratio 2 : 3, so A gets 2/5 × 5,000 = 2,000.",
+  "new": "Profit is shared in the ratio of investment: 6,000 : 9,000 = 2 : 3. A gets 2/5 of 5,000 = Rs. 2,000, and B gets Rs. 3,000."
+ },
+ {
+  "question": "If the radius of a circle is increased by 10%, by what percentage does its area increase?",
+  "old": "Area ∝ r²: 1.1² = 1.21, an increase of 21%.",
+  "new": "Area = πr², so it depends on the square of the radius. A 10% increase multiplies the radius by 1.1 and the area by 1.1² = 1.21, an increase of 21%."
+ },
+ {
+  "question": "What is the coefficient of x² in the expansion of (1 + 2x)⁵?",
+  "old": "The x² term is ⁵C₂ (2x)² = 10 × 4x² = 40x².",
+  "new": "By the binomial theorem, the x² term of (1 + 2x)⁵ is ⁵C₂ × (2x)² = 10 × 4x² = 40x². So the coefficient is 40."
+ },
+ {
+  "question": "If A's salary is 75% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 75 ÷ (100 + 75) × 100 = 42.86%.",
+  "new": "Take B = 100, so A = 175. B is less than A by 75, and as a percentage of A that is 75 ÷ 175 × 100 = 42.86%. The base is A's larger salary, so the answer is smaller than 75%."
+ },
+ {
+  "question": "What is 5% of 580?",
+  "old": "10% of 580 is 58, so 5% is half of that: 29.",
+  "new": "5% means 5 out of every 100, so 5/100 × 580 = 29. Quick method: 10% of 580 is 58, and 5% is half of that, 29."
+ },
+ {
+  "question": "If A's salary is 40% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 40 ÷ (100 + 40) × 100 = 28.57%.",
+  "new": "Take B = 100, so A = 140. B is less than A by 40, and as a percentage of A that is 40 ÷ 140 × 100 = 28.57%. The base is A's larger salary, so the answer is smaller than 40%."
+ },
+ {
+  "question": "If A's salary is 50% more than B's, by what percent is B's salary less than A's?",
+  "old": "B is less by 50 ÷ (100 + 50) × 100 = 33.33%.",
+  "new": "Take B = 100, so A = 150. B is less than A by 50, and as a percentage of A that is 50 ÷ 150 × 100 = 33.33%. The base is A's larger salary, so the answer is smaller than 50%."
+ },
+ {
+  "question": "What amount will Rs. 4,300 become in 3 years at 12% simple interest per annum?",
+  "old": "SI = Rs. 1,548. Amount = P + SI = Rs. 5,848.",
+  "new": "Simple interest = P × R × T ÷ 100 = 4,300 × 12 × 3 ÷ 100 = Rs. 1,548. Amount = principal + interest = 4,300 + 1,548 = Rs. 5,848."
+ },
+ {
+  "question": "What amount will Rs. 3,700 become in 5 years at 10% simple interest per annum?",
+  "old": "SI = Rs. 1,850. Amount = P + SI = Rs. 5,550.",
+  "new": "Simple interest = P × R × T ÷ 100 = 3,700 × 10 × 5 ÷ 100 = Rs. 1,850. Amount = principal + interest = 3,700 + 1,850 = Rs. 5,550."
+ },
+ {
+  "question": "Find the fourth proportional to 4, 2 and 32.",
+  "old": "If 4 : 2 = 32 : x, then x = 2 × 32 ÷ 4 = 16.",
+  "new": "The fourth proportional x satisfies 4 : 2 = 32 : x, so 4x = 2 × 32 = 64 and x = 64 ÷ 4 = 16."
+ },
+ {
+  "question": "Find the fourth proportional to 4, 6 and 16.",
+  "old": "If 4 : 6 = 16 : x, then x = 6 × 16 ÷ 4 = 24.",
+  "new": "The fourth proportional x satisfies 4 : 6 = 16 : x, so 4x = 6 × 16 = 96 and x = 96 ÷ 4 = 24."
+ },
+ {
+  "question": "Find the fourth proportional to 9, 5 and 81.",
+  "old": "If 9 : 5 = 81 : x, then x = 5 × 81 ÷ 9 = 45.",
+  "new": "The fourth proportional x satisfies 9 : 5 = 81 : x, so 9x = 5 × 81 = 405 and x = 405 ÷ 9 = 45."
+ },
+ {
+  "question": "Two numbers are in the ratio 5 : 6 and their sum is 44. What is the larger number?",
+  "old": "One part = 44 ÷ 11 = 4. Larger = 6 × 4 = 24.",
+  "new": "The ratio 5 : 6 has 11 parts, so one part is 44 ÷ 11 = 4. The larger number has 6 parts: 6 × 4 = 24, and the smaller is 20."
+ },
+ {
+  "question": "Find the fourth proportional to 5, 9 and 35.",
+  "old": "If 5 : 9 = 35 : x, then x = 9 × 35 ÷ 5 = 63.",
+  "new": "The fourth proportional x satisfies 5 : 9 = 35 : x, so 5x = 9 × 35 = 315 and x = 315 ÷ 5 = 63."
+ },
+ {
+  "question": "Find the fourth proportional to 4, 8 and 36.",
+  "old": "If 4 : 8 = 36 : x, then x = 8 × 36 ÷ 4 = 72.",
+  "new": "The fourth proportional x satisfies 4 : 8 = 36 : x, so 4x = 8 × 36 = 288 and x = 288 ÷ 4 = 72."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 7 and 48.",
+  "old": "If 8 : 7 = 48 : x, then x = 7 × 48 ÷ 8 = 42.",
+  "new": "The fourth proportional x satisfies 8 : 7 = 48 : x, so 8x = 7 × 48 = 336 and x = 336 ÷ 8 = 42."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 5 and 72.",
+  "old": "If 8 : 5 = 72 : x, then x = 5 × 72 ÷ 8 = 45.",
+  "new": "The fourth proportional x satisfies 8 : 5 = 72 : x, so 8x = 5 × 72 = 360 and x = 360 ÷ 8 = 45."
+ },
+ {
+  "question": "Two numbers are in the ratio 5 : 6 and their sum is 66. What is the larger number?",
+  "old": "One part = 66 ÷ 11 = 6. Larger = 6 × 6 = 36.",
+  "new": "The ratio 5 : 6 has 11 parts, so one part is 66 ÷ 11 = 6. The larger number has 6 parts: 6 × 6 = 36, and the smaller is 30."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 5 and 64.",
+  "old": "If 8 : 5 = 64 : x, then x = 5 × 64 ÷ 8 = 40.",
+  "new": "The fourth proportional x satisfies 8 : 5 = 64 : x, so 8x = 5 × 64 = 320 and x = 320 ÷ 8 = 40."
+ },
+ {
+  "question": "The average of 10 numbers is 38. If one number is removed, the average of the rest becomes 35. What number was removed?",
+  "old": "Removed = 10 × 38 − 9 × 35 = 380 − 315 = 65.",
+  "new": "Total of all 10 numbers = 10 × 38 = 380. Total of the remaining 9 = 9 × 35 = 315. The number removed = 380 − 315 = 65."
+ },
+ {
+  "question": "A car covers 300 km in 5 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 300 ÷ 5 = 60 km/h.",
+  "new": "Speed = distance ÷ time = 300 km ÷ 5 h = 60 km/h. Check: 60 × 5 = 300 km."
+ },
+ {
+  "question": "A car covers 432 km in 8 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 432 ÷ 8 = 54 km/h.",
+  "new": "Speed = distance ÷ time = 432 km ÷ 8 h = 54 km/h. Check: 54 × 8 = 432 km."
+ },
+ {
+  "question": "A car covers 376 km in 8 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 376 ÷ 8 = 47 km/h.",
+  "new": "Speed = distance ÷ time = 376 km ÷ 8 h = 47 km/h. Check: 47 × 8 = 376 km."
+ },
+ {
+  "question": "A car covers 280 km in 7 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 280 ÷ 7 = 40 km/h.",
+  "new": "Speed = distance ÷ time = 280 km ÷ 7 h = 40 km/h. Check: 40 × 7 = 280 km."
+ },
+ {
+  "question": "A car covers 414 km in 6 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 414 ÷ 6 = 69 km/h.",
+  "new": "Speed = distance ÷ time = 414 km ÷ 6 h = 69 km/h. Check: 69 × 6 = 414 km."
+ },
+ {
+  "question": "A car covers 147 km in 3 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 147 ÷ 3 = 49 km/h.",
+  "new": "Speed = distance ÷ time = 147 km ÷ 3 h = 49 km/h. Check: 49 × 3 = 147 km."
+ },
+ {
+  "question": "A car covers 372 km in 6 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 372 ÷ 6 = 62 km/h.",
+  "new": "Speed = distance ÷ time = 372 km ÷ 6 h = 62 km/h. Check: 62 × 6 = 372 km."
+ },
+ {
+  "question": "A car covers 246 km in 6 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 246 ÷ 6 = 41 km/h.",
+  "new": "Speed = distance ÷ time = 246 km ÷ 6 h = 41 km/h. Check: 41 × 6 = 246 km."
+ },
+ {
+  "question": "A car covers 616 km in 8 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 616 ÷ 8 = 77 km/h.",
+  "new": "Speed = distance ÷ time = 616 km ÷ 8 h = 77 km/h. Check: 77 × 8 = 616 km."
+ },
+ {
+  "question": "A car covers 592 km in 8 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 592 ÷ 8 = 74 km/h.",
+  "new": "Speed = distance ÷ time = 592 km ÷ 8 h = 74 km/h. Check: 74 × 8 = 592 km."
+ },
+ {
+  "question": "A car covers 228 km in 6 hours. What is its speed?",
+  "old": "Speed = distance ÷ time = 228 ÷ 6 = 38 km/h.",
+  "new": "Speed = distance ÷ time = 228 km ÷ 6 h = 38 km/h. Check: 38 × 6 = 228 km."
+ },
+ {
+  "question": "A boat whose speed in still water is 13 km/h goes 165 km downstream and comes back. If the stream flows at 2 km/h, how long does the round trip take?",
+  "old": "Time = 165/15 + 165/11 = 11 + 15 = 26 hours.",
+  "new": "Downstream speed = 13 + 2 = 15 km/h, upstream = 13 − 2 = 11 km/h. Time = 165/15 + 165/11 = 11 + 15 = 26 hours."
+ },
+ {
+  "question": "A boat whose speed in still water is 14 km/h goes 187 km downstream and comes back. If the stream flows at 3 km/h, how long does the round trip take?",
+  "old": "Time = 187/17 + 187/11 = 11 + 17 = 28 hours.",
+  "new": "Downstream speed = 14 + 3 = 17 km/h, upstream = 14 − 3 = 11 km/h. Time = 187/17 + 187/11 = 11 + 17 = 28 hours."
+ },
+ {
+  "question": "From a point 74 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 74, so height = 74 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 74 × 1 = 74 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 84 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 84, so height = 84 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 84 × 1 = 84 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 96 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 96, so height = 96 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 96 × 1 = 96 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 48 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 48, so height = 48 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 48 × 1 = 48 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 72 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 72, so height = 72 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 72 × 1 = 72 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 20 − 20 − 4 = −4%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.2 × 0.8 = 0.96. That is a 4% decrease. Shortcut: 20 − 20 − (20 × 20)/100 = −4%."
+ },
+ {
+  "question": "The perimeter of a square is 44 cm. What is its area?",
+  "old": "Side = 44 ÷ 4 = 11 cm. Area = 11² = 121 cm².",
+  "new": "A square has 4 equal sides, so each side is 44 ÷ 4 = 11 cm. Area = side² = 11 × 11 = 121 cm²."
+ },
+ {
+  "question": "The length of a rectangle is increased by 10% and its breadth is decreased by 10%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 10 − 10 − 1 = −1%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.1 × 0.9 = 0.99. That is a 1% decrease. Shortcut: 10 − 10 − (10 × 10)/100 = −1%."
+ },
+ {
+  "question": "The perimeter of a square is 88 cm. What is its area?",
+  "old": "Side = 88 ÷ 4 = 22 cm. Area = 22² = 484 cm².",
+  "new": "A square has 4 equal sides, so each side is 88 ÷ 4 = 22 cm. Area = side² = 22 × 22 = 484 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 56 cm. What is its area?",
+  "old": "Side = 56 ÷ 4 = 14 cm. Area = 14² = 196 cm².",
+  "new": "A square has 4 equal sides, so each side is 56 ÷ 4 = 14 cm. Area = side² = 14 × 14 = 196 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 76 cm. What is its area?",
+  "old": "Side = 76 ÷ 4 = 19 cm. Area = 19² = 361 cm².",
+  "new": "A square has 4 equal sides, so each side is 76 ÷ 4 = 19 cm. Area = side² = 19 × 19 = 361 cm²."
+ },
+ {
+  "question": "Find the volume of a cuboid 9 cm long, 24 cm wide and 6 cm high.",
+  "old": "Volume = l × b × h = 9 × 24 × 6 = 1,296 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 9 × 24 × 6 = 216 × 6 = 1,296 cm³."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 21 cm and height 12 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 21² × 12 = 5,544 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 21 × 21 × 12 = 5,544 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 14 cm and height 12 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 14² × 12 = 2,464 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 14 × 14 × 12 = 2,464 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 14 cm and height 24 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 14² × 24 = 4,928 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 14 × 14 × 24 = 4,928 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 21 cm and height 30 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 21 × 30 = 3,960 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 21 × 30 = 3,960 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 21 cm and height 21 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 21 × 21 = 2,772 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 21 × 21 = 2,772 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "Find the curved surface area of a cylinder of radius 28 cm and height 18 cm. (Take π = 22/7)",
+  "old": "CSA = 2πrh = 2 × 22/7 × 28 × 18 = 3,168 cm².",
+  "new": "Curved surface area = 2πrh = 2 × 22/7 × 28 × 18 = 3,168 cm². Add the two circular ends (2πr²) to get the total surface area."
+ },
+ {
+  "question": "In how many ways can 4 students be selected from 5?",
+  "old": "Order does not matter, so it is C(5, 4) = 5.",
+  "new": "Order does not matter, so this is a combination: C(5, 4) = C(5, 1) = 5 ways. Choosing 4 to take is the same as choosing the 1 to leave out."
+ },
+ {
+  "question": "There are 16 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "C(16, 3) = 16 × 15 × 14 ÷ 6 = 560 triangles.",
+  "new": "Any 3 of the points make a triangle, since no three are in a line. C(16, 3) = 16 × 15 × 14 ÷ 6 = 3,360 ÷ 6 = 560."
+ },
+ {
+  "question": "How many diagonals does a polygon with 15 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 15 × 12 ÷ 2 = 90.",
+  "new": "Each vertex joins to the 15 − 3 = 12 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 15 × 12 ÷ 2 = 90."
+ },
+ {
+  "question": "How many diagonals does a polygon with 13 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 13 × 10 ÷ 2 = 65.",
+  "new": "Each vertex joins to the 13 − 3 = 10 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 13 × 10 ÷ 2 = 65."
+ },
+ {
+  "question": "In how many ways can 4 players be selected from 5?",
+  "old": "Order does not matter, so it is C(5, 4) = 5.",
+  "new": "Order does not matter, so this is a combination: C(5, 4) = C(5, 1) = 5 ways. Choosing 4 to take is the same as choosing the 1 to leave out."
+ },
+ {
+  "question": "There are 15 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "C(15, 3) = 15 × 14 × 13 ÷ 6 = 455 triangles.",
+  "new": "Any 3 of the points make a triangle, since no three are in a line. C(15, 3) = 15 × 14 × 13 ÷ 6 = 2,730 ÷ 6 = 455."
+ },
+ {
+  "question": "There are 12 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "C(12, 3) = 12 × 11 × 10 ÷ 6 = 220 triangles.",
+  "new": "Any 3 of the points make a triangle, since no three are in a line. C(12, 3) = 12 × 11 × 10 ÷ 6 = 1,320 ÷ 6 = 220."
+ },
+ {
+  "question": "There are 14 points in a plane, no three of which are in a straight line. How many triangles can be formed by joining them?",
+  "old": "C(14, 3) = 14 × 13 × 12 ÷ 6 = 364 triangles.",
+  "new": "Any 3 of the points make a triangle, since no three are in a line. C(14, 3) = 14 × 13 × 12 ÷ 6 = 2,184 ÷ 6 = 364."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 38. What is the probability that it is a multiple of 6?",
+  "old": "Multiples of 6 up to 38: 6. P = 6/38 = 3/19.",
+  "new": "Multiples of 6 from 1 to 38: 6, 12, 18, 24, 30, 36, which is 38 ÷ 6 = 6 numbers (ignoring the remainder). P = favourable ÷ total = 6/38 = 3/19."
+ },
+ {
+  "question": "What is the remainder when 2,936 is divided by 12?",
+  "old": "2,936 = 12 × 244 + 8, so the remainder is 8.",
+  "new": "12 × 244 = 2,928, and 2,936 − 2,928 = 8, so the remainder is 8. The remainder is always less than the divisor, 12."
+ },
+ {
+  "question": "What is the smallest number that must be added to 833 to make it exactly divisible by 12?",
+  "old": "833 ÷ 12 leaves remainder 5. Add 12 − 5 = 7.",
+  "new": "833 ÷ 12 leaves a remainder of 5, so it is 7 short of the next multiple. Adding 7 gives 840 = 12 × 70."
+ },
+ {
+  "question": "If 4 eggs cost Rs. 24, what will 9 eggs cost?",
+  "old": "One costs Rs. 24 ÷ 4 = Rs. 6. 9 cost Rs. 54.",
+  "new": "One egg costs Rs. 24 ÷ 4 = Rs. 6 (unitary method). So 9 eggs cost 9 × 6 = Rs. 54."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 4,917 to make it exactly divisible by 8?",
+  "old": "4,917 ÷ 8 leaves remainder 5, so subtract 5.",
+  "new": "4,917 ÷ 8 = 614 remainder 5. Taking away the remainder leaves 4,912 = 8 × 614, which divides exactly. So subtract 5."
+ },
+ {
+  "question": "What is the remainder when 4,394 is divided by 21?",
+  "old": "4,394 = 21 × 209 + 5, so the remainder is 5.",
+  "new": "21 × 209 = 4,389, and 4,394 − 4,389 = 5, so the remainder is 5. The remainder is always less than the divisor, 21."
+ },
+ {
+  "question": "Find the odd one out: 26, 64, 1728, 216",
+  "old": "All the others are perfect cubes. 26 is not.",
+  "new": "64 = 4³, 1728 = 12³, 216 = 6³, but 26 is not a perfect cube: it lies between 2³ = 8 and 3³ = 27."
+ },
+ {
+  "question": "Find the odd one out: 512, 729, 343, 29",
+  "old": "All the others are perfect cubes. 29 is not.",
+  "new": "512 = 8³, 729 = 9³, 343 = 7³, but 29 is not a perfect cube: it lies between 3³ = 27 and 4³ = 64."
+ },
+ {
+  "question": "Find the odd one out: 1000, 1331, 64, 26",
+  "old": "All the others are perfect cubes. 26 is not.",
+  "new": "1000 = 10³, 1331 = 11³, 64 = 4³, but 26 is not a perfect cube: it lies between 2³ = 8 and 3³ = 27."
+ },
+ {
+  "question": "Find the odd one out: 8, 27, 26, 343",
+  "old": "All the others are perfect cubes. 26 is not.",
+  "new": "8 = 2³, 27 = 3³, 343 = 7³, but 26 is not a perfect cube: it lies between 2³ = 8 and 3³ = 27."
+ },
+ {
+  "question": "Find the odd one out: 343, 512, 66, 216",
+  "old": "All the others are perfect cubes. 66 is not.",
+  "new": "343 = 7³, 512 = 8³, 216 = 6³, but 66 is not a perfect cube: it lies between 4³ = 64 and 5³ = 125."
+ },
+ {
+  "question": "Which technology mainly characterised the Third generation of computers?",
+  "old": "Third generation: Integrated circuits (ICs).",
+  "new": "Third-generation computers (about 1964 to 1971) used integrated circuits (ICs), with many transistors on one silicon chip, making computers smaller, faster and cheaper."
+ },
+ {
+  "question": "Computers based mainly on Integrated circuits (ICs) belong to which generation?",
+  "old": "Third generation: Integrated circuits (ICs).",
+  "new": "Computers built mainly with integrated circuits belong to the third generation (about 1964 to 1971), such as the IBM System/360."
+ },
+ {
+  "question": "What is the RJ-45 port or connector mainly used for?",
+  "old": "RJ-45: Connecting an Ethernet network cable.",
+  "new": "The RJ-45 connector is used for Ethernet network cables. It has 8 pins and is slightly wider than a telephone (RJ-11) plug."
+ },
+ {
+  "question": "Which port or connector is mainly used for: Connecting an Ethernet network cable?",
+  "old": "RJ-45: Connecting an Ethernet network cable.",
+  "new": "RJ-45 is the connector used for Ethernet network cables, found on computers, routers and switches."
+ },
+ {
+  "question": "The CPU is placed into the motherboard in a:",
+  "old": "Different processors need different sockets.",
+  "new": "The CPU sits in a socket on the motherboard. Different processors need different sockets, so the CPU and motherboard must match."
+ },
+ {
+  "question": "Which type of ROM is erased electrically, byte by byte?",
+  "old": "EEPROM is erased electrically, byte by byte.",
+  "new": "EEPROM (Electrically Erasable PROM) can be erased electrically, byte by byte, without removing it from the circuit. Flash memory is a faster type of EEPROM."
+ },
+ {
+  "question": "A program that runs but gives wrong results has a:",
+  "old": "The instructions are wrong, not the grammar.",
+  "new": "A logic error means the program runs but gives wrong results, because the instructions are wrong, for example using + instead of −. A syntax error breaks the language's grammar and stops it running."
+ },
+ {
+  "question": "A private network used only within an organisation is called an:",
+  "old": "An extranet also lets selected outsiders in.",
+  "new": "An intranet is a private network used only within an organisation, built with internet technology. An extranet also lets selected outsiders, such as suppliers, in."
+ },
+ {
+  "question": "Storing copies of recently visited web pages on your device to load them faster is called:",
+  "old": "Clearing the cache can fix display problems.",
+  "new": "Caching stores copies of recently visited web pages and images on your device, so they load faster next time. Clearing the cache can fix display problems."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + L do?",
+  "old": "In Word, Ctrl + L: Left-align the paragraph.",
+  "new": "Ctrl + L left-aligns the paragraph in Word. Ctrl + E centres it, Ctrl + R right-aligns it and Ctrl + J justifies it."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Left-align the paragraph?",
+  "old": "In Word, Ctrl + L: Left-align the paragraph.",
+  "new": "Ctrl + L is Word's shortcut to left-align a paragraph, the default alignment for most text. The left edge lines up and the right edge is ragged."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + D do?",
+  "old": "In Word, Ctrl + D: Open the Font dialog box.",
+  "new": "In Word, Ctrl + D opens the Font dialog box, where font, size, style, colour and effects can be set together."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Open the Font dialog box?",
+  "old": "In Word, Ctrl + D: Open the Font dialog box.",
+  "new": "Ctrl + D opens the Font dialog box in Word. In browsers the same shortcut adds a bookmark."
+ },
+ {
+  "question": "In MS Word (2016 and later), the \"Envelopes and Labels\" command is found on which tab?",
+  "old": "Envelopes and Labels is on the Mailings tab.",
+  "new": "Envelopes and Labels is on the Mailings tab, with Mail Merge. It prints addresses on envelopes or sheets of labels."
+ },
+ {
+  "question": "A red wavy underline under a word in MS Word usually means:",
+  "old": "Grammar issues have a blue double underline.",
+  "new": "A red wavy underline marks a possible spelling mistake. Grammar issues get a blue double underline. Right-click the word to see suggestions."
+ },
+ {
+  "question": "What does the Excel function SUMIF do?",
+  "old": "SUMIF: Adds the cells that meet a condition.",
+  "new": "SUMIF adds the cells that meet a condition, for example =SUMIF(A2:A20, \"Lahore\", B2:B20) adds the sales for Lahore. SUMIFS handles several conditions."
+ },
+ {
+  "question": "Which Excel function is described as: Adds the cells that meet a condition?",
+  "old": "SUMIF: Adds the cells that meet a condition.",
+  "new": "SUMIF is the Excel function that adds cells meeting one condition. COUNTIF counts them instead."
+ },
+ {
+  "question": "What does the Excel function CONCAT do?",
+  "old": "CONCAT: Joins several text strings into one.",
+  "new": "CONCAT joins several text strings into one: =CONCAT(A1, \" \", B1) joins a first and last name with a space. It replaced CONCATENATE, and & does the same job."
+ },
+ {
+  "question": "Which Excel function is described as: Joins several text strings into one?",
+  "old": "CONCAT: Joins several text strings into one.",
+  "new": "CONCAT is the Excel function that joins text strings into one. TEXTJOIN can add a separator between them."
+ },
+ {
+  "question": "Which feature fills a column automatically by recognising a pattern you type (shortcut Ctrl + E)?",
+  "old": "For example, splitting first and last names.",
+  "new": "Flash Fill (Ctrl + E) fills a column automatically once you type an example of the pattern, for example splitting full names into first and last names."
+ },
+ {
+  "question": "In MS PowerPoint, what does Ctrl + M do?",
+  "old": "In PowerPoint, Ctrl + M: Insert a new slide.",
+  "new": "Ctrl + M inserts a new slide after the current one in PowerPoint."
+ },
+ {
+  "question": "In MS PowerPoint, which key or shortcut is used to: Insert a new slide?",
+  "old": "In PowerPoint, Ctrl + M: Insert a new slide.",
+  "new": "Ctrl + M is PowerPoint's shortcut for a new slide. Ctrl + D duplicates the selected slide."
+ },
+ {
+  "question": "Ready-made diagrams such as process steps or organisation charts are inserted with:",
+  "old": "You can convert bulleted text into SmartArt.",
+  "new": "SmartArt inserts ready-made diagrams such as process steps, cycles and organisation charts. Bulleted text can be converted into SmartArt."
+ },
+ {
+  "question": "Ctrl + Backspace in most Windows programs deletes:",
+  "old": "It is faster than deleting letter by letter.",
+  "new": "Ctrl + Backspace deletes the whole word to the left of the cursor, faster than deleting letter by letter. Ctrl + Delete removes the word to the right."
+ },
+ {
+  "question": "The \"3 Vs\" often used to describe big data are:",
+  "old": "They describe size, speed and types of data.",
+  "new": "Big data is often described by the 3 Vs: volume (huge size), velocity (arrives fast) and variety (many types, such as text, images and video)."
+ },
+ {
+  "question": "A \"4K\" (Ultra HD) screen has a resolution of:",
+  "old": "It has four times as many pixels as Full HD.",
+  "new": "4K (Ultra HD) is 3840 × 2160 pixels, twice the width and height of Full HD (1920 × 1080), so it has four times as many pixels."
+ },
+ {
+  "question": "The Home key moves the cursor to the:",
+  "old": "Ctrl + Home goes to the top of the document.",
+  "new": "Home moves the cursor to the beginning of the current line. Ctrl + Home goes to the top of the document."
+ },
+ {
+  "question": "What is the sum of the interior angles of a hexagon?",
+  "old": "Sum = (n - 2) x 180 = 4 x 180 = 720 degrees.",
+  "new": "Sum of interior angles = (n − 2) × 180°. A hexagon has 6 sides: (6 − 2) × 180° = 720°. In a regular hexagon each angle is 720 ÷ 6 = 120°."
+ },
+ {
+  "question": "In an exam, 60% of candidates passed and 240 failed. How many candidates took the exam?",
+  "old": "40% failed, so the total is 240 ÷ 0.4 = 600.",
+  "new": "If 60% passed, 40% failed, and 40% of the total is 240. So 10% is 60 and 100% is 600 candidates."
+ },
+ {
+  "question": "Marks scored by five students in a test (out of 50): Asad 42; Bushra 35; Fahad 28; Hira 45; Zain 30.\n\nWhat percentage of the total marks did Hira score?",
+  "old": "Hira scored 45 out of 50, and 45 ÷ 50 = 90%.",
+  "new": "Hira scored 45 out of 50. Percentage = 45 ÷ 50 × 100 = 90%, the highest in the group."
+ },
+ {
+  "question": "What is the modulus of the complex number 3 − 4i?",
+  "old": "|a + bi| = √(a² + b²) = √(9 + 16) = √25 = 5.",
+  "new": "The modulus of a + bi is √(a² + b²). For 3 − 4i: √(3² + (−4)²) = √(9 + 16) = √25 = 5. It is the distance of the point (3, −4) from the origin."
+ },
+ {
+  "question": "If 30% of a number is 90, what is the number?",
+  "old": "If 30% is 90, then 10% is 30 and 100% is 300.",
+  "new": "If 30% is 90, then 1% is 90 ÷ 30 = 3 and 100% is 300. Or: 90 × 100 ÷ 30 = 300."
+ },
+ {
+  "question": "If 40% of a number is 60, what is the number?",
+  "old": "If 40% is 60, then 10% is 15 and 100% is 150.",
+  "new": "If 40% is 60, then 1% is 60 ÷ 40 = 3/2 and 100% is 150. Or: 60 × 100 ÷ 40 = 150."
+ },
+ {
+  "question": "What amount will Rs. 14,400 become in 2 years at 5% simple interest per annum?",
+  "old": "SI = Rs. 1,440. Amount = P + SI = Rs. 15,840.",
+  "new": "Simple interest = P × R × T ÷ 100 = 14,400 × 5 × 2 ÷ 100 = Rs. 1,440. Amount = principal + interest = 14,400 + 1,440 = Rs. 15,840."
+ },
+ {
+  "question": "What amount will Rs. 11,600 become in 4 years at 4% simple interest per annum?",
+  "old": "SI = Rs. 1,856. Amount = P + SI = Rs. 13,456.",
+  "new": "Simple interest = P × R × T ÷ 100 = 11,600 × 4 × 4 ÷ 100 = Rs. 1,856. Amount = principal + interest = 11,600 + 1,856 = Rs. 13,456."
+ },
+ {
+  "question": "What amount will Rs. 16,000 become in 2 years at 10% simple interest per annum?",
+  "old": "SI = Rs. 3,200. Amount = P + SI = Rs. 19,200.",
+  "new": "Simple interest = P × R × T ÷ 100 = 16,000 × 10 × 2 ÷ 100 = Rs. 3,200. Amount = principal + interest = 16,000 + 3,200 = Rs. 19,200."
+ },
+ {
+  "question": "What amount will Rs. 9,500 become in 4 years at 6% simple interest per annum?",
+  "old": "SI = Rs. 2,280. Amount = P + SI = Rs. 11,780.",
+  "new": "Simple interest = P × R × T ÷ 100 = 9,500 × 6 × 4 ÷ 100 = Rs. 2,280. Amount = principal + interest = 9,500 + 2,280 = Rs. 11,780."
+ },
+ {
+  "question": "What amount will Rs. 17,400 become in 2 years at 5% simple interest per annum?",
+  "old": "SI = Rs. 1,740. Amount = P + SI = Rs. 19,140.",
+  "new": "Simple interest = P × R × T ÷ 100 = 17,400 × 5 × 2 ÷ 100 = Rs. 1,740. Amount = principal + interest = 17,400 + 1,740 = Rs. 19,140."
+ },
+ {
+  "question": "What amount will Rs. 10,300 become in 2 years at 8% simple interest per annum?",
+  "old": "SI = Rs. 1,648. Amount = P + SI = Rs. 11,948.",
+  "new": "Simple interest = P × R × T ÷ 100 = 10,300 × 8 × 2 ÷ 100 = Rs. 1,648. Amount = principal + interest = 10,300 + 1,648 = Rs. 11,948."
+ },
+ {
+  "question": "What amount will Rs. 9,900 become in 5 years at 4% simple interest per annum?",
+  "old": "SI = Rs. 1,980. Amount = P + SI = Rs. 11,880.",
+  "new": "Simple interest = P × R × T ÷ 100 = 9,900 × 4 × 5 ÷ 100 = Rs. 1,980. Amount = principal + interest = 9,900 + 1,980 = Rs. 11,880."
+ },
+ {
+  "question": "What amount will Rs. 16,400 become in 3 years at 10% simple interest per annum?",
+  "old": "SI = Rs. 4,920. Amount = P + SI = Rs. 21,320.",
+  "new": "Simple interest = P × R × T ÷ 100 = 16,400 × 10 × 3 ÷ 100 = Rs. 4,920. Amount = principal + interest = 16,400 + 4,920 = Rs. 21,320."
+ },
+ {
+  "question": "What amount will Rs. 15,200 become in 2 years at 8% simple interest per annum?",
+  "old": "SI = Rs. 2,432. Amount = P + SI = Rs. 17,632.",
+  "new": "Simple interest = P × R × T ÷ 100 = 15,200 × 8 × 2 ÷ 100 = Rs. 2,432. Amount = principal + interest = 15,200 + 2,432 = Rs. 17,632."
+ },
+ {
+  "question": "What amount will Rs. 14,700 become in 4 years at 8% simple interest per annum?",
+  "old": "SI = Rs. 4,704. Amount = P + SI = Rs. 19,404.",
+  "new": "Simple interest = P × R × T ÷ 100 = 14,700 × 8 × 4 ÷ 100 = Rs. 4,704. Amount = principal + interest = 14,700 + 4,704 = Rs. 19,404."
+ },
+ {
+  "question": "What amount will Rs. 12,100 become in 4 years at 12% simple interest per annum?",
+  "old": "SI = Rs. 5,808. Amount = P + SI = Rs. 17,908.",
+  "new": "Simple interest = P × R × T ÷ 100 = 12,100 × 12 × 4 ÷ 100 = Rs. 5,808. Amount = principal + interest = 12,100 + 5,808 = Rs. 17,908."
+ },
+ {
+  "question": "Two numbers are in the ratio 2 : 5 and their sum is 98. What is the larger number?",
+  "old": "One part = 98 ÷ 7 = 14. Larger = 5 × 14 = 70.",
+  "new": "The ratio 2 : 5 has 7 parts, so one part is 98 ÷ 7 = 14. The larger number has 5 parts: 5 × 14 = 70, and the smaller is 28."
+ },
+ {
+  "question": "Find the mean proportional between 16 and 100.",
+  "old": "Mean proportional = √(16 × 100) = √1600 = 40.",
+  "new": "The mean proportional x satisfies 16 : x = x : 100, so x² = 16 × 100 = 1,600 and x = √1,600 = 40."
+ },
+ {
+  "question": "Find the mean proportional between 49 and 144.",
+  "old": "Mean proportional = √(49 × 144) = √7056 = 84.",
+  "new": "The mean proportional x satisfies 49 : x = x : 144, so x² = 49 × 144 = 7,056 and x = √7,056 = 84."
+ },
+ {
+  "question": "Find the mean proportional between 24 and 294.",
+  "old": "Mean proportional = √(24 × 294) = √7056 = 84.",
+  "new": "The mean proportional x satisfies 24 : x = x : 294, so x² = 24 × 294 = 7,056 and x = √7,056 = 84."
+ },
+ {
+  "question": "The average of 13 numbers is 53. If one number is removed, the average of the rest becomes 55. What number was removed?",
+  "old": "Removed = 13 × 53 − 12 × 55 = 689 − 660 = 29.",
+  "new": "Total of all 13 numbers = 13 × 53 = 689. Total of the remaining 12 = 12 × 55 = 660. The number removed = 689 − 660 = 29."
+ },
+ {
+  "question": "The average of 12 numbers is 44. If one number is removed, the average of the rest becomes 39. What number was removed?",
+  "old": "Removed = 12 × 44 − 11 × 39 = 528 − 429 = 99.",
+  "new": "Total of all 12 numbers = 12 × 44 = 528. Total of the remaining 11 = 11 × 39 = 429. The number removed = 528 − 429 = 99."
+ },
+ {
+  "question": "The average of 13 numbers is 70. If one number is removed, the average of the rest becomes 69. What number was removed?",
+  "old": "Removed = 13 × 70 − 12 × 69 = 910 − 828 = 82.",
+  "new": "Total of all 13 numbers = 13 × 70 = 910. Total of the remaining 12 = 12 × 69 = 828. The number removed = 910 − 828 = 82."
+ },
+ {
+  "question": "The average of 13 numbers is 50. If one number is removed, the average of the rest becomes 52. What number was removed?",
+  "old": "Removed = 13 × 50 − 12 × 52 = 650 − 624 = 26.",
+  "new": "Total of all 13 numbers = 13 × 50 = 650. Total of the remaining 12 = 12 × 52 = 624. The number removed = 650 − 624 = 26."
+ },
+ {
+  "question": "20 litres of a solution containing 5% acid is mixed with 5 litres of a solution containing 40% acid. What is the percentage of acid in the mixture?",
+  "old": "Acid = 20×5% + 5×40% = 3 L in 25 L, i.e. 12%.",
+  "new": "Acid in the first = 5% of 20 = 1 L; in the second = 40% of 5 = 2 L. Total acid = 3 L in 25 L, so the mixture is 3 ÷ 25 × 100 = 12% acid."
+ },
+ {
+  "question": "What is the area of a rectangle 60 m long and 26 m wide?",
+  "old": "Area = length × breadth = 60 × 26 = 1,560 m².",
+  "new": "Area of a rectangle = length × breadth = 60 × 26 = 1560 m². Its perimeter would be 2(60 + 26) = 172 m."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 98 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 98 = 616 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 98. Since 98 = 7 × 14: 2 × 22 × 14 = 616 cm."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 91 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 91 = 572 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 91. Since 91 = 7 × 13: 2 × 22 × 13 = 572 cm."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 70 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 70 = 440 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 70. Since 70 = 7 × 10: 2 × 22 × 10 = 440 cm."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 77 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 77 = 484 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 77. Since 77 = 7 × 11: 2 × 22 × 11 = 484 cm."
+ },
+ {
+  "question": "The length of a rectangle is increased by 20% and its breadth is decreased by 25%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 20 − 25 − 5 = −10%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.2 × 0.75 = 0.9. That is a 10% decrease. Shortcut: 20 − 25 − (20 × 25)/100 = −10%."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 28 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 28 = 176 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 28. Since 28 = 7 × 4: 2 × 22 × 4 = 176 cm."
+ },
+ {
+  "question": "The perimeter of a square is 104 cm. What is its area?",
+  "old": "Side = 104 ÷ 4 = 26 cm. Area = 26² = 676 cm².",
+  "new": "A square has 4 equal sides, so each side is 104 ÷ 4 = 26 cm. Area = side² = 26 × 26 = 676 cm²."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 56 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 56 = 352 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 56. Since 56 = 7 × 8: 2 × 22 × 8 = 352 cm."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 84 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 84 = 528 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 84. Since 84 = 7 × 12: 2 × 22 × 12 = 528 cm."
+ },
+ {
+  "question": "The perimeter of a square is 124 cm. What is its area?",
+  "old": "Side = 124 ÷ 4 = 31 cm. Area = 31² = 961 cm².",
+  "new": "A square has 4 equal sides, so each side is 124 ÷ 4 = 31 cm. Area = side² = 31 × 31 = 961 cm²."
+ },
+ {
+  "question": "The length of a rectangle is increased by 50% and its breadth is decreased by 20%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 50 − 20 − 10 = 20%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.5 × 0.8 = 1.2. That is a 20% increase. Shortcut: 50 − 20 − (50 × 20)/100 = 20%."
+ },
+ {
+  "question": "The length of a rectangle is increased by 10% and its breadth is decreased by 20%. What is the percentage change in its area?",
+  "old": "Change = a − b − ab/100 = 10 − 20 − 2 = −12%.",
+  "new": "Area = length × breadth, so multiply the factors: 1.1 × 0.8 = 0.88. That is a 12% decrease. Shortcut: 10 − 20 − (10 × 20)/100 = −12%."
+ },
+ {
+  "question": "Find the volume of a cuboid 28 cm long, 4 cm wide and 23 cm high.",
+  "old": "Volume = l × b × h = 28 × 4 × 23 = 2,576 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 28 × 4 × 23 = 112 × 23 = 2,576 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 26 cm long, 26 cm wide and 3 cm high.",
+  "old": "Volume = l × b × h = 26 × 26 × 3 = 2,028 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 26 × 26 × 3 = 676 × 3 = 2,028 cm³."
+ },
+ {
+  "question": "What is the volume of a cube with side 11 cm?",
+  "old": "Volume = 11 × 11 × 11 = 121 × 11 = 1,331 cm³.",
+  "new": "Volume of a cube = side³ = 11 × 11 × 11 = 121 × 11 = 1,331 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 3 cm long, 28 cm wide and 15 cm high.",
+  "old": "Volume = l × b × h = 3 × 28 × 15 = 1,260 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 3 × 28 × 15 = 84 × 15 = 1,260 cm³."
+ },
+ {
+  "question": "What is the volume of a cube with side 16 cm?",
+  "old": "Volume = 16 × 16 × 16 = 256 × 16 = 4,096 cm³.",
+  "new": "Volume of a cube = side³ = 16 × 16 × 16 = 256 × 16 = 4,096 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 22 cm long, 5 cm wide and 10 cm high.",
+  "old": "Volume = l × b × h = 22 × 5 × 10 = 1,100 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 22 × 5 × 10 = 110 × 10 = 1,100 cm³."
+ },
+ {
+  "question": "Find the volume of a cone with base radius 21 cm and height 24 cm. (Take π = 22/7)",
+  "old": "V = ⅓πr²h = ⅓ × 22/7 × 21² × 24 = 11,088 cm³.",
+  "new": "Volume of a cone = ⅓πr²h = ⅓ × 22/7 × 21 × 21 × 24 = 11,088 cm³. A cone holds one third of a cylinder with the same base and height."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 22 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 22² π = 1,936π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 22² = 4 × 484π = 1,936π cm²."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 20 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 20² π = 1,600π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 20² = 4 × 400π = 1,600π cm²."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 29 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 29² π = 3,364π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 29² = 4 × 841π = 3,364π cm²."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 21 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 21² π = 1,764π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 21² = 4 × 441π = 1,764π cm²."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 27 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 27² π = 2,916π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 27² = 4 × 729π = 2,916π cm²."
+ },
+ {
+  "question": "What is the surface area of a sphere of radius 23 cm? Give the answer in terms of π.",
+  "old": "Surface area = 4πr² = 4 × 23² π = 2,116π cm².",
+  "new": "Surface area of a sphere = 4πr² = 4 × π × 23² = 4 × 529π = 2,116π cm²."
+ },
+ {
+  "question": "In how many ways can 3 questions be selected from 7?",
+  "old": "Order does not matter, so it is C(7, 3) = 35.",
+  "new": "Order does not matter, so this is a combination: C(7, 3) = 7 × 6 × 5 ÷ 3! = 35 ways."
+ },
+ {
+  "question": "How many diagonals does a polygon with 21 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 21 × 18 ÷ 2 = 189.",
+  "new": "Each vertex joins to the 21 − 3 = 18 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 21 × 18 ÷ 2 = 189."
+ },
+ {
+  "question": "In how many ways can 2 fruits be selected from 7?",
+  "old": "Order does not matter, so it is C(7, 2) = 21.",
+  "new": "Order does not matter, so this is a combination: C(7, 2) = 7 × 6 ÷ 2! = 21 ways."
+ },
+ {
+  "question": "How many diagonals does a polygon with 22 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 22 × 19 ÷ 2 = 209.",
+  "new": "Each vertex joins to the 22 − 3 = 19 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 22 × 19 ÷ 2 = 209."
+ },
+ {
+  "question": "In how many ways can 2 books be selected from 8?",
+  "old": "Order does not matter, so it is C(8, 2) = 28.",
+  "new": "Order does not matter, so this is a combination: C(8, 2) = 8 × 7 ÷ 2! = 28 ways."
+ },
+ {
+  "question": "How many diagonals does a polygon with 19 sides have?",
+  "old": "Diagonals = n(n − 3) ÷ 2 = 19 × 16 ÷ 2 = 152.",
+  "new": "Each vertex joins to the 19 − 3 = 16 vertices that are not itself or its two neighbours, and each diagonal is counted from both ends: n(n − 3) ÷ 2 = 19 × 16 ÷ 2 = 152."
+ },
+ {
+  "question": "In how many ways can 4 fruits be selected from 7?",
+  "old": "Order does not matter, so it is C(7, 4) = 35.",
+  "new": "Order does not matter, so this is a combination: C(7, 4) = C(7, 3) = 7 × 6 × 5 ÷ 3! = 35 ways. Choosing 4 to take is the same as choosing the 3 to leave out."
+ },
+ {
+  "question": "In how many ways can 3 players be selected from 9?",
+  "old": "Order does not matter, so it is C(9, 3) = 84.",
+  "new": "Order does not matter, so this is a combination: C(9, 3) = 9 × 8 × 7 ÷ 3! = 84 ways."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a number other than 6?",
+  "old": "Favourable outcomes = 5 out of 6, so P = 5/6.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are 1, 2, 3, 4 and 5: 5 outcomes. P = 5/6."
+ },
+ {
+  "question": "A bag contains 2 red, 11 blue and 7 green balls. One ball is drawn at random. What is the probability that it is blue?",
+  "old": "Total balls = 20. Favourable = 11. P = 11/20.",
+  "new": "Total balls = 2 + 11 + 7 = 20. There are 11 blue balls. P = 11/20."
+ },
+ {
+  "question": "A bag contains 7 red, 10 blue and 1 green balls. One ball is drawn at random. What is the probability that it is not red?",
+  "old": "Total balls = 18. Favourable = 11. P = 11/18.",
+  "new": "Total balls = 7 + 10 + 1 = 18. Not red means the other 11 balls (18 − 7). P = 11/18."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a perfect square?",
+  "old": "Favourable outcomes = 2 out of 6, so P = 1/3.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are 1 and 4: 2 outcomes. P = 2/6 = 1/3."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a six?",
+  "old": "Favourable outcomes = 1 out of 6, so P = 1/6.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are only 6: 1 outcome. P = 1/6."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a number greater than 4?",
+  "old": "Favourable outcomes = 2 out of 6, so P = 1/3.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are 5, 6: 2 outcomes. P = 2/6 = 1/3."
+ },
+ {
+  "question": "A bag contains 12 red, 7 blue and 10 green balls. One ball is drawn at random. What is the probability that it is not blue?",
+  "old": "Total balls = 29. Favourable = 22. P = 22/29.",
+  "new": "Total balls = 12 + 7 + 10 = 29. Not blue means the other 22 balls (29 − 7). P = 22/29."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a number greater than 2?",
+  "old": "Favourable outcomes = 4 out of 6, so P = 2/3.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are 3, 4, 5, 6: 4 outcomes. P = 4/6 = 2/3."
+ },
+ {
+  "question": "A bag contains 11 red, 6 blue and 8 green balls. One ball is drawn at random. What is the probability that it is not red?",
+  "old": "Total balls = 25. Favourable = 14. P = 14/25.",
+  "new": "Total balls = 11 + 6 + 8 = 25. Not red means the other 14 balls (25 − 11). P = 14/25."
+ },
+ {
+  "question": "A number is chosen at random from 1 to 44. What is the probability that it is a multiple of 4?",
+  "old": "Multiples of 4 up to 44: 11. P = 11/44 = 1/4.",
+  "new": "Multiples of 4 from 1 to 44: 4, 8, ..., 44, which is 44 ÷ 4 = 11 numbers (ignoring the remainder). P = favourable ÷ total = 11/44 = 1/4."
+ },
+ {
+  "question": "A bag contains 10 red, 3 blue and 9 green balls. One ball is drawn at random. What is the probability that it is not blue?",
+  "old": "Total balls = 22. Favourable = 19. P = 19/22.",
+  "new": "Total balls = 10 + 3 + 9 = 22. Not blue means the other 19 balls (22 − 3). P = 19/22."
+ },
+ {
+  "question": "A bag contains 8 red, 9 blue and 6 green balls. One ball is drawn at random. What is the probability that it is not green?",
+  "old": "Total balls = 23. Favourable = 17. P = 17/23.",
+  "new": "Total balls = 8 + 9 + 6 = 23. Not green means the other 17 balls (23 − 6). P = 17/23."
+ },
+ {
+  "question": "A fair die is thrown once. What is the probability of getting a multiple of 3?",
+  "old": "Favourable outcomes = 2 out of 6, so P = 1/3.",
+  "new": "A die has 6 equally likely outcomes. The favourable ones are 3 and 6: 2 outcomes. P = 2/6 = 1/3."
+ },
+ {
+  "question": "A bag contains 6 red, 8 blue and 7 green balls. One ball is drawn at random. What is the probability that it is not blue?",
+  "old": "Total balls = 21. Favourable = 13. P = 13/21.",
+  "new": "Total balls = 6 + 8 + 7 = 21. Not blue means the other 13 balls (21 − 8). P = 13/21."
+ },
+ {
+  "question": "When a positive number is added to its square, the result is 20. What is the number?",
+  "old": "x² + x = 20 gives x(x + 1) = 4 × 5, so x = 4.",
+  "new": "Let the number be x: x² + x = 20, so x² + x − 20 = 0, which factorises as (x + 5)(x − 4) = 0. The positive answer is x = 4. Check: 16 + 4 = 20."
+ },
+ {
+  "question": "What is the approximate value of √397?",
+  "old": "397 is very close to 20² = 400, so √397 ≈ 20.",
+  "new": "20² = 400, and 397 is just 3 less, so √397 is just under 20 (about 19.92). The nearest whole number is 20."
+ },
+ {
+  "question": "What is the approximate value of √624?",
+  "old": "624 is very close to 25² = 625, so √624 ≈ 25.",
+  "new": "25² = 625, and 624 is just 1 less, so √624 is just under 25 (about 24.98). The nearest whole number is 25."
+ },
+ {
+  "question": "How many multiples of 4 are there from 1 to 979?",
+  "old": "Divide 979 by 4 and take the whole part: 244.",
+  "new": "The multiples are 4, 8, 12, ... up to the largest one not above 979, which is 4 × 244 = 976. So there are 979 ÷ 4 = 244 (whole part) multiples."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 5,571 to make it exactly divisible by 18?",
+  "old": "5,571 ÷ 18 leaves remainder 9, so subtract 9.",
+  "new": "5,571 ÷ 18 = 309 remainder 9. Taking away the remainder leaves 5,562 = 18 × 309, which divides exactly. So subtract 9."
+ },
+ {
+  "question": "How many multiples of 11 are there from 1 to 707?",
+  "old": "Divide 707 by 11 and take the whole part: 64.",
+  "new": "The multiples are 11, 22, 33, ... up to the largest one not above 707, which is 11 × 64 = 704. So there are 707 ÷ 11 = 64 (whole part) multiples."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 6,430 to make it exactly divisible by 25?",
+  "old": "6,430 ÷ 25 leaves remainder 5, so subtract 5.",
+  "new": "6,430 ÷ 25 = 257 remainder 5. Taking away the remainder leaves 6,425 = 25 × 257, which divides exactly. So subtract 5."
+ },
+ {
+  "question": "How many multiples of 13 are there from 1 to 932?",
+  "old": "Divide 932 by 13 and take the whole part: 71.",
+  "new": "The multiples are 13, 26, 39, ... up to the largest one not above 932, which is 13 × 71 = 923. So there are 932 ÷ 13 = 71 (whole part) multiples."
+ },
+ {
+  "question": "How many multiples of 12 are there from 1 to 250?",
+  "old": "Divide 250 by 12 and take the whole part: 20.",
+  "new": "The multiples are 12, 24, 36, ... up to the largest one not above 250, which is 12 × 20 = 240. So there are 250 ÷ 12 = 20 (whole part) multiples."
+ },
+ {
+  "question": "How many multiples of 12 are there from 1 to 846?",
+  "old": "Divide 846 by 12 and take the whole part: 70.",
+  "new": "The multiples are 12, 24, 36, ... up to the largest one not above 846, which is 12 × 70 = 840. So there are 846 ÷ 12 = 70 (whole part) multiples."
+ },
+ {
+  "question": "How many multiples of 18 are there from 1 to 282?",
+  "old": "Divide 282 by 18 and take the whole part: 15.",
+  "new": "The multiples are 18, 36, 54, ... up to the largest one not above 282, which is 18 × 15 = 270. So there are 282 ÷ 18 = 15 (whole part) multiples."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 3,078 to make it exactly divisible by 10?",
+  "old": "3,078 ÷ 10 leaves remainder 8, so subtract 8.",
+  "new": "3,078 ÷ 10 = 307 remainder 8. Taking away the remainder leaves 3,070 = 10 × 307, which divides exactly. So subtract 8."
+ },
+ {
+  "question": "How many multiples of 18 are there from 1 to 726?",
+  "old": "Divide 726 by 18 and take the whole part: 40.",
+  "new": "The multiples are 18, 36, 54, ... up to the largest one not above 726, which is 18 × 40 = 720. So there are 726 ÷ 18 = 40 (whole part) multiples."
+ },
+ {
+  "question": "How many multiples of 18 are there from 1 to 735?",
+  "old": "Divide 735 by 18 and take the whole part: 40.",
+  "new": "The multiples are 18, 36, 54, ... up to the largest one not above 735, which is 18 × 40 = 720. So there are 735 ÷ 18 = 40 (whole part) multiples."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 2,523 to make it exactly divisible by 40?",
+  "old": "2,523 ÷ 40 leaves remainder 3, so subtract 3.",
+  "new": "2,523 ÷ 40 = 63 remainder 3. Taking away the remainder leaves 2,520 = 40 × 63, which divides exactly. So subtract 3."
+ },
+ {
+  "question": "How many multiples of 12 are there from 1 to 356?",
+  "old": "Divide 356 by 12 and take the whole part: 29.",
+  "new": "The multiples are 12, 24, 36, ... up to the largest one not above 356, which is 12 × 29 = 348. So there are 356 ÷ 12 = 29 (whole part) multiples."
+ },
+ {
+  "question": "How many multiples of 10 are there from 1 to 205?",
+  "old": "Divide 205 by 10 and take the whole part: 20.",
+  "new": "The multiples are 10, 20, 30, ... up to the largest one not above 205, which is 10 × 20 = 200. So there are 205 ÷ 10 = 20 (whole part) multiples."
+ },
+ {
+  "question": "Find the odd one out: 80, 120, 31, 40",
+  "old": "All the others are multiples of 8. 31 is not.",
+  "new": "80 = 8 × 10, 120 = 8 × 15, 40 = 8 × 5 are all multiples of 8, but 31 ÷ 8 leaves a remainder of 7, so 31 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 1728, 1000, 27, 513",
+  "old": "All the others are perfect cubes. 513 is not.",
+  "new": "1728 = 12³, 1000 = 10³, 27 = 3³, but 513 is not a perfect cube: it lies between 8³ = 512 and 9³ = 729."
+ },
+ {
+  "question": "Find the odd one out: 49, 35, 91, 41",
+  "old": "All the others are multiples of 7. 41 is not.",
+  "new": "49 = 7 × 7, 35 = 7 × 5, 91 = 7 × 13 are all multiples of 7, but 41 ÷ 7 leaves a remainder of 6, so 41 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 80, 24, 72, 99",
+  "old": "All the others are multiples of 8. 99 is not.",
+  "new": "80 = 8 × 10, 24 = 8 × 3, 72 = 8 × 9 are all multiples of 8, but 99 ÷ 8 leaves a remainder of 3, so 99 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 728, 1000, 125, 512",
+  "old": "All the others are perfect cubes. 728 is not.",
+  "new": "1000 = 10³, 125 = 5³, 512 = 8³, but 728 is not a perfect cube: it lies between 8³ = 512 and 9³ = 729."
+ },
+ {
+  "question": "Find the odd one out: 1331, 343, 215, 1000",
+  "old": "All the others are perfect cubes. 215 is not.",
+  "new": "1331 = 11³, 343 = 7³, 1000 = 10³, but 215 is not a perfect cube: it lies between 5³ = 125 and 6³ = 216."
+ },
+ {
+  "question": "Find the odd one out: 343, 64, 512, 217",
+  "old": "All the others are perfect cubes. 217 is not.",
+  "new": "343 = 7³, 64 = 4³, 512 = 8³, but 217 is not a perfect cube: it lies between 6³ = 216 and 7³ = 343."
+ },
+ {
+  "question": "Cloud computing means:",
+  "old": "Google Drive and OneDrive are cloud services.",
+  "new": "Cloud computing means using computing services, such as storage, software and processing power, over the internet instead of on your own computer. Google Drive and OneDrive are examples."
+ },
+ {
+  "question": "The word \"robot\" was first used in a 1920 play by:",
+  "old": "It comes from a Czech word for forced labour.",
+  "new": "The word 'robot' was first used in the 1920 play R.U.R. by Czech writer Karel Čapek. It comes from the Czech word 'robota', meaning forced labour."
+ },
+ {
+  "question": "The process of a computer starting up and loading the operating system is called:",
+  "old": "Restarting a running computer is a warm boot.",
+  "new": "Booting is the start-up process: the firmware runs its checks (POST) and loads the operating system into memory. Turning on from off is a cold boot, and restarting is a warm boot."
+ },
+ {
+  "question": "What is the main job of the Sound card?",
+  "old": "Sound card: Processes audio input and output.",
+  "new": "A sound card processes audio input and output: it turns digital sound into signals for speakers and turns microphone input into digital data. Most motherboards now have one built in."
+ },
+ {
+  "question": "Which component is described as: Processes audio input and output?",
+  "old": "Sound card: Processes audio input and output.",
+  "new": "The sound card handles audio input and output, converting between digital data and analogue sound signals."
+ },
+ {
+  "question": "Banks use which technology to read the special numbers printed on cheques?",
+  "old": "The characters are printed with magnetic ink.",
+  "new": "Banks use MICR (magnetic ink character recognition) to read the special numbers printed at the bottom of cheques in magnetic ink. It is fast and hard to forge."
+ },
+ {
+  "question": "Which type of ROM can be programmed only once by the user?",
+  "old": "PROM can be programmed only once by the user.",
+  "new": "PROM (Programmable ROM) can be programmed only once by the user, using a special device; after that it cannot be changed."
+ },
+ {
+  "question": "Running several programs at the same time on one computer is called:",
+  "old": "For example, listening to music while typing.",
+  "new": "Multitasking means running several programs at the same time, such as listening to music while typing. The OS switches the CPU between them very quickly."
+ },
+ {
+  "question": "NTFS and FAT32 are examples of:",
+  "old": "They organise how files are stored on a disk.",
+  "new": "NTFS and FAT32 are file systems: they organise how files are stored, named and found on a disk. NTFS is the Windows default; FAT32 is common on USB drives."
+ },
+ {
+  "question": "Which type of cable carries data as pulses of light and is the fastest?",
+  "old": "It is also immune to electrical interference.",
+  "new": "Fibre-optic cable carries data as pulses of light through thin glass fibres. It is the fastest cable, works over long distances and is immune to electrical interference."
+ },
+ {
+  "question": "In a client–server network:",
+  "old": "Peer-to-peer networks have no central server.",
+  "new": "In a client-server network, central servers provide services such as files, email or websites to client computers. Peer-to-peer networks have no central server."
+ },
+ {
+  "question": "Private (incognito) browsing mode mainly:",
+  "old": "Websites and your ISP can still see activity.",
+  "new": "Private (incognito) mode does not save your history, cookies or form data after you close the window. Websites, your employer and your ISP can still see what you do."
+ },
+ {
+  "question": "In SQL, what does MAX() do?",
+  "old": "MAX(): Returns the largest value in a column.",
+  "new": "MAX() returns the largest value in a column: SELECT MAX(salary) FROM staff. MIN() returns the smallest."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Returns the largest value in a column?",
+  "old": "MAX(): Returns the largest value in a column.",
+  "new": "MAX() is the SQL aggregate function that returns the largest value in a column."
+ },
+ {
+  "question": "Microsoft Access is a:",
+  "old": "It is part of some Microsoft Office editions.",
+  "new": "Microsoft Access is a database management system, included in some Microsoft Office editions. It stores data in tables and uses queries, forms and reports."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + R do?",
+  "old": "In Word, Ctrl + R: Right-align the paragraph.",
+  "new": "Ctrl + R right-aligns the paragraph in Word, lining up its right edge. It is often used for dates and addresses."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Right-align the paragraph?",
+  "old": "In Word, Ctrl + R: Right-align the paragraph.",
+  "new": "Ctrl + R is Word's shortcut to right-align a paragraph, so its right edge lines up. It is often used for dates or the sender's address in letters."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + Shift + = do?",
+  "old": "In Word, Ctrl + Shift + =: Apply superscript.",
+  "new": "In Word, Ctrl + Shift + = applies superscript (raised text, as in x²). Ctrl + = applies subscript."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Apply superscript?",
+  "old": "In Word, Ctrl + Shift + =: Apply superscript.",
+  "new": "Ctrl + Shift + = is Word's superscript shortcut, used for powers and ordinals such as 1st."
+ },
+ {
+  "question": "A bag holds 4 red and 6 blue balls. One ball is drawn at random. What is the probability that it is red?",
+  "old": "There are 10 balls and 4 are red: 4/10 = 2/5.",
+  "new": "There are 4 + 6 = 10 balls and 4 are red. P = 4/10 = 2/5. The chance of blue is 6/10 = 3/5, and the two add to 1."
+ },
+ {
+  "question": "If log 2 = 0.301, what is log 8?",
+  "old": "log 8 = log 2³ = 3 log 2 = 3 × 0.301 = 0.903.",
+  "new": "8 = 2³, so log 8 = 3 log 2 (power rule of logarithms) = 3 × 0.301 = 0.903."
+ },
+ {
+  "question": "If 30% of a number is 165, what is the number?",
+  "old": "If 30% is 165, then 10% is 55 and 100% is 550.",
+  "new": "If 30% is 165, then 1% is 165 ÷ 30 = 11/2 and 100% is 550. Or: 165 × 100 ÷ 30 = 550."
+ },
+ {
+  "question": "If 30% of a number is 180, what is the number?",
+  "old": "If 30% is 180, then 10% is 60 and 100% is 600.",
+  "new": "If 30% is 180, then 1% is 180 ÷ 30 = 6 and 100% is 600. Or: 180 × 100 ÷ 30 = 600."
+ },
+ {
+  "question": "What amount will Rs. 17,700 become in 6 years at 10% simple interest per annum?",
+  "old": "SI = Rs. 10,620. Amount = P + SI = Rs. 28,320.",
+  "new": "Simple interest = P × R × T ÷ 100 = 17,700 × 10 × 6 ÷ 100 = Rs. 10,620. Amount = principal + interest = 17,700 + 10,620 = Rs. 28,320."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 14 and 24.",
+  "old": "If 8 : 14 = 24 : x, then x = 14 × 24 ÷ 8 = 42.",
+  "new": "The fourth proportional x satisfies 8 : 14 = 24 : x, so 8x = 14 × 24 = 336 and x = 336 ÷ 8 = 42."
+ },
+ {
+  "question": "Find the fourth proportional to 5, 10 and 45.",
+  "old": "If 5 : 10 = 45 : x, then x = 10 × 45 ÷ 5 = 90.",
+  "new": "The fourth proportional x satisfies 5 : 10 = 45 : x, so 5x = 10 × 45 = 450 and x = 450 ÷ 5 = 90."
+ },
+ {
+  "question": "Find the fourth proportional to 2, 13 and 10.",
+  "old": "If 2 : 13 = 10 : x, then x = 13 × 10 ÷ 2 = 65.",
+  "new": "The fourth proportional x satisfies 2 : 13 = 10 : x, so 2x = 13 × 10 = 130 and x = 130 ÷ 2 = 65."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 12 and 56.",
+  "old": "If 8 : 12 = 56 : x, then x = 12 × 56 ÷ 8 = 84.",
+  "new": "The fourth proportional x satisfies 8 : 12 = 56 : x, so 8x = 12 × 56 = 672 and x = 672 ÷ 8 = 84."
+ },
+ {
+  "question": "Two numbers are in the ratio 4 : 5 and their sum is 117. What is the larger number?",
+  "old": "One part = 117 ÷ 9 = 13. Larger = 5 × 13 = 65.",
+  "new": "The ratio 4 : 5 has 9 parts, so one part is 117 ÷ 9 = 13. The larger number has 5 parts: 5 × 13 = 65, and the smaller is 52."
+ },
+ {
+  "question": "Find the fourth proportional to 8, 11 and 24.",
+  "old": "If 8 : 11 = 24 : x, then x = 11 × 24 ÷ 8 = 33.",
+  "new": "The fourth proportional x satisfies 8 : 11 = 24 : x, so 8x = 11 × 24 = 264 and x = 264 ÷ 8 = 33."
+ },
+ {
+  "question": "The average of 15 numbers is 76. If one number is removed, the average of the rest becomes 81. What number was removed?",
+  "old": "Removed = 15 × 76 − 14 × 81 = 1140 − 1134 = 6.",
+  "new": "Total of all 15 numbers = 15 × 76 = 1140. Total of the remaining 14 = 14 × 81 = 1134. The number removed = 1140 − 1134 = 6."
+ },
+ {
+  "question": "What is the average of the first 7 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (7 + 1)/2 = 4.",
+  "new": "The sum of 1 to 7 is 7 × 8 ÷ 2 = 28, so the average is 28 ÷ 7 = 4. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "From a point 128 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 128, so height = 128 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 128 × 1 = 128 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 160 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 160, so height = 160 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 160 × 1 = 160 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 152 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 152, so height = 152 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 152 × 1 = 152 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "A kite is flying on a string 38 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 38, so height = 19 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 38 × sin 30° = 38 × ½ = 19 m."
+ },
+ {
+  "question": "A kite is flying on a string 90 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 90, so height = 45 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 90 × sin 30° = 90 × ½ = 45 m."
+ },
+ {
+  "question": "A kite is flying on a string 22 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 22, so height = 11 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 22 × sin 30° = 22 × ½ = 11 m."
+ },
+ {
+  "question": "From a point 138 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 138, so height = 138 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 138 × 1 = 138 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "From a point 130 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 130, so height = 130 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 130 × 1 = 130 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "A kite is flying on a string 24 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 24, so height = 12 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 24 × sin 30° = 24 × ½ = 12 m."
+ },
+ {
+  "question": "From a point 148 m away from the foot of a tower, the angle of elevation of its top is 45°. What is the height of the tower?",
+  "old": "tan 45° = 1 = height ÷ 148, so height = 148 m.",
+  "new": "tan θ = height ÷ distance. tan 45° = 1, so height = 148 × 1 = 148 m. At 45° the height always equals the distance from the foot."
+ },
+ {
+  "question": "What is the area of a rectangle 114 m long and 66 m wide?",
+  "old": "Area = length × breadth = 114 × 66 = 7,524 m².",
+  "new": "Area of a rectangle = length × breadth = 114 × 66 = 7524 m². Its perimeter would be 2(114 + 66) = 360 m."
+ },
+ {
+  "question": "What is the area of an equilateral triangle with side 4 cm?",
+  "old": "Area = (√3/4) × side² = (√3/4) × 4² = 4√3 cm².",
+  "new": "Area of an equilateral triangle = (√3/4) × side² = (√3/4) × 16 = 4√3 cm², about 6.93 cm²."
+ },
+ {
+  "question": "What is the area of a rectangle 109 m long and 65 m wide?",
+  "old": "Area = length × breadth = 109 × 65 = 7,085 m².",
+  "new": "Area of a rectangle = length × breadth = 109 × 65 = 7085 m². Its perimeter would be 2(109 + 65) = 348 m."
+ },
+ {
+  "question": "What is the circumference of a circle of radius 105 cm? (Take π = 22/7)",
+  "old": "Circumference = 2πr = 2 × 22/7 × 105 = 660 cm.",
+  "new": "Circumference = 2πr = 2 × 22/7 × 105. Since 105 = 7 × 15: 2 × 22 × 15 = 660 cm."
+ },
+ {
+  "question": "Find the volume of a cuboid 19 cm long, 10 cm wide and 16 cm high.",
+  "old": "Volume = l × b × h = 19 × 10 × 16 = 3,040 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 19 × 10 × 16 = 190 × 16 = 3,040 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 22 cm long, 15 cm wide and 21 cm high.",
+  "old": "Volume = l × b × h = 22 × 15 × 21 = 6,930 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 22 × 15 × 21 = 330 × 21 = 6,930 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 22 cm long, 21 cm wide and 11 cm high.",
+  "old": "Volume = l × b × h = 22 × 21 × 11 = 5,082 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 22 × 21 × 11 = 462 × 11 = 5,082 cm³."
+ },
+ {
+  "question": "Find the value of C(7, 4), the number of combinations of 7 things taken 4 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 7!/(4! × 3!) = 35.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(7, 4) = C(7, 3), compute 7 × 6 × 5 ÷ 3! = 210 ÷ 6 = 35."
+ },
+ {
+  "question": "Find the value of C(5, 2), the number of combinations of 5 things taken 2 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 5!/(2! × 3!) = 10.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(5, 2) = C(5, 2), compute 5 × 4 ÷ 2! = 20 ÷ 2 = 10."
+ },
+ {
+  "question": "Find the value of C(8, 2), the number of combinations of 8 things taken 2 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 8!/(2! × 6!) = 28.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(8, 2) = C(8, 2), compute 8 × 7 ÷ 2! = 56 ÷ 2 = 28."
+ },
+ {
+  "question": "In how many ways can 4 books be selected from 9?",
+  "old": "Order does not matter, so it is C(9, 4) = 126.",
+  "new": "Order does not matter, so this is a combination: C(9, 4) = 9 × 8 × 7 × 6 ÷ 4! = 126 ways."
+ },
+ {
+  "question": "In how many ways can 4 questions be selected from 9?",
+  "old": "Order does not matter, so it is C(9, 4) = 126.",
+  "new": "Order does not matter, so this is a combination: C(9, 4) = 9 × 8 × 7 × 6 ÷ 4! = 126 ways."
+ },
+ {
+  "question": "Find the value of C(7, 3), the number of combinations of 7 things taken 3 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 7!/(3! × 4!) = 35.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(7, 3) = C(7, 3), compute 7 × 6 × 5 ÷ 3! = 210 ÷ 6 = 35."
+ },
+ {
+  "question": "In how many ways can 5 students be selected from 9?",
+  "old": "Order does not matter, so it is C(9, 5) = 126.",
+  "new": "Order does not matter, so this is a combination: C(9, 5) = C(9, 4) = 9 × 8 × 7 × 6 ÷ 4! = 126 ways. Choosing 5 to take is the same as choosing the 4 to leave out."
+ },
+ {
+  "question": "Find the value of C(7, 2), the number of combinations of 7 things taken 2 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 7!/(2! × 5!) = 21.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(7, 2) = C(7, 2), compute 7 × 6 ÷ 2! = 42 ÷ 2 = 21."
+ },
+ {
+  "question": "The sum of two numbers is 20 and their product is 99. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 20² − 2 × 99 = 202.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 20² − 2 × 99 = 400 − 198 = 202. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 13 and their product is 30. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 13² − 2 × 30 = 109.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 13² − 2 × 30 = 169 − 60 = 109. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 17 and their product is 70. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 17² − 2 × 70 = 149.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 17² − 2 × 70 = 289 − 140 = 149. No need to find the numbers themselves."
+ },
+ {
+  "question": "What is the remainder when 3,453 is divided by 20?",
+  "old": "3,453 = 20 × 172 + 13, so the remainder is 13.",
+  "new": "20 × 172 = 3,440, and 3,453 − 3,440 = 13, so the remainder is 13. The remainder is always less than the divisor, 20."
+ },
+ {
+  "question": "What is the remainder when 5,159 is divided by 19?",
+  "old": "5,159 = 19 × 271 + 10, so the remainder is 10.",
+  "new": "19 × 271 = 5,149, and 5,159 − 5,149 = 10, so the remainder is 10. The remainder is always less than the divisor, 19."
+ },
+ {
+  "question": "What is the remainder when 8,268 is divided by 21?",
+  "old": "8,268 = 21 × 393 + 15, so the remainder is 15.",
+  "new": "21 × 393 = 8,253, and 8,268 − 8,253 = 15, so the remainder is 15. The remainder is always less than the divisor, 21."
+ },
+ {
+  "question": "Find the odd one out: 729, 16, 26, 49",
+  "old": "All the others are perfect squares. 26 is not.",
+  "new": "729 = 27², 16 = 4², 49 = 7², but 26 is not a perfect square: it lies between 5² = 25 and 6² = 36."
+ },
+ {
+  "question": "Find the odd one out: 75, 144, 84, 132",
+  "old": "All the others are multiples of 12. 75 is not.",
+  "new": "144 = 12 × 12, 84 = 12 × 7, 132 = 12 × 11 are all multiples of 12, but 75 ÷ 12 leaves a remainder of 3, so 75 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 27, 1000, 729, 1001",
+  "old": "All the others are perfect cubes. 1001 is not.",
+  "new": "27 = 3³, 1000 = 10³, 729 = 9³, but 1001 is not a perfect cube: it lies between 10³ = 1000 and 11³ = 1331."
+ },
+ {
+  "question": "Find the odd one out: 104, 65, 156, 51",
+  "old": "All the others are multiples of 13. 51 is not.",
+  "new": "104 = 13 × 8, 65 = 13 × 5, 156 = 13 × 12 are all multiples of 13, but 51 ÷ 13 leaves a remainder of 12, so 51 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 8, 512, 729, 1332",
+  "old": "All the others are perfect cubes. 1332 is not.",
+  "new": "8 = 2³, 512 = 8³, 729 = 9³, but 1332 is not a perfect cube: it lies between 11³ = 1331 and 12³ = 1728."
+ },
+ {
+  "question": "Find the odd one out: 56, 60, 90, 110",
+  "old": "All the others are multiples of 10. 56 is not.",
+  "new": "60 = 10 × 6, 90 = 10 × 9, 110 = 10 × 11 are all multiples of 10, but 56 ÷ 10 leaves a remainder of 6, so 56 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 729, 84, 784, 361",
+  "old": "All the others are perfect squares. 84 is not.",
+  "new": "729 = 27², 784 = 28², 361 = 19², but 84 is not a perfect square: it lies between 9² = 81 and 10² = 100."
+ },
+ {
+  "question": "Find the odd one out: 82, 289, 625, 100",
+  "old": "All the others are perfect squares. 82 is not.",
+  "new": "289 = 17², 625 = 25², 100 = 10², but 82 is not a perfect square: it lies between 9² = 81 and 10² = 100."
+ },
+ {
+  "question": "Find the odd one out: 72, 121, 45, 135",
+  "old": "All the others are multiples of 9. 121 is not.",
+  "new": "72 = 9 × 8, 45 = 9 × 5, 135 = 9 × 15 are all multiples of 9, but 121 ÷ 9 leaves a remainder of 4, so 121 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 210, 195, 75, 74",
+  "old": "All the others are multiples of 15. 74 is not.",
+  "new": "210 = 15 × 14, 195 = 15 × 13, 75 = 15 × 5 are all multiples of 15, but 74 ÷ 15 leaves a remainder of 14, so 74 is the odd one out."
+ },
+ {
+  "question": "The study of designing computers and workspaces for comfort and health is called:",
+  "old": "Correct chair and screen height reduce strain.",
+  "new": "Ergonomics is designing computers and workspaces for comfort and health: correct chair and screen height, good posture and regular breaks reduce strain."
+ },
+ {
+  "question": "A computer that is portable, battery-powered and has a built-in screen and keyboard is a:",
+  "old": "Notebooks and ultrabooks are types of laptops.",
+  "new": "A laptop is a portable, battery-powered computer with a built-in screen, keyboard and touchpad. Notebooks and ultrabooks are types of laptops."
+ },
+ {
+  "question": "The main job of an operating system is to:",
+  "old": "It acts as a bridge between user and hardware.",
+  "new": "The operating system manages the computer's hardware and software resources: CPU time, memory, files and devices. It is the bridge between the user and the hardware."
+ },
+ {
+  "question": "In \"round robin\" CPU scheduling, each process gets:",
+  "old": "It is fair and common in time-sharing systems.",
+  "new": "In round robin scheduling each process gets a fixed time slice in turn; when its slice ends it goes to the back of the queue. It is fair and common in time-sharing systems."
+ },
+ {
+  "question": "Which protocol guarantees reliable, ordered delivery of data?",
+  "old": "UDP is faster but does not guarantee delivery.",
+  "new": "TCP guarantees reliable, ordered delivery: it numbers packets, waits for acknowledgements and resends lost ones. UDP is faster but does not guarantee delivery."
+ },
+ {
+  "question": "What does the SQL command ROLLBACK do?",
+  "old": "ROLLBACK: Undoes the changes of a transaction.",
+  "new": "ROLLBACK undoes all changes made in the current transaction since the last COMMIT, returning the data to its earlier state."
+ },
+ {
+  "question": "Which SQL command is described as: Undoes the changes of a transaction?",
+  "old": "ROLLBACK: Undoes the changes of a transaction.",
+  "new": "ROLLBACK is the SQL command that undoes a transaction's changes. COMMIT makes them permanent."
+ },
+ {
+  "question": "Which commands belong to DCL (Data Control Language)?",
+  "old": "DCL (Data Control Language): GRANT and REVOKE.",
+  "new": "DCL (Data Control Language) has GRANT and REVOKE, which control users' permissions. DDL defines structures and DML changes data."
+ },
+ {
+  "question": "The commands GRANT and REVOKE belong to which SQL category?",
+  "old": "DCL (Data Control Language): GRANT and REVOKE.",
+  "new": "GRANT and REVOKE belong to DCL (Data Control Language), the part of SQL that controls access rights."
+ },
+ {
+  "question": "Organising tables to reduce redundancy and improve integrity is called:",
+  "old": "It uses normal forms such as 1NF, 2NF and 3NF.",
+  "new": "Normalisation organises tables to reduce repeated data and improve integrity, using normal forms such as 1NF, 2NF and 3NF."
+ },
+ {
+  "question": "In MS Word, what does Ctrl + E do?",
+  "old": "In Word, Ctrl + E: Centre-align the paragraph.",
+  "new": "Ctrl + E centres the paragraph in Word, which is often used for titles."
+ },
+ {
+  "question": "In MS Word, which shortcut is used to: Centre-align the paragraph?",
+  "old": "In Word, Ctrl + E: Centre-align the paragraph.",
+  "new": "Ctrl + E is Word's shortcut to centre-align a paragraph, often used for titles and headings. Ctrl + L returns it to left alignment."
+ },
+ {
+  "question": "What does the Excel function COUNTIF do?",
+  "old": "COUNTIF: Counts cells that meet one condition.",
+  "new": "COUNTIF counts cells that meet one condition: =COUNTIF(B2:B50, \">=33\") counts the marks of 33 or more. COUNTIFS handles several conditions."
+ },
+ {
+  "question": "Which Excel function is described as: Counts cells that meet one condition?",
+  "old": "COUNTIF: Counts cells that meet one condition.",
+  "new": "COUNTIF is the Excel function that counts cells meeting one condition."
+ },
+ {
+  "question": "What does the Excel function LEN do?",
+  "old": "LEN: Returns the number of characters in text.",
+  "new": "LEN returns the number of characters in text, including spaces: =LEN(\"Lahore\") gives 6."
+ },
+ {
+  "question": "Which Excel function is described as: Returns the number of characters in text?",
+  "old": "LEN: Returns the number of characters in text.",
+  "new": "LEN is the Excel function that returns the length of a text string."
+ },
+ {
+  "question": "A program that processes inputs as they arrive and responds immediately, such as a ticket booking system, is called:",
+  "old": "Batch processing handles data in groups later.",
+  "new": "Online (real-time) processing handles each input as it arrives and responds immediately, as in ticket booking and ATMs. Batch processing collects data and processes it later in groups, as with payroll."
+ },
+ {
+  "question": "What is the decimal value of the octal number 25?",
+  "old": "Octal 25 = 2 × 8 + 5 = 16 + 5 = 21 in decimal.",
+  "new": "Octal is base 8, with place values 1, 8, 64 and so on. Octal 25 = 2 × 8 + 5 = 16 + 5 = 21 in decimal."
+ },
+ {
+  "question": "Rs. 4,000 amounts to Rs. 4,800 in 2 years at simple interest. What is the rate?",
+  "old": "Interest 800 = 4,000 × r × 2 / 100, so r = 10.",
+  "new": "Interest = 4,800 − 4,000 = Rs. 800. SI = P × R × T ÷ 100, so 800 = 4,000 × R × 2 ÷ 100 = 80R, giving R = 10%."
+ },
+ {
+  "question": "If 3x − 7 = 2x + 5, what is x?",
+  "old": "Subtract 2x from both sides and add 7: x = 12.",
+  "new": "Move the x terms to one side and the numbers to the other: 3x − 2x = 5 + 7, so x = 12. Check: 36 − 7 = 29 and 24 + 5 = 29."
+ },
+ {
+  "question": "Compare Quantity A and Quantity B.\nQuantity A: 3⁴\nQuantity B: 4³",
+  "old": "3⁴ = 81 and 4³ = 64, so Quantity A is greater.",
+  "new": "3⁴ = 3 × 3 × 3 × 3 = 81 and 4³ = 4 × 4 × 4 = 64. Since 81 > 64, Quantity A is greater."
+ },
+ {
+  "question": "What is 25% of 80?",
+  "old": "25% is one quarter, so 25% of 80 = 80 ÷ 4 = 20.",
+  "new": "25% means 25 out of every 100, so 25/100 × 80 = 20. Quick method: 10% is 8 and 5% is 4, so 25% = 2 × 8 + 4 = 20."
+ },
+ {
+  "question": "What will Rs. 15,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 15,000 × 1.33 = Rs. 19,965.",
+  "new": "A = P(1 + R/100)ⁿ = 15,000 × 1.1^3. Since 1.1^3 = 1.331, A = 15,000 × 1.331 = Rs. 19,965. The interest earned is Rs. 4,965."
+ },
+ {
+  "question": "What will Rs. 35,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 35,000 × 1.73 = Rs. 60,480.",
+  "new": "A = P(1 + R/100)ⁿ = 35,000 × 1.2^3. Since 1.2^3 = 1.728, A = 35,000 × 1.728 = Rs. 60,480. The interest earned is Rs. 25,480."
+ },
+ {
+  "question": "What will Rs. 18,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 18,000 × 1.33 = Rs. 23,958.",
+  "new": "A = P(1 + R/100)ⁿ = 18,000 × 1.1^3. Since 1.1^3 = 1.331, A = 18,000 × 1.331 = Rs. 23,958. The interest earned is Rs. 5,958."
+ },
+ {
+  "question": "What will Rs. 57,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 57,000 × 1.33 = Rs. 75,867.",
+  "new": "A = P(1 + R/100)ⁿ = 57,000 × 1.1^3. Since 1.1^3 = 1.331, A = 57,000 × 1.331 = Rs. 75,867. The interest earned is Rs. 18,867."
+ },
+ {
+  "question": "What will Rs. 17,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 17,000 × 1.33 = Rs. 22,627.",
+  "new": "A = P(1 + R/100)ⁿ = 17,000 × 1.1^3. Since 1.1^3 = 1.331, A = 17,000 × 1.331 = Rs. 22,627. The interest earned is Rs. 5,627."
+ },
+ {
+  "question": "What will Rs. 21,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 21,000 × 1.73 = Rs. 36,288.",
+  "new": "A = P(1 + R/100)ⁿ = 21,000 × 1.2^3. Since 1.2^3 = 1.728, A = 21,000 × 1.728 = Rs. 36,288. The interest earned is Rs. 15,288."
+ },
+ {
+  "question": "What will Rs. 29,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 29,000 × 1.73 = Rs. 50,112.",
+  "new": "A = P(1 + R/100)ⁿ = 29,000 × 1.2^3. Since 1.2^3 = 1.728, A = 29,000 × 1.728 = Rs. 50,112. The interest earned is Rs. 21,112."
+ },
+ {
+  "question": "What will Rs. 41,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 41,000 × 1.73 = Rs. 70,848.",
+  "new": "A = P(1 + R/100)ⁿ = 41,000 × 1.2^3. Since 1.2^3 = 1.728, A = 41,000 × 1.728 = Rs. 70,848. The interest earned is Rs. 29,848."
+ },
+ {
+  "question": "What will Rs. 25,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 25,000 × 1.73 = Rs. 43,200.",
+  "new": "A = P(1 + R/100)ⁿ = 25,000 × 1.2^3. Since 1.2^3 = 1.728, A = 25,000 × 1.728 = Rs. 43,200. The interest earned is Rs. 18,200."
+ },
+ {
+  "question": "What will Rs. 12,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 12,000 × 1.73 = Rs. 20,736.",
+  "new": "A = P(1 + R/100)ⁿ = 12,000 × 1.2^3. Since 1.2^3 = 1.728, A = 12,000 × 1.728 = Rs. 20,736. The interest earned is Rs. 8,736."
+ },
+ {
+  "question": "What will Rs. 46,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 46,000 × 1.73 = Rs. 79,488.",
+  "new": "A = P(1 + R/100)ⁿ = 46,000 × 1.2^3. Since 1.2^3 = 1.728, A = 46,000 × 1.728 = Rs. 79,488. The interest earned is Rs. 33,488."
+ },
+ {
+  "question": "What will Rs. 43,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 43,000 × 1.73 = Rs. 74,304.",
+  "new": "A = P(1 + R/100)ⁿ = 43,000 × 1.2^3. Since 1.2^3 = 1.728, A = 43,000 × 1.728 = Rs. 74,304. The interest earned is Rs. 31,304."
+ },
+ {
+  "question": "What will Rs. 26,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 26,000 × 1.33 = Rs. 34,606.",
+  "new": "A = P(1 + R/100)ⁿ = 26,000 × 1.1^3. Since 1.1^3 = 1.331, A = 26,000 × 1.331 = Rs. 34,606. The interest earned is Rs. 8,606."
+ },
+ {
+  "question": "What will Rs. 54,000 amount to in 3 years at 10% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 54,000 × 1.33 = Rs. 71,874.",
+  "new": "A = P(1 + R/100)ⁿ = 54,000 × 1.1^3. Since 1.1^3 = 1.331, A = 54,000 × 1.331 = Rs. 71,874. The interest earned is Rs. 17,874."
+ },
+ {
+  "question": "What will Rs. 54,000 amount to in 3 years at 20% per annum compound interest?",
+  "old": "A = P(1 + R/100)³ = 54,000 × 1.73 = Rs. 93,312.",
+  "new": "A = P(1 + R/100)ⁿ = 54,000 × 1.2^3. Since 1.2^3 = 1.728, A = 54,000 × 1.728 = Rs. 93,312. The interest earned is Rs. 39,312."
+ },
+ {
+  "question": "Find the mean proportional between 98 and 200.",
+  "old": "Mean proportional = √(98 × 200) = √19600 = 140.",
+  "new": "The mean proportional x satisfies 98 : x = x : 200, so x² = 98 × 200 = 19,600 and x = √19,600 = 140."
+ },
+ {
+  "question": "Two numbers are in the ratio 3 : 4 and their sum is 273. What is the larger number?",
+  "old": "One part = 273 ÷ 7 = 39. Larger = 4 × 39 = 156.",
+  "new": "The ratio 3 : 4 has 7 parts, so one part is 273 ÷ 7 = 39. The larger number has 4 parts: 4 × 39 = 156, and the smaller is 117."
+ },
+ {
+  "question": "Two numbers are in the ratio 2 : 5 and their sum is 189. What is the larger number?",
+  "old": "One part = 189 ÷ 7 = 27. Larger = 5 × 27 = 135.",
+  "new": "The ratio 2 : 5 has 7 parts, so one part is 189 ÷ 7 = 27. The larger number has 5 parts: 5 × 27 = 135, and the smaller is 54."
+ },
+ {
+  "question": "Two numbers are in the ratio 4 : 7 and their sum is 132. What is the larger number?",
+  "old": "One part = 132 ÷ 11 = 12. Larger = 7 × 12 = 84.",
+  "new": "The ratio 4 : 7 has 11 parts, so one part is 132 ÷ 11 = 12. The larger number has 7 parts: 7 × 12 = 84, and the smaller is 48."
+ },
+ {
+  "question": "Find the mean proportional between 405 and 45.",
+  "old": "Mean proportional = √(405 × 45) = √18225 = 135.",
+  "new": "The mean proportional x satisfies 405 : x = x : 45, so x² = 405 × 45 = 18,225 and x = √18,225 = 135."
+ },
+ {
+  "question": "Two numbers are in the ratio 2 : 5 and their sum is 161. What is the larger number?",
+  "old": "One part = 161 ÷ 7 = 23. Larger = 5 × 23 = 115.",
+  "new": "The ratio 2 : 5 has 7 parts, so one part is 161 ÷ 7 = 23. The larger number has 5 parts: 5 × 23 = 115, and the smaller is 46."
+ },
+ {
+  "question": "Find the mean proportional between 45 and 605.",
+  "old": "Mean proportional = √(45 × 605) = √27225 = 165.",
+  "new": "The mean proportional x satisfies 45 : x = x : 605, so x² = 45 × 605 = 27,225 and x = √27,225 = 165."
+ },
+ {
+  "question": "Two numbers are in the ratio 4 : 5 and their sum is 225. What is the larger number?",
+  "old": "One part = 225 ÷ 9 = 25. Larger = 5 × 25 = 125.",
+  "new": "The ratio 4 : 5 has 9 parts, so one part is 225 ÷ 9 = 25. The larger number has 5 parts: 5 × 25 = 125, and the smaller is 100."
+ },
+ {
+  "question": "What is the average of the first 15 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (15 + 1)/2 = 8.",
+  "new": "The sum of 1 to 15 is 15 × 16 ÷ 2 = 120, so the average is 120 ÷ 15 = 8. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "A tank holds 960 litres. A pipe fills it at 30 litres per minute. How long will it take to fill the empty tank?",
+  "old": "Time = capacity ÷ rate = 960 ÷ 30 = 32 minutes.",
+  "new": "Time = capacity ÷ rate = 960 litres ÷ 30 litres per minute = 32 minutes. Check: 32 × 30 = 960 litres."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 22 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 22, so height = 22√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 22 × √3 = 22√3 m, about 38.1 m."
+ },
+ {
+  "question": "A kite is flying on a string 140 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 140, so height = 70 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 140 × sin 30° = 140 × ½ = 70 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 62 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 62, so height = 62√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 62 × √3 = 62√3 m, about 107.4 m."
+ },
+ {
+  "question": "A kite is flying on a string 112 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 112, so height = 56 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 112 × sin 30° = 112 × ½ = 56 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 68 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 68, so height = 68√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 68 × √3 = 68√3 m, about 117.8 m."
+ },
+ {
+  "question": "A kite is flying on a string 134 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 134, so height = 67 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 134 × sin 30° = 134 × ½ = 67 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 36 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 36, so height = 36√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 36 × √3 = 36√3 m, about 62.4 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 12 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 12, so height = 12√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 12 × √3 = 12√3 m, about 20.8 m."
+ },
+ {
+  "question": "A kite is flying on a string 104 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 104, so height = 52 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 104 × sin 30° = 104 × ½ = 52 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 44 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 44, so height = 44√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 44 × √3 = 44√3 m, about 76.2 m."
+ },
+ {
+  "question": "A ladder 8 m long rests against a wall at an angle of 60° with the ground. How high up the wall does it reach?",
+  "old": "sin 60° = √3/2 = height ÷ 8, so height = 4√3 m.",
+  "new": "The ladder is the hypotenuse and the height is opposite the 60° angle: height = 8 × sin 60° = 8 × √3/2 = 4√3 m, about 6.93 m."
+ },
+ {
+  "question": "A kite is flying on a string 132 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 132, so height = 66 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 132 × sin 30° = 132 × ½ = 66 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 26 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 26, so height = 26√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 26 × √3 = 26√3 m, about 45.0 m."
+ },
+ {
+  "question": "The angle of elevation of the top of a tower from a point 54 m from its foot is 60°. What is the height of the tower?",
+  "old": "tan 60° = √3 = height ÷ 54, so height = 54√3 m.",
+  "new": "tan θ = height ÷ distance. tan 60° = √3, so height = 54 × √3 = 54√3 m, about 93.5 m."
+ },
+ {
+  "question": "A kite is flying on a string 102 m long. The string makes an angle of 30° with the ground. How high is the kite (assume the string is straight)?",
+  "old": "sin 30° = 1/2 = height ÷ 102, so height = 51 m.",
+  "new": "The string is the hypotenuse and the height is the side opposite the 30° angle, so height = 102 × sin 30° = 102 × ½ = 51 m."
+ },
+ {
+  "question": "What is the area of an equilateral triangle with side 8 cm?",
+  "old": "Area = (√3/4) × side² = (√3/4) × 8² = 16√3 cm².",
+  "new": "Area of an equilateral triangle = (√3/4) × side² = (√3/4) × 64 = 16√3 cm², about 27.71 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 200 cm. What is its area?",
+  "old": "Side = 200 ÷ 4 = 50 cm. Area = 50² = 2,500 cm².",
+  "new": "A square has 4 equal sides, so each side is 200 ÷ 4 = 50 cm. Area = side² = 50 × 50 = 2500 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 184 cm. What is its area?",
+  "old": "Side = 184 ÷ 4 = 46 cm. Area = 46² = 2,116 cm².",
+  "new": "A square has 4 equal sides, so each side is 184 ÷ 4 = 46 cm. Area = side² = 46 × 46 = 2116 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 152 cm. What is its area?",
+  "old": "Side = 152 ÷ 4 = 38 cm. Area = 38² = 1,444 cm².",
+  "new": "A square has 4 equal sides, so each side is 152 ÷ 4 = 38 cm. Area = side² = 38 × 38 = 1444 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 240 cm. What is its area?",
+  "old": "Side = 240 ÷ 4 = 60 cm. Area = 60² = 3,600 cm².",
+  "new": "A square has 4 equal sides, so each side is 240 ÷ 4 = 60 cm. Area = side² = 60 × 60 = 3600 cm²."
+ },
+ {
+  "question": "The perimeter of a square is 176 cm. What is its area?",
+  "old": "Side = 176 ÷ 4 = 44 cm. Area = 44² = 1,936 cm².",
+  "new": "A square has 4 equal sides, so each side is 176 ÷ 4 = 44 cm. Area = side² = 44 × 44 = 1936 cm²."
+ },
+ {
+  "question": "Find the volume of a cuboid 25 cm long, 23 cm wide and 20 cm high.",
+  "old": "Volume = l × b × h = 25 × 23 × 20 = 11,500 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 25 × 23 × 20 = 575 × 20 = 11,500 cm³."
+ },
+ {
+  "question": "If the side of a cube is doubled, how many times does its volume become?",
+  "old": "Volume depends on the cube of the side: 2³ = 8.",
+  "new": "Volume of a cube = side³. Doubling the side gives (2s)³ = 8s³, so the volume becomes 8 times as much. The surface area becomes 4 times."
+ },
+ {
+  "question": "What is the volume of a cube with side 7 cm?",
+  "old": "Volume of a cube = side³ = 7 × 7 × 7 = 343 cm³.",
+  "new": "Volume of a cube = side³ = 7 × 7 × 7 = 49 × 7 = 343 cm³. So 343 is the cube of 7."
+ },
+ {
+  "question": "Find the volume of a cuboid 35 cm long, 21 cm wide and 21 cm high.",
+  "old": "Volume = l × b × h = 35 × 21 × 21 = 15,435 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 35 × 21 × 21 = 735 × 21 = 15,435 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 21 cm long, 21 cm wide and 24 cm high.",
+  "old": "Volume = l × b × h = 21 × 21 × 24 = 10,584 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 21 × 21 × 24 = 441 × 24 = 10,584 cm³."
+ },
+ {
+  "question": "Find the volume of a cuboid 39 cm long, 26 cm wide and 19 cm high.",
+  "old": "Volume = l × b × h = 39 × 26 × 19 = 19,266 cm³.",
+  "new": "Volume of a cuboid = length × breadth × height = 39 × 26 × 19 = 1,014 × 19 = 19,266 cm³."
+ },
+ {
+  "question": "Find the length of the longest rod that can fit in a room 2 m × 3 m × 6 m.",
+  "old": "Longest rod = diagonal = √(2² + 3² + 6²) = 7 m.",
+  "new": "The longest rod runs along the room's space diagonal: √(l² + b² + h²) = √(2² + 3² + 6²) = √(4 + 9 + 36) = √49 = 7 m."
+ },
+ {
+  "question": "Find the total surface area of a closed cylinder of radius 7 cm and height 11 cm. (Take π = 22/7)",
+  "old": "TSA = 2πr(r + h) = 2 × 22/7 × 7 × 18 = 792 cm².",
+  "new": "Total surface area of a closed cylinder = 2πr(r + h) = 2 × 22/7 × 7 × (7 + 11) = 44 × 18 = 792 cm². It is the curved surface plus the two circular ends."
+ },
+ {
+  "question": "Find the value of C(9, 5), the number of combinations of 9 things taken 5 at a time.",
+  "old": "C(n, r) = n!/(r!(n − r)!) = 9!/(5! × 4!) = 126.",
+  "new": "C(n, r) = n! ÷ (r!(n − r)!). Since C(9, 5) = C(9, 4), compute 9 × 8 × 7 × 6 ÷ 4! = 3,024 ÷ 24 = 126."
+ },
+ {
+  "question": "In how many ways can 4 players be selected from 10?",
+  "old": "Order does not matter, so it is C(10, 4) = 210.",
+  "new": "Order does not matter, so this is a combination: C(10, 4) = 10 × 9 × 8 × 7 ÷ 4! = 210 ways."
+ },
+ {
+  "question": "In how many ways can 3 fruits be selected from 11?",
+  "old": "Order does not matter, so it is C(11, 3) = 165.",
+  "new": "Order does not matter, so this is a combination: C(11, 3) = 11 × 10 × 9 ÷ 3! = 165 ways."
+ },
+ {
+  "question": "A bag contains 4 red, 3 blue and 2 green balls. One ball is drawn at random. What is the probability that it is not blue?",
+  "old": "Total balls = 9. Favourable = 6. P = 6/9 = 2/3.",
+  "new": "Total balls = 4 + 3 + 2 = 9. Not blue means the other 6 balls (9 − 3). P = 6/9 = 2/3."
+ },
+ {
+  "question": "A bag contains 3 red, 4 blue and 2 green balls. One ball is drawn at random. What is the probability that it is not red?",
+  "old": "Total balls = 9. Favourable = 6. P = 6/9 = 2/3.",
+  "new": "Total balls = 3 + 4 + 2 = 9. Not red means the other 6 balls (9 − 3). P = 6/9 = 2/3."
+ },
+ {
+  "question": "The sum of two numbers is 35 and their product is 306. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 35² − 2 × 306 = 613.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 35² − 2 × 306 = 1225 − 612 = 613. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 26 and their product is 120. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 26² − 2 × 120 = 436.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 26² − 2 × 120 = 676 − 240 = 436. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 28 and their product is 160. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 28² − 2 × 160 = 464.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 28² − 2 × 160 = 784 − 320 = 464. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 34 and their product is 253. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 34² − 2 × 253 = 650.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 34² − 2 × 253 = 1156 − 506 = 650. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 38 and their product is 261. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 38² − 2 × 261 = 922.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 38² − 2 × 261 = 1444 − 522 = 922. No need to find the numbers themselves."
+ },
+ {
+  "question": "The sum of two numbers is 22 and their product is 112. What is the sum of their squares?",
+  "old": "x² + y² = (x + y)² − 2xy = 22² − 2 × 112 = 260.",
+  "new": "Use x² + y² = (x + y)² − 2xy = 22² − 2 × 112 = 484 − 224 = 260. No need to find the numbers themselves."
+ },
+ {
+  "question": "Simplify: (56 + 40)² − (56 − 40)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 56 × 40 = 8960.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 56 and b = 40: 4 × 56 × 40 = 8,960. Check: 96² − 16² = 9,216 − 256 = 8,960."
+ },
+ {
+  "question": "Simplify: (54 + 18)² − (54 − 18)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 54 × 18 = 3888.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 54 and b = 18: 4 × 54 × 18 = 3,888. Check: 72² − 36² = 5,184 − 1,296 = 3,888."
+ },
+ {
+  "question": "Simplify: 216 × 13 ÷ 8",
+  "old": "Divide first: 216 ÷ 8 = 27, then 27 × 13 = 351.",
+  "new": "Divide first to keep the numbers small: 216 ÷ 8 = 27, then 27 × 13 = 351. Multiplying first (2,808 ÷ 8) gives the same answer."
+ },
+ {
+  "question": "Simplify: (25 + 31)² − (25 − 31)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 25 × 31 = 3100.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 25 and b = 31: 4 × 25 × 31 = 3,100. Check: 56² − -6² = 3,136 − 36 = 3,100."
+ },
+ {
+  "question": "Simplify: (39 + 32)² − (39 − 32)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 39 × 32 = 4992.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 39 and b = 32: 4 × 39 × 32 = 4,992. Check: 71² − 7² = 5,041 − 49 = 4,992."
+ },
+ {
+  "question": "Simplify: (47 + 14)² − (47 − 14)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 47 × 14 = 2632.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 47 and b = 14: 4 × 47 × 14 = 2,632. Check: 61² − 33² = 3,721 − 1,089 = 2,632."
+ },
+ {
+  "question": "Simplify: (44 + 20)² − (44 − 20)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 44 × 20 = 3520.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 44 and b = 20: 4 × 44 × 20 = 3,520. Check: 64² − 24² = 4,096 − 576 = 3,520."
+ },
+ {
+  "question": "Simplify: (46 + 23)² − (46 − 23)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 46 × 23 = 4232.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 46 and b = 23: 4 × 46 × 23 = 4,232. Check: 69² − 23² = 4,761 − 529 = 4,232."
+ },
+ {
+  "question": "Simplify: (21 + 32)² − (21 − 32)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 21 × 32 = 2688.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 21 and b = 32: 4 × 21 × 32 = 2,688. Check: 53² − -11² = 2,809 − 121 = 2,688."
+ },
+ {
+  "question": "Simplify: (14 + 18)² − (14 − 18)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 14 × 18 = 1008.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 14 and b = 18: 4 × 14 × 18 = 1,008. Check: 32² − -4² = 1,024 − 16 = 1,008."
+ },
+ {
+  "question": "Simplify: (28 + 15)² − (28 − 15)²",
+  "old": "(a + b)² − (a − b)² = 4ab = 4 × 28 × 15 = 1680.",
+  "new": "Use (a + b)² − (a − b)² = 4ab. With a = 28 and b = 15: 4 × 28 × 15 = 1,680. Check: 43² − 13² = 1,849 − 169 = 1,680."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 5,699 to make it exactly divisible by 44?",
+  "old": "5,699 ÷ 44 leaves remainder 23, so subtract 23.",
+  "new": "5,699 ÷ 44 = 129 remainder 23. Taking away the remainder leaves 5,676 = 44 × 129, which divides exactly. So subtract 23."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 8,295 to make it exactly divisible by 49?",
+  "old": "8,295 ÷ 49 leaves remainder 14, so subtract 14.",
+  "new": "8,295 ÷ 49 = 169 remainder 14. Taking away the remainder leaves 8,281 = 49 × 169, which divides exactly. So subtract 14."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 4,105 to make it exactly divisible by 45?",
+  "old": "4,105 ÷ 45 leaves remainder 10, so subtract 10.",
+  "new": "4,105 ÷ 45 = 91 remainder 10. Taking away the remainder leaves 4,095 = 45 × 91, which divides exactly. So subtract 10."
+ },
+ {
+  "question": "What is the smallest number that must be added to 8,192 to make it exactly divisible by 31?",
+  "old": "8,192 ÷ 31 leaves remainder 8. Add 31 − 8 = 23.",
+  "new": "8,192 ÷ 31 leaves a remainder of 8, so it is 23 short of the next multiple. Adding 23 gives 8,215 = 31 × 265."
+ },
+ {
+  "question": "What is the smallest number that must be subtracted from 6,449 to make it exactly divisible by 33?",
+  "old": "6,449 ÷ 33 leaves remainder 14, so subtract 14.",
+  "new": "6,449 ÷ 33 = 195 remainder 14. Taking away the remainder leaves 6,435 = 33 × 195, which divides exactly. So subtract 14."
+ },
+ {
+  "question": "What is the smallest number that must be added to 4,723 to make it exactly divisible by 39?",
+  "old": "4,723 ÷ 39 leaves remainder 4. Add 39 − 4 = 35.",
+  "new": "4,723 ÷ 39 leaves a remainder of 4, so it is 35 short of the next multiple. Adding 35 gives 4,758 = 39 × 122."
+ },
+ {
+  "question": "Find the odd one out: 900, 576, 143, 324",
+  "old": "All the others are perfect squares. 143 is not.",
+  "new": "900 = 30², 576 = 24², 324 = 18², but 143 is not a perfect square: it lies between 11² = 121 and 12² = 144."
+ },
+ {
+  "question": "Find the next number in the series: 3, 5, 7, 9, 11, ?",
+  "old": "Here add 2 each time, so the next number is 13.",
+  "new": "The numbers go up by 2 each time (odd numbers): 3, 5, 7, 9, 11, so the next is 11 + 2 = 13."
+ },
+ {
+  "question": "Find the odd one out: 675, 729, 625, 676",
+  "old": "All the others are perfect squares. 675 is not.",
+  "new": "729 = 27², 625 = 25², 676 = 26², but 675 is not a perfect square: it lies between 25² = 625 and 26² = 676."
+ },
+ {
+  "question": "Find the odd one out: 112, 240, 100, 160",
+  "old": "All the others are multiples of 16. 100 is not.",
+  "new": "112 = 16 × 7, 240 = 16 × 15, 160 = 16 × 10 are all multiples of 16, but 100 ÷ 16 leaves a remainder of 4, so 100 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 400, 124, 49, 484",
+  "old": "All the others are perfect squares. 124 is not.",
+  "new": "400 = 20², 49 = 7², 484 = 22², but 124 is not a perfect square: it lies between 11² = 121 and 12² = 144."
+ },
+ {
+  "question": "Find the odd one out: 81, 225, 362, 16",
+  "old": "All the others are perfect squares. 362 is not.",
+  "new": "81 = 9², 225 = 15², 16 = 4², but 362 is not a perfect square: it lies between 19² = 361 and 20² = 400."
+ },
+ {
+  "question": "Find the odd one out: 147, 176, 208, 96",
+  "old": "All the others are multiples of 16. 147 is not.",
+  "new": "176 = 16 × 11, 208 = 16 × 13, 96 = 16 × 6 are all multiples of 16, but 147 ÷ 16 leaves a remainder of 3, so 147 is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 196, 841, 731, 324",
+  "old": "All the others are perfect squares. 731 is not.",
+  "new": "196 = 14², 841 = 29², 324 = 18², but 731 is not a perfect square: it lies between 27² = 729 and 28² = 784."
+ },
+ {
+  "question": "Find the next number in the series: 27, 31, 35, 39, 43, ?",
+  "old": "Here add 4 each time, so the next number is 47.",
+  "new": "The numbers go up by 4 each time: 27, 31, 35, 39, 43, so the next is 43 + 4 = 47."
+ },
+ {
+  "question": "Find the odd one out: 900, 577, 484, 729",
+  "old": "All the others are perfect squares. 577 is not.",
+  "new": "900 = 30², 484 = 22², 729 = 27², but 577 is not a perfect square: it lies between 24² = 576 and 25² = 625."
+ },
+ {
+  "question": "Find the odd one out: 442, 900, 81, 289",
+  "old": "All the others are perfect squares. 442 is not.",
+  "new": "900 = 30², 81 = 9², 289 = 17², but 442 is not a perfect square: it lies between 21² = 441 and 22² = 484."
+ },
+ {
+  "question": "Find the odd one out: 783, 529, 64, 729",
+  "old": "All the others are perfect squares. 783 is not.",
+  "new": "529 = 23², 64 = 8², 729 = 27², but 783 is not a perfect square: it lies between 27² = 729 and 28² = 784."
+ },
+ {
+  "question": "Find the odd one out: 195, 210, 142, 105",
+  "old": "All the others are multiples of 15. 142 is not.",
+  "new": "195 = 15 × 13, 210 = 15 × 14, 105 = 15 × 7 are all multiples of 15, but 142 ÷ 15 leaves a remainder of 7, so 142 is the odd one out."
+ },
+ {
+  "question": "Artificial intelligence (AI) is the ability of computers to:",
+  "old": "Examples include recognising speech and images.",
+  "new": "Artificial intelligence is the ability of computers to do tasks that normally need human intelligence, such as recognising speech and images, translating languages and making decisions."
+ },
+ {
+  "question": "The \"Internet of Things\" (IoT) refers to:",
+  "old": "Smart meters and smart watches are IoT devices.",
+  "new": "The Internet of Things (IoT) means everyday devices connected to the internet that share data, such as smart meters, smart watches, security cameras and smart bulbs."
+ },
+ {
+  "question": "A computer that provides data or services to other computers on a network is called a:",
+  "old": "The computers that use the service are clients.",
+  "new": "A server is a computer that provides data or services, such as websites, email or files, to other computers on a network. The computers that use them are clients."
+ },
+ {
+  "question": "Printer speed is commonly measured in:",
+  "old": "Laser printers are usually faster than inkjets.",
+  "new": "Printer speed is measured in pages per minute (PPM). Laser printers are usually faster than inkjets."
+ },
+ {
+  "question": "RAM and cache are examples of:",
+  "old": "Primary memory is directly accessed by the CPU.",
+  "new": "RAM and cache are primary memory, which the CPU accesses directly. Hard disks and SSDs are secondary storage."
+ },
+ {
+  "question": "A network covering a city is called a:",
+  "old": "It is larger than a LAN but smaller than a WAN.",
+  "new": "A MAN (Metropolitan Area Network) covers a city, such as a city-wide cable or Wi-Fi network. It is larger than a LAN but smaller than a WAN."
+ },
+ {
+  "question": "Web pages that link to each other across the internet together form the:",
+  "old": "The web is a service that runs on the internet.",
+  "new": "The World Wide Web is the collection of web pages linked together by hyperlinks. It is a service that runs on the internet, which is the underlying network."
+ },
+ {
+  "question": "In SQL, what does AVG() do?",
+  "old": "AVG(): Returns the average of a numeric column.",
+  "new": "AVG() returns the average of a numeric column: SELECT AVG(marks) FROM results. NULL values are ignored."
+ },
+ {
+  "question": "Which SQL keyword or function is described as: Returns the average of a numeric column?",
+  "old": "AVG(): Returns the average of a numeric column.",
+  "new": "AVG() is the SQL aggregate function that returns the average (mean) of a numeric column."
+ },
+ {
+  "question": "The small square at the bottom-right corner of a selected cell, used to copy or extend data, is the:",
+  "old": "Drag it to fill a series such as Mon, Tue, Wed.",
+  "new": "The fill handle is the small square at the bottom-right of a selected cell. Dragging it copies data or extends a series such as Mon, Tue, Wed or 1, 2, 3."
+ },
+ {
+  "question": "What does the keyboard shortcut Ctrl + Shift + Esc do?",
+  "old": "Ctrl + Shift + Esc: Open Task Manager directly.",
+  "new": "Ctrl + Shift + Esc opens Task Manager directly, without going through the Ctrl + Alt + Delete screen."
+ },
+ {
+  "question": "Which shortcut is used to: Open Task Manager directly?",
+  "old": "Ctrl + Shift + Esc: Open Task Manager directly.",
+  "new": "Ctrl + Shift + Esc is the shortcut to open Task Manager directly in Windows."
+ },
+ {
+  "question": "A new \"1 TB\" hard disk shows less space in Windows mainly because manufacturers count:",
+  "old": "It is a difference in units, not missing space.",
+  "new": "Manufacturers count 1 TB as 1,000,000,000,000 bytes, but Windows counts in powers of 1,024, so it shows about 931 GB. It is a difference in units, not missing space."
+ },
+ {
+  "question": "Java programs can run on many systems because they are compiled to bytecode that runs on the:",
+  "old": "This is the idea of \"write once, run anywhere\".",
+  "new": "Java is compiled to bytecode, which runs on the Java Virtual Machine (JVM). Any system with a JVM can run it: 'write once, run anywhere'."
+ },
+ {
+  "question": "The \"ping\" command uses which protocol to send its messages?",
+  "old": "ICMP is used for error and diagnostic messages.",
+  "new": "ping sends ICMP (Internet Control Message Protocol) echo request messages and waits for echo replies. ICMP is used for errors and diagnostics."
+ },
+ {
+  "question": "What is 0.25 × 0.04?",
+  "old": "25 × 4 = 100, with four decimal places: 0.0100.",
+  "new": "25 × 4 = 100. The question has 2 + 2 = 4 decimal places, so the answer is 0.0100 = 0.01."
+ },
+ {
+  "question": "The product of two numbers is 1,500 and their HCF is 10. What is their LCM?",
+  "old": "HCF × LCM = product, so LCM = 1,500 ÷ 10 = 150.",
+  "new": "For two numbers, HCF × LCM = product. So LCM = 1,500 ÷ 10 = 150."
+ },
+ {
+  "question": "Compare Quantity A and Quantity B.\nQuantity A: The time, in hours, to travel 150 km at 60 km/h\nQuantity B: 2.5",
+  "old": "Time = distance ÷ speed = 150 ÷ 60 = 2.5 hours.",
+  "new": "Time = distance ÷ speed = 150 ÷ 60 = 2.5 hours. Quantity B is also 2.5, so the two quantities are equal."
+ },
+ {
+  "question": "What is the decimal value of the binary number 1011?",
+  "old": "1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 8 + 2 + 1 = 11.",
+  "new": "Place values from the right are 1, 2, 4 and 8. 1011 = 8 + 0 + 2 + 1 = 11."
+ },
+ {
+  "question": "What will Rs. 9,600 amount to in 2 years at 20% per annum compound interest (compounded annually)?",
+  "old": "A = P(1 + R/100)² = 9,600 × (1.2)² = Rs. 13,824.",
+  "new": "A = P(1 + R/100)² = 9,600 × 1.2 × 1.2 = 9,600 × 1.44 = Rs. 13,824. The interest is Rs. 4,224."
+ },
+ {
+  "question": "What will Rs. 9,600 amount to in 2 years at 10% per annum compound interest (compounded annually)?",
+  "old": "A = P(1 + R/100)² = 9,600 × (1.1)² = Rs. 11,616.",
+  "new": "A = P(1 + R/100)² = 9,600 × 1.1 × 1.1 = 9,600 × 1.21 = Rs. 11,616. The interest is Rs. 2,016."
+ },
+ {
+  "question": "What will Rs. 2,000 amount to in 2 years at 5% per annum compound interest (compounded annually)?",
+  "old": "A = P(1 + R/100)² = 2,000 × (1.05)² = Rs. 2,205.",
+  "new": "A = P(1 + R/100)² = 2,000 × 1.05 × 1.05 = 2,000 × 1.1025 = Rs. 2,205. The interest is Rs. 205."
+ },
+ {
+  "question": "Two numbers are in the ratio 5 : 7 and their sum is 300. What is the larger number?",
+  "old": "One part = 300 ÷ 12 = 25. Larger = 7 × 25 = 175.",
+  "new": "The ratio 5 : 7 has 12 parts, so one part is 300 ÷ 12 = 25. The larger number has 7 parts: 7 × 25 = 175, and the smaller is 125."
+ },
+ {
+  "question": "Two numbers are in the ratio 4 : 7 and their sum is 308. What is the larger number?",
+  "old": "One part = 308 ÷ 11 = 28. Larger = 7 × 28 = 196.",
+  "new": "The ratio 4 : 7 has 11 parts, so one part is 308 ÷ 11 = 28. The larger number has 7 parts: 7 × 28 = 196, and the smaller is 112."
+ },
+ {
+  "question": "Two numbers are in the ratio 5 : 7 and their sum is 264. What is the larger number?",
+  "old": "One part = 264 ÷ 12 = 22. Larger = 7 × 22 = 154.",
+  "new": "The ratio 5 : 7 has 12 parts, so one part is 264 ÷ 12 = 22. The larger number has 7 parts: 7 × 22 = 154, and the smaller is 110."
+ },
+ {
+  "question": "Two numbers are in the ratio 5 : 6 and their sum is 363. What is the larger number?",
+  "old": "One part = 363 ÷ 11 = 33. Larger = 6 × 33 = 198.",
+  "new": "The ratio 5 : 6 has 11 parts, so one part is 363 ÷ 11 = 33. The larger number has 6 parts: 6 × 33 = 198, and the smaller is 165."
+ },
+ {
+  "question": "What is the average of the first 85 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (85 + 1)/2 = 43.",
+  "new": "The sum of 1 to 85 is 85 × 86 ÷ 2 = 3655, so the average is 3655 ÷ 85 = 43. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 6 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (6 + 1)/2 = 3.5.",
+  "new": "The sum of 1 to 6 is 6 × 7 ÷ 2 = 21, so the average is 21 ÷ 6 = 7/2. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 43 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (43 + 1)/2 = 22.",
+  "new": "The sum of 1 to 43 is 43 × 44 ÷ 2 = 946, so the average is 946 ÷ 43 = 22. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 27 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (27 + 1)/2 = 14.",
+  "new": "The sum of 1 to 27 is 27 × 28 ÷ 2 = 378, so the average is 378 ÷ 27 = 14. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 37 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (37 + 1)/2 = 19.",
+  "new": "The sum of 1 to 37 is 37 × 38 ÷ 2 = 703, so the average is 703 ÷ 37 = 19. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 81 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (81 + 1)/2 = 41.",
+  "new": "The sum of 1 to 81 is 81 × 82 ÷ 2 = 3321, so the average is 3321 ÷ 81 = 41. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 51 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (51 + 1)/2 = 26.",
+  "new": "The sum of 1 to 51 is 51 × 52 ÷ 2 = 1326, so the average is 1326 ÷ 51 = 26. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "What is the average of the first 63 natural numbers?",
+  "old": "Average of 1 to n = (n + 1)/2 = (63 + 1)/2 = 32.",
+  "new": "The sum of 1 to 63 is 63 × 64 ÷ 2 = 2016, so the average is 2016 ÷ 63 = 32. Shortcut: the average of 1 to n is (n + 1) ÷ 2."
+ },
+ {
+  "question": "A boat's speed in still water is 7 km/h and the speed of the stream is 1 km/h. What is the boat's speed upstream?",
+  "old": "Upstream speed = boat − stream = 7 − 1 = 6 km/h.",
+  "new": "Going upstream the boat works against the stream, so its speed is 7 − 1 = 6 km/h. Downstream it would be 7 + 1 = 8 km/h."
+ },
+ {
+  "question": "A boat's speed in still water is 6 km/h and the speed of the stream is 2 km/h. What is the boat's speed upstream?",
+  "old": "Upstream speed = boat − stream = 6 − 2 = 4 km/h.",
+  "new": "Upstream speed = boat − stream = 6 − 2 = 4 km/h. Downstream it would be 6 + 2 = 8 km/h."
+ },
+ {
+  "question": "10 litres of a solution containing 30% acid is mixed with 40 litres of a solution containing 80% acid. What is the percentage of acid in the mixture?",
+  "old": "Acid = 10×30% + 40×80% = 35 L in 50 L, i.e. 70%.",
+  "new": "Acid in the first = 30% of 10 = 3 L; in the second = 80% of 40 = 32 L. Total acid = 35 L in 50 L, so the mixture is 35 ÷ 50 × 100 = 70% acid."
+ },
+ {
+  "question": "5 litres of a solution containing 70% acid is mixed with 20 litres of a solution containing 15% acid. What is the percentage of acid in the mixture?",
+  "old": "Acid = 5×70% + 20×15% = 6.5 L in 25 L, i.e. 26%.",
+  "new": "Acid in the first = 70% of 5 = 3.5 L; in the second = 15% of 20 = 3 L. Total acid = 6.5 L in 25 L, so the mixture is 6.5 ÷ 25 × 100 = 26% acid."
+ },
+ {
+  "question": "30 litres of a solution containing 60% acid is mixed with 45 litres of a solution containing 20% acid. What is the percentage of acid in the mixture?",
+  "old": "Acid = 30×60% + 45×20% = 27 L in 75 L, i.e. 36%.",
+  "new": "Acid in the first = 60% of 30 = 18 L; in the second = 20% of 45 = 9 L. Total acid = 27 L in 75 L, so the mixture is 27 ÷ 75 × 100 = 36% acid."
+ },
+ {
+  "question": "30 litres of a solution containing 55% acid is mixed with 45 litres of a solution containing 90% acid. What is the percentage of acid in the mixture?",
+  "old": "Acid = 30×55% + 45×90% = 57 L in 75 L, i.e. 76%.",
+  "new": "Acid in the first = 55% of 30 = 16.5 L; in the second = 90% of 45 = 40.5 L. Total acid = 57 L in 75 L, so the mixture is 57 ÷ 75 × 100 = 76% acid."
+ },
+ {
+  "question": "A ladder 18 m long rests against a wall at an angle of 60° with the ground. How high up the wall does it reach?",
+  "old": "sin 60° = √3/2 = height ÷ 18, so height = 9√3 m.",
+  "new": "The ladder is the hypotenuse and the height is opposite the 60° angle: height = 18 × sin 60° = 18 × √3/2 = 9√3 m, about 15.6 m."
+ },
+ {
+  "question": "A ladder 8 m long leans against a wall and makes an angle of 60° with the ground. How far is the foot of the ladder from the wall?",
+  "old": "cos 60° = 1/2 = distance ÷ 8, so distance = 4 m.",
+  "new": "The distance from the wall is next to the 60° angle: distance = 8 × cos 60° = 8 × ½ = 4 m."
+ },
+ {
+  "question": "What is the area of a triangle with base 30 cm and height 8 cm?",
+  "old": "Area = ½ × base × height = ½ × 30 × 8 = 120 cm².",
+  "new": "Area of a triangle = ½ × base × height = ½ × 30 × 8 = 120 cm². A triangle is half of a rectangle with the same base and height."
+ },
+ {
+  "question": "What is the area of an equilateral triangle with side 10 cm?",
+  "old": "Area = (√3/4) × side² = (√3/4) × 10² = 25√3 cm².",
+  "new": "Area of an equilateral triangle = (√3/4) × side² = (√3/4) × 100 = 25√3 cm², about 43.30 cm²."
+ },
+ {
+  "question": "What is the area of an equilateral triangle with side 12 cm?",
+  "old": "Area = (√3/4) × side² = (√3/4) × 12² = 36√3 cm².",
+  "new": "Area of an equilateral triangle = (√3/4) × side² = (√3/4) × 144 = 36√3 cm², about 62.35 cm²."
+ },
+ {
+  "question": "What is the area of a triangle with base 7 cm and height 72 cm?",
+  "old": "Area = ½ × base × height = ½ × 7 × 72 = 252 cm².",
+  "new": "Area of a triangle = ½ × base × height = ½ × 7 × 72 = 7 × 36 = 252 cm²."
+ }
+]
