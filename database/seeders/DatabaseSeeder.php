@@ -239,6 +239,7 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_17_000500_expand_short_explanations_batch_12.php'))->up();
         (require database_path('migrations/2026_12_18_000100_expand_short_explanations_batch_13.php'))->up();
         (require database_path('migrations/2026_12_18_000200_expand_short_explanations_batch_14.php'))->up();
+        (require database_path('migrations/2026_12_18_000300_expand_short_explanations_batch_15.php'))->up();
         // After the explanation batches, which match questions by their original text.
         (require database_path('migrations/2026_12_16_000100_add_islamiat_cave_of_thawr_and_reword_caliphs.php'))->up();
     }
