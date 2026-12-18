@@ -6,6 +6,7 @@ use App\Models\Category;
 use App\Models\Question;
 use App\Support\SocialCard;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
 
 /**
@@ -52,8 +53,21 @@ class SocialPosts extends Command
         $total = (int) (floor(Question::approved()->count() / 1000) * 1000);
         $card = new SocialCard();
         $dayDir = "$base/$date";
+        $want = $this->option('id') ? $questions->count() : max(1, (int) $this->option('count'));
 
-        foreach ($questions->values() as $n => $q) {
+        $n = -1;
+        foreach ($questions->values() as $q) {
+            if ($n + 1 >= $want) {
+                break;
+            }
+            // Local question ids differ from the live site's, so the link is looked up on the live site by its text.
+            $link = $this->liveLink($q, $site);
+            if ($link === null) {
+                $this->warn('  Skipped (not found on the live site): ' . Str::limit($q->text, 70));
+
+                continue;
+            }
+            $n++;
             $category = $q->category;
             $dir = sprintf('%s/%d-%s-q%d', $dayDir, $n + 1, $category->slug, $q->id);
             if (! is_dir($dir)) {
@@ -69,7 +83,6 @@ class SocialPosts extends Command
                     }
                 }
             }
-            $link = $site . route('mcqs.show', [$q->id, $q->slug()], false);
             foreach ($this->captions($q, $category, $link, $site, $total) as $platform => $text) {
                 file_put_contents("$dir/$platform-caption.txt", $text);
             }
@@ -109,12 +122,30 @@ class SocialPosts extends Command
         $core = $candidates->filter(fn ($q) => in_array($q->category->slug, Category::CORE, true));
         $pool = $this->option('category') ? $candidates : ($core->count() >= $count ? $core : $candidates);
 
+        // One per subject first; the rest follow as spares for questions that are not on the live site.
         $picked = $pool->unique('category_id')->take($count);
-        if ($picked->count() < $count) {
-            $picked = $picked->concat($pool->whereNotIn('id', $picked->pluck('id'))->take($count - $picked->count()));
+
+        return $picked->concat($pool->whereNotIn('id', $picked->pluck('id')))->values();
+    }
+
+    /** The question's URL on the live site, found by exact text through its search box; null if it is not there. */
+    private function liveLink(Question $q, string $site): ?string
+    {
+        $text = preg_replace('/\s+/u', ' ', trim((string) $q->text));
+        try {
+            $found = Http::timeout(20)->retry(2, 1000)->get("$site/search/suggest", ['q' => $text])->json('questions') ?? [];
+        } catch (\Throwable $e) {
+            $this->warn('  Live site search failed: ' . $e->getMessage());
+
+            return null;
+        }
+        foreach ($found as $item) {
+            if (preg_replace('/\s+/u', ' ', trim((string) ($item['title'] ?? ''))) === $text && ! empty($item['url'])) {
+                return $item['url'];
+            }
         }
 
-        return $picked;
+        return null;
     }
 
     /** @return array<string,string> platform => caption */
