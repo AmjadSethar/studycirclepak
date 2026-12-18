@@ -13,7 +13,7 @@ class CatalogController extends Controller
 {
     public function categories()
     {
-        return view('public.categories', ['categories' => Category::withStats()]);
+        return view('public.categories', ['categories' => Category::coreFirst(Category::withStats())]);
     }
 
     public function quizzes()

@@ -24,4 +24,11 @@ class HomeCategoriesTest extends TestCase
             ->assertSee('View more categories (' . $hidden->count() . ' more)', false)
             ->assertSee('href="' . route('categories') . '"', false);
     }
+
+    public function test_categories_page_lists_core_subjects_first(): void
+    {
+        $hrefs = collect(Category::coreFirst(Category::withStats()))
+            ->map(fn ($c) => 'href="' . route('mcqs', $c->slug) . '" class="sc-card')->all();
+        $this->get('/categories')->assertOk()->assertSeeInOrder($hrefs, false);
+    }
 }
