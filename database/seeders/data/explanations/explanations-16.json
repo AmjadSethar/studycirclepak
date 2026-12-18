@@ -1,0 +1,2602 @@
+[
+ {
+  "question": "Complete the analogy: Mechanic : Garage :: Farmer : ?",
+  "old": "Place of work.",
+  "new": "A mechanic works in a garage, and a farmer works in a field: the relationship is a worker and their place of work. Similar pairs: teacher : school, doctor : hospital."
+ },
+ {
+  "question": "Complete the analogy: Spoke : Wheel :: Rung : ?",
+  "old": "Part and whole.",
+  "new": "A spoke is one of the bars that make up a wheel, and a rung is one of the steps that make up a ladder: the relationship is part and whole."
+ },
+ {
+  "question": "Complete the analogy: Bark : Tree :: Shell : ?",
+  "old": "Outer covering.",
+  "new": "Bark is the hard outer covering of a tree, and a shell is the hard outer covering of an egg. The relationship is an object and its protective outer layer."
+ },
+ {
+  "question": "Complete the analogy: Bees : Swarm :: Wolves : ?",
+  "old": "Name for a group.",
+  "new": "A group of bees is a swarm, and a group of wolves is a pack: the relationship is an animal and its collective noun. Others: a herd of cattle, a flock of sheep."
+ },
+ {
+  "question": "Complete the analogy: Fish : School :: Lions : ?",
+  "old": "Name for a group.",
+  "new": "A group of fish is a school (or shoal), and a group of lions is a pride: the relationship is an animal and its collective noun."
+ },
+ {
+  "question": "Complete the analogy: Ships : Fleet :: Singers : ?",
+  "old": "Name for a group.",
+  "new": "A group of ships is a fleet, and a group of singers is a choir: the relationship is a collective noun for each."
+ },
+ {
+  "question": "Complete the analogy: Spade : Dig :: Needle : ?",
+  "old": "Tool and its use.",
+  "new": "A spade is used to dig, and a needle is used to sew: the relationship is a tool and the action it performs."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Kite, Balloon, Car, Aeroplane",
+  "old": "A car cannot fly.",
+  "new": "Kite, balloon and aeroplane all fly through the air; a car travels on the road, so it does not belong to the group."
+ },
+ {
+  "question": "Complete the analogy: Stethoscope : Doctor :: Gavel : ?",
+  "old": "Tool and its user.",
+  "new": "A stethoscope is the tool a doctor uses, and a gavel (the small wooden hammer) is the tool a judge uses: the relationship is a tool and its user."
+ },
+ {
+  "question": "Complete the analogy: Pig : Sty :: Rabbit : ?",
+  "old": "Home of the animal.",
+  "new": "A pig lives in a sty, and a rabbit lives in a burrow: the relationship is an animal and its home. Others: a horse in a stable, a bee in a hive."
+ },
+ {
+  "question": "Complete the analogy: Ant : Anthill :: Eagle : ?",
+  "old": "Home of the animal.",
+  "new": "Ants live in an anthill, and an eagle lives in an eyrie, its large nest built high on a cliff or tree: the relationship is an animal and its home."
+ },
+ {
+  "question": "Complete the analogy: Lemon : Sour :: Karela (bitter gourd) : ?",
+  "old": "Food and its taste.",
+  "new": "A lemon tastes sour, and karela (bitter gourd) tastes bitter: the relationship is a food and its typical taste."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Mosquito, Snail, Housefly, Bee",
+  "old": "A snail cannot fly.",
+  "new": "Mosquito, housefly and bee are flying insects; a snail is a mollusc that crawls and cannot fly, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Cease\".",
+  "old": "\"Cease\" means Stop.",
+  "new": "To cease means to stop or come to an end, as in 'The firing ceased at midnight.' A ceasefire is an agreement to stop fighting."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Abhor\".",
+  "old": "\"Abhor\" means Hate.",
+  "new": "To abhor means to hate something strongly, as in 'She abhors cruelty to animals.' It is stronger than 'dislike'."
+ },
+ {
+  "question": "Complete the analogy: Pen : Write :: Knife : ?",
+  "old": "Object and its use.",
+  "new": "A pen is used to write, and a knife is used to cut: the relationship is an object and its use."
+ },
+ {
+  "question": "Complete the analogy: Goat : Kid :: Deer : ?",
+  "old": "Adult and its young.",
+  "new": "A young goat is a kid, and a young deer is a fawn: the relationship is an adult animal and its young."
+ },
+ {
+  "question": "Complete the analogy: Hen : Chick :: Seal : ?",
+  "old": "Adult and its young.",
+  "new": "A young hen is a chick, and a young seal is a pup: the relationship is an adult animal and its young."
+ },
+ {
+  "question": "Complete the analogy: Kangaroo : Joey :: Owl : ?",
+  "old": "Adult and its young.",
+  "new": "A young kangaroo is a joey, and a young owl is an owlet: the relationship is an adult animal and its young."
+ },
+ {
+  "question": "Complete the analogy: Sword : Scabbard :: Pistol : ?",
+  "old": "Weapon and its case.",
+  "new": "A sword is kept in a scabbard, and a pistol is kept in a holster: the relationship is a weapon and its case."
+ },
+ {
+  "question": "Complete the analogy: Sheep : Mutton :: Cow : ?",
+  "old": "Animal and its meat.",
+  "new": "The meat of a sheep is mutton, and the meat of a cow is beef: the relationship is an animal and the name of its meat. Others: pig : pork, deer : venison."
+ },
+ {
+  "question": "Complete the analogy: North : South :: East : ?",
+  "old": "Opposite directions.",
+  "new": "North is opposite to south, and east is opposite to west: the relationship is opposite directions."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Brisk\".",
+  "old": "\"Brisk\" means Quick.",
+  "new": "Brisk means quick and energetic, as in 'a brisk walk'. Business can also be brisk when it is busy and active."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Inane\".",
+  "old": "\"Inane\" means Silly.",
+  "new": "Inane means silly or senseless, as in 'an inane remark'. It suggests something empty of sense or meaning."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Pacify\".",
+  "old": "\"Pacify\" means Calm.",
+  "new": "To pacify means to calm someone who is angry or upset, as in 'The teacher pacified the crying child.' Pacific means peaceful."
+ },
+ {
+  "question": "Complete the analogy: Spider : Arachnid :: Ant : ?",
+  "old": "Animal and its class.",
+  "new": "A spider belongs to the class of arachnids (eight legs), and an ant belongs to the class of insects (six legs): the relationship is an animal and its class."
+ },
+ {
+  "question": "Complete the analogy: Nut : Bolt :: Lock : ?",
+  "old": "Things used together.",
+  "new": "A nut is used with a bolt, and a lock is used with a key: the relationship is two things that work together."
+ },
+ {
+  "question": "Complete the analogy: Shopkeeper : Customer :: Host : ?",
+  "old": "One serves the other.",
+  "new": "A shopkeeper serves a customer, and a host serves a guest: the relationship is the one who serves and the one served."
+ },
+ {
+  "question": "Complete the analogy: Volcano : Lava :: Fountain : ?",
+  "old": "What comes out of it.",
+  "new": "A volcano sends out lava, and a fountain sends out water: the relationship is a source and what flows from it."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Copper, Glass, Iron, Silver",
+  "old": "Glass is not a metal.",
+  "new": "Copper, iron and silver are metals; glass is not a metal (it is made mainly from sand), so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Lament\".",
+  "old": "\"Lament\" means Mourn.",
+  "new": "To lament means to mourn or express deep sorrow, as in 'They lamented the death of their leader.' A lament is also a sad song or poem."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Nimble\".",
+  "old": "\"Nimble\" means Agile.",
+  "new": "Nimble means agile: quick and light in movement, as in 'nimble fingers'. It can also describe a quick mind."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Banish\".",
+  "old": "\"Banish\" means Expel.",
+  "new": "To banish means to expel or send someone away from a place as a punishment, as in 'The king banished the traitor.'"
+ },
+ {
+  "question": "Complete the analogy: Dozen : Twelve :: Score : ?",
+  "old": "A score means twenty.",
+  "new": "A dozen means twelve, and a score means twenty: the relationship is a word and the number it stands for. 'Four score' is eighty."
+ },
+ {
+  "question": "Among four towers, P is taller than Q, R is shorter than Q, and S is taller than P. Which tower is the second tallest?",
+  "old": "Order: S > P > Q > R.",
+  "new": "S is taller than P, P is taller than Q, and R is shorter than Q, so the order from tallest is S > P > Q > R. The second tallest tower is P."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Adept\".",
+  "old": "\"Adept\" means Skilled.",
+  "new": "Adept means skilled or expert at something, as in 'He is adept at solving puzzles.' Do not confuse it with 'adopt' or 'adapt'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Covert\".",
+  "old": "\"Covert\" means Secret.",
+  "new": "Covert means secret or hidden, as in 'a covert operation'. Its opposite is overt, meaning open."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Impede\".",
+  "old": "\"Impede\" means Hinder.",
+  "new": "To impede means to hinder or slow down progress, as in 'Heavy rain impeded the rescue work.' An impediment is an obstacle."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Cobra, Python, Viper, Lizard",
+  "old": "The others are snakes.",
+  "new": "Cobra, python and viper are snakes; a lizard is a reptile with legs, not a snake, so it is the odd one out."
+ },
+ {
+  "question": "Which word is closest in meaning to CONCUR?",
+  "old": "To concur is to agree.",
+  "new": "To concur means to agree, as in 'The judges concurred with the decision.' Concurrence is agreement."
+ },
+ {
+  "question": "Complete the analogy: Crow : Caw :: Pigeon : ?",
+  "old": "Sound made by the bird.",
+  "new": "A crow caws, and a pigeon coos: the relationship is a bird and the sound it makes."
+ },
+ {
+  "question": "Complete the analogy: Lungs : Breathe :: Stomach : ?",
+  "old": "Organ and its function.",
+  "new": "The lungs help us breathe, and the stomach helps digest food: the relationship is an organ and its function."
+ },
+ {
+  "question": "Complete the analogy: Bee : Buzz :: Owl : ?",
+  "old": "Creature and its sound.",
+  "new": "A bee buzzes, and an owl hoots: the relationship is a creature and the sound it makes."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Enigma\".",
+  "old": "\"Enigma\" means Mystery.",
+  "new": "An enigma is a mystery, a person or thing that is hard to understand, as in 'His sudden departure remains an enigma.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Conceited\".",
+  "old": "\"Conceited\" means Vain.",
+  "new": "Conceited means vain: having too high an opinion of oneself, as in 'a conceited boy who boasted constantly'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Malady\".",
+  "old": "\"Malady\" means Disease.",
+  "new": "A malady is a disease or illness, as in 'a rare malady'. It can also mean a serious problem in society."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Solace\".",
+  "old": "\"Solace\" means Comfort.",
+  "new": "Solace means comfort in a time of sorrow, as in 'She found solace in prayer.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Tacit\".",
+  "old": "\"Tacit\" means Unspoken.",
+  "new": "Tacit means unspoken: understood without being said, as in 'tacit approval'."
+ },
+ {
+  "question": "Find the next number in the series: 26, 32, 38, 44, 50, ?",
+  "old": "Each term changes by +6.",
+  "new": "The difference between neighbouring terms is always +6: 26 + 6 = 32, 32 + 6 = 38 and so on. So the next term is 50 + 6 = 56."
+ },
+ {
+  "question": "Find the next number in the series: 28, 24, 20, 16, 12, ?",
+  "old": "Each term changes by -4.",
+  "new": "The difference between neighbouring terms is always −4: 28 − 4 = 24, 24 − 4 = 20 and so on. So the next term is 12 − 4 = 8."
+ },
+ {
+  "question": "Find the next number in the series: 13, 21, 29, 37, 45, ?",
+  "old": "Each term changes by +8.",
+  "new": "The difference between neighbouring terms is always +8: 13 + 8 = 21, 21 + 8 = 29 and so on. So the next term is 45 + 8 = 53."
+ },
+ {
+  "question": "Find the next number in the series: 15, 21, 27, 33, 39, ?",
+  "old": "Each term changes by +6.",
+  "new": "The difference between neighbouring terms is always +6: 15 + 6 = 21, 21 + 6 = 27 and so on. So the next term is 39 + 6 = 45."
+ },
+ {
+  "question": "Find the next number in the series: 7, 16, 25, 34, 43, ?",
+  "old": "Each term changes by +9.",
+  "new": "The difference between neighbouring terms is always +9: 7 + 9 = 16, 16 + 9 = 25 and so on. So the next term is 43 + 9 = 52."
+ },
+ {
+  "question": "Find the next number in the series: 39, 45, 51, 57, 63, ?",
+  "old": "Each term changes by +6.",
+  "new": "The difference between neighbouring terms is always +6: 39 + 6 = 45, 45 + 6 = 51 and so on. So the next term is 63 + 6 = 69."
+ },
+ {
+  "question": "Find the next number in the series: 42, 39, 36, 33, 30, ?",
+  "old": "Each term changes by -3.",
+  "new": "The difference between neighbouring terms is always −3: 42 − 3 = 39, 39 − 3 = 36 and so on. So the next term is 30 − 3 = 27."
+ },
+ {
+  "question": "Find the next number in the series: 49, 42, 35, 28, 21, ?",
+  "old": "Each term changes by -7.",
+  "new": "The difference between neighbouring terms is always −7: 49 − 7 = 42, 42 − 7 = 35 and so on. So the next term is 21 − 7 = 14."
+ },
+ {
+  "question": "In a class, Sana is 25th from the top and 8th from the bottom. How many students are there in the class?",
+  "old": "Total = 25 + 8 − 1 = 32.",
+  "new": "Counting from the top gives 25 students down to Sana, and from the bottom 8 up to Sana. Adding them counts Sana twice, so total = 25 + 8 − 1 = 32."
+ },
+ {
+  "question": "In a class, Hina is 8th from the top and 13th from the bottom. How many students are there in the class?",
+  "old": "Total = 8 + 13 − 1 = 20.",
+  "new": "Counting from the top gives 8 students down to Hina, and from the bottom 13 up to Hina. Adding them counts Hina twice, so total = 8 + 13 − 1 = 20."
+ },
+ {
+  "question": "In a class, Sana is 8th from the top and 16th from the bottom. How many students are there in the class?",
+  "old": "Total = 8 + 16 − 1 = 23.",
+  "new": "Counting from the top gives 8 students down to Sana, and from the bottom 16 up to Sana. Adding them counts Sana twice, so total = 8 + 16 − 1 = 23."
+ },
+ {
+  "question": "In a class, Gul is 6th from the top and 16th from the bottom. How many students are there in the class?",
+  "old": "Total = 6 + 16 − 1 = 21.",
+  "new": "Counting from the top gives 6 students down to Gul, and from the bottom 16 up to Gul. Adding them counts Gul twice, so total = 6 + 16 − 1 = 21."
+ },
+ {
+  "question": "In a class, Sana is 9th from the top and 10th from the bottom. How many students are there in the class?",
+  "old": "Total = 9 + 10 − 1 = 18.",
+  "new": "Counting from the top gives 9 students down to Sana, and from the bottom 10 up to Sana. Adding them counts Sana twice, so total = 9 + 10 − 1 = 18."
+ },
+ {
+  "question": "In a class, Rida is 21st from the top and 5th from the bottom. How many students are there in the class?",
+  "old": "Total = 21 + 5 − 1 = 25.",
+  "new": "Counting from the top gives 21 students down to Rida, and from the bottom 5 up to Rida. Adding them counts Rida twice, so total = 21 + 5 − 1 = 25."
+ },
+ {
+  "question": "Complete the analogy: Cue : Snooker :: Bow : ?",
+  "old": "Equipment and its sport.",
+  "new": "A cue is the equipment used in snooker, and a bow is the equipment used in archery: the relationship is equipment and its sport."
+ },
+ {
+  "question": "Complete the analogy: Exercise : Fitness :: Study : ?",
+  "old": "Activity and its result.",
+  "new": "Exercise leads to fitness, and study leads to knowledge: the relationship is an activity and its result."
+ },
+ {
+  "question": "Complete the analogy: Iran : Tehran :: Afghanistan : ?",
+  "old": "Country and its capital.",
+  "new": "Tehran is the capital of Iran, and Kabul is the capital of Afghanistan: the relationship is a country and its capital."
+ },
+ {
+  "question": "Complete the analogy: Lion : Carnivore :: Cow : ?",
+  "old": "Animal and what it eats.",
+  "new": "A lion is a carnivore (meat-eater), and a cow is a herbivore (plant-eater): the relationship is an animal and its type of diet."
+ },
+ {
+  "question": "Complete the analogy: Stream : River :: Village : ?",
+  "old": "Smaller and larger form.",
+  "new": "A stream is a small river, and a village is a small settlement compared with a city: the relationship is a smaller and larger form of the same thing."
+ },
+ {
+  "question": "Complete the analogy: Iron : Rust :: Silver : ?",
+  "old": "Metal and its corrosion.",
+  "new": "Iron rusts when exposed to air and moisture, and silver tarnishes (turns dark): the relationship is a metal and its typical corrosion."
+ },
+ {
+  "question": "Complete the analogy: Snake : Slither :: Kangaroo : ?",
+  "old": "Animal and how it moves.",
+  "new": "A snake moves by slithering, and a kangaroo moves by hopping: the relationship is an animal and its way of moving."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Sugar, Honey, Salt, Gur (jaggery)",
+  "old": "Salt is not a sweetener.",
+  "new": "Sugar, honey and gur (jaggery) are all sweeteners; salt is not sweet, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Hazardous\".",
+  "old": "\"Hazardous\" means Risky.",
+  "new": "Hazardous means risky or dangerous, as in 'hazardous waste'. A hazard is a danger."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Bolster\".",
+  "old": "\"Bolster\" means Support.",
+  "new": "To bolster means to support or strengthen, as in 'The win bolstered the team's confidence.' A bolster is also a long pillow."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Curtail\".",
+  "old": "\"Curtail\" means Shorten.",
+  "new": "To curtail means to shorten or cut back, as in 'The meeting was curtailed because of the storm.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Jeopardy\".",
+  "old": "\"Jeopardy\" means Danger.",
+  "new": "Jeopardy means danger, especially the risk of loss or harm, as in 'Their lives were in jeopardy.' To jeopardise is to put at risk."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Rectify\".",
+  "old": "\"Rectify\" means Correct.",
+  "new": "To rectify means to correct or put right, as in 'rectify a mistake'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Zeal\".",
+  "old": "\"Zeal\" means Enthusiasm.",
+  "new": "Zeal means enthusiasm and eager effort for a cause, as in 'He worked with great zeal.' A zealous person is very keen."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Ponder\".",
+  "old": "\"Ponder\" means Consider.",
+  "new": "To ponder means to consider or think carefully about something, as in 'She pondered the question for a long time.'"
+ },
+ {
+  "question": "Complete the analogy: Generous : Miserly :: Humble : ?",
+  "old": "The pairs are opposites.",
+  "new": "Generous and miserly are opposites, so the answer is the opposite of humble: arrogant, meaning proud and full of self-importance."
+ },
+ {
+  "question": "Complete the analogy: Ancient : Modern :: Expand : ?",
+  "old": "The pairs are opposites.",
+  "new": "Ancient and modern are opposites, so the answer is the opposite of expand: contract, meaning to become smaller."
+ },
+ {
+  "question": "Complete the analogy: Hexagon : Six :: Decagon : ?",
+  "old": "A decagon has ten sides.",
+  "new": "A hexagon has six sides, and a decagon has ten sides ('deca' means ten): the relationship is a shape and its number of sides."
+ },
+ {
+  "question": "Sana ranks 7th from the top and 26th from the bottom in her class. How many students are in the class?",
+  "old": "Total = 7 + 26 − 1 = 32.",
+  "new": "Counting from the top gives 7 down to Sana, and from the bottom 26 up to Sana. Adding them counts Sana twice, so total = 7 + 26 − 1 = 32."
+ },
+ {
+  "question": "Find the next number in the series: 47, 58, 69, 80, 91, ?",
+  "old": "Each term changes by +11.",
+  "new": "The difference between neighbouring terms is always +11: 47 + 11 = 58, 58 + 11 = 69 and so on. So the next term is 91 + 11 = 102."
+ },
+ {
+  "question": "Find the next number in the series: 48, 60, 72, 84, 96, ?",
+  "old": "Each term changes by +12.",
+  "new": "The difference between neighbouring terms is always +12: 48 + 12 = 60, 60 + 12 = 72 and so on. So the next term is 96 + 12 = 108."
+ },
+ {
+  "question": "Find the next number in the series: 17, 28, 39, 50, 61, ?",
+  "old": "Each term changes by +11.",
+  "new": "The difference between neighbouring terms is always +11: 17 + 11 = 28, 28 + 11 = 39 and so on. So the next term is 61 + 11 = 72."
+ },
+ {
+  "question": "Find the next number in the series: 5, 16, 27, 38, 49, ?",
+  "old": "Each term changes by +11.",
+  "new": "The difference between neighbouring terms is always +11: 5 + 11 = 16, 16 + 11 = 27 and so on. So the next term is 49 + 11 = 60."
+ },
+ {
+  "question": "Find the next number in the series: 5, 18, 31, 44, 57, ?",
+  "old": "Each term changes by +13.",
+  "new": "The difference between neighbouring terms is always +13: 5 + 13 = 18, 18 + 13 = 31 and so on. So the next term is 57 + 13 = 70."
+ },
+ {
+  "question": "Find the next number in the series: 35, 47, 59, 71, 83, ?",
+  "old": "Each term changes by +12.",
+  "new": "The difference between neighbouring terms is always +12: 35 + 12 = 47, 47 + 12 = 59 and so on. So the next term is 83 + 12 = 95."
+ },
+ {
+  "question": "Find the next number in the series: 24, 35, 46, 57, 68, ?",
+  "old": "Each term changes by +11.",
+  "new": "The difference between neighbouring terms is always +11: 24 + 11 = 35, 35 + 11 = 46 and so on. So the next term is 68 + 11 = 79."
+ },
+ {
+  "question": "Find the next number in the series: 27, 40, 53, 66, 79, ?",
+  "old": "Each term changes by +13.",
+  "new": "The difference between neighbouring terms is always +13: 27 + 13 = 40, 40 + 13 = 53 and so on. So the next term is 79 + 13 = 92."
+ },
+ {
+  "question": "Find the next number in the series: 30, 42, 54, 66, 78, ?",
+  "old": "Each term changes by +12.",
+  "new": "The difference between neighbouring terms is always +12: 30 + 12 = 42, 42 + 12 = 54 and so on. So the next term is 78 + 12 = 90."
+ },
+ {
+  "question": "In a class, Owais is 11th from the top and 15th from the bottom. How many students are there in the class?",
+  "old": "Total = 11 + 15 − 1 = 25.",
+  "new": "Counting from the top gives 11 students down to Owais, and from the bottom 15 up to Owais. Adding them counts Owais twice, so total = 11 + 15 − 1 = 25."
+ },
+ {
+  "question": "In a class, Yasir is 15th from the top and 21st from the bottom. How many students are there in the class?",
+  "old": "Total = 15 + 21 − 1 = 35.",
+  "new": "Counting from the top gives 15 students down to Yasir, and from the bottom 21 up to Yasir. Adding them counts Yasir twice, so total = 15 + 21 − 1 = 35."
+ },
+ {
+  "question": "In a class, Rida is 15th from the top and 11th from the bottom. How many students are there in the class?",
+  "old": "Total = 15 + 11 − 1 = 25.",
+  "new": "Counting from the top gives 15 students down to Rida, and from the bottom 11 up to Rida. Adding them counts Rida twice, so total = 15 + 11 − 1 = 25."
+ },
+ {
+  "question": "In a class, Owais is 14th from the top and 30th from the bottom. How many students are there in the class?",
+  "old": "Total = 14 + 30 − 1 = 43.",
+  "new": "Counting from the top gives 14 students down to Owais, and from the bottom 30 up to Owais. Adding them counts Owais twice, so total = 14 + 30 − 1 = 43."
+ },
+ {
+  "question": "In a class, Danish is 27th from the top and 21st from the bottom. How many students are there in the class?",
+  "old": "Total = 27 + 21 − 1 = 47.",
+  "new": "Counting from the top gives 27 students down to Danish, and from the bottom 21 up to Danish. Adding them counts Danish twice, so total = 27 + 21 − 1 = 47."
+ },
+ {
+  "question": "In a class, Faraz is 29th from the top and 22nd from the bottom. How many students are there in the class?",
+  "old": "Total = 29 + 22 − 1 = 50.",
+  "new": "Counting from the top gives 29 students down to Faraz, and from the bottom 22 up to Faraz. Adding them counts Faraz twice, so total = 29 + 22 − 1 = 50."
+ },
+ {
+  "question": "In a class, Rida is 22nd from the top and 23rd from the bottom. How many students are there in the class?",
+  "old": "Total = 22 + 23 − 1 = 44.",
+  "new": "Counting from the top gives 22 students down to Rida, and from the bottom 23 up to Rida. Adding them counts Rida twice, so total = 22 + 23 − 1 = 44."
+ },
+ {
+  "question": "In a class, Wajeeha is 10th from the top and 26th from the bottom. How many students are there in the class?",
+  "old": "Total = 10 + 26 − 1 = 35.",
+  "new": "Counting from the top gives 10 students down to Wajeeha, and from the bottom 26 up to Wajeeha. Adding them counts Wajeeha twice, so total = 10 + 26 − 1 = 35."
+ },
+ {
+  "question": "In a class, Wajeeha is 15th from the top and 19th from the bottom. How many students are there in the class?",
+  "old": "Total = 15 + 19 − 1 = 33.",
+  "new": "Counting from the top gives 15 students down to Wajeeha, and from the bottom 19 up to Wajeeha. Adding them counts Wajeeha twice, so total = 15 + 19 − 1 = 33."
+ },
+ {
+  "question": "In a class, Gul is 19th from the top and 10th from the bottom. How many students are there in the class?",
+  "old": "Total = 19 + 10 − 1 = 28.",
+  "new": "Counting from the top gives 19 students down to Gul, and from the bottom 10 up to Gul. Adding them counts Gul twice, so total = 19 + 10 − 1 = 28."
+ },
+ {
+  "question": "In a class, Sana is 23rd from the top and 13th from the bottom. How many students are there in the class?",
+  "old": "Total = 23 + 13 − 1 = 35.",
+  "new": "Counting from the top gives 23 students down to Sana, and from the bottom 13 up to Sana. Adding them counts Sana twice, so total = 23 + 13 − 1 = 35."
+ },
+ {
+  "question": "In a class, Shan is 22nd from the top and 12th from the bottom. How many students are there in the class?",
+  "old": "Total = 22 + 12 − 1 = 33.",
+  "new": "Counting from the top gives 22 students down to Shan, and from the bottom 12 up to Shan. Adding them counts Shan twice, so total = 22 + 12 − 1 = 33."
+ },
+ {
+  "question": "In a class, Uzair is 21st from the top and 30th from the bottom. How many students are there in the class?",
+  "old": "Total = 21 + 30 − 1 = 50.",
+  "new": "Counting from the top gives 21 students down to Uzair, and from the bottom 30 up to Uzair. Adding them counts Uzair twice, so total = 21 + 30 − 1 = 50."
+ },
+ {
+  "question": "In a class, Nimra is 30th from the top and 27th from the bottom. How many students are there in the class?",
+  "old": "Total = 30 + 27 − 1 = 56.",
+  "new": "Counting from the top gives 30 students down to Nimra, and from the bottom 27 up to Nimra. Adding them counts Nimra twice, so total = 30 + 27 − 1 = 56."
+ },
+ {
+  "question": "In a class, Gul is 16th from the top and 30th from the bottom. How many students are there in the class?",
+  "old": "Total = 16 + 30 − 1 = 45.",
+  "new": "Counting from the top gives 16 students down to Gul, and from the bottom 30 up to Gul. Adding them counts Gul twice, so total = 16 + 30 − 1 = 45."
+ },
+ {
+  "question": "Complete the analogy: Elephant : Trumpet :: Donkey : ?",
+  "old": "Sound made by the animal.",
+  "new": "An elephant trumpets, and a donkey brays: the relationship is an animal and the sound it makes."
+ },
+ {
+  "question": "Complete the analogy: Chess : Board :: Football : ?",
+  "old": "Where the game is played.",
+  "new": "Chess is played on a board, and football is played on a pitch: the relationship is a game and where it is played."
+ },
+ {
+  "question": "Complete the analogy: Turkey : Lira :: Malaysia : ?",
+  "old": "Country and its currency.",
+  "new": "The currency of Turkey is the lira, and the currency of Malaysia is the ringgit: the relationship is a country and its currency."
+ },
+ {
+  "question": "Complete the analogy: Cyclist : Bicycle :: Jockey : ?",
+  "old": "Rider and what they ride.",
+  "new": "A cyclist rides a bicycle, and a jockey rides a horse: the relationship is a rider and what they ride."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Bread, Cake, Milk, Biscuit",
+  "old": "Milk is not a baked food.",
+  "new": "Bread, cake and biscuit are baked foods; milk is a drink and is not baked, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Replenish\".",
+  "old": "\"Replenish\" means Refill.",
+  "new": "To replenish means to refill or restore a supply, as in 'replenish the water tank'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Paucity\".",
+  "old": "\"Paucity\" means Scarcity.",
+  "new": "Paucity means scarcity or a lack of something, as in 'a paucity of evidence'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Sanguine\".",
+  "old": "\"Sanguine\" means Hopeful.",
+  "new": "Sanguine means hopeful and optimistic, especially in a difficult situation, as in 'She is sanguine about her chances.'"
+ },
+ {
+  "question": "Statement: Several cases of dengue have been reported in a neighbourhood.\nCourses of action: I. Fumigation should be carried out and stagnant water removed. II. People should be told how to protect themselves from mosquito bites.\nWhich course(s) of action follow?",
+  "old": "Both help control dengue.",
+  "new": "Both actions are sensible responses: fumigating and removing stagnant water kills mosquitoes and their breeding places, and telling people how to avoid bites protects them. So both I and II follow."
+ },
+ {
+  "question": "In a class, Kamran ranks 12th from the top and 19th from the bottom. How many students are in the class?",
+  "old": "Total = 12 + 19 - 1 = 30.",
+  "new": "Counting from the top gives 12 down to Kamran, and from the bottom 19 up to Kamran. Adding them counts Kamran twice, so total = 12 + 19 − 1 = 30."
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 and so on, what is the sum of the letters in the word \"CAB\"?",
+  "old": "C + A + B = 3 + 1 + 2 = 6.",
+  "new": "With A = 1, B = 2, C = 3: C + A + B = 3 + 1 + 2 = 6."
+ },
+ {
+  "question": "Complete the analogy: Rain : Flood :: Spark : ?",
+  "old": "One can lead to the other.",
+  "new": "Too much rain can lead to a flood, and a spark can lead to a fire: the relationship is a cause and its possible result."
+ },
+ {
+  "question": "Complete the analogy: Celsius : Temperature :: Decibel : ?",
+  "old": "Unit and what it measures.",
+  "new": "Temperature is measured in degrees Celsius, and loudness (sound level) is measured in decibels: the relationship is a unit and what it measures."
+ },
+ {
+  "question": "Complete the analogy: Dictionary : Words :: Atlas : ?",
+  "old": "Book and what it contains.",
+  "new": "A dictionary is a book of words, and an atlas is a book of maps: the relationship is a book and what it contains."
+ },
+ {
+  "question": "Complete the analogy: Beaver : Dam :: Termite : ?",
+  "old": "Animal and what it builds.",
+  "new": "A beaver builds a dam, and termites build a mound: the relationship is an animal and the structure it builds."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Famished\".",
+  "old": "\"Famished\" means Starving.",
+  "new": "Famished means starving or extremely hungry, as in 'After the long walk we were famished.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Acumen\".",
+  "old": "\"Acumen\" means Shrewdness.",
+  "new": "Acumen means shrewdness: the ability to judge well and make good decisions, as in 'business acumen'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Alleviate\".",
+  "old": "\"Alleviate\" means Relieve.",
+  "new": "To alleviate means to relieve or make less severe, as in 'medicine to alleviate pain'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Ardent\".",
+  "old": "\"Ardent\" means Passionate.",
+  "new": "Ardent means passionate and enthusiastic, as in 'an ardent supporter of cricket'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Dexterous\".",
+  "old": "\"Dexterous\" means Skilful.",
+  "new": "Dexterous means skilful, especially with the hands, as in 'a dexterous tailor'. Dexterity is skill."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Fortitude\".",
+  "old": "\"Fortitude\" means Courage.",
+  "new": "Fortitude means courage and strength of mind in facing pain or difficulty, as in 'She bore her illness with fortitude.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Reverence\".",
+  "old": "\"Reverence\" means Respect.",
+  "new": "Reverence means deep respect, as in 'They spoke of their teacher with reverence.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Subjugate\".",
+  "old": "\"Subjugate\" means Conquer.",
+  "new": "To subjugate means to conquer and bring under control, as in 'The empire subjugated the neighbouring lands.'"
+ },
+ {
+  "question": "Find the word that does not belong to the group: Rupee, Riyal, Dirham, Kilo",
+  "old": "The others are currencies.",
+  "new": "Rupee, riyal and dirham are currencies; a kilo is a unit of weight, so it is the odd one out."
+ },
+ {
+  "question": "Pakistan conducted its nuclear tests on 28 May 1998. Which day of the week was that?",
+  "old": "28 May 1998 was a Thursday.",
+  "new": "28 May 1998 was a Thursday. To check, start from a known date: 1 January 2000 was a Saturday. 28 May 1998 is 583 days earlier, and 583 = 7 × 83 + 2, so count 2 days back from Saturday: Thursday."
+ },
+ {
+  "question": "Pakistan's first constitution came into force on 23 March 1956. Which day of the week was that?",
+  "old": "23 March 1956 was a Friday.",
+  "new": "23 March 1956 was a Friday. To check, start from a known date: 1 January 2000 was a Saturday. 23 March 1956 is 15,989 days earlier, and 15,989 = 7 × 2,284 + 1, so count 1 day back from Saturday: Friday."
+ },
+ {
+  "question": "Complete the analogy: Farmer : Sickle :: Woodcutter : ?",
+  "old": "Worker and a tool they use.",
+  "new": "A farmer uses a sickle to cut crops, and a woodcutter uses an axe to cut wood: the relationship is a worker and a tool they use."
+ },
+ {
+  "question": "Complete the analogy: Photographer : Camera :: Writer : ?",
+  "old": "Worker and their main tool.",
+  "new": "A photographer works with a camera, and a writer works with a pen: the relationship is a worker and their main tool."
+ },
+ {
+  "question": "Complete the analogy: Copper : Metal :: Oxygen : ?",
+  "old": "Substance and its category.",
+  "new": "Copper is a metal, and oxygen is a gas: the relationship is a substance and the category it belongs to."
+ },
+ {
+  "question": "Complete the analogy: Teeth : Chew :: Legs : ?",
+  "old": "Body part and its function.",
+  "new": "Teeth are used to chew, and legs are used to walk: the relationship is a body part and its function."
+ },
+ {
+  "question": "Complete the analogy: Floor : Carpet :: Wall : ?",
+  "old": "Surface and what covers it.",
+  "new": "A floor is covered with a carpet, and a wall is covered with wallpaper: the relationship is a surface and its covering."
+ },
+ {
+  "question": "Complete the analogy: Paper : Tear :: Glass : ?",
+  "old": "Material and how it breaks.",
+  "new": "Paper tears when it breaks, and glass shatters: the relationship is a material and the way it breaks."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Pensive\".",
+  "old": "\"Pensive\" means Thoughtful.",
+  "new": "Pensive means thoughtful, often in a quiet or slightly sad way, as in 'a pensive mood'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Perilous\".",
+  "old": "\"Perilous\" means Dangerous.",
+  "new": "Perilous means dangerous or full of risk, as in 'a perilous mountain road'. Peril is danger."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Laborious\".",
+  "old": "\"Laborious\" means Toilsome.",
+  "new": "Laborious means toilsome: needing a lot of hard work and effort, as in 'a laborious task'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Proximity\".",
+  "old": "\"Proximity\" means Nearness.",
+  "new": "Proximity means nearness in space or time, as in 'the proximity of the school to the market'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Scrupulous\".",
+  "old": "\"Scrupulous\" means Careful.",
+  "new": "Scrupulous means careful and thorough, paying attention to every detail and to what is right, as in 'scrupulous honesty'."
+ },
+ {
+  "question": "Complete the analogy: Duck : Duckling :: Goose : ?",
+  "old": "A young goose is a gosling.",
+  "new": "A young duck is a duckling, and a young goose is a gosling: the relationship is an adult bird and its young."
+ },
+ {
+  "question": "Complete the analogy: Oven : Bake :: Refrigerator : ?",
+  "old": "Appliance and its function.",
+  "new": "An oven is used to bake, and a refrigerator is used to cool (keep food cold): the relationship is an appliance and its function."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Brave, Bold, Fearless, Timid",
+  "old": "The others mean courageous.",
+  "new": "Brave, bold and fearless all mean courageous; timid means shy and easily frightened, the opposite, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Prince, King, Duke, Queen",
+  "old": "The others are male titles.",
+  "new": "Prince, king and duke are male titles; queen is a female title, so it is the odd one out."
+ },
+ {
+  "question": "X is taller than Y, Y is taller than Z, and W is taller than X. Who is the shortest?",
+  "old": "The order is W > X > Y > Z.",
+  "new": "W is taller than X, X is taller than Y, and Y is taller than Z, so the order is W > X > Y > Z. The shortest is Z."
+ },
+ {
+  "question": "On which day of the week did 1 January 2010 fall?",
+  "old": "1 January 2010 was a Friday.",
+  "new": "1 January 2010 was a Friday. To check, start from a known date: 1 January 2000 was a Saturday. 1 January 2010 is 3,653 days later, and 3,653 = 7 × 521 + 6, so count 6 days forward from Saturday: Friday."
+ },
+ {
+  "question": "Complete the analogy: Astronomer : Stars :: Botanist : ?",
+  "old": "What each scientist studies.",
+  "new": "An astronomer studies stars, and a botanist studies plants: the relationship is a scientist and what they study."
+ },
+ {
+  "question": "Complete the analogy: Brave : Courageous :: Clever : ?",
+  "old": "Words with similar meanings.",
+  "new": "Brave and courageous mean the same, so the answer is a word meaning clever: intelligent. The relationship is synonyms."
+ },
+ {
+  "question": "Complete the analogy: Hammer : Nail :: Screwdriver : ?",
+  "old": "Tool and what it is used on.",
+  "new": "A hammer is used on a nail, and a screwdriver is used on a screw: the relationship is a tool and what it works on."
+ },
+ {
+  "question": "Complete the analogy: Tree : Roots :: Building : ?",
+  "old": "What supports it from below.",
+  "new": "A tree is held up by its roots, and a building is held up by its foundation: the relationship is a structure and what supports it from below."
+ },
+ {
+  "question": "Complete the analogy: Tiger : Stripes :: Leopard : ?",
+  "old": "Animal and its coat pattern.",
+  "new": "A tiger's coat has stripes, and a leopard's coat has spots: the relationship is an animal and its coat pattern."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Exquisite\".",
+  "old": "\"Exquisite\" means Beautiful.",
+  "new": "Exquisite means extremely beautiful and delicate, as in 'exquisite embroidery'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Antagonist\".",
+  "old": "\"Antagonist\" means Opponent.",
+  "new": "An antagonist is an opponent or enemy, especially the character who opposes the hero in a story. The hero is the protagonist."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Bewildered\".",
+  "old": "\"Bewildered\" means Confused.",
+  "new": "Bewildered means confused and puzzled, as in 'He looked bewildered by the complicated map.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Compassion\".",
+  "old": "\"Compassion\" means Sympathy.",
+  "new": "Compassion means sympathy and concern for the suffering of others, as in 'She treated the patients with compassion.'"
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Emancipate\".",
+  "old": "\"Emancipate\" means Liberate.",
+  "new": "To emancipate means to liberate or set free, especially from slavery or legal restrictions, as in 'the emancipation of slaves'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Eradicate\".",
+  "old": "\"Eradicate\" means Eliminate.",
+  "new": "To eradicate means to eliminate completely, as in 'a campaign to eradicate polio'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Grotesque\".",
+  "old": "\"Grotesque\" means Distorted.",
+  "new": "Grotesque means distorted and ugly in a strange or frightening way, as in 'a grotesque mask'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Incessant\".",
+  "old": "\"Incessant\" means Ceaseless.",
+  "new": "Incessant means ceaseless: continuing without stopping, as in 'incessant rain'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Ominous\".",
+  "old": "\"Ominous\" means Threatening.",
+  "new": "Ominous means threatening: suggesting that something bad is going to happen, as in 'ominous dark clouds'."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Precarious\".",
+  "old": "\"Precarious\" means Unstable.",
+  "new": "Precarious means unstable and likely to fall or fail, as in 'a precarious pile of books' or 'a precarious situation'."
+ },
+ {
+  "question": "Complete the analogy: Virus : Disease :: Termite : ?",
+  "old": "The first causes the second.",
+  "new": "A virus causes disease, and termites cause damaged wood: the relationship is an agent and the damage it causes."
+ },
+ {
+  "question": "Which of the following is an essential part of \"Army\"?",
+  "old": "An army is made of soldiers.",
+  "new": "An army cannot exist without soldiers; weapons, tanks and uniforms can vary, but soldiers are its essential part."
+ },
+ {
+  "question": "The letters TENALP, rearranged, form the name of a:",
+  "old": "TENALP rearranges to PLANET.",
+  "new": "TENALP rearranged gives PLANET, and a planet is a heavenly body, like the Earth or Mars."
+ },
+ {
+  "question": "Find the missing number in the series: 7, 14, ?, 56, 112, 224",
+  "old": "Each term is multiplied by 2.",
+  "new": "Each term is 2 times the one before (a geometric series): 7 × 2 = 14, 14 × 2 = 28 and so on. The missing term is 14 × 2 = 28, and 28 × 2 = 56 checks the next one."
+ },
+ {
+  "question": "Find the missing number in the series: 7, 14, 28, 56, ?, 224",
+  "old": "Each term is multiplied by 2.",
+  "new": "Each term is 2 times the one before (a geometric series): 7 × 2 = 14, 14 × 2 = 28 and so on. The missing term is 56 × 2 = 112, and 112 × 2 = 224 checks the next one."
+ },
+ {
+  "question": "Find the missing number in the series: 6, 18, 54, 162, ?, 1458",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 6 × 3 = 18, 18 × 3 = 54 and so on. The missing term is 162 × 3 = 486, and 486 × 3 = 1,458 checks the next one."
+ },
+ {
+  "question": "Find the missing number in the series: 4, 8, ?, 32, 64, 128",
+  "old": "Each term is multiplied by 2.",
+  "new": "Each term is 2 times the one before (a geometric series): 4 × 2 = 8, 8 × 2 = 16 and so on. The missing term is 8 × 2 = 16, and 16 × 2 = 32 checks the next one."
+ },
+ {
+  "question": "Find the missing number in the series: 6, 18, ?, 162, 486, 1458",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 6 × 3 = 18, 18 × 3 = 54 and so on. The missing term is 18 × 3 = 54, and 54 × 3 = 162 checks the next one."
+ },
+ {
+  "question": "Find the next number in the series: 5, 15, 45, 135, 405, ?",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 5 × 3 = 15, 15 × 3 = 45 and so on. The missing term is 405 × 3 = 1,215."
+ },
+ {
+  "question": "Find the next number in the series: 1, 4, 16, 64, 256, ?",
+  "old": "Each term is multiplied by 4.",
+  "new": "Each term is 4 times the one before (a geometric series): 1 × 4 = 4, 4 × 4 = 16 and so on. The missing term is 256 × 4 = 1,024."
+ },
+ {
+  "question": "Find the next number in the series: 2, 8, 32, 128, 512, ?",
+  "old": "Each term is multiplied by 4.",
+  "new": "Each term is 4 times the one before (a geometric series): 2 × 4 = 8, 8 × 4 = 32 and so on. The missing term is 512 × 4 = 2,048."
+ },
+ {
+  "question": "Find the missing number in the series: 5, 15, 45, 135, ?, 1215",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 5 × 3 = 15, 15 × 3 = 45 and so on. The missing term is 135 × 3 = 405, and 405 × 3 = 1,215 checks the next one."
+ },
+ {
+  "question": "Find the next number in the series: 1, 3, 9, 27, 81, ?",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 1 × 3 = 3, 3 × 3 = 9 and so on. The missing term is 81 × 3 = 243."
+ },
+ {
+  "question": "Find the missing number in the series: 7, 21, 63, 189, ?, 1701",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 7 × 3 = 21, 21 × 3 = 63 and so on. The missing term is 189 × 3 = 567, and 567 × 3 = 1,701 checks the next one."
+ },
+ {
+  "question": "Find the next number in the series: 4, 8, 16, 32, 64, ?",
+  "old": "Each term is multiplied by 2.",
+  "new": "Each term is 2 times the one before (a geometric series): 4 × 2 = 8, 8 × 2 = 16 and so on. The missing term is 64 × 2 = 128."
+ },
+ {
+  "question": "Find the missing number in the series: 8, 24, 72, 216, ?, 1944",
+  "old": "Each term is multiplied by 3.",
+  "new": "Each term is 3 times the one before (a geometric series): 8 × 3 = 24, 24 × 3 = 72 and so on. The missing term is 216 × 3 = 648, and 648 × 3 = 1,944 checks the next one."
+ },
+ {
+  "question": "Find the missing number in the series: 6, 12, ?, 48, 96, 192",
+  "old": "Each term is multiplied by 2.",
+  "new": "Each term is 2 times the one before (a geometric series): 6 × 2 = 12, 12 × 2 = 24 and so on. The missing term is 12 × 2 = 24, and 24 × 2 = 48 checks the next one."
+ },
+ {
+  "question": "The Lahore Resolution was passed on 23 March 1940. Which day of the week was that?",
+  "old": "23 March 1940 was a Saturday.",
+  "new": "23 March 1940 was a Saturday. To check, start from a known date: 1 January 2000 was a Saturday. 23 March 1940 is 21,833 days earlier, and 21,833 = 7 × 3,119 + 0, so count 0 days back from Saturday: Saturday."
+ },
+ {
+  "question": "Allama Iqbal was born on 9 November 1877. Which day of the week was that?",
+  "old": "9 November 1877 was a Friday.",
+  "new": "9 November 1877 was a Friday. To check, start from a known date: 1 January 2000 was a Saturday. 9 November 1877 is 44,612 days earlier, and 44,612 = 7 × 6,373 + 1, so count 1 day back from Saturday: Friday."
+ },
+ {
+  "question": "The 1973 Constitution came into force on 14 August 1973. Which day of the week was that?",
+  "old": "14 August 1973 was a Tuesday.",
+  "new": "14 August 1973 was a Tuesday. To check, start from a known date: 1 January 2000 was a Saturday. 14 August 1973 is 9,636 days earlier, and 9,636 = 7 × 1,376 + 4, so count 4 days back from Saturday: Tuesday."
+ },
+ {
+  "question": "Complete the analogy: Ornithologist : Birds :: Entomologist : ?",
+  "old": "What each specialist studies.",
+  "new": "An ornithologist studies birds, and an entomologist studies insects: the relationship is a specialist and what they study."
+ },
+ {
+  "question": "Complete the analogy: Victory : Defeat :: Success : ?",
+  "old": "Words with opposite meanings.",
+  "new": "Victory and defeat are opposites, so the answer is the opposite of success: failure."
+ },
+ {
+  "question": "Complete the analogy: Bird : Feathers :: Fish : ?",
+  "old": "Animal and its body covering.",
+  "new": "A bird's body is covered with feathers, and a fish's body is covered with scales: the relationship is an animal and its body covering."
+ },
+ {
+  "question": "Complete the analogy: Ascend : Descend :: Advance : ?",
+  "old": "Words with opposite meanings.",
+  "new": "Ascend (go up) and descend (go down) are opposites, so the answer is the opposite of advance: retreat."
+ },
+ {
+  "question": "Complete the analogy: Peace : War :: Friend : ?",
+  "old": "Words with opposite meanings.",
+  "new": "Peace and war are opposites, so the answer is the opposite of friend: enemy."
+ },
+ {
+  "question": "Complete the analogy: Playwright : Play :: Choreographer : ?",
+  "old": "Creator and what they create.",
+  "new": "A playwright creates a play, and a choreographer creates a dance: the relationship is a creator and their work."
+ },
+ {
+  "question": "Complete the analogy: Cricket : Umpire :: Football : ?",
+  "old": "Sport and its match official.",
+  "new": "Cricket matches are controlled by an umpire, and football matches by a referee: the relationship is a sport and its match official."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Iron, Gold, Silver, Platinum",
+  "old": "Iron is not a precious metal.",
+  "new": "Gold, silver and platinum are precious metals; iron is a common metal, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Hurricane, Cyclone, Typhoon, Earthquake",
+  "old": "An earthquake is not a storm.",
+  "new": "Hurricane, cyclone and typhoon are all names for strong tropical storms; an earthquake is a shaking of the ground, not a storm, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Chronic\".",
+  "old": "\"Chronic\" means Long-lasting.",
+  "new": "Chronic means long-lasting or recurring, especially of an illness, as in 'chronic back pain'. Its opposite is acute (sudden and short)."
+ },
+ {
+  "question": "If the letters of the word MANGO are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: AGMNO.",
+  "new": "Sort the letters of MANGO alphabetically: A, G, M, N, O. With 5 letters the middle one is the 3rd, which is M."
+ },
+ {
+  "question": "If the letters of the word BRICK are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: BCIKR.",
+  "new": "Sort the letters of BRICK alphabetically: B, C, I, K, R. With 5 letters the middle one is the 3rd, which is I."
+ },
+ {
+  "question": "If the letters of the word PLANT are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: ALNPT.",
+  "new": "Sort the letters of PLANT alphabetically: A, L, N, P, T. With 5 letters the middle one is the 3rd, which is N."
+ },
+ {
+  "question": "If the letters of the word CLOUD are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: CDLOU.",
+  "new": "Sort the letters of CLOUD alphabetically: C, D, L, O, U. With 5 letters the middle one is the 3rd, which is L."
+ },
+ {
+  "question": "If the letters of the word SPEAK are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: AEKPS.",
+  "new": "Sort the letters of SPEAK alphabetically: A, E, K, P, S. With 5 letters the middle one is the 3rd, which is K."
+ },
+ {
+  "question": "If the letters of the word TIGER are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: EGIRT.",
+  "new": "Sort the letters of TIGER alphabetically: E, G, I, R, T. With 5 letters the middle one is the 3rd, which is I."
+ },
+ {
+  "question": "If the letters of the word FROST are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: FORST.",
+  "new": "Sort the letters of FROST alphabetically: F, O, R, S, T. With 5 letters the middle one is the 3rd, which is R."
+ },
+ {
+  "question": "If the letters of the word HUMAN are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: AHMNU.",
+  "new": "Sort the letters of HUMAN alphabetically: A, H, M, N, U. With 5 letters the middle one is the 3rd, which is M."
+ },
+ {
+  "question": "If the letters of the word CRAZY are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: ACRYZ.",
+  "new": "Sort the letters of CRAZY alphabetically: A, C, R, Y, Z. With 5 letters the middle one is the 3rd, which is R."
+ },
+ {
+  "question": "If the letters of the word WORLD are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: DLORW.",
+  "new": "Sort the letters of WORLD alphabetically: D, L, O, R, W. With 5 letters the middle one is the 3rd, which is O."
+ },
+ {
+  "question": "If the letters of the word JUMPS are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: JMPSU.",
+  "new": "Sort the letters of JUMPS alphabetically: J, M, P, S, U. With 5 letters the middle one is the 3rd, which is P."
+ },
+ {
+  "question": "If the letters of the word BLAZE are arranged in alphabetical order, which letter will be in the middle?",
+  "old": "In alphabetical order: ABELZ.",
+  "new": "Sort the letters of BLAZE alphabetically: A, B, E, L, Z. With 5 letters the middle one is the 3rd, which is E."
+ },
+ {
+  "question": "Complete the analogy: Broom : Sweep :: Shovel : ?",
+  "old": "Tool and what it is used for.",
+  "new": "A broom is used to sweep, and a shovel is used to dig: the relationship is a tool and its use."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Boxing, Wrestling, Judo, Archery",
+  "old": "The others are combat sports.",
+  "new": "Boxing, wrestling and judo are combat sports in which opponents fight each other; archery is shooting at a target, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Sickle, Plough, Hoe, Stethoscope",
+  "old": "The others are farming tools.",
+  "new": "Sickle, plough and hoe are farming tools; a stethoscope is a doctor's instrument, so it is the odd one out."
+ },
+ {
+  "question": "Read the two statements. I. The local hospital hired five new doctors. II. A new cricket stadium was opened in the city.\nHow are they related?",
+  "old": "The two events are unrelated.",
+  "new": "Hiring doctors at a hospital and opening a cricket stadium have no link: neither causes the other. Each has its own separate cause, so they are effects of independent causes."
+ },
+ {
+  "question": "Read the two statements. I. A new private school opened in the town. II. Rainfall in the town was below average this year.\nHow are they related?",
+  "old": "The two events are unrelated.",
+  "new": "A new school opening and low rainfall are unconnected: neither causes the other. Each has its own separate cause, so they are effects of independent causes."
+ },
+ {
+  "question": "Read the two statements. I. The city launched a free bus service for students. II. A heatwave hit the city in June.\nHow are they related?",
+  "old": "The two events are unrelated.",
+  "new": "A free bus service for students and a heatwave are unconnected: neither causes the other. Each has its own separate cause, so they are effects of independent causes."
+ },
+ {
+  "question": "Pakistan came into being on 14 August 1947. Which day of the week was that?",
+  "old": "14 August 1947 was a Thursday.",
+  "new": "14 August 1947 was a Thursday. To check, start from a known date: 1 January 2000 was a Saturday. 14 August 1947 is 19,133 days earlier, and 19,133 = 7 × 2,733 + 2, so count 2 days back from Saturday: Thursday."
+ },
+ {
+  "question": "Quaid-e-Azam was born on 25 December 1876. Which day of the week was that?",
+  "old": "25 December 1876 was a Monday.",
+  "new": "25 December 1876 was a Monday. To check, start from a known date: 1 January 2000 was a Saturday. 25 December 1876 is 44,931 days earlier, and 44,931 = 7 × 6,418 + 5, so count 5 days back from Saturday: Monday."
+ },
+ {
+  "question": "The 1965 war began on 6 September 1965. Which day of the week was that?",
+  "old": "6 September 1965 was a Monday.",
+  "new": "6 September 1965 was a Monday. To check, start from a known date: 1 January 2000 was a Saturday. 6 September 1965 is 12,535 days earlier, and 12,535 = 7 × 1,790 + 5, so count 5 days back from Saturday: Monday."
+ },
+ {
+  "question": "On which day of the week did 1 January 2000 fall?",
+  "old": "1 January 2000 was a Saturday.",
+  "new": "1 January 2000 was a Saturday. To check, start from a known date: 1 January 2000 was a Saturday. 1 January 2000 is 0 days earlier, and 0 = 7 × 0 + 0, so count 0 days back from Saturday: Saturday."
+ },
+ {
+  "question": "Pakistan won the Cricket World Cup on 25 March 1992. Which day of the week was that?",
+  "old": "25 March 1992 was a Wednesday.",
+  "new": "25 March 1992 was a Wednesday. To check, start from a known date: 1 January 2000 was a Saturday. 25 March 1992 is 2,838 days earlier, and 2,838 = 7 × 405 + 3, so count 3 days back from Saturday: Wednesday."
+ },
+ {
+  "question": "Complete the analogy: Lens : Spectacles :: Pane : ?",
+  "old": "The glass part of each object.",
+  "new": "A lens is the glass part of spectacles, and a pane is the glass part of a window: the relationship is a glass part and the object it belongs to."
+ },
+ {
+  "question": "Complete the analogy: Octagon : Eight :: Heptagon : ?",
+  "old": "Shape and its number of sides.",
+  "new": "An octagon has eight sides, and a heptagon has seven sides: the relationship is a shape and its number of sides."
+ },
+ {
+  "question": "Complete the analogy: Actor : Stage :: Swimmer : ?",
+  "old": "Person and where they perform.",
+  "new": "An actor performs on a stage, and a swimmer performs in a pool: the relationship is a person and where they perform."
+ },
+ {
+  "question": "Complete the analogy: Rupee : Paisa :: Dollar : ?",
+  "old": "Currency and its smaller unit.",
+  "new": "A paisa is a smaller unit of the rupee, and a cent is a smaller unit of the dollar (100 cents = 1 dollar): the relationship is a currency and its smaller unit."
+ },
+ {
+  "question": "Complete the analogy: Ice : Cold :: Sugar : ?",
+  "old": "Thing and its typical quality.",
+  "new": "Ice is typically cold, and sugar is typically sweet: the relationship is a thing and its typical quality."
+ },
+ {
+  "question": "Complete the analogy: Instrument : Sitar :: Weapon : ?",
+  "old": "Category and an example of it.",
+  "new": "A sitar is an example of an instrument, and a sword is an example of a weapon: the relationship is a category and one example of it."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Uncle, Aunt, Cousin, Neighbour",
+  "old": "A neighbour is not a relative.",
+  "new": "Uncle, aunt and cousin are relatives; a neighbour lives nearby but is not family, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Fallacy\".",
+  "old": "\"Fallacy\" means Misconception.",
+  "new": "A fallacy is a misconception: a mistaken belief or an argument based on faulty reasoning, as in 'It is a fallacy that money brings happiness.'"
+ },
+ {
+  "question": "Complete the analogy: Pharmacist : Pharmacy :: Librarian : ?",
+  "old": "Each works in the named place.",
+  "new": "A pharmacist works in a pharmacy, and a librarian works in a library: the relationship is a worker and their workplace."
+ },
+ {
+  "question": "Complete the analogy: Frog : Croak :: Horse : ?",
+  "old": "A frog croaks; a horse neighs.",
+  "new": "A frog croaks, and a horse neighs: the relationship is an animal and the sound it makes."
+ },
+ {
+  "question": "Complete the analogy: Skin : Touch :: Tongue : ?",
+  "old": "Organ and the sense it serves.",
+  "new": "The skin is the organ of touch, and the tongue is the organ of taste: the relationship is an organ and the sense it serves."
+ },
+ {
+  "question": "Complete the analogy: Urdu : Pakistan :: Persian (Farsi) : ?",
+  "old": "National language and country.",
+  "new": "Urdu is the national language of Pakistan, and Persian (Farsi) is the national language of Iran: the relationship is a language and its country."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Joyful, Elated, Delighted, Gloomy",
+  "old": "The others describe happiness.",
+  "new": "Joyful, elated and delighted all describe happiness; gloomy means sad and low in spirits, so it is the odd one out."
+ },
+ {
+  "question": "Read the two statements. I. The factory was fined by the Environmental Protection Agency. II. The factory was dumping waste into the river.\nHow are they related?",
+  "old": "Dumping waste led to the fine.",
+  "new": "The factory dumped waste into the river (II), and as a result the Environmental Protection Agency fined it (I). So II is the cause and I is its effect."
+ },
+ {
+  "question": "Read the two statements. I. Many fish died in the lake. II. Oil from a damaged tanker spread over the lake.\nHow are they related?",
+  "old": "The oil spill killed the fish.",
+  "new": "Oil from the damaged tanker spread over the lake (II) and cut off oxygen to the water, so many fish died (I). II is the cause and I is its effect."
+ },
+ {
+  "question": "Complete the analogy: Engine : Car :: Heart : ?",
+  "old": "The part that drives the whole.",
+  "new": "The engine is the part that drives a car, and the heart is the organ that keeps the body going by pumping blood: the relationship is the vital part that powers the whole."
+ },
+ {
+  "question": "Complete the analogy: Boxing : Round :: Cricket : ?",
+  "old": "Sport and a unit of play in it.",
+  "new": "A boxing match is divided into rounds, and a cricket innings is divided into overs (six legal balls each): the relationship is a sport and a unit of play in it."
+ },
+ {
+  "question": "Complete the analogy: Ladder : Climb :: Bridge : ?",
+  "old": "Object and what it helps us do.",
+  "new": "A ladder helps us climb, and a bridge helps us cross a river or road: the relationship is an object and the action it makes possible."
+ },
+ {
+  "question": "Complete the analogy: Camel : Desert :: Penguin : ?",
+  "old": "Animal and its natural habitat.",
+  "new": "Camels live in the desert, and penguins live in Antarctica and other cold southern seas: the relationship is an animal and its natural habitat."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Eye, Liver, Ear, Nose",
+  "old": "The liver is not a sense organ.",
+  "new": "The eye, ear and nose are sense organs (sight, hearing, smell); the liver is an internal organ that processes food and toxins, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Tennis, Badminton, Squash, Swimming",
+  "old": "Swimming does not use a racket.",
+  "new": "Tennis, badminton and squash are racket sports; swimming uses no racket, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Lemon, Orange, Grapefruit, Banana",
+  "old": "A banana is not a citrus fruit.",
+  "new": "Lemon, orange and grapefruit are citrus fruits, sour and rich in vitamin C; a banana is not a citrus fruit, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word closest in meaning to \"Nonchalant\".",
+  "old": "\"Nonchalant\" means Unconcerned.",
+  "new": "Nonchalant means unconcerned: calm and relaxed, not showing worry or interest, as in 'He gave a nonchalant shrug.'"
+ },
+ {
+  "question": "Find the word that does not belong to the group: Sixteen, Twenty-five, Thirty-six, Forty-five",
+  "old": "The others are perfect squares.",
+  "new": "Sixteen (4 × 4), twenty-five (5 × 5) and thirty-six (6 × 6) are perfect squares; forty-five lies between 36 and 49 and is not a square, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 16, 25, 36, 48, 64",
+  "old": "The others are perfect squares.",
+  "new": "16 = 4², 25 = 5², 36 = 6² and 64 = 8² are perfect squares; 48 lies between 36 and 49 and is not a square, so it is the odd one out."
+ },
+ {
+  "question": "If LAHORE is written as EROHAL, how is QUETTA written?",
+  "old": "The word is written in reverse.",
+  "new": "LAHORE written backwards is EROHAL, so the code simply reverses the word. Reversing QUETTA letter by letter gives ATTEUQ."
+ },
+ {
+  "question": "B is older than A but younger than C. D is older than C. E is the youngest. Who is the oldest?",
+  "old": "The order is D > C > B > A > E.",
+  "new": "B is older than A, C is older than B, and D is older than C, so D > C > B > A. E is the youngest, giving D > C > B > A > E. The oldest is D."
+ },
+ {
+  "question": "In a row of 16 students, Ali is 7th from the left and Danish is 5th from the right. How many students are there between them?",
+  "old": "Between them = 16 − (7 + 5) = 4.",
+  "new": "Ali and the 6 to their left take up 7 places, and Danish and the 4 to their right take up 5. The rest are between them: 16 − (7 + 5) = 4. (This works because 7 + 5 is less than 16, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 22 students, Nimra is 8th from the left and Bilal is 8th from the right. How many students are there between them?",
+  "old": "Between them = 22 − (8 + 8) = 6.",
+  "new": "Nimra and the 7 to their left take up 8 places, and Bilal and the 7 to their right take up 8. The rest are between them: 22 − (8 + 8) = 6. (This works because 8 + 8 is less than 22, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 16 students, Bilal is 7th from the left and Hina is 5th from the right. How many students are there between them?",
+  "old": "Between them = 16 − (7 + 5) = 4.",
+  "new": "Bilal and the 6 to their left take up 7 places, and Hina and the 4 to their right take up 5. The rest are between them: 16 − (7 + 5) = 4. (This works because 7 + 5 is less than 16, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 16 students, Yasir is 5th from the left and Nimra is 5th from the right. How many students are there between them?",
+  "old": "Between them = 16 − (5 + 5) = 6.",
+  "new": "Yasir and the 4 to their left take up 5 places, and Nimra and the 4 to their right take up 5. The rest are between them: 16 − (5 + 5) = 6. (This works because 5 + 5 is less than 16, so they do not overlap.)"
+ },
+ {
+  "question": "On which day of the week did 29 February 2024 fall?",
+  "old": "29 February 2024 was a Thursday.",
+  "new": "29 February 2024 was a Thursday. To check, start from a known date: 1 January 2000 was a Saturday. 29 February 2024 is 8,825 days later, and 8,825 = 7 × 1,260 + 5, so count 5 days forward from Saturday: Thursday."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Bat, Ball, Racket, Stumps",
+  "old": "A racket is not used in cricket.",
+  "new": "Bat, ball and stumps are all used in cricket; a racket is used in tennis or badminton, not cricket, so it is the odd one out."
+ },
+ {
+  "question": "In a row of 29 students, Ali is 13th from the left and Hina is 8th from the right. How many students are there between them?",
+  "old": "Between them = 29 − (13 + 8) = 8.",
+  "new": "Ali and the 12 to their left take up 13 places, and Hina and the 7 to their right take up 8. The rest are between them: 29 − (13 + 8) = 8. (This works because 13 + 8 is less than 29, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 23 students, Uzair is 7th from the left and Wajeeha is 10th from the right. How many students are there between them?",
+  "old": "Between them = 23 − (7 + 10) = 6.",
+  "new": "Uzair and the 6 to their left take up 7 places, and Wajeeha and the 9 to their right take up 10. The rest are between them: 23 − (7 + 10) = 6. (This works because 7 + 10 is less than 23, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 22 students, Gul is 9th from the left and Shan is 10th from the right. How many students are there between them?",
+  "old": "Between them = 22 − (9 + 10) = 3.",
+  "new": "Gul and the 8 to their left take up 9 places, and Shan and the 9 to their right take up 10. The rest are between them: 22 − (9 + 10) = 3. (This works because 9 + 10 is less than 22, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 27 students, Bilal is 14th from the left and Sana is 5th from the right. How many students are there between them?",
+  "old": "Between them = 27 − (14 + 5) = 8.",
+  "new": "Bilal and the 13 to their left take up 14 places, and Sana and the 4 to their right take up 5. The rest are between them: 27 − (14 + 5) = 8. (This works because 14 + 5 is less than 27, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 28 students, Wajeeha is 9th from the left and Gul is 13th from the right. How many students are there between them?",
+  "old": "Between them = 28 − (9 + 13) = 6.",
+  "new": "Wajeeha and the 8 to their left take up 9 places, and Gul and the 12 to their right take up 13. The rest are between them: 28 − (9 + 13) = 6. (This works because 9 + 13 is less than 28, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 20 students, Uzair is 11th from the left and Shan is 6th from the right. How many students are there between them?",
+  "old": "Between them = 20 − (11 + 6) = 3.",
+  "new": "Uzair and the 10 to their left take up 11 places, and Shan and the 5 to their right take up 6. The rest are between them: 20 − (11 + 6) = 3. (This works because 11 + 6 is less than 20, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 25 students, Bilal is 13th from the left and Yasir is 5th from the right. How many students are there between them?",
+  "old": "Between them = 25 − (13 + 5) = 7.",
+  "new": "Bilal and the 12 to their left take up 13 places, and Yasir and the 4 to their right take up 5. The rest are between them: 25 − (13 + 5) = 7. (This works because 13 + 5 is less than 25, so they do not overlap.)"
+ },
+ {
+  "question": "Quaid-e-Azam passed away on 11 September 1948. Which day of the week was that?",
+  "old": "11 September 1948 was a Saturday.",
+  "new": "11 September 1948 was a Saturday. To check, start from a known date: 1 January 2000 was a Saturday. 11 September 1948 is 18,739 days earlier, and 18,739 = 7 × 2,677 + 0, so count 0 days back from Saturday: Saturday."
+ },
+ {
+  "question": "Complete the analogy: Year : Decade :: Decade : ?",
+  "old": "Each is ten times the one before.",
+  "new": "A decade is ten years, and a century is ten decades (100 years): each step is ten times the one before."
+ },
+ {
+  "question": "Complete the analogy: Fish : Gills :: Human : ?",
+  "old": "Organism and its breathing organ.",
+  "new": "A fish breathes through gills, and a human breathes through lungs: the relationship is a living thing and its breathing organ."
+ },
+ {
+  "question": "Complete the analogy: Doctor : Prescription :: Judge : ?",
+  "old": "Professional and what they issue.",
+  "new": "A doctor issues a prescription, and a judge issues a verdict (the decision in a case): the relationship is a professional and what they issue."
+ },
+ {
+  "question": "Complete the analogy: Firefighter : Fire :: Doctor : ?",
+  "old": "Professional and what they fight.",
+  "new": "A firefighter fights fire, and a doctor fights disease: the relationship is a professional and what they work against."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Islamabad, Kabul, Lahore, Tehran",
+  "old": "Lahore is not a national capital.",
+  "new": "Islamabad, Kabul and Tehran are national capitals (of Pakistan, Afghanistan and Iran); Lahore is a provincial capital (of Punjab), so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Physics, Chemistry, Biology, History",
+  "old": "History is not a natural science.",
+  "new": "Physics, chemistry and biology are natural sciences that study the physical world; history studies past human events, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Cup, Mug, Glass, Plate",
+  "old": "A plate is not used for drinking.",
+  "new": "A cup, mug and glass are used for drinking; a plate is used for serving food, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Tame\".",
+  "old": "The opposite of \"Tame\" is \"Wild\".",
+  "new": "Tame describes an animal used to living with people and not dangerous. Its opposite is wild, meaning living free in nature."
+ },
+ {
+  "question": "Complete the analogy: Drought : Famine :: Deforestation : ?",
+  "old": "The first can lead to the second.",
+  "new": "Drought can lead to famine (crop failure), and deforestation can lead to soil erosion, because without tree roots the soil is washed or blown away: the relationship is a cause and its result."
+ },
+ {
+  "question": "Read the two statements. I. The examination was postponed. II. Question papers were leaked on social media.\nHow are they related?",
+  "old": "The leak forced the postponement.",
+  "new": "The question papers were leaked on social media (II), so the examination had to be postponed (I) to set new papers. II is the cause and I is its effect."
+ },
+ {
+  "question": "Statement: A survey shows that many girls in a district leave school after Grade 5 because the nearest middle school is far away.\nCourses of action: I. A girls' middle school should be opened nearer to their villages. II. Free transport should be arranged to the existing middle school.\nWhich course(s) of action follow?",
+  "old": "Both remove the distance problem.",
+  "new": "The problem is distance. Opening a girls' middle school nearer to the villages removes it, and free transport to the existing school also overcomes it. So both I and II follow."
+ },
+ {
+  "question": "Read the two statements. I. The prices of gold rose in the international market. II. A local football club won the district league.\nHow are they related?",
+  "old": "There is no link between the two.",
+  "new": "A rise in world gold prices and a local football club's win have no connection: neither causes the other, and each has its own separate cause."
+ },
+ {
+  "question": "Which of the following is an essential part of \"Newspaper\"?",
+  "old": "A newspaper exists to carry news.",
+  "new": "A newspaper can exist without pictures, adverts or a particular editor, but not without news, which is its whole purpose. So news is its essential part."
+ },
+ {
+  "question": "If A = 1, B = 2 … Z = 26 and RED = 27, what is BLUE?",
+  "old": "B(2) + L(12) + U(21) + E(5) = 40.",
+  "new": "Check the code: R(18) + E(5) + D(4) = 27, so each letter is its position in the alphabet. BLUE = B(2) + L(12) + U(21) + E(5) = 40."
+ },
+ {
+  "question": "In a row of 30 students, Ali is 11th from the left and Uzair is 10th from the right. How many students are there between them?",
+  "old": "Between them = 30 − (11 + 10) = 9.",
+  "new": "Ali and the 10 to their left take up 11 places, and Uzair and the 9 to their right take up 10. The rest are between them: 30 − (11 + 10) = 9. (This works because 11 + 10 is less than 30, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 28 students, Yasir is 11th from the left and Bilal is 12th from the right. How many students are there between them?",
+  "old": "Between them = 28 − (11 + 12) = 5.",
+  "new": "Yasir and the 10 to their left take up 11 places, and Bilal and the 11 to their right take up 12. The rest are between them: 28 − (11 + 12) = 5. (This works because 11 + 12 is less than 28, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 33 students, Sana is 13th from the left and Faraz is 13th from the right. How many students are there between them?",
+  "old": "Between them = 33 − (13 + 13) = 7.",
+  "new": "Sana and the 12 to their left take up 13 places, and Faraz and the 12 to their right take up 13. The rest are between them: 33 − (13 + 13) = 7. (This works because 13 + 13 is less than 33, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 33 students, Sana is 15th from the left and Hina is 13th from the right. How many students are there between them?",
+  "old": "Between them = 33 − (15 + 13) = 5.",
+  "new": "Sana and the 14 to their left take up 15 places, and Hina and the 12 to their right take up 13. The rest are between them: 33 − (15 + 13) = 5. (This works because 15 + 13 is less than 33, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 30 students, Sana is 11th from the left and Owais is 11th from the right. How many students are there between them?",
+  "old": "Between them = 30 − (11 + 11) = 8.",
+  "new": "Sana and the 10 to their left take up 11 places, and Owais and the 10 to their right take up 11. The rest are between them: 30 − (11 + 11) = 8. (This works because 11 + 11 is less than 30, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 28 students, Shan is 5th from the left and Kashif is 11th from the right. How many students are there between them?",
+  "old": "Between them = 28 − (5 + 11) = 12.",
+  "new": "Shan and the 4 to their left take up 5 places, and Kashif and the 10 to their right take up 11. The rest are between them: 28 − (5 + 11) = 12. (This works because 5 + 11 is less than 28, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 27 students, Nimra is 11th from the left and Sana is 10th from the right. How many students are there between them?",
+  "old": "Between them = 27 − (11 + 10) = 6.",
+  "new": "Nimra and the 10 to their left take up 11 places, and Sana and the 9 to their right take up 10. The rest are between them: 27 − (11 + 10) = 6. (This works because 11 + 10 is less than 27, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 27 students, Nimra is 5th from the left and Kashif is 12th from the right. How many students are there between them?",
+  "old": "Between them = 27 − (5 + 12) = 10.",
+  "new": "Nimra and the 4 to their left take up 5 places, and Kashif and the 11 to their right take up 12. The rest are between them: 27 − (5 + 12) = 10. (This works because 5 + 12 is less than 27, so they do not overlap.)"
+ },
+ {
+  "question": "In a row of 27 students, Gul is 10th from the left and Owais is 13th from the right. How many students are there between them?",
+  "old": "Between them = 27 − (10 + 13) = 4.",
+  "new": "Gul and the 9 to their left take up 10 places, and Owais and the 12 to their right take up 13. The rest are between them: 27 − (10 + 13) = 4. (This works because 10 + 13 is less than 27, so they do not overlap.)"
+ },
+ {
+  "question": "Complete the analogy: Telescope : Distant objects :: Microscope : ?",
+  "old": "What each instrument helps us see.",
+  "new": "A telescope helps us see distant objects such as stars, and a microscope helps us see tiny objects such as cells: the relationship is an instrument and what it helps us see."
+ },
+ {
+  "question": "Complete the analogy: Oasis : Desert :: Island : ?",
+  "old": "Something surrounded by the other.",
+  "new": "An oasis is a fertile spot surrounded by desert, and an island is land surrounded by sea: the relationship is a thing and what surrounds it."
+ },
+ {
+  "question": "Complete the analogy: Egg : Omelette :: Corn : ?",
+  "old": "Food item and a dish made from it.",
+  "new": "An omelette is a dish made from eggs, and popcorn is made from corn kernels heated until they burst: the relationship is a food and a dish made from it."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Brick, Butter, Cement, Sand",
+  "old": "Butter is not a building material.",
+  "new": "Brick, cement and sand are building materials; butter is a food, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Spend\".",
+  "old": "The opposite of \"Spend\" is \"Save\".",
+  "new": "To spend is to use up money. Its opposite is save, meaning to keep money for later, as in 'She saves part of her salary each month.'"
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Thick\".",
+  "old": "The opposite of \"Thick\" is \"Thin\".",
+  "new": "Thick means having a large distance between its two sides, like a thick book. Its opposite is thin, as in 'a thin sheet of paper'."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Tidy\".",
+  "old": "The opposite of \"Tidy\" is \"Messy\".",
+  "new": "Tidy means neat and in order. Its opposite is messy, meaning untidy and disorganised, as in 'a messy room'."
+ },
+ {
+  "question": "Statement: Many young people in a town are unemployed.\nCourses of action: I. Technical and vocational training centres should be set up. II. Small loans should be offered to those who want to start a business.\nWhich course(s) of action follow?",
+  "old": "Both create ways to earn a living.",
+  "new": "The problem is a lack of jobs. Vocational training gives young people skills employers want, and small loans let them start their own work. Both create ways to earn, so both I and II follow."
+ },
+ {
+  "question": "Arrange in a meaningful order: 1. Adult 2. Infant 3. Teenager 4. Child",
+  "old": "Infant → child → teenager → adult.",
+  "new": "A person grows through these stages in order: infant (2), child (4), teenager (3), adult (1). So the meaningful order is 2, 4, 3, 1."
+ },
+ {
+  "question": "A clock shows 7:15. What time does its mirror image show?",
+  "old": "Mirror time = 11:60 − 7:15 = 4:45.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 7:15 = 4:45. Check: 7:15 + 4:45 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "Find the next letter in the series: N, P, R, T, V, ?",
+  "old": "Each letter moves 2 places forward.",
+  "new": "Using alphabet positions: N = 14, P = 16, R = 18, T = 20, V = 22. Each letter is 2 places forward (+2), so the next is 22 + 2 = 24, which is X."
+ },
+ {
+  "question": "Find the next letter in the series: A, E, I, M, Q, ?",
+  "old": "Each letter moves 4 places forward.",
+  "new": "Using alphabet positions: A = 1, E = 5, I = 9, M = 13, Q = 17. Each letter is 4 places forward (+4), so the next is 17 + 4 = 21, which is U."
+ },
+ {
+  "question": "Find the next letter in the series: B, E, H, K, N, ?",
+  "old": "Each letter moves 3 places forward.",
+  "new": "Using alphabet positions: B = 2, E = 5, H = 8, K = 11, N = 14. Each letter is 3 places forward (+3), so the next is 14 + 3 = 17, which is Q."
+ },
+ {
+  "question": "Find the next letter in the series: D, F, H, J, L, ?",
+  "old": "Each letter moves 2 places forward.",
+  "new": "Using alphabet positions: D = 4, F = 6, H = 8, J = 10, L = 12. Each letter is 2 places forward (+2), so the next is 12 + 2 = 14, which is N."
+ },
+ {
+  "question": "Find the next letter in the series: D, H, L, P, T, ?",
+  "old": "Each letter moves 4 places forward.",
+  "new": "Using alphabet positions: D = 4, H = 8, L = 12, P = 16, T = 20. Each letter is 4 places forward (+4), so the next is 20 + 4 = 24, which is X."
+ },
+ {
+  "question": "Find the next letter in the series: E, I, M, Q, U, ?",
+  "old": "Each letter moves 4 places forward.",
+  "new": "Using alphabet positions: E = 5, I = 9, M = 13, Q = 17, U = 21. Each letter is 4 places forward (+4), so the next is 21 + 4 = 25, which is Y."
+ },
+ {
+  "question": "Find the next letter in the series: G, J, M, P, S, ?",
+  "old": "Each letter moves 3 places forward.",
+  "new": "Using alphabet positions: G = 7, J = 10, M = 13, P = 16, S = 19. Each letter is 3 places forward (+3), so the next is 19 + 3 = 22, which is V."
+ },
+ {
+  "question": "Complete the analogy: Cartographer : Maps :: Lexicographer : ?",
+  "old": "What each person compiles or makes.",
+  "new": "A cartographer makes maps, and a lexicographer compiles dictionaries: the relationship is a specialist and what they produce."
+ },
+ {
+  "question": "Complete the analogy: Bread : Bakery :: Medicine : ?",
+  "old": "Product and the shop that sells it.",
+  "new": "Bread is sold at a bakery, and medicine is sold at a pharmacy (chemist's shop): the relationship is a product and the shop that sells it."
+ },
+ {
+  "question": "Complete the analogy: Earth : Planet :: Moon : ?",
+  "old": "Object and what kind of body it is.",
+  "new": "The Earth is a planet, and the Moon is a natural satellite that orbits the Earth: the relationship is an object and the kind of body it is."
+ },
+ {
+  "question": "Complete the analogy: Helmet : Head :: Thimble : ?",
+  "old": "Protective item and what it covers.",
+  "new": "A helmet protects the head, and a thimble, a small metal or plastic cap used in sewing, protects the finger: the relationship is protective gear and what it covers."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Doctor, Lawyer, Nurse, Surgeon",
+  "old": "A lawyer does not work in medicine.",
+  "new": "A doctor, nurse and surgeon all work in medicine; a lawyer works in law, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Happy, Miserable, Joyful, Cheerful",
+  "old": "Miserable has the opposite meaning.",
+  "new": "Happy, joyful and cheerful all describe happiness; miserable means very unhappy, the opposite, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Calm, Angry, Furious, Irate",
+  "old": "Calm is the opposite of the others.",
+  "new": "Angry, furious and irate all describe anger; calm means peaceful and not angry, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Lahore, Multan, Faisalabad, Hyderabad",
+  "old": "Hyderabad (Sindh) is not in Punjab.",
+  "new": "Lahore, Multan and Faisalabad are cities in Punjab; Hyderabad is in Sindh, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Lend\".",
+  "old": "The opposite of \"Lend\" is \"Borrow\".",
+  "new": "To lend is to give something for a time, expecting it back. Its opposite is borrow, meaning to take something for a time and return it."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Major\".",
+  "old": "The opposite of \"Major\" is \"Minor\".",
+  "new": "Major means large or important, as in 'a major road'. Its opposite is minor, meaning small or less important, as in 'a minor injury'."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Polite\".",
+  "old": "The opposite of \"Polite\" is \"Rude\".",
+  "new": "Polite means having good manners and respect for others. Its opposite is rude, meaning offensive or ill-mannered."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Quiet\".",
+  "old": "The opposite of \"Quiet\" is \"Noisy\".",
+  "new": "Quiet means making little or no sound. Its opposite is noisy, meaning making a lot of sound, as in 'a noisy classroom'."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Sharp\".",
+  "old": "The opposite of \"Sharp\" is \"Blunt\".",
+  "new": "Sharp describes an edge or point that cuts easily, like a sharp knife. Its opposite is blunt, meaning not sharp, as in 'a blunt pencil'."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Profit\".",
+  "old": "The opposite of \"Profit\" is \"Loss\".",
+  "new": "Profit is the money gained when income is more than cost. Its opposite is loss, when cost is more than income."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Affirm\".",
+  "old": "The opposite of \"Affirm\" is \"Deny\".",
+  "new": "To affirm means to state firmly that something is true. Its opposite is deny, meaning to say that something is not true."
+ },
+ {
+  "question": "Complete the analogy: Joule : Energy :: Newton : ?",
+  "old": "The newton is the SI unit of force.",
+  "new": "The joule is the SI unit of energy, and the newton is the SI unit of force, both named after scientists: the relationship is a unit and the quantity it measures."
+ },
+ {
+  "question": "Complete the analogy: Japan : Tokyo :: Bangladesh : ?",
+  "old": "Dhaka is the capital of Bangladesh.",
+  "new": "Tokyo is the capital of Japan, and Dhaka is the capital of Bangladesh: the relationship is a country and its capital."
+ },
+ {
+  "question": "Complete the analogy: Coward : Fear :: Hero : ?",
+  "old": "The quality typical of each person.",
+  "new": "A coward is marked by fear, and a hero is marked by courage: the relationship is a person and their typical quality."
+ },
+ {
+  "question": "Read the two statements. I. Demand for air conditioners rose sharply. II. Electricity consumption hit a record high.\nHow are they related?",
+  "old": "Both follow from a severe heatwave.",
+  "new": "Neither event causes the other. A severe heatwave makes people buy air conditioners and also pushes electricity use to a record, so both are effects of a common cause."
+ },
+ {
+  "question": "If A = 1, B = 2 … Z = 26 and SUN = 54, what is MOON?",
+  "old": "M(13) + O(15) + O(15) + N(14) = 57.",
+  "new": "Check the code: S(19) + U(21) + N(14) = 54, so each letter is its position in the alphabet. MOON = M(13) + O(15) + O(15) + N(14) = 57."
+ },
+ {
+  "question": "Find the next letter in the series: Z, V, R, N, J, ?",
+  "old": "Each letter moves 4 places backward.",
+  "new": "Using alphabet positions: Z = 26, V = 22, R = 18, N = 14, J = 10. Each letter is 4 places back (−4), so the next is 10 − 4 = 6, which is F."
+ },
+ {
+  "question": "Find the next letter in the series: Z, X, V, T, R, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: Z = 26, X = 24, V = 22, T = 20, R = 18. Each letter is 2 places back (−2), so the next is 18 − 2 = 16, which is P."
+ },
+ {
+  "question": "Find the next letter in the series: N, L, J, H, F, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: N = 14, L = 12, J = 10, H = 8, F = 6. Each letter is 2 places back (−2), so the next is 6 − 2 = 4, which is D."
+ },
+ {
+  "question": "Find the next letter in the series: X, T, P, L, H, ?",
+  "old": "Each letter moves 4 places backward.",
+  "new": "Using alphabet positions: X = 24, T = 20, P = 16, L = 12, H = 8. Each letter is 4 places back (−4), so the next is 8 − 4 = 4, which is D."
+ },
+ {
+  "question": "Find the next letter in the series: Y, U, Q, M, I, ?",
+  "old": "Each letter moves 4 places backward.",
+  "new": "Using alphabet positions: Y = 25, U = 21, Q = 17, M = 13, I = 9. Each letter is 4 places back (−4), so the next is 9 − 4 = 5, which is E."
+ },
+ {
+  "question": "Find the next letter in the series: Q, O, M, K, I, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: Q = 17, O = 15, M = 13, K = 11, I = 9. Each letter is 2 places back (−2), so the next is 9 − 2 = 7, which is G."
+ },
+ {
+  "question": "Find the next letter in the series: W, U, S, Q, O, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: W = 23, U = 21, S = 19, Q = 17, O = 15. Each letter is 2 places back (−2), so the next is 15 − 2 = 13, which is M."
+ },
+ {
+  "question": "Find the next letter in the series: L, J, H, F, D, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: L = 12, J = 10, H = 8, F = 6, D = 4. Each letter is 2 places back (−2), so the next is 4 − 2 = 2, which is B."
+ },
+ {
+  "question": "Find the next letter in the series: X, V, T, R, P, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: X = 24, V = 22, T = 20, R = 18, P = 16. Each letter is 2 places back (−2), so the next is 16 − 2 = 14, which is N."
+ },
+ {
+  "question": "Find the next letter in the series: M, K, I, G, E, ?",
+  "old": "Each letter moves 2 places backward.",
+  "new": "Using alphabet positions: M = 13, K = 11, I = 9, G = 7, E = 5. Each letter is 2 places back (−2), so the next is 5 − 2 = 3, which is C."
+ },
+ {
+  "question": "Find the next letter in the series: T, Q, N, K, H, ?",
+  "old": "Each letter moves 3 places backward.",
+  "new": "Using alphabet positions: T = 20, Q = 17, N = 14, K = 11, H = 8. Each letter is 3 places back (−3), so the next is 8 − 3 = 5, which is E."
+ },
+ {
+  "question": "Find the next letter in the series: Y, V, S, P, M, ?",
+  "old": "Each letter moves 3 places backward.",
+  "new": "Using alphabet positions: Y = 25, V = 22, S = 19, P = 16, M = 13. Each letter is 3 places back (−3), so the next is 13 − 3 = 10, which is J."
+ },
+ {
+  "question": "Complete the analogy: Lahore : Punjab :: Quetta : ?",
+  "old": "Provincial capital and its province.",
+  "new": "Lahore is the capital of Punjab, and Quetta is the capital of Balochistan: the relationship is a provincial capital and its province."
+ },
+ {
+  "question": "Complete the analogy: Prisoner : Cell :: Patient : ?",
+  "old": "Person and the room where they stay.",
+  "new": "A prisoner stays in a cell, and a patient stays in a hospital ward: the relationship is a person and the room where they are kept."
+ },
+ {
+  "question": "Complete the analogy: Conductor : Orchestra :: Director : ?",
+  "old": "Person who leads and what they lead.",
+  "new": "A conductor leads an orchestra, and a director leads the making of a film: the relationship is a leader and what they lead."
+ },
+ {
+  "question": "Complete the analogy: Teacher : Educate :: Doctor : ?",
+  "old": "Professional and their main purpose.",
+  "new": "A teacher's main purpose is to educate, and a doctor's main purpose is to heal: the relationship is a professional and their main aim."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Flood, Drought, Rainbow, Earthquake",
+  "old": "A rainbow is not a natural disaster.",
+  "new": "Flood, drought and earthquake are natural disasters; a rainbow is a harmless optical effect of sunlight on raindrops, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Football, Volleyball, Wrestling, Basketball",
+  "old": "Wrestling is not played with a ball.",
+  "new": "Football, volleyball and basketball are ball games; wrestling is played without a ball, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Allow\".",
+  "old": "The opposite of \"Allow\" is \"Forbid\".",
+  "new": "To allow means to let something happen. Its opposite is forbid, meaning to order that something must not happen."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Hollow\".",
+  "old": "The opposite of \"Hollow\" is \"Solid\".",
+  "new": "Hollow means having an empty space inside, like a hollow pipe. Its opposite is solid, meaning filled throughout."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Captive\".",
+  "old": "The opposite of \"Captive\" is \"Free\".",
+  "new": "A captive is a person or animal held prisoner. Its opposite is free, meaning not held or controlled by anyone."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Yield\".",
+  "old": "The opposite of \"Yield\" is \"Resist\".",
+  "new": "To yield means to give way or surrender, as in 'They yielded to pressure.' Its opposite is resist, meaning to fight against."
+ },
+ {
+  "question": "Complete the analogy: Sculptor : Chisel :: Painter : ?",
+  "old": "Each is the main tool of the worker.",
+  "new": "A sculptor shapes stone with a chisel, and a painter applies paint with a brush: the relationship is a worker and their main tool."
+ },
+ {
+  "question": "Complete the analogy: Ophthalmologist : Eyes :: Dermatologist : ?",
+  "old": "A dermatologist specialises in skin.",
+  "new": "An ophthalmologist is a doctor who treats eyes, and a dermatologist is a doctor who treats skin: the relationship is a specialist and the body part they treat."
+ },
+ {
+  "question": "Complete the analogy: Sindh : Karachi :: Khyber Pakhtunkhwa : ?",
+  "old": "Each city is the provincial capital.",
+  "new": "Karachi is the capital of Sindh, and Peshawar is the capital of Khyber Pakhtunkhwa: the relationship is a province and its capital."
+ },
+ {
+  "question": "Read the two statements. I. The power company raised electricity tariffs. II. Fuel prices for power plants rose in the international market.\nHow are they related?",
+  "old": "Costlier fuel led to higher tariffs.",
+  "new": "Power plants burn fuel to make electricity. When fuel prices rose (II), the power company's costs went up, so it raised tariffs (I). II is the cause and I is its effect."
+ },
+ {
+  "question": "Statement: A fire broke out in a market because of faulty wiring.\nCourses of action: I. All shops in the market should be checked for safe wiring. II. Fire extinguishers should be installed in the market.\nWhich course(s) of action follow?",
+  "old": "Both prevent and limit future fires.",
+  "new": "Checking the wiring of every shop removes the cause of such fires, and fire extinguishers help control any fire that does start. Both are sensible, so both I and II follow."
+ },
+ {
+  "question": "Which of the following is an essential part of \"Hospital\"?",
+  "old": "A hospital exists to treat patients.",
+  "new": "A hospital could not function without patients: its whole purpose is to treat them. Things like lifts or a canteen are not essential, so patients is the answer."
+ },
+ {
+  "question": "If 1 May was a Sunday, what day of the week was 9 May of the same year?",
+  "old": "That is 8 days later; 8 ÷ 7 leaves 1.",
+  "new": "9 May is 8 days after 1 May. Days repeat every 7, and 8 ÷ 7 leaves a remainder of 1, so count 1 day on from Sunday: Monday."
+ },
+ {
+  "question": "If 2 December was a Tuesday, what day of the week was 10 December of the same year?",
+  "old": "That is 8 days later; 8 ÷ 7 leaves 1.",
+  "new": "10 December is 8 days after 2 December. Days repeat every 7, and 8 ÷ 7 leaves a remainder of 1, so count 1 day on from Tuesday: Wednesday."
+ },
+ {
+  "question": "If 6 August was a Thursday, what day of the week was 15 August of the same year?",
+  "old": "That is 9 days later; 9 ÷ 7 leaves 2.",
+  "new": "15 August is 9 days after 6 August. Days repeat every 7, and 9 ÷ 7 leaves a remainder of 2, so count 2 days on from Thursday: Saturday."
+ },
+ {
+  "question": "If 6 August was a Wednesday, what day of the week was 14 August of the same year?",
+  "old": "That is 8 days later; 8 ÷ 7 leaves 1.",
+  "new": "14 August is 8 days after 6 August. Days repeat every 7, and 8 ÷ 7 leaves a remainder of 1, so count 1 day on from Wednesday: Thursday."
+ },
+ {
+  "question": "If 9 January was a Thursday, what day of the week was 17 January of the same year?",
+  "old": "That is 8 days later; 8 ÷ 7 leaves 1.",
+  "new": "17 January is 8 days after 9 January. Days repeat every 7, and 8 ÷ 7 leaves a remainder of 1, so count 1 day on from Thursday: Friday."
+ },
+ {
+  "question": "If 10 March was a Friday, what day of the week was 18 March of the same year?",
+  "old": "That is 8 days later; 8 ÷ 7 leaves 1.",
+  "new": "18 March is 8 days after 10 March. Days repeat every 7, and 8 ÷ 7 leaves a remainder of 1, so count 1 day on from Friday: Saturday."
+ },
+ {
+  "question": "If 6 January was a Friday, what day of the week was 15 January of the same year?",
+  "old": "That is 9 days later; 9 ÷ 7 leaves 2.",
+  "new": "15 January is 9 days after 6 January. Days repeat every 7, and 9 ÷ 7 leaves a remainder of 2, so count 2 days on from Friday: Sunday."
+ },
+ {
+  "question": "Complete the analogy: Crude oil : Petrol :: Iron ore : ?",
+  "old": "Raw material and the refined product.",
+  "new": "Crude oil is refined to make petrol, and iron ore is smelted to make iron: the relationship is a raw material and the refined product."
+ },
+ {
+  "question": "Complete the analogy: Wax : Candle :: Graphite : ?",
+  "old": "Material and the object made from it.",
+  "new": "Wax is the material of a candle, and graphite is the material of a pencil's 'lead': the relationship is a material and an object made from it."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Import\".",
+  "old": "The opposite of \"Import\" is \"Export\".",
+  "new": "To import is to bring goods into a country from abroad. Its opposite is export, meaning to send goods out to another country."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Junior\".",
+  "old": "The opposite of \"Junior\" is \"Senior\".",
+  "new": "Junior means lower in rank or younger. Its opposite is senior, meaning higher in rank or older."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Punctual\".",
+  "old": "The opposite of \"Punctual\" is \"Late\".",
+  "new": "Punctual means arriving exactly on time. Its opposite is late, meaning arriving after the expected time."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Exhale\".",
+  "old": "The opposite of \"Exhale\" is \"Inhale\".",
+  "new": "To exhale is to breathe out. Its opposite is inhale, meaning to breathe in."
+ },
+ {
+  "question": "Complete the analogy: Leather : Shoes :: Glass : ?",
+  "old": "Material and an article made from it.",
+  "new": "Leather is used to make shoes, and glass is used to make windows: the relationship is a material and an article made from it."
+ },
+ {
+  "question": "Complete the analogy: Mosque : Muslims :: Church : ?",
+  "old": "Place of worship and its worshippers.",
+  "new": "A mosque is where Muslims worship, and a church is where Christians worship: the relationship is a place of worship and its worshippers."
+ },
+ {
+  "question": "Which of the following is an essential part of \"Orchestra\"?",
+  "old": "An orchestra is a group of musicians.",
+  "new": "An orchestra is a large group of musicians playing together, so it cannot exist without them. Musicians are its essential part."
+ },
+ {
+  "question": "Find the next number: 120, 60, 20, 5, ?",
+  "old": "Divide by 2, 3, 4, then 5: 5 ÷ 5 = 1.",
+  "new": "Each term is divided by the next whole number: 120 ÷ 2 = 60, 60 ÷ 3 = 20, 20 ÷ 4 = 5, so the next is 5 ÷ 5 = 1."
+ },
+ {
+  "question": "If MANGO is written as OCPIQ, how is APPLE written?",
+  "old": "Each letter moves two places forward.",
+  "new": "Each letter moves two places forward: M → O, A → C, N → P, G → I, O → Q. Applying the same to APPLE: A → C, P → R, P → R, L → N, E → G, giving CRRNG."
+ },
+ {
+  "question": "If P means add, Q means subtract, R means multiply and S means divide, what is 18 S 3 R 4 P 6 Q 5?",
+  "old": "18 ÷ 3 × 4 + 6 − 5 = 24 + 6 − 5 = 25.",
+  "new": "Replace the letters: 18 ÷ 3 × 4 + 6 − 5. Division and multiplication come first: 18 ÷ 3 = 6, 6 × 4 = 24. Then 24 + 6 − 5 = 25."
+ },
+ {
+  "question": "In a row of 35 children, Gul is 7th from the left. What is Gul's position from the right?",
+  "old": "Position from right = 35 − 7 + 1 = 29.",
+  "new": "Position from the right = total − position from the left + 1 = 35 − 7 + 1 = 29. The +1 is because Gul is counted in both directions."
+ },
+ {
+  "question": "In a row of 22 children, Hina is 8th from the left. What is Hina's position from the right?",
+  "old": "Position from right = 22 − 8 + 1 = 15.",
+  "new": "Position from the right = total − position from the left + 1 = 22 − 8 + 1 = 15. The +1 is because Hina is counted in both directions."
+ },
+ {
+  "question": "In a row of 39 children, Owais is 8th from the left. What is Owais's position from the right?",
+  "old": "Position from right = 39 − 8 + 1 = 32.",
+  "new": "Position from the right = total − position from the left + 1 = 39 − 8 + 1 = 32. The +1 is because Owais is counted in both directions."
+ },
+ {
+  "question": "In a row of 38 children, Rida is 5th from the left. What is Rida's position from the right?",
+  "old": "Position from right = 38 − 5 + 1 = 34.",
+  "new": "Position from the right = total − position from the left + 1 = 38 − 5 + 1 = 34. The +1 is because Rida is counted in both directions."
+ },
+ {
+  "question": "In a row of 58 children, Uzair is 8th from the left. What is Uzair's position from the right?",
+  "old": "Position from right = 58 − 8 + 1 = 51.",
+  "new": "Position from the right = total − position from the left + 1 = 58 − 8 + 1 = 51. The +1 is because Uzair is counted in both directions."
+ },
+ {
+  "question": "In a row of 38 children, Danish is 35th from the left. What is Danish's position from the right?",
+  "old": "Position from right = 38 − 35 + 1 = 4.",
+  "new": "Position from the right = total − position from the left + 1 = 38 − 35 + 1 = 4. The +1 is because Danish is counted in both directions."
+ },
+ {
+  "question": "In a row of 46 children, Faraz is 39th from the left. What is Faraz's position from the right?",
+  "old": "Position from right = 46 − 39 + 1 = 8.",
+  "new": "Position from the right = total − position from the left + 1 = 46 − 39 + 1 = 8. The +1 is because Faraz is counted in both directions."
+ },
+ {
+  "question": "In a row of 26 children, Ali is 23rd from the left. What is Ali's position from the right?",
+  "old": "Position from right = 26 − 23 + 1 = 4.",
+  "new": "Position from the right = total − position from the left + 1 = 26 − 23 + 1 = 4. The +1 is because Ali is counted in both directions."
+ },
+ {
+  "question": "In a row of 44 children, Danish is 37th from the left. What is Danish's position from the right?",
+  "old": "Position from right = 44 − 37 + 1 = 8.",
+  "new": "Position from the right = total − position from the left + 1 = 44 − 37 + 1 = 8. The +1 is because Danish is counted in both directions."
+ },
+ {
+  "question": "In a row of 40 children, Yasir is 37th from the left. What is Yasir's position from the right?",
+  "old": "Position from right = 40 − 37 + 1 = 4.",
+  "new": "Position from the right = total − position from the left + 1 = 40 − 37 + 1 = 4. The +1 is because Yasir is counted in both directions."
+ },
+ {
+  "question": "In a row of 58 children, Uzair is 51st from the left. What is Uzair's position from the right?",
+  "old": "Position from right = 58 − 51 + 1 = 8.",
+  "new": "Position from the right = total − position from the left + 1 = 58 − 51 + 1 = 8. The +1 is because Uzair is counted in both directions."
+ },
+ {
+  "question": "In a row of 53 children, Rida is 47th from the left. What is Rida's position from the right?",
+  "old": "Position from right = 53 − 47 + 1 = 7.",
+  "new": "Position from the right = total − position from the left + 1 = 53 − 47 + 1 = 7. The +1 is because Rida is counted in both directions."
+ },
+ {
+  "question": "Complete the analogy: Key : Piano :: String : ?",
+  "old": "Part of the instrument that is played.",
+  "new": "A piano is played by pressing its keys, and a violin is played on its strings with a bow: the relationship is a part of an instrument that is played."
+ },
+ {
+  "question": "Complete the analogy: Cotton : Yarn :: Sugarcane : ?",
+  "old": "Raw material and what is made from it.",
+  "new": "Cotton is spun into yarn, and sugarcane juice is processed into sugar: the relationship is a raw material and what is made from it."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Rose, Lily, Tulip, Oak",
+  "old": "Oak is a tree; the others are flowers.",
+  "new": "Rose, lily and tulip are flowers; an oak is a large tree, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Monday, March, Friday, Sunday",
+  "old": "March is a month; the others are days.",
+  "new": "Monday, Friday and Sunday are days of the week; March is a month, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Create\".",
+  "old": "The opposite of \"Create\" is \"Destroy\".",
+  "new": "To create is to bring something into being. Its opposite is destroy, meaning to damage something so badly that it no longer exists."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Gradual\".",
+  "old": "The opposite of \"Gradual\" is \"Sudden\".",
+  "new": "Gradual means happening slowly, step by step. Its opposite is sudden, meaning happening quickly and without warning."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Visible\".",
+  "old": "The opposite of \"Visible\" is \"Hidden\".",
+  "new": "Visible means able to be seen. Its opposite is hidden, meaning kept out of sight."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Wealth\".",
+  "old": "The opposite of \"Wealth\" is \"Poverty\".",
+  "new": "Wealth means having a lot of money or possessions. Its opposite is poverty, the state of being very poor."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Amplify\".",
+  "old": "The opposite of \"Amplify\" is \"Reduce\".",
+  "new": "To amplify means to make larger or louder, as an amplifier does to sound. Its opposite is reduce, meaning to make smaller or less."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Dynamic\".",
+  "old": "The opposite of \"Dynamic\" is \"Static\".",
+  "new": "Dynamic means full of energy, movement and change. Its opposite is static, meaning not moving or changing."
+ },
+ {
+  "question": "Complete the analogy: Watt : Power :: Pascal : ?",
+  "old": "The pascal is the SI unit of pressure.",
+  "new": "The watt is the SI unit of power, and the pascal is the SI unit of pressure: the relationship is a unit and the quantity it measures."
+ },
+ {
+  "question": "Read the two statements. I. Many people in the area fell ill with diarrhoea. II. Sewage leaked into the drinking-water supply.\nHow are they related?",
+  "old": "Contaminated water caused the illness.",
+  "new": "Sewage leaking into the drinking-water supply (II) contaminated it with germs, which made many people ill with diarrhoea (I). II is the cause and I is its effect."
+ },
+ {
+  "question": "Read the two statements. I. Students' results in the school improved. II. The school appointed qualified teachers for every subject.\nHow are they related?",
+  "old": "Better teachers led to better results.",
+  "new": "The school appointed qualified teachers for every subject (II), which improved teaching and so students' results improved (I). II is the cause and I is its effect."
+ },
+ {
+  "question": "If PAPER is written as QBQFS, how is PENCIL written?",
+  "old": "Each letter is shifted forward by one.",
+  "new": "Each letter of PAPER moves one place forward: P → Q, A → B, P → Q, E → F, R → S. Doing the same to PENCIL: P → Q, E → F, N → O, C → D, I → J, L → M, giving QFODJM."
+ },
+ {
+  "question": "Find the next number in the series: 3, 10, 29, 66, 127, ?",
+  "old": "The terms are consecutive cubes plus 2.",
+  "new": "Each term is a cube plus 2: 1³ + 2 = 3, 2³ + 2 = 10, 3³ + 2 = 29 and so on. The next term is 6³ + 2 = 216 + 2 = 218."
+ },
+ {
+  "question": "Find the next number in the series: 28, 65, 126, 217, 344, ?",
+  "old": "The terms are consecutive cubes plus 1.",
+  "new": "Each term is a cube plus 1: 3³ + 1 = 28, 4³ + 1 = 65, 5³ + 1 = 126 and so on. The next term is 8³ + 1 = 512 + 1 = 513."
+ },
+ {
+  "question": "Find the next number in the series: 29, 66, 127, 218, 345, ?",
+  "old": "The terms are consecutive cubes plus 2.",
+  "new": "Each term is a cube plus 2: 3³ + 2 = 29, 4³ + 2 = 66, 5³ + 2 = 127 and so on. The next term is 8³ + 2 = 512 + 2 = 514."
+ },
+ {
+  "question": "Find the next number in the series: 2, 9, 28, 65, 126, ?",
+  "old": "The terms are consecutive cubes plus 1.",
+  "new": "Each term is a cube plus 1: 1³ + 1 = 2, 2³ + 1 = 9, 3³ + 1 = 28 and so on. The next term is 6³ + 1 = 216 + 1 = 217."
+ },
+ {
+  "question": "In a row of 48 children, Nimra is 17th from the left. What is Nimra's position from the right?",
+  "old": "Position from right = 48 − 17 + 1 = 32.",
+  "new": "Position from the right = total − position from the left + 1 = 48 − 17 + 1 = 32. The +1 is because Nimra is counted in both directions."
+ },
+ {
+  "question": "In a row of 23 children, Yasir is 14th from the left. What is Yasir's position from the right?",
+  "old": "Position from right = 23 − 14 + 1 = 10.",
+  "new": "Position from the right = total − position from the left + 1 = 23 − 14 + 1 = 10. The +1 is because Yasir is counted in both directions."
+ },
+ {
+  "question": "In a row of 58 children, Bilal is 38th from the left. What is Bilal's position from the right?",
+  "old": "Position from right = 58 − 38 + 1 = 21.",
+  "new": "Position from the right = total − position from the left + 1 = 58 − 38 + 1 = 21. The +1 is because Bilal is counted in both directions."
+ },
+ {
+  "question": "In a row of 37 children, Wajeeha is 24th from the left. What is Wajeeha's position from the right?",
+  "old": "Position from right = 37 − 24 + 1 = 14.",
+  "new": "Position from the right = total − position from the left + 1 = 37 − 24 + 1 = 14. The +1 is because Wajeeha is counted in both directions."
+ },
+ {
+  "question": "In a row of 58 children, Hina is 45th from the left. What is Hina's position from the right?",
+  "old": "Position from right = 58 − 45 + 1 = 14.",
+  "new": "Position from the right = total − position from the left + 1 = 58 − 45 + 1 = 14. The +1 is because Hina is counted in both directions."
+ },
+ {
+  "question": "In a row of 49 children, Yasir is 29th from the left. What is Yasir's position from the right?",
+  "old": "Position from right = 49 − 29 + 1 = 21.",
+  "new": "Position from the right = total − position from the left + 1 = 49 − 29 + 1 = 21. The +1 is because Yasir is counted in both directions."
+ },
+ {
+  "question": "In a row of 32 children, Danish is 23rd from the left. What is Danish's position from the right?",
+  "old": "Position from right = 32 − 23 + 1 = 10.",
+  "new": "Position from the right = total − position from the left + 1 = 32 − 23 + 1 = 10. The +1 is because Danish is counted in both directions."
+ },
+ {
+  "question": "In a row of 26 children, Hina is 12th from the left. What is Hina's position from the right?",
+  "old": "Position from right = 26 − 12 + 1 = 15.",
+  "new": "Position from the right = total − position from the left + 1 = 26 − 12 + 1 = 15. The +1 is because Hina is counted in both directions."
+ },
+ {
+  "question": "In a row of 58 children, Sana is 38th from the left. What is Sana's position from the right?",
+  "old": "Position from right = 58 − 38 + 1 = 21.",
+  "new": "Position from the right = total − position from the left + 1 = 58 − 38 + 1 = 21. The +1 is because Sana is counted in both directions."
+ },
+ {
+  "question": "If 4 August was a Friday, what day of the week was 24 August of the same year?",
+  "old": "That is 20 days later; 20 ÷ 7 leaves 6.",
+  "new": "24 August is 20 days after 4 August. Days repeat every 7, and 20 ÷ 7 leaves a remainder of 6, so count 6 days on from Friday: Thursday."
+ },
+ {
+  "question": "If 7 July was a Monday, what day of the week was 24 July of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "24 July is 17 days after 7 July. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Monday: Thursday."
+ },
+ {
+  "question": "If 1 May was a Monday, what day of the week was 20 May of the same year?",
+  "old": "That is 19 days later; 19 ÷ 7 leaves 5.",
+  "new": "20 May is 19 days after 1 May. Days repeat every 7, and 19 ÷ 7 leaves a remainder of 5, so count 5 days on from Monday: Saturday."
+ },
+ {
+  "question": "If 8 May was a Thursday, what day of the week was 23 May of the same year?",
+  "old": "That is 15 days later; 15 ÷ 7 leaves 1.",
+  "new": "23 May is 15 days after 8 May. Days repeat every 7, and 15 ÷ 7 leaves a remainder of 1, so count 1 day on from Thursday: Friday."
+ },
+ {
+  "question": "If 5 August was a Sunday, what day of the week was 22 August of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "22 August is 17 days after 5 August. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Sunday: Wednesday."
+ },
+ {
+  "question": "If 8 October was a Wednesday, what day of the week was 19 October of the same year?",
+  "old": "That is 11 days later; 11 ÷ 7 leaves 4.",
+  "new": "19 October is 11 days after 8 October. Days repeat every 7, and 11 ÷ 7 leaves a remainder of 4, so count 4 days on from Wednesday: Sunday."
+ },
+ {
+  "question": "If 1 August was a Sunday, what day of the week was 18 August of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "18 August is 17 days after 1 August. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Sunday: Wednesday."
+ },
+ {
+  "question": "If 1 December was a Monday, what day of the week was 21 December of the same year?",
+  "old": "That is 20 days later; 20 ÷ 7 leaves 6.",
+  "new": "21 December is 20 days after 1 December. Days repeat every 7, and 20 ÷ 7 leaves a remainder of 6, so count 6 days on from Monday: Sunday."
+ },
+ {
+  "question": "If 10 May was a Wednesday, what day of the week was 24 May of the same year?",
+  "old": "That is 14 days later; 14 ÷ 7 leaves 0.",
+  "new": "24 May is 14 days after 10 May, exactly 2 weeks, so it falls on the same day: Wednesday."
+ },
+ {
+  "question": "If 3 January was a Tuesday, what day of the week was 18 January of the same year?",
+  "old": "That is 15 days later; 15 ÷ 7 leaves 1.",
+  "new": "18 January is 15 days after 3 January. Days repeat every 7, and 15 ÷ 7 leaves a remainder of 1, so count 1 day on from Tuesday: Wednesday."
+ },
+ {
+  "question": "If 10 July was a Tuesday, what day of the week was 29 July of the same year?",
+  "old": "That is 19 days later; 19 ÷ 7 leaves 5.",
+  "new": "29 July is 19 days after 10 July. Days repeat every 7, and 19 ÷ 7 leaves a remainder of 5, so count 5 days on from Tuesday: Sunday."
+ },
+ {
+  "question": "If 7 December was a Wednesday, what day of the week was 18 December of the same year?",
+  "old": "That is 11 days later; 11 ÷ 7 leaves 4.",
+  "new": "18 December is 11 days after 7 December. Days repeat every 7, and 11 ÷ 7 leaves a remainder of 4, so count 4 days on from Wednesday: Sunday."
+ },
+ {
+  "question": "If 2 January was a Monday, what day of the week was 16 January of the same year?",
+  "old": "That is 14 days later; 14 ÷ 7 leaves 0.",
+  "new": "16 January is 14 days after 2 January, exactly 2 weeks, so it falls on the same day: Monday."
+ },
+ {
+  "question": "If 10 August was a Wednesday, what day of the week was 23 August of the same year?",
+  "old": "That is 13 days later; 13 ÷ 7 leaves 6.",
+  "new": "23 August is 13 days after 10 August. Days repeat every 7, and 13 ÷ 7 leaves a remainder of 6, so count 6 days on from Wednesday: Tuesday."
+ },
+ {
+  "question": "If 8 October was a Friday, what day of the week was 25 October of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "25 October is 17 days after 8 October. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Friday: Monday."
+ },
+ {
+  "question": "If 2 October was a Sunday, what day of the week was 19 October of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "19 October is 17 days after 2 October. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Sunday: Wednesday."
+ },
+ {
+  "question": "If 3 December was a Sunday, what day of the week was 14 December of the same year?",
+  "old": "That is 11 days later; 11 ÷ 7 leaves 4.",
+  "new": "14 December is 11 days after 3 December. Days repeat every 7, and 11 ÷ 7 leaves a remainder of 4, so count 4 days on from Sunday: Thursday."
+ },
+ {
+  "question": "If 7 August was a Thursday, what day of the week was 19 August of the same year?",
+  "old": "That is 12 days later; 12 ÷ 7 leaves 5.",
+  "new": "19 August is 12 days after 7 August. Days repeat every 7, and 12 ÷ 7 leaves a remainder of 5, so count 5 days on from Thursday: Tuesday."
+ },
+ {
+  "question": "If 6 December was a Thursday, what day of the week was 19 December of the same year?",
+  "old": "That is 13 days later; 13 ÷ 7 leaves 6.",
+  "new": "19 December is 13 days after 6 December. Days repeat every 7, and 13 ÷ 7 leaves a remainder of 6, so count 6 days on from Thursday: Wednesday."
+ },
+ {
+  "question": "If 9 July was a Thursday, what day of the week was 26 July of the same year?",
+  "old": "That is 17 days later; 17 ÷ 7 leaves 3.",
+  "new": "26 July is 17 days after 9 July. Days repeat every 7, and 17 ÷ 7 leaves a remainder of 3, so count 3 days on from Thursday: Sunday."
+ },
+ {
+  "question": "Complete the analogy: Honey : Bee :: Pearl : ?",
+  "old": "Product and the creature that makes it.",
+  "new": "Honey is made by bees, and a pearl is formed inside an oyster: the relationship is a product and the creature that makes it."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Spider, Ant, Bee, Butterfly",
+  "old": "A spider is an arachnid, not an insect.",
+  "new": "Ants, bees and butterflies are insects with six legs; a spider has eight legs and is an arachnid, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Algebra, Geometry, Calculus, Grammar",
+  "old": "Grammar is not a branch of mathematics.",
+  "new": "Algebra, geometry and calculus are branches of mathematics; grammar belongs to the study of language, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Ruler, Protractor, Eraser, Compass",
+  "old": "An eraser is not a geometry instrument.",
+  "new": "A ruler, protractor and compass are geometry instruments for measuring and drawing; an eraser only rubs out marks, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Cheap\".",
+  "old": "The opposite of \"Cheap\" is \"Expensive\".",
+  "new": "Cheap means low in price. Its opposite is expensive, meaning costing a lot of money."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Eager\".",
+  "old": "The opposite of \"Eager\" is \"Reluctant\".",
+  "new": "Eager means keen and wanting to do something. Its opposite is reluctant, meaning unwilling or hesitant."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Frequent\".",
+  "old": "The opposite of \"Frequent\" is \"Seldom\".",
+  "new": "Frequent means happening often. Its opposite is seldom, meaning rarely, as in 'He seldom visits.'"
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Release\".",
+  "old": "The opposite of \"Release\" is \"Capture\".",
+  "new": "To release means to set free. Its opposite is capture, meaning to catch and hold, as in 'capture a thief'."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Remember\".",
+  "old": "The opposite of \"Remember\" is \"Forget\".",
+  "new": "To remember is to keep something in the mind. Its opposite is forget, meaning to fail to remember."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Abstain\".",
+  "old": "The opposite of \"Abstain\" is \"Indulge\".",
+  "new": "To abstain means to choose not to do or have something, as in 'abstain from sweets'. Its opposite is indulge, meaning to allow oneself to enjoy it freely."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Consent\".",
+  "old": "The opposite of \"Consent\" is \"Refusal\".",
+  "new": "Consent means permission or agreement. Its opposite is refusal, meaning saying no."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Plural\".",
+  "old": "The opposite of \"Plural\" is \"Singular\".",
+  "new": "Plural means more than one, as in 'books'. Its opposite is singular, meaning only one, as in 'book'."
+ },
+ {
+  "question": "Complete the analogy: Saudi Arabia : Riyal :: Bangladesh : ?",
+  "old": "The currency of Bangladesh is the taka.",
+  "new": "The riyal is the currency of Saudi Arabia, and the taka is the currency of Bangladesh: the relationship is a country and its currency."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Crow, Pigeon, Sparrow, Penguin",
+  "old": "The others can fly; the penguin cannot.",
+  "new": "Crows, pigeons and sparrows are birds that can fly; a penguin is a bird that cannot fly but swims, so it is the odd one out."
+ },
+ {
+  "question": "Statement: All the members of the committee voted for the proposal, and the committee has seven members.\nConclusions: I. The proposal received at least seven votes. II. No member opposed the proposal.\nWhich conclusion(s) follow?",
+  "old": "All seven voted for it, so both follow.",
+  "new": "All seven members voted for the proposal, so it got at least seven votes, and since every member voted in favour, none opposed it. Both I and II follow."
+ },
+ {
+  "question": "Read the two statements. I. The road was blocked by a landslide. II. Hundreds of vehicles were stranded on the highway.\nHow are they related?",
+  "old": "The blocked road stranded the vehicles.",
+  "new": "The landslide blocked the road (I), so the vehicles on the highway could not move and were stranded (II). I is the cause and II is its effect."
+ },
+ {
+  "question": "Statement: A bridge on a busy highway has developed cracks.\nCourses of action: I. Heavy vehicles should be stopped from using the bridge until it is inspected. II. Engineers should inspect and repair the bridge at once.\nWhich course(s) of action follow?",
+  "old": "Both reduce risk and solve the problem.",
+  "new": "Stopping heavy vehicles reduces the immediate danger, and inspecting and repairing the bridge solves the problem itself. Both are sensible, so both I and II follow."
+ },
+ {
+  "question": "In a row of 30 students, Ali is 12th from the left. What is his position from the right?",
+  "old": "Position from right = 30 − 12 + 1 = 19.",
+  "new": "There are 11 students to Ali's left, so 30 − 12 = 18 are to the right, making Ali 19th from the right. Formula: N − L + 1 = 30 − 12 + 1 = 19."
+ },
+ {
+  "question": "Find the next number in the series: 63, 124, 215, 342, 511, ?",
+  "old": "The terms are consecutive cubes minus 1.",
+  "new": "Each term is a cube minus 1: 4³ − 1 = 63, 5³ − 1 = 124, 6³ − 1 = 215 and so on. The next term is 9³ − 1 = 729 − 1 = 728."
+ },
+ {
+  "question": "Find the next number in the series: 26, 63, 124, 215, 342, ?",
+  "old": "The terms are consecutive cubes minus 1.",
+  "new": "Each term is a cube minus 1: 3³ − 1 = 26, 4³ − 1 = 63, 5³ − 1 = 124 and so on. The next term is 8³ − 1 = 512 − 1 = 511."
+ },
+ {
+  "question": "Find the next number in the series: 0, 7, 26, 63, 124, ?",
+  "old": "The terms are consecutive cubes minus 1.",
+  "new": "Each term is a cube minus 1: 1³ − 1 = 0, 2³ − 1 = 7, 3³ − 1 = 26 and so on. The next term is 6³ − 1 = 216 − 1 = 215."
+ },
+ {
+  "question": "Find the next number in the series: 7, 26, 63, 124, 215, ?",
+  "old": "The terms are consecutive cubes minus 1.",
+  "new": "Each term is a cube minus 1: 2³ − 1 = 7, 3³ − 1 = 26, 4³ − 1 = 63 and so on. The next term is 7³ − 1 = 343 − 1 = 342."
+ },
+ {
+  "question": "Find the odd one out: I, E, A, C",
+  "old": "The others are vowels; C is a consonant.",
+  "new": "I, E, A are vowels (the vowels are A, E, I, O and U); C is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: G, E, U, I",
+  "old": "The others are vowels; G is a consonant.",
+  "new": "E, U, I are vowels (the vowels are A, E, I, O and U); G is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, F, O, E",
+  "old": "The others are vowels; F is a consonant.",
+  "new": "U, O, E are vowels (the vowels are A, E, I, O and U); F is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: A, I, K, O",
+  "old": "The others are vowels; K is a consonant.",
+  "new": "A, I, O are vowels (the vowels are A, E, I, O and U); K is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 26, 8, 27, 64",
+  "old": "The others are perfect cubes; 26 is not.",
+  "new": "8 = 2³, 27 = 3³, 64 = 4³ are perfect cubes. 26 lies between 8 and 27, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: K, A, U, I",
+  "old": "The others are vowels; K is a consonant.",
+  "new": "A, U, I are vowels (the vowels are A, E, I, O and U); K is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 8, 27, 65, 125",
+  "old": "The others are perfect cubes; 65 is not.",
+  "new": "8 = 2³, 27 = 3³, 125 = 5³ are perfect cubes. 65 lies between 64 and 125, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: O, U, I, T",
+  "old": "The others are vowels; T is a consonant.",
+  "new": "O, U, I are vowels (the vowels are A, E, I, O and U); T is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 63, 27, 64, 125",
+  "old": "The others are perfect cubes; 63 is not.",
+  "new": "27 = 3³, 64 = 4³, 125 = 5³ are perfect cubes. 63 lies between 27 and 64, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: O, I, E, D",
+  "old": "The others are vowels; D is a consonant.",
+  "new": "O, I, E are vowels (the vowels are A, E, I, O and U); D is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 28, 8, 27, 64",
+  "old": "The others are perfect cubes; 28 is not.",
+  "new": "8 = 2³, 27 = 3³, 64 = 4³ are perfect cubes. 28 lies between 27 and 64, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 65, 27, 64, 125",
+  "old": "The others are perfect cubes; 65 is not.",
+  "new": "27 = 3³, 64 = 4³, 125 = 5³ are perfect cubes. 65 lies between 64 and 125, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, T, O, A",
+  "old": "The others are vowels; T is a consonant.",
+  "new": "U, O, A are vowels (the vowels are A, E, I, O and U); T is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: O, B, E, A",
+  "old": "The others are vowels; B is a consonant.",
+  "new": "O, E, A are vowels (the vowels are A, E, I, O and U); B is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: E, U, H, O",
+  "old": "The others are vowels; H is a consonant.",
+  "new": "E, U, O are vowels (the vowels are A, E, I, O and U); H is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: K, A, E, O",
+  "old": "The others are vowels; K is a consonant.",
+  "new": "A, E, O are vowels (the vowels are A, E, I, O and U); K is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, A, T, E",
+  "old": "The others are vowels; T is a consonant.",
+  "new": "U, A, E are vowels (the vowels are A, E, I, O and U); T is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: H, O, I, U",
+  "old": "The others are vowels; H is a consonant.",
+  "new": "O, I, U are vowels (the vowels are A, E, I, O and U); H is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 1, 8, 27, 26",
+  "old": "The others are perfect cubes; 26 is not.",
+  "new": "1 = 1³, 8 = 2³, 27 = 3³ are perfect cubes. 26 lies between 8 and 27, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: O, A, E, G",
+  "old": "The others are vowels; G is a consonant.",
+  "new": "O, A, E are vowels (the vowels are A, E, I, O and U); G is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: A, K, O, I",
+  "old": "The others are vowels; K is a consonant.",
+  "new": "A, O, I are vowels (the vowels are A, E, I, O and U); K is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, K, O, A",
+  "old": "The others are vowels; K is a consonant.",
+  "new": "U, O, A are vowels (the vowels are A, E, I, O and U); K is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 8, 66, 64, 125",
+  "old": "The others are perfect cubes; 66 is not.",
+  "new": "8 = 2³, 64 = 4³, 125 = 5³ are perfect cubes. 66 lies between 64 and 125, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, E, F, A",
+  "old": "The others are vowels; F is a consonant.",
+  "new": "U, E, A are vowels (the vowels are A, E, I, O and U); F is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: U, A, E, B",
+  "old": "The others are vowels; B is a consonant.",
+  "new": "U, A, E are vowels (the vowels are A, E, I, O and U); B is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: A, E, O, T",
+  "old": "The others are vowels; T is a consonant.",
+  "new": "A, E, O are vowels (the vowels are A, E, I, O and U); T is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: H, A, U, E",
+  "old": "The others are vowels; H is a consonant.",
+  "new": "A, U, E are vowels (the vowels are A, E, I, O and U); H is a consonant, so it is the odd one out."
+ },
+ {
+  "question": "Complete the analogy: Cat : Feline :: Dog : ?",
+  "old": "Animal and the adjective for its family.",
+  "new": "Feline is the adjective for cats and their family (lions, tigers), and canine is the adjective for dogs and their family (wolves, foxes)."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Sparrow, Parrot, Eagle, Bat",
+  "old": "A bat is a mammal; the others are birds.",
+  "new": "Sparrows, parrots and eagles are birds; a bat can fly but is a mammal that feeds its young on milk, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Book, He, She, They",
+  "old": "Book is a noun; the others are pronouns.",
+  "new": "He, she and they are pronouns, words that stand in place of nouns; book is a noun, so it is the odd one out."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Cardiologist, Dermatologist, Neurologist, Geologist",
+  "old": "A geologist studies rocks, not patients.",
+  "new": "A cardiologist (heart), dermatologist (skin) and neurologist (nerves) are doctors; a geologist studies rocks and the Earth, so it is the odd one out."
+ },
+ {
+  "question": "Choose the word most opposite in meaning to \"Wholesale\".",
+  "old": "The opposite of \"Wholesale\" is \"Retail\".",
+  "new": "Wholesale is selling goods in large quantities to shopkeepers. Its opposite is retail, selling in small quantities directly to customers."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Neon, Argon, Krypton, Hydrogen",
+  "old": "Neon, argon and krypton are noble gases.",
+  "new": "Neon, argon and krypton are noble gases, which hardly react; hydrogen is a very reactive gas and not a noble gas, so it is the odd one out."
+ },
+ {
+  "question": "P, Q, R, S and T sit in a row. P is at the left end, S at the right end, R in the middle and T between R and S. Who sits between P and R?",
+  "old": "Positions: P(1), Q(2), R(3), T(4), S(5).",
+  "new": "P is at seat 1, S at seat 5, and R in the middle at seat 3. T is between R and S, so T is at seat 4, leaving seat 2 for Q. So Q sits between P and R."
+ },
+ {
+  "question": "Find the next number in the series: 18, 27, 38, 51, 66, ?",
+  "old": "The terms are consecutive squares plus 2.",
+  "new": "Each term is a square plus 2: 4² + 2 = 18, 5² + 2 = 27, 6² + 2 = 38 and so on. The next term is 9² + 2 = 81 + 2 = 83."
+ },
+ {
+  "question": "Find the next number in the series: 65, 82, 101, 122, 145, ?",
+  "old": "The terms are consecutive squares plus 1.",
+  "new": "Each term is a square plus 1: 8² + 1 = 65, 9² + 1 = 82, 10² + 1 = 101 and so on. The next term is 13² + 1 = 169 + 1 = 170."
+ },
+ {
+  "question": "Find the next number in the series: 51, 66, 83, 102, 123, ?",
+  "old": "The terms are consecutive squares plus 2.",
+  "new": "Each term is a square plus 2: 7² + 2 = 51, 8² + 2 = 66, 9² + 2 = 83 and so on. The next term is 12² + 2 = 144 + 2 = 146."
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 … Z = 26, what is the total value of the word FORT?",
+  "old": "Add the positions of the letters of FORT.",
+  "new": "Replace each letter with its position in the alphabet: F = 6, O = 15, R = 18, T = 20. Total = 6 + 15 + 18 + 20 = 59."
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 … Z = 26, what is the total value of the word BIRD?",
+  "old": "Add the positions of the letters of BIRD.",
+  "new": "Replace each letter with its position in the alphabet: B = 2, I = 9, R = 18, D = 4. Total = 2 + 9 + 18 + 4 = 33."
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 … Z = 26, what is the total value of the word WIND?",
+  "old": "Add the positions of the letters of WIND.",
+  "new": "Replace each letter with its position in the alphabet: W = 23, I = 9, N = 14, D = 4. Total = 23 + 9 + 14 + 4 = 50."
+ },
+ {
+  "question": "If A = 1, B = 2, C = 3 … Z = 26, what is the total value of the word COAT?",
+  "old": "Add the positions of the letters of COAT.",
+  "new": "Replace each letter with its position in the alphabet: C = 3, O = 15, A = 1, T = 20. Total = 3 + 15 + 1 + 20 = 39."
+ },
+ {
+  "question": "A clock shows 2:20. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 9:40.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 2:20 = 9:40. Check: 2:20 + 9:40 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 5:05. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 6:55.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 5:05 = 6:55. Check: 5:05 + 6:55 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 8:50. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 3:10.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 8:50 = 3:10. Check: 8:50 + 3:10 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 9:10. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 2:50.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 9:10 = 2:50. Check: 9:10 + 2:50 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 7:35. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 4:25.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 7:35 = 4:25. Check: 7:35 + 4:25 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 7:50. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 4:10.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 7:50 = 4:10. Check: 7:50 + 4:10 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 8:25. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 3:35.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 8:25 = 3:35. Check: 8:25 + 3:35 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 3:35. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 8:25.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 3:35 = 8:25. Check: 3:35 + 8:25 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 2:25. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 9:35.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 2:25 = 9:35. Check: 2:25 + 9:35 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 8:10. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 3:50.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 8:10 = 3:50. Check: 8:10 + 3:50 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 10:40. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 1:20.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 10:40 = 1:20. Check: 10:40 + 1:20 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 9:15. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 2:45.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 9:15 = 2:45. Check: 9:15 + 2:45 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 5:45. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 6:15.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 5:45 = 6:15. Check: 5:45 + 6:15 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 6:50. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 5:10.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 6:50 = 5:10. Check: 6:50 + 5:10 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "A clock shows 6:05. What time will its mirror image show?",
+  "old": "Mirror time = 11:60 − actual time = 5:55.",
+  "new": "For a mirror image, subtract the time from 11:60 (that is, 12:00): 11:60 − 6:05 = 5:55. Check: 6:05 + 5:55 = 12:00, which is always true for a time and its mirror image."
+ },
+ {
+  "question": "Find the odd one out: 48, 72, 65, 80",
+  "old": "The others are multiples of 8; 65 is not.",
+  "new": "48 = 8 × 6, 72 = 8 × 9, 80 = 8 × 10, so they are all multiples of 8. 65 ÷ 8 leaves a remainder of 1, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 27, 124, 125, 216",
+  "old": "The others are perfect cubes; 124 is not.",
+  "new": "27 = 3³, 125 = 5³, 216 = 6³ are perfect cubes. 124 lies between 64 and 125, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 27, 64, 127, 216",
+  "old": "The others are perfect cubes; 127 is not.",
+  "new": "27 = 3³, 64 = 4³, 216 = 6³ are perfect cubes. 127 lies between 125 and 216, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 125, 216, 343, 344",
+  "old": "The others are perfect cubes; 344 is not.",
+  "new": "125 = 5³, 216 = 6³, 343 = 7³ are perfect cubes. 344 lies between 343 and 512, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 70, 28, 31, 84",
+  "old": "The others are multiples of 7; 31 is not.",
+  "new": "70 = 7 × 10, 28 = 7 × 4, 84 = 7 × 12, so they are all multiples of 7. 31 ÷ 7 leaves a remainder of 3, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 27, 126, 125, 216",
+  "old": "The others are perfect cubes; 126 is not.",
+  "new": "27 = 3³, 125 = 5³, 216 = 6³ are perfect cubes. 126 lies between 125 and 216, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 48, 96, 89, 72",
+  "old": "The others are multiples of 8; 89 is not.",
+  "new": "48 = 8 × 6, 96 = 8 × 12, 72 = 8 × 9, so they are all multiples of 8. 89 ÷ 8 leaves a remainder of 1, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 126, 64, 125, 216",
+  "old": "The others are perfect cubes; 126 is not.",
+  "new": "64 = 4³, 125 = 5³, 216 = 6³ are perfect cubes. 126 lies between 125 and 216, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 64, 125, 218, 343",
+  "old": "The others are perfect cubes; 218 is not.",
+  "new": "64 = 4³, 125 = 5³, 343 = 7³ are perfect cubes. 218 lies between 216 and 343, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 64, 125, 215, 343",
+  "old": "The others are perfect cubes; 215 is not.",
+  "new": "64 = 4³, 125 = 5³, 343 = 7³ are perfect cubes. 215 lies between 125 and 216, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 56, 48, 24, 58",
+  "old": "The others are multiples of 8; 58 is not.",
+  "new": "56 = 8 × 7, 48 = 8 × 6, 24 = 8 × 3, so they are all multiples of 8. 58 ÷ 8 leaves a remainder of 2, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 96, 24, 43, 16",
+  "old": "The others are multiples of 8; 43 is not.",
+  "new": "96 = 8 × 12, 24 = 8 × 3, 16 = 8 × 2, so they are all multiples of 8. 43 ÷ 8 leaves a remainder of 3, so it is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 125, 216, 343, 342",
+  "old": "The others are perfect cubes; 342 is not.",
+  "new": "125 = 5³, 216 = 6³, 343 = 7³ are perfect cubes. 342 lies between 216 and 343, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 125, 216, 342, 512",
+  "old": "The others are perfect cubes; 342 is not.",
+  "new": "125 = 5³, 216 = 6³, 512 = 8³ are perfect cubes. 342 lies between 216 and 343, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 64, 217, 216, 343",
+  "old": "The others are perfect cubes; 217 is not.",
+  "new": "64 = 4³, 216 = 6³, 343 = 7³ are perfect cubes. 217 lies between 216 and 343, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Find the odd one out: 64, 125, 216, 218",
+  "old": "The others are perfect cubes; 218 is not.",
+  "new": "64 = 4³, 125 = 5³, 216 = 6³ are perfect cubes. 218 lies between 216 and 343, so it is not a cube and is the odd one out."
+ },
+ {
+  "question": "Complete the analogy: Whisper : Shout :: Walk : ?",
+  "old": "A mild and an intense form of the action.",
+  "new": "A whisper is a mild form of speaking and a shout an intense form; walking and running are the mild and intense forms of moving on foot."
+ },
+ {
+  "question": "Complete the analogy: Glass : Transparent :: Wood : ?",
+  "old": "Material and how light passes through it.",
+  "new": "Glass lets light pass through, so it is transparent; wood does not let any light through, so it is opaque."
+ },
+ {
+  "question": "Find the word that does not belong to the group: Red, Blue, Yellow, Round",
+  "old": "Round is a shape; the others are colours.",
+  "new": "Red, blue and yellow are colours (the three primary colours of paint); round is a shape, so it is the odd one out."
+ }
+]
