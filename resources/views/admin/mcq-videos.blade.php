@@ -57,7 +57,13 @@
             <div class="col-12 col-md-7 col-xl-8 d-flex flex-column gap-3">
                 <div class="sc-card p-md">
                     <h2 class="card-title-sm mb-2">Make the video</h2>
-                    <label class="small d-flex align-items-center gap-2 mb-3"><input type="checkbox" id="mv-sound" checked> Countdown ticks and answer chime (generated, no music copyright)</label>
+                    <label class="small d-flex align-items-center gap-2 mb-2"><input type="checkbox" id="mv-sound" checked> Countdown ticks and answer chime (generated, no music copyright)</label>
+                    <label class="small d-flex align-items-center gap-2 mb-3" for="mv-fmt">Video format
+                        <select id="mv-fmt" class="form-select form-select-sm" style="width: auto">
+                            <option value="mp4">MP4 (all platforms)</option>
+                            <option value="webm">WebM (try this if the MP4 video freezes)</option>
+                        </select>
+                    </label>
                     <div class="d-flex flex-wrap gap-2">
                         <button type="button" class="btn btn-outline btn-md" id="mv-preview"><i class="bi bi-play-fill"></i> Preview</button>
                         <button type="button" class="btn btn-primary btn-md" id="mv-record"><i class="bi bi-record-circle"></i> Record video</button>
@@ -344,13 +350,17 @@
 
     function pickMime() {
         // H.264 High profile, level 4.0 (fits 1080x1920 at 30 fps) first: sharper text than Baseline.
-        const types = ['video/mp4;codecs=avc1.640028,mp4a.40.2', 'video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+        // WebM uses a different (software) encoder: the fallback when a computer's MP4 encoder stops mid-clip.
+        const mp4 = ['video/mp4;codecs=avc1.640028,mp4a.40.2', 'video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/mp4;codecs=avc1,opus', 'video/mp4'];
+        const webm = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+        const types = document.getElementById('mv-fmt').value === 'webm' ? [...webm, ...mp4] : [...mp4, ...webm];
         return types.find((t) => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
     }
 
-    document.getElementById('mv-record').addEventListener('click', () => {
+    document.getElementById('mv-record').addEventListener('click', async () => {
         if (busy) return;
-        if (!window.MediaRecorder || !canvas.captureStream) { status.textContent = 'This browser cannot record video. Please use Google Chrome on a computer.'; return; }
+        busy = true;
+        if (!window.MediaRecorder || !canvas.captureStream) { busy = false; status.textContent = 'This browser cannot record video. Please use Google Chrome on a computer.'; return; }
         const mime = pickMime();
         const stream = canvas.captureStream(FPS);
         let audio = null;
@@ -359,8 +369,11 @@
             const dest = audio.createMediaStreamDestination();
             stream.addTrack(dest.stream.getAudioTracks()[0]);
             audio._dest = dest;
+            // A suspended audio clock stalls the recording, so make sure it is running first.
+            if (audio.state !== 'running') await audio.resume().catch(() => {});
         }
-        const rec = new MediaRecorder(stream, { mimeType: mime || undefined, videoBitsPerSecond: 16_000_000 });
+        // 8 Mbps is plenty for text-on-colour slides and easier on slower encoders than 16.
+        const rec = new MediaRecorder(stream, { mimeType: mime || undefined, videoBitsPerSecond: 8_000_000 });
         const chunks = [];
         rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
         rec.onstop = () => {
