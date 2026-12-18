@@ -67,6 +67,7 @@
                     <div class="d-flex flex-wrap gap-2">
                         <button type="button" class="btn btn-outline btn-md" id="mv-preview"><i class="bi bi-play-fill"></i> Preview</button>
                         <button type="button" class="btn btn-primary btn-md" id="mv-record"><i class="bi bi-record-circle"></i> Record video</button>
+                        <button type="button" class="btn btn-outline btn-md" id="mv-frames" title="Intro, each question, each answer and the end screen as 1080×1920 PNGs, to make your own video"><i class="bi bi-images"></i> Download images</button>
                     </div>
                     <p class="mt-3 mb-0 small text-slate-500" id="mv-status">Recording plays the clip once in real time. Keep this tab open and visible until it finishes.</p>
                     <div id="mv-result" class="mt-3" hidden>
@@ -346,6 +347,35 @@
             audio = new AudioContext();
             schedule(audio, audio.destination, audio.currentTime + 0.02);
         });
+    });
+
+    // Key frames as PNGs (intro, each question with the full timer, each answer, end screen) for editing elsewhere.
+    document.getElementById('mv-frames').addEventListener('click', async () => {
+        if (busy) return;
+        busy = true;
+        const slug = subject.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const shots = [];
+        segments.forEach((s) => {
+            if (s.type === 'intro') shots.push(['intro', s.start + Math.min(1.5, s.d - 0.1)]);
+            else if (s.type === 'q') {
+                const n = questions.length > 1 ? `q${s.i + 1}-` : '';
+                shots.push([`${n}question`, s.start + s.read + 0.02]);
+                shots.push([`${n}answer`, s.start + s.read + COUNT + Math.min(2, REVEAL - 0.2)]);
+            } else shots.push(['end', s.start + s.d - 0.2]);
+        });
+        for (const [k, [name, t]] of shots.entries()) {
+            draw(t);
+            const blob = await new Promise((r) => canvas.toBlob(r, 'image/png'));
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `${slug}-${k + 1}-${name}.png`;
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+            await new Promise((r) => setTimeout(r, 400));
+        }
+        { const s = segments[1]; draw(s.start + s.read + 1); }
+        busy = false;
+        status.textContent = `Downloaded ${shots.length} images (1080×1920). If Chrome asks, allow multiple downloads.`;
     });
 
     function pickMime() {
