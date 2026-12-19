@@ -21,7 +21,7 @@ class HatPreparationTest extends TestCase
             ->assertSee('HAT-I Full-Length Mock')
             ->assertSee('HAT Analytical Reasoning Practice');
 
-        foreach (['/jobs/hat', '/tests/hat-iii-full-length-mock', '/sitemap.xml'] as $url) {
+        foreach (['/exams/hat', '/tests/hat-iii-full-length-mock', '/sitemap.xml'] as $url) {
             $this->get($url)->assertOk();
         }
         $this->get('/sitemaps/pages.xml')->assertOk()->assertSee('/hat-preparation');
@@ -76,9 +76,9 @@ class HatPreparationTest extends TestCase
         $this->get('/')->assertOk()->assertSee('href="' . route('hat') . '"', false)
             ->assertDontSee('HAT-IV / HAT-General Full-Length Mock')->assertDontSee('CSS General Ability Practice');
         $this->get(route('hat'))->assertOk()->assertSee('HAT-IV / HAT-General Full-Length Mock');
-        $this->get('/jobs/css')->assertOk()->assertSee('CSS General Ability Practice');
-        $this->get('/jobs/nts')->assertOk()->assertSee('Prepare for the HEC HAT')->assertSee('href="' . route('hat') . '"', false);
-        $this->get('/jobs/hat')->assertOk()->assertSee('HAT preparation guide');
-        $this->get('/jobs/law-tests')->assertOk()->assertSee('href="' . route('law') . '"', false);
+        $this->get('/exams/css')->assertOk()->assertSee('CSS General Ability Practice');
+        $this->get('/exams/nts')->assertOk()->assertSee('Prepare for the HEC HAT')->assertSee('href="' . route('hat') . '"', false);
+        $this->get('/exams/hat')->assertOk()->assertSee('HAT preparation guide');
+        $this->get('/exams/law-tests')->assertOk()->assertSee('href="' . route('law') . '"', false);
     }
 }

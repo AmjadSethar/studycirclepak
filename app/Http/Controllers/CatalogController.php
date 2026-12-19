@@ -65,6 +65,22 @@ class CatalogController extends Controller
         ]);
     }
 
+    /** All exams in three groups: competitive and aptitude exams, recruitment tests, university admission tests. */
+    public function exams()
+    {
+        $exams = Exam::withOpenJobs()->withCount('tests')->orderBy('name')->get();
+        [$universities, $others] = $exams->partition(fn (Exam $e) => $e->isUniversity());
+        [$recruitment, $competitive] = $others->partition(fn (Exam $e) => $e->hasJobs());
+
+        return view('public.exams', [
+            'groups' => [
+                ['Competitive & aptitude exams', 'CSS, PMS, HAT, GRE and law entrance tests: syllabus, guides and mock tests.', $competitive->values()],
+                ['Recruitment tests', 'Commission and job tests (FPSC, NTS, SPSC, police, banking, teaching and more), with their latest job ads.', $recruitment->values()],
+                ['University admission tests', 'Entry tests for BS and MS admissions.', $universities->sortBy(fn ($e) => array_search($e->slug, Exam::UNIVERSITY_SLUGS))->values()],
+            ],
+        ]);
+    }
+
     public function jobs(Request $request)
     {
         $exams = Exam::withOpenJobs()->orderBy('name')->get();
@@ -82,7 +98,13 @@ class CatalogController extends Controller
         ]);
     }
 
-    public function jobDetail(string $slug)
+    /** Exam pages used to live at /jobs/{slug}. */
+    public function legacyExam(string $slug)
+    {
+        return redirect(Exam::where('slug', $slug)->firstOrFail()->url(), 301);
+    }
+
+    public function examDetail(string $slug)
     {
         $exam = Exam::where('slug', $slug)->firstOrFail();
         if ($exam->isUniversity()) {

@@ -25,10 +25,10 @@ class GrePreparationTest extends TestCase
             ->assertSee($sample->url(), false)
             ->assertSee('href="' . route('hat') . '"', false);
 
-        foreach (['/jobs/gre', '/tests/gre-full-length-mock', '/tests/gre-quantitative-section-mock'] as $url) {
+        foreach (['/exams/gre', '/tests/gre-full-length-mock', '/tests/gre-quantitative-section-mock'] as $url) {
             $this->get($url)->assertOk();
         }
-        $this->get('/jobs/gre')->assertSee('GRE preparation guide');
+        $this->get('/exams/gre')->assertSee('GRE preparation guide');
         $this->get('/sitemaps/pages.xml')->assertOk()->assertSee('/gre-preparation');
         // Reachable from every page through the "Test Prep" menu.
         $this->get('/')->assertSee('href="' . route('gre') . '"', false)->assertSee('Test Prep');

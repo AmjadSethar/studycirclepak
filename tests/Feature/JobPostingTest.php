@@ -56,7 +56,7 @@ class JobPostingTest extends TestCase
 
         $this->get('/jobs')->assertOk()->assertSee('Assistant Director (BS-17)')->assertSee($posting->url(), false);
         $this->get('/jobs?group=government-jobs')->assertOk()->assertSee('Assistant Director (BS-17)');
-        $this->get('/jobs/government-jobs')->assertOk()->assertSee('Assistant Director (BS-17)');
+        $this->get('/exams/government-jobs')->assertOk()->assertSee('Assistant Director (BS-17)');
 
         $this->get($posting->url())->assertOk()
             ->assertSee('<h1 class="page-title fs-2">Assistant Director (BS-17)</h1>', false)

@@ -49,10 +49,10 @@ class Exam extends Model
         return ! $this->isUniversity() && ! in_array($this->slug, self::NO_JOBS_SLUGS, true);
     }
 
-    /** Public page: /admission-tests/{slug} for university admission tests, /jobs/{slug} for recruitment exams. */
+    /** Public page: /admission-tests/{slug} for university admission tests, /exams/{slug} for the others. */
     public function url(): string
     {
-        return route($this->isUniversity() ? 'admissions.show' : 'jobs.show', $this->slug);
+        return route($this->isUniversity() ? 'admissions.show' : 'exams.show', $this->slug);
     }
 
     public function shortName(): string

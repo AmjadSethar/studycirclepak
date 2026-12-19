@@ -158,7 +158,7 @@
             @include('partials.section-heading', [
                 'eyebrow' => 'Prepare by exam', 'title' => 'Popular Exams',
                 'description' => 'Recruitment tests across government, banking, police, teaching, IT, engineering, medical and university admissions.',
-                'action' => '<a href="' . route('jobs') . '" class="link-brand">View all exams →</a>',
+                'action' => '<a href="' . route('exams') . '" class="link-brand">View all exams →</a>',
             ])
             <div class="row g-3 mt-3">
                 @foreach ($exams as $exam)

@@ -75,10 +75,11 @@ class UniversityAdmissionTestsTest extends TestCase
     {
         $this->get('/jobs/giki')->assertStatus(301)->assertRedirect(url('/admission-tests/giki'));
         $this->get('/jobs/university-entry-tests')->assertStatus(301)->assertRedirect(url('/admission-tests/university-entry-tests'));
-        $this->get('/admission-tests/css')->assertStatus(301)->assertRedirect(url('/jobs/css'));
-        $this->get('/jobs/css')->assertOk();
+        $this->get('/admission-tests/css')->assertStatus(301)->assertRedirect(url('/exams/css'));
+        $this->get('/jobs/css')->assertStatus(301)->assertRedirect(url('/exams/css'));
+        $this->get('/exams/css')->assertOk();
 
-        $this->get('/jobs')->assertOk()->assertSee(url('/admission-tests/giki'))->assertDontSee(url('/jobs/giki').'"', false);
+        $this->get('/exams')->assertOk()->assertSee(url('/admission-tests/giki'))->assertDontSee(url('/exams/giki').'"', false);
         $this->get('/sitemap.xml')->assertOk();
     }
 

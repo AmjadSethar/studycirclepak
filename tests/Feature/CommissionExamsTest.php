@@ -25,7 +25,7 @@ class CommissionExamsTest extends TestCase
                 $this->assertSame($test->totalQuestions(), $test->drawQuestions()->count(), $test->slug);
             }
 
-            $page = $this->get(route('jobs.show', $slug))->assertOk();
+            $page = $this->get(route('exams.show', $slug))->assertOk();
             foreach ($tests as $test) {
                 $page->assertSee($test->title);
             }
@@ -40,10 +40,10 @@ class CommissionExamsTest extends TestCase
         $response = $this->get('/')->assertOk();
         $response->assertSeeInOrder(['Featured Practice Tests', ...$ordered], false);
         // The cards are simple links; each exam's tests are listed on its own page.
-        $response->assertSee('href="' . route('jobs.show', 'css') . '"', false)->assertSee('href="' . route('hat') . '"', false);
+        $response->assertSee('href="' . route('exams.show', 'css') . '"', false)->assertSee('href="' . route('hat') . '"', false);
         $response->assertDontSee('CSS MPT Full-Length Mock');
-        $this->get(route('jobs.show', 'css'))->assertOk()->assertSee('CSS MPT Full-Length Mock');
-        $this->get(route('jobs.show', 'nts'))->assertOk()->assertSee('NTS GAT');
+        $this->get(route('exams.show', 'css'))->assertOk()->assertSee('CSS MPT Full-Length Mock');
+        $this->get(route('exams.show', 'nts'))->assertOk()->assertSee('NTS GAT');
 
         // Each featured exam appears once on the page (not repeated under Popular Exams).
         $html = $response->getContent();
@@ -257,6 +257,6 @@ class CommissionExamsTest extends TestCase
         }
 
         // The exam's own page links to the test.
-        $this->get(route('jobs.show', 'css'))->assertOk()->assertSee(route('tests.show', $slug), false);
+        $this->get(route('exams.show', 'css'))->assertOk()->assertSee(route('tests.show', $slug), false);
     }
 }

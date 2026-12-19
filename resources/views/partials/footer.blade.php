@@ -1,6 +1,6 @@
 @php
     $columns = [
-        'Practice' => [['MCQs', route('mcqs')], ['Quizzes', route('quizzes')], ['Categories', route('categories')], ['Practice Tests', route('practice-tests')], ['Mock Tests', route('mock-tests')], ['Jobs & Exams', route('jobs')], ['LAT & Law-GAT Prep', route('law')], ['HAT Prep (HEC)', route('hat')], ['GRE Prep', route('gre')]],
+        'Practice' => [['MCQs', route('mcqs')], ['Quizzes', route('quizzes')], ['Categories', route('categories')], ['Practice Tests', route('practice-tests')], ['Mock Tests', route('mock-tests')], ['Jobs', route('jobs')], ['Exams', route('exams')], ['LAT & Law-GAT Prep', route('law')], ['HAT Prep (HEC)', route('hat')], ['GRE Prep', route('gre')]],
         'Community' => [['Leaderboard', route('leaderboard')], ['Submit MCQs', route('submit-question')], ['Achievements', route('dashboard.achievements')]],
         'Company' => [['About StudyCirclePak', route('about')], ['Contact', route('contact')], ['FAQ', route('faq')], ['Privacy Policy', route('privacy')], ['Terms of Service', route('terms')]],
         // Logged-in visitors get their own pages here instead of Log In / Register.

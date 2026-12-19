@@ -8,7 +8,7 @@ use App\Support\Ui;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
 
-/** Exams (exam groups such as Government Jobs, Police Tests) shown on the public Jobs & Exams page. */
+/** Exams (exam groups such as Government Jobs, Police Tests) shown on the public Exams page. */
 class ExamController extends Controller
 {
     public function index()

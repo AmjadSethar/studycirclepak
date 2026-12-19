@@ -18,7 +18,7 @@ class DashboardHomeTest extends TestCase
 
         // Exam groups, including the newer HAT, GRE and law sets.
         $this->assertStringContainsString('Prepare by Exam', $html);
-        foreach (['hat' => route('hat'), 'gre' => route('gre'), 'law-tests' => route('law'), 'css' => route('jobs.show', 'css')] as $href) {
+        foreach (['hat' => route('hat'), 'gre' => route('gre'), 'law-tests' => route('law'), 'css' => route('exams.show', 'css')] as $href) {
             $this->assertStringContainsString('href="'.$href.'"', $html);
         }
 

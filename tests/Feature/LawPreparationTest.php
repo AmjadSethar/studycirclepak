@@ -27,7 +27,7 @@ class LawPreparationTest extends TestCase
     {
         $this->assertNotNull(Category::where('slug', 'law')->first(), 'Run: php artisan db:seed --class=LawContentSeeder');
 
-        foreach (['/mcqs/law', '/categories', '/jobs/law-tests', '/tests/law-gat-full-length-mock', '/mock-tests', '/'] as $url) {
+        foreach (['/mcqs/law', '/categories', '/exams/law-tests', '/tests/law-gat-full-length-mock', '/mock-tests', '/'] as $url) {
             $this->get($url)->assertOk();
         }
     }

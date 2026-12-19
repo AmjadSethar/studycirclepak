@@ -26,6 +26,7 @@ class ExamJobsSectionTest extends TestCase
 
     public function test_exam_cards_say_exam_preparation_instead_of_zero_jobs(): void
     {
-        $this->get(route('jobs'))->assertOk()->assertSee('Exam preparation');
+        $this->get(route('exams'))->assertOk()->assertDontSee('0 Open Jobs')->assertSee('Recruitment tests');
+        $this->get(route('jobs'))->assertOk()->assertSee('href="' . route('exams') . '"', false)->assertDontSee('Exam Groups');
     }
 }
