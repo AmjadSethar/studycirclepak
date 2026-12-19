@@ -13,7 +13,7 @@ class McqController extends Controller
 {
     public function index(Request $request, ?string $categorySlug = null)
     {
-        $categories = Category::with('subjects')->orderBy('name')->get();
+        $categories = Category::coreFirst(Category::with('subjects')->orderBy('name')->get());
         $activeCategory = $categorySlug ? $categories->firstWhere('slug', $categorySlug) : null;
         if ($categorySlug && ! $activeCategory) {
             abort(404);

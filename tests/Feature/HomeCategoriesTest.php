@@ -31,4 +31,12 @@ class HomeCategoriesTest extends TestCase
             ->map(fn ($c) => 'href="' . route('mcqs', $c->slug) . '" class="sc-card')->all();
         $this->get('/categories')->assertOk()->assertSeeInOrder($hrefs, false);
     }
+
+    public function test_mcqs_page_lists_core_subjects_first(): void
+    {
+        $first = Category::coreFirst(Category::all())->first(fn ($c) => ! in_array($c->slug, Category::CORE, true));
+        $hrefs = collect(Category::CORE)->filter(fn ($s) => Category::where('slug', $s)->exists())
+            ->push($first->slug)->map(fn ($s) => 'href="' . route('mcqs', $s) . '"')->all();
+        $this->get('/mcqs')->assertOk()->assertSeeInOrder($hrefs, false);
+    }
 }
