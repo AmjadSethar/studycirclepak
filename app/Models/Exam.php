@@ -40,6 +40,15 @@ class Exam extends Model
         return in_array($this->slug, self::UNIVERSITY_SLUGS, true);
     }
 
+    /** Competitive and aptitude exams with no job advertisements of their own: their pages show preparation only. */
+    public const NO_JOBS_SLUGS = ['css', 'pms', 'hat', 'gre', 'law-tests'];
+
+    /** Whether the exam's page and card show open jobs (recruitment test groups only). */
+    public function hasJobs(): bool
+    {
+        return ! $this->isUniversity() && ! in_array($this->slug, self::NO_JOBS_SLUGS, true);
+    }
+
     /** Public page: /admission-tests/{slug} for university admission tests, /jobs/{slug} for recruitment exams. */
     public function url(): string
     {

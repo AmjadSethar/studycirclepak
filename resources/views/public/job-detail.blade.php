@@ -73,6 +73,7 @@
             </div>
         @endif
     @else
+    @if ($exam->hasJobs())
     <div class="sc-card p-lg mt-4">
         <div class="row g-4">
             <div class="col-6">
@@ -101,6 +102,7 @@
             @endforelse
         </div>
     </div>
+    @endif
 
     @if ($tests->isNotEmpty())
         <div class="mt-5">

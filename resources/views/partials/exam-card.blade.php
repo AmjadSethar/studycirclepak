@@ -7,8 +7,12 @@
     <p class="mt-1 mb-0 small-xs fw-semibold text-uppercase text-slate-400" style="letter-spacing:.03em">{{ $exam->organization }}</p>
     <p class="mt-2 mb-0 small text-slate-500 lh-relaxed line-clamp-2">{{ $exam->description }}</p>
     <div class="mt-auto pt-3 d-flex align-items-center justify-content-between small-xs fw-semibold text-slate-500">
-        @php $openJobs = $exam->openJobsCount(); @endphp
-        <span>{{ $openJobs }} Open {{ $openJobs === 1 ? 'Job' : 'Jobs' }}</span>
+        @if ($exam->hasJobs())
+            @php $openJobs = $exam->openJobsCount(); @endphp
+            <span>{{ $openJobs }} Open {{ $openJobs === 1 ? 'Job' : 'Jobs' }}</span>
+        @else
+            <span><i class="bi bi-journal-check"></i> Exam preparation</span>
+        @endif
         <span><i class="bi bi-people"></i> {{ $exam->applicants }}</span>
     </div>
 </a>
