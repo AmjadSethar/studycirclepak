@@ -206,15 +206,14 @@
     }
 
     function drawIntro(lt) {
+        // Shown in full from the very first frame (no fade-in): platforms use the first frame as the
+        // thumbnail, and a fade from blank looked like an empty screen at the start of the video.
         background(); header('');
-        const a = ease(lt / 0.6);
-        ctx.globalAlpha = a;
-        const y = 760 + (1 - a) * 60;
+        const y = 760;
         centerText('🤔', y, `120px ${FONT}`, C.ink);
         centerText(questions.length > 1 ? `Can you answer all ${questions.length}?` : 'Can you answer this?', y + 150, `800 76px ${FONT}`, C.ink);
         centerText(`${subject} MCQ challenge`, y + 240, `600 46px ${FONT}`, C.muted);
         centerText('You get 5 seconds ⏱️', y + 330, `700 44px ${FONT}`, C.brand);
-        ctx.globalAlpha = 1;
     }
 
     function drawQuestion(seg, lt) {
@@ -425,6 +424,18 @@
         status.textContent = `Recording… ${Math.round(TOTAL)} seconds. Keep this tab open and visible.`;
         draw(0);
         rec.start(250);
+        // Feed the encoder the intro frame for a moment before the animation and sound start, so the
+        // file opens on the intro screen instead of a blank gap while the encoder warms up.
+        const track = stream.getVideoTracks()[0];
+        const lead = performance.now();
+        await new Promise((done) => {
+            const hold = () => {
+                draw(0);
+                if (track && track.requestFrame) track.requestFrame();
+                if (performance.now() - lead < 600) requestAnimationFrame(hold); else done();
+            };
+            requestAnimationFrame(hold);
+        });
         play(() => setTimeout(() => rec.stop(), 300), () => { if (audio) schedule(audio, audio._dest, audio.currentTime + 0.02); });
     });
 
