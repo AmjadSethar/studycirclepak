@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\Cache;
  *   /sitemap.xml                 → sitemap index
  *   /sitemaps/pages.xml          → static pages, categories, tests, exam groups, job postings
  *   /sitemaps/topics.xml         → every topic page (first page only; later pages are noindex)
- *   /sitemaps/questions-N.xml    → individual question pages, 5,000 per file
+ *   /sitemaps/questions-N.xml    → individual question pages, 5,000 per file (template copies left out)
  * Cached for an hour; new or edited questions appear after the cache expires.
  */
 class SitemapController extends Controller
@@ -28,7 +28,7 @@ class SitemapController extends Controller
     {
         $xml = Cache::remember('sitemap:index', self::TTL, function () {
             $parts = ['pages', 'topics'];
-            $files = (int) ceil(Question::approved()->count() / self::PER_FILE);
+            $files = (int) ceil(Question::approved()->where('is_template_copy', false)->count() / self::PER_FILE);
             for ($i = 1; $i <= $files; $i++) {
                 $parts[] = "questions-$i";
             }
@@ -123,7 +123,8 @@ class SitemapController extends Controller
             return [];
         }
 
-        return Question::approved()->orderBy('id')
+        // Template copies (App\Support\TemplateCopies) are noindex, so they are left out.
+        return Question::approved()->where('is_template_copy', false)->orderBy('id')
             ->skip(($file - 1) * self::PER_FILE)->take(self::PER_FILE)
             ->get(['id', 'text', 'updated_at'])
             ->map(fn (Question $q) => [$q->url(), $q->updated_at?->toDateString(), '0.6'])

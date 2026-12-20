@@ -76,11 +76,12 @@ class SeoPagesTest extends TestCase
         $this->get('/mcq/999999999/no-such-question')->assertNotFound();
     }
 
-    public function test_sitemaps_cover_pages_topics_and_every_approved_question(): void
+    public function test_sitemaps_cover_pages_topics_and_every_indexable_question(): void
     {
         Cache::flush();
         $index = $this->get('/sitemap.xml')->assertOk()->assertHeader('Content-Type', 'application/xml; charset=UTF-8')->getContent();
-        $files = (int) ceil(Question::approved()->count() / 5000);
+        $indexable = Question::approved()->where('is_template_copy', false)->count();
+        $files = (int) ceil($indexable / 5000);
         $this->assertSame($files + 2, substr_count($index, '<sitemap>'));
 
         $this->assertStringContainsString(route('mcqs', 'english'), $this->get('/sitemaps/pages.xml')->assertOk()->getContent());
@@ -90,7 +91,7 @@ class SeoPagesTest extends TestCase
         for ($i = 1; $i <= $files; $i++) {
             $urls += substr_count($this->get("/sitemaps/questions-$i.xml")->assertOk()->getContent(), '<url>');
         }
-        $this->assertSame(Question::approved()->count(), $urls);
+        $this->assertSame($indexable, $urls);
         $this->get('/sitemaps/questions-' . ($files + 1) . '.xml')->assertNotFound();
     }
 }

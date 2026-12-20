@@ -243,5 +243,8 @@ class DatabaseSeeder extends Seeder
         (require database_path('migrations/2026_12_18_000400_expand_short_explanations_batch_16.php'))->up();
         // After the explanation batches, which match questions by their original text.
         (require database_path('migrations/2026_12_16_000100_add_islamiat_cave_of_thawr_and_reword_caliphs.php'))->up();
+
+        // Last, once every question is in: flag the numbers-only template copies (noindex, not in the sitemaps).
+        \App\Support\TemplateCopies::refresh();
     }
 }

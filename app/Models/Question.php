@@ -19,7 +19,7 @@ class Question extends Model
 
     protected function casts(): array
     {
-        return ['tags' => 'array', 'year' => 'integer'];
+        return ['tags' => 'array', 'year' => 'integer', 'is_template_copy' => 'boolean'];
     }
 
     public function category(): BelongsTo

@@ -1,5 +1,8 @@
 @extends('layouts.public')
 
+{{-- Numbers-only variants of another question: kept on the site, kept out of Google (App\Support\TemplateCopies). --}}
+@if ($question->is_template_copy)@section('noindex', '1')@endif
+
 @php
     $oneLine = trim(preg_replace('/\s+/', ' ', $question->text));
     $short = \Illuminate\Support\Str::limit($oneLine, 65);
