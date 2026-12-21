@@ -106,6 +106,8 @@ class SocialPosts extends Command
 
         $query = Question::approved()->with('category')
             ->whereNotIn('id', $posted ?: [0])
+            // Numbers-only template copies are noindex; link to questions Google can show instead.
+            ->where('is_template_copy', false)
             ->whereNotNull('explanation')->where('explanation', '!=', '')
             ->whereRaw('CHAR_LENGTH(text) <= 220')
             ->whereRaw('GREATEST(CHAR_LENGTH(option_a), CHAR_LENGTH(option_b), CHAR_LENGTH(option_c), CHAR_LENGTH(option_d)) <= 70')
